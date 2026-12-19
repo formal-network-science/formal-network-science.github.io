@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formal Network Science</title>
+    <meta
+      name="description"
+      content="Methods and theory of network science, formalized in Lean: the papers of its catalogs and the citations between them."
+    />
+    <meta property="og:title" content="Formal Network Science" />
+    <meta
+      property="og:description"
+      content="Methods and theory of network science, formalized in Lean."
+    />
+    <meta
+      property="og:image"
+      content="https://formal-network-science.github.io/assets/share.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="628" />
+    <meta
+      property="og:image:alt"
+      content="A network grown from one seed, its communities in warm colours on the side of theory and in cool ones on the side of inference, above the name Formal Network Science."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://formal-network-science.github.io/" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#f6f3ec"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#121816"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <script>
+      // The theme the reader chose, applied before the page is drawn.
+      try {
+        const t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <!-- the faces of the first screen, fetched with the stylesheet rather than after it -->
+    <link
+      rel="preload"
+      href="assets/fonts/plex-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/literata-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- the drawing of the cover, fetched with the page for the script that inlines it -->
+    <link
+      rel="preload"
+      href="assets/network.svg"
+      as="fetch"
+      type="image/svg+xml"
+      crossorigin
+    />
+    <!-- the catalogs and the citations, asked for as soon as the two modules that read them have
+         come, without waiting for the rest of the page's modules -->
+    <script type="module" async>
+      import { readCatalogs, readCitations } from "./js/data.js";
+      readCatalogs().catch(() => {});
+      readCitations().catch(() => {});
+    </script>
+    <script type="module" src="app.js"></script>
+    <!-- the modules of app.js, fetched together rather than one import after another -->
+    <link rel="modulepreload" href="js/page.js" />
+    <link rel="modulepreload" href="js/base.js" />
+    <link rel="modulepreload" href="js/data.js" />
+    <link rel="modulepreload" href="js/card.js" />
+    <link rel="modulepreload" href="js/links.js" />
+    <link rel="modulepreload" href="js/lists.js" />
+    <link rel="modulepreload" href="js/network.js" />
+    <link rel="modulepreload" href="js/panel.js" />
+    <link rel="modulepreload" href="js/people.js" />
+    <link rel="modulepreload" href="js/query.js" />
+    <link rel="modulepreload" href="js/questions.js" />
+    <link rel="modulepreload" href="js/timeline.js" />
+    <!-- the hosts the page reads the catalogs from, and the reader of TOML it reads them with (the
+         address js/base.js imports) -->
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="modulepreload"
+      href="https://cdn.jsdelivr.net/npm/smol-toml@1.9.1/+esm"
+    />
+    <link rel="preconnect" href="https://api.github.com" crossorigin />
+  </head>
+  <body>
+    <header class="top">
+      <a href="https://vltanh.me/projects/formal-network-science/"
+        >Project<svg class="ico" viewBox="0 0 12 12" aria-hidden="true">
+          <path
+            d="M3.5 8.5l5-5M4.5 3.5h4v4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          /></svg
+      ></a>
+      <button type="button" class="theme" id="theme"></button>
+      <a href="https://github.com/formal-network-science"
+        >GitHub<svg class="ico" viewBox="0 0 12 12" aria-hidden="true">
+          <path
+            d="M3.5 8.5l5-5M4.5 3.5h4v4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          /></svg
+      ></a>
+    </header>
+    <!-- the hero, as shell() in js/page.js draws it, written here so that it shows before the
+         scripts have come; the two are kept alike -->
+    <main id="app">
+      <section class="hero">
+        <div class="intro">
+          <h1>Formal Network Science</h1>
+          <p class="sub">Methods and theory of network science, formalized in Lean.</p>
+          <dl class="stats" id="stats" aria-label="The collection in figures"></dl>
+          <dl class="meta">
+            <div>
+              <dt>Maintainer</dt>
+              <dd>
+                <a href="https://vltanh.me">The-Anh Vu-Le</a>, with the help of
+                Claude and ChatGPT
+              </dd>
+            </div>
+            <div>
+              <dt>Skills</dt>
+              <dd>
+                <a href="https://github.com/vltanh/formalize-math-paper"
+                  >formalize-math-paper</a
+                >, <a href="https://impeccable.style">impeccable</a>
+              </dd>
+            </div>
+            <div id="updated-row" class="pending">
+              <dt>Updated</dt>
+              <dd id="updated">&nbsp;</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="cover" id="cover">
+          <svg id="drawing" viewBox="0 0 760 372" aria-hidden="true"></svg>
+        </figure>
+      </section>
+    </main>
+    <footer class="foot">
+      Curated from the papers themselves, with
+      <a href="https://www.crossref.org">Crossref</a>,
+      <a href="https://datacite.org">DataCite</a>,
+      <a href="https://openalex.org">OpenAlex</a>,
+      <a href="https://www.semanticscholar.org">Semantic Scholar</a>,
+      <a href="https://arxiv.org">arXiv</a>,
+      <a href="https://orcid.org">ORCID</a>, <a href="https://ror.org">ROR</a>,
+      <a href="https://dblp.org">dblp</a>,
+      <a href="https://www.wikidata.org">Wikidata</a>,
+      <a href="https://www.wikipedia.org">Wikipedia</a> and
+      <a href="https://scholar.google.com">Google Scholar</a> as references.
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2881 @@
+/* Formal Network Science. Paper by day and green-black by night, little text, one visual language in
+   every view, chip and card: colour is the hub (--c, from --c-light and --c-dark), shape is the kind
+   of paper (round for a method, square for theory), fill is the status (solid once formalized, half
+   while in progress, hollow to do). What an entry cites is drawn in ink, what cites it in amber. */
+/* The faces, served with the site: IBM Plex Sans and Literata, each one variable file for each
+   script, fetched only when a text needs it (licence: assets/fonts/OFL-*.txt). */
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-cyrillic-ext.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-greek.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-vietnamese.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-cyrillic-ext.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-greek-ext.woff2") format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-greek.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-vietnamese.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/literata-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f6f3ec;
+  --card: #fffdf8;
+  --raise: #fbf8f1;
+  --ink: #22201b;
+  --ink-2: #4f4b44;
+  --ink-3: #6b665e;
+  --ink-4: #a8a297;
+  --rule: #e2dccf;
+  --faint: rgba(34, 32, 27, 0.1);
+  --amber: #c2700c;
+  --glow-1: #fde68a;
+  --glow-2: #f59e0b;
+  --focus: #2563eb;
+  --shadow: 0 12px 32px -18px rgba(34, 32, 27, 0.45);
+  --edge: 0.05;
+  --edge-dim: 0.4;
+  --c: var(--ink-3);
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #121816;
+    --card: #1a221e;
+    --raise: #1e2723;
+    --ink: #eee9dc;
+    --ink-2: #d0c9ba;
+    --ink-3: #aaa395;
+    --ink-4: #6f6a61;
+    --rule: #34403a;
+    --faint: rgba(238, 233, 220, 0.16);
+    --amber: #f5a524;
+    --glow-2: #e08a10;
+    --focus: #8ab4ff;
+    --shadow: 0 16px 36px -18px rgba(0, 0, 0, 0.9);
+    --edge: 0.09;
+    --edge-dim: 0.22;
+  }
+  :root:not([data-theme="light"]) .hub-c,
+  :root:not([data-theme="light"]) .card {
+    --c: var(--c-dark, var(--ink-3));
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #121816;
+  --card: #1a221e;
+  --raise: #1e2723;
+  --ink: #eee9dc;
+  --ink-2: #d0c9ba;
+  --ink-3: #aaa395;
+  --ink-4: #6f6a61;
+  --rule: #34403a;
+  --faint: rgba(238, 233, 220, 0.16);
+  --amber: #f5a524;
+  --glow-2: #e08a10;
+  --focus: #8ab4ff;
+  --shadow: 0 16px 36px -18px rgba(0, 0, 0, 0.9);
+  --edge: 0.09;
+  --edge-dim: 0.22;
+}
+.hub-c,
+.card {
+  --c: var(--c-light, var(--ink-3));
+}
+:root[data-theme="dark"] .hub-c,
+:root[data-theme="dark"] .card {
+  --c: var(--c-dark, var(--ink-3));
+}
+
+* {
+  box-sizing: border-box;
+}
+::selection {
+  background: color-mix(in oklab, var(--glow-2) 32%, transparent);
+  color: var(--ink);
+}
+html {
+  background: var(--paper);
+  caret-color: var(--ink);
+  accent-color: var(--ink);
+  scrollbar-color: color-mix(in oklab, var(--ink) 22%, transparent) transparent;
+}
+body {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    400 1rem/1.55 "IBM Plex Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration-color: var(--ink-4);
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-color: currentColor;
+}
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+.ico {
+  width: 0.78em;
+  height: 0.78em;
+  margin-left: 0.25em;
+  vertical-align: -0.04em;
+  flex: none;
+}
+.ico.back {
+  margin: 0 0.3em 0 0;
+}
+
+/* Scrollbars: a thin thumb in the ink, no track. */
+.stage,
+.panel {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--ink) 18%, transparent) transparent;
+}
+.stage:hover,
+.panel:hover {
+  scrollbar-color: color-mix(in oklab, var(--ink) 34%, transparent) transparent;
+}
+
+.top,
+#app,
+.foot {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+/* the page holds a screen from the start, so that the foot starts below it rather than jumping down
+   when the explorer comes under the hero */
+#app {
+  min-height: 100vh;
+}
+.top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding-top: var(--s3);
+  font-size: 0.85rem;
+  color: var(--ink-3);
+}
+.top > :first-child {
+  justify-self: start;
+}
+.top > :last-child {
+  justify-self: end;
+}
+.top a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  text-decoration: none;
+}
+.top a:hover {
+  color: var(--ink);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.85fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: var(--s6);
+  margin: var(--s4) 0 0;
+}
+.intro {
+  max-width: 520px;
+}
+.cover {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+}
+/* the glow of the seed, under the network: a box of the drawing's proportions, centred in the figure
+   as the drawing is, and in it the glow at the seed, sized and placed as fractions of the drawing */
+.cover.glows .nw .glow {
+  display: none;
+}
+.seed-box {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: -1;
+  height: 100%;
+  translate: -50% 0;
+  pointer-events: none;
+}
+.seed-glow {
+  position: absolute;
+  left: calc(var(--gx) * 100%);
+  top: calc(var(--gy) * 100%);
+  width: calc(var(--gd) * 100%);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--glow-1) 95%, transparent) 0%,
+    color-mix(in srgb, var(--glow-2) 30%, transparent) 50%,
+    color-mix(in srgb, var(--glow-2) 0%, transparent) 100%
+  );
+}
+@media (prefers-reduced-motion: no-preference) {
+  .seed-glow {
+    animation: seed-pulse 3.6s ease-in-out 1.2s infinite;
+  }
+}
+@keyframes seed-pulse {
+  50% {
+    transform: scale(1.18);
+    opacity: 0.75;
+  }
+}
+.cover.away .glow,
+.cover.away .seed-glow {
+  animation-play-state: paused;
+}
+.cover #drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(48vh, 420px);
+  margin: 0 auto;
+}
+.hero h1 {
+  margin: 0;
+  font:
+    500 clamp(1.9rem, 3.4vw, 2.5rem) / 1.1 "Literata",
+    Georgia,
+    serif;
+  letter-spacing: -0.01em;
+}
+.hero .sub {
+  margin: var(--s2) 0 0;
+  color: var(--ink-3);
+}
+/* The credits: a label and its value on each line. */
+.meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px var(--s4);
+  margin: var(--s5) 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.meta > div {
+  display: contents;
+}
+.meta dt {
+  padding-top: 0.18em;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.meta dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+/* a line whose value is still being read keeps its place, so that nothing moves when it comes */
+.meta .pending {
+  visibility: hidden;
+}
+
+/* The bar: the views, the search and the key, always at hand. */
+.find {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-top: var(--s6);
+}
+.fold-all {
+  flex: none;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.fold-all:hover {
+  color: var(--ink);
+}
+#q {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--ink-4);
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  /* the placeholder, cut with an ellipsis where the field is narrow */
+  text-overflow: ellipsis;
+}
+#q::placeholder {
+  color: var(--ink-3);
+}
+#q::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-left: var(--s2);
+  background: var(--ink-3);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 3l6 6M9 3L3 9' stroke='%23000' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 3l6 6M9 3L3 9' stroke='%23000' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  cursor: pointer;
+}
+#q::-webkit-search-cancel-button:hover {
+  background: var(--ink);
+}
+#q:focus {
+  outline: none;
+  border-bottom-color: var(--ink);
+}
+.search-row {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  gap: var(--s3);
+  max-width: 660px;
+}
+.search-row #q {
+  flex: 1;
+  max-width: none;
+}
+/* on a phone the field takes the line, and its two switches the line under it */
+@media (max-width: 560px) {
+  .search-row {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  .search-row #q {
+    flex-basis: 100%;
+  }
+}
+.q-adv {
+  flex: none;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.q-adv:hover,
+.q-adv[aria-expanded="true"] {
+  color: var(--ink);
+}
+/* the switch that keeps only the starred entries: a star, filled while it is on */
+.q-star {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.q-star:hover,
+.q-star[aria-pressed="true"] {
+  color: var(--ink);
+}
+.ico-star {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.2;
+}
+.q-star[aria-pressed="true"] .ico-star {
+  fill: currentColor;
+}
+
+/* the advanced search: the fields in a grid, each a label over an underlined input */
+.adv {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: var(--s3) var(--s4);
+  margin-top: var(--s4);
+  padding: var(--s4) 0 var(--s3);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.adv[hidden] {
+  display: none;
+}
+.adv label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.adv label > span {
+  color: var(--ink-3);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.adv input,
+.adv select {
+  width: 100%;
+  min-width: 0;
+  padding: 6px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--ink-4);
+  border-radius: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+}
+.adv select {
+  cursor: pointer;
+}
+.adv select option {
+  background: var(--paper);
+  color: var(--ink);
+}
+.adv input:focus,
+.adv select:focus {
+  outline: none;
+  border-bottom-color: var(--ink);
+}
+.adv input::placeholder {
+  color: var(--ink-3);
+}
+.adv .adv-words {
+  grid-column: span 2;
+}
+.adv-note {
+  grid-column: 1 / -1;
+  margin: var(--s1) 0 0;
+  color: var(--ink-3);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.adv-note code {
+  color: var(--ink-2);
+  font-family: ui-monospace, monospace;
+  font-size: 0.76rem;
+}
+.adv-clear {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.adv-clear:hover {
+  color: var(--ink);
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 14px;
+  font-size: 0.74rem;
+  color: var(--ink-3);
+}
+.k-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+}
+.sw {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--ink-3);
+  border-radius: 50%;
+}
+.sw.k-theory {
+  border-radius: 1.5px;
+}
+.sw.s-formalized {
+  background: var(--ink-3);
+}
+.k-size {
+  width: 20px;
+  height: 12px;
+  margin-right: 5px;
+  vertical-align: -1px;
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.2;
+}
+.ln.out {
+  background: var(--ink);
+}
+.sw.s-in-progress {
+  background: linear-gradient(90deg, var(--ink-3) 50%, transparent 50%);
+}
+.theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.theme:hover {
+  color: var(--ink);
+}
+.theme svg {
+  width: 0.95em;
+  height: 0.95em;
+}
+.ln {
+  display: inline-block;
+  width: 16px;
+  height: 2px;
+  border-radius: 1px;
+}
+.ln.in {
+  background: var(--amber);
+}
+
+/* The explorer: the list beside the views; the views and the panel stay in sight. */
+.explorer {
+  margin-top: var(--s5);
+}
+/* The timeline, and the pinned entry below it. */
+.timeline {
+  min-width: 0;
+}
+.detail {
+  margin-top: var(--s5);
+}
+.side-top {
+  padding-top: var(--s3);
+}
+.side-top .key {
+  margin-bottom: var(--s1);
+}
+.stage {
+  position: relative;
+  border-top: 1px solid var(--rule);
+}
+/* while the catalogs and the citations are read, the stage holds the room of the timeline */
+.stage.loading {
+  min-height: min(720px, 75vh);
+}
+.view {
+  display: block;
+  width: 100%;
+}
+#graph {
+  position: relative;
+  height: auto;
+}
+.note {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--paper) 85%, transparent);
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+.stage.loading .note {
+  right: 50%;
+  bottom: 50%;
+  transform: translate(50%, 50%);
+}
+
+/* The panel of the selected entry. */
+.panel {
+  padding: var(--s4) var(--s4) var(--s3);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--raise);
+}
+.panel.empty {
+  display: none;
+}
+.p-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s3);
+}
+.p-name {
+  font:
+    600 1.15rem "Literata",
+    Georgia,
+    serif;
+  color: var(--c, var(--ink));
+}
+.p-meta {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.p-close {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-left: auto;
+  align-self: center;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.p-close:hover {
+  background: color-mix(in oklab, var(--ink) 8%, transparent);
+  color: var(--ink);
+}
+.ico-x {
+  width: 12px;
+  height: 12px;
+}
+.p-title {
+  margin-top: 2px;
+  font:
+    500 1rem/1.35 "Literata",
+    Georgia,
+    serif;
+}
+.p-by {
+  margin-top: 3px;
+  font-size: 0.82rem;
+  color: var(--ink-3);
+}
+.p-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+  margin-top: var(--s3);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.btn:hover {
+  border-color: var(--ink-3);
+}
+.btn.primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+/* how many, after the name of what the button goes to */
+.btn-n {
+  margin-left: 6px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+/* where the entry sits in its catalog, beside its buttons */
+.p-where {
+  margin-left: var(--s2);
+  font-size: 0.76rem;
+  color: var(--ink-3);
+}
+.p-rel {
+  margin-top: var(--s3);
+}
+.p-rel h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0 0 var(--s2);
+  font:
+    600 0.7rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.p-rel h3::before {
+  content: "";
+  width: 14px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ink);
+}
+.p-rel.in h3::before {
+  background: var(--amber);
+}
+.p-rel h3 span {
+  font-family: "IBM Plex Sans", sans-serif;
+  letter-spacing: 0;
+}
+.p-none {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-3);
+}
+.p-abstract {
+  margin: var(--s3) 0 0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.p-abstract:empty {
+  display: none;
+}
+.p-more {
+  height: 24px;
+  padding: 0 10px;
+  border: 1px dashed var(--ink-4);
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-2);
+  font:
+    500 0.76rem "IBM Plex Sans",
+    sans-serif;
+  cursor: pointer;
+}
+/* a long byline shows its first authors until asked for the rest */
+.p-auth:not(.all) .p-byline > li:nth-child(n + 13) {
+  display: none;
+}
+/* an entry's byline: the authors in a column, the institutions the paper gives them beside */
+.p-byline {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 5px var(--s4);
+  max-width: 62rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+.p-byline > li {
+  display: contents;
+}
+.b-name,
+.b-inst,
+.b-land {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-underline-offset: 2px;
+  text-decoration-color: var(--ink-4);
+  cursor: pointer;
+}
+.b-who {
+  color: var(--ink);
+  font-weight: 600;
+}
+.b-at {
+  color: var(--ink-2);
+}
+.b-land {
+  color: var(--ink-3);
+}
+.b-name:hover,
+.b-inst:hover,
+.b-land:hover {
+  color: var(--ink);
+  text-decoration-line: underline;
+}
+.b-sep {
+  color: var(--ink-4);
+}
+.p-pages {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 560px) {
+  .p-where {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+  .p-byline {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+  }
+  .b-at {
+    margin-bottom: 6px;
+  }
+}
+.p-more:hover {
+  border-color: var(--ink-3);
+  color: var(--ink);
+}
+.p-abs {
+  margin-top: var(--s3);
+}
+.p-abs > summary {
+  width: fit-content;
+  font:
+    600 0.7rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.p-abs > summary:hover {
+  color: var(--ink);
+}
+.p-abs .p-abstract {
+  margin-top: var(--s2);
+}
+
+/* the panel of an author, a venue, a publisher or a link */
+.p-head + .p-meta {
+  margin-top: 2px;
+}
+.p-up {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ink-4);
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.p-up:hover {
+  color: var(--ink);
+}
+/* a count that searches for the entries behind it */
+.p-q {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ink-4);
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.p-q:hover {
+  color: var(--ink);
+}
+.p-sec {
+  margin-top: var(--s3);
+}
+.p-sec h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0 0 var(--s2);
+  font:
+    600 0.7rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.p-sec h3::before {
+  content: "";
+  width: 14px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ink-4);
+}
+.p-sec h3 span {
+  letter-spacing: 0;
+}
+/* the mathematics of the questions, set by KaTeX at the size of the text around it, and the path of a
+   package of the questions' repository, broken anywhere on a narrow page */
+.q-text .katex,
+.q-answer .katex,
+.q-shows .katex,
+.p-aq-text .katex {
+  font-size: 1.04em;
+}
+.q-path {
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+/* the questions of other papers that a paper answers: the question's id, how the paper bears on it,
+   and the question in two lines */
+.p-aq {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.p-aq li + li {
+  margin-top: var(--s2);
+}
+.p-aq-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s2);
+  margin: 0;
+  font-size: 0.78rem;
+}
+.p-aq-id {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.p-aq-id:hover {
+  text-decoration: underline;
+}
+.p-aq-how {
+  color: var(--ink-3);
+}
+.p-aq-text {
+  display: -webkit-box;
+  margin: 2px 0 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.p-note {
+  margin: -4px 0 var(--s2);
+  font-size: 0.74rem;
+  color: var(--ink-3);
+}
+.p-lead {
+  margin: var(--s2) 0 0;
+  font-size: 0.86rem;
+  color: var(--ink-2);
+}
+.p-ids {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--s2);
+}
+.p-id {
+  padding: 2px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.76rem;
+  text-decoration: none;
+}
+.p-id:hover {
+  border-color: var(--ink-3);
+}
+.p-list {
+  display: grid;
+  gap: 7px;
+  max-width: 44rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.p-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: var(--s4);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+.l-main {
+  color: var(--ink);
+}
+.l-sub {
+  grid-column: 1;
+  color: var(--ink-3);
+  font-size: 0.76rem;
+}
+.l-when {
+  grid-column: 2;
+  grid-row: 1;
+  color: var(--ink-3);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.p-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3px var(--s3);
+  margin: var(--s3) 0 0;
+  font-size: 0.82rem;
+}
+.p-facts dt {
+  color: var(--ink-3);
+}
+.p-facts dd {
+  margin: 0;
+  color: var(--ink);
+}
+.p-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.p-chips:not(.all) > .p-chip:nth-child(n + 13) {
+  display: none;
+}
+.p-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 4px 0 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font:
+    500 0.78rem "IBM Plex Sans",
+    sans-serif;
+  cursor: pointer;
+}
+.p-chip.bare {
+  padding-right: 10px;
+}
+.p-chip:hover {
+  border-color: var(--ink-3);
+}
+.c-n {
+  min-width: 18px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--ink) 8%, transparent);
+  color: var(--ink-2);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.p-open,
+.f-go {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.p-open {
+  display: block;
+  margin-bottom: var(--s2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--ink-4);
+  text-underline-offset: 3px;
+}
+.f-go:hover,
+.p-open:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--ink-3);
+}
+.p-open.on,
+.f-go.on {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--ink);
+}
+.p-open.on::after,
+.f-go.on::after {
+  content: " · pinned";
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.h-sub {
+  margin-left: 6px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.f-n {
+  margin-left: 4px;
+  font-weight: 400;
+  color: var(--ink-3);
+}
+
+/* Glyphs: shape is the kind, fill the status. */
+.glyph {
+  stroke: var(--c);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  fill: var(--card);
+  transition:
+    fill-opacity 0.2s,
+    stroke-opacity 0.2s;
+}
+.glyph.s-formalized {
+  fill: var(--c);
+}
+.glyph.s-in-progress {
+  fill: color-mix(in oklab, var(--c) 45%, var(--card));
+}
+.glyph.s-partial {
+  stroke-dasharray: 2 1.5;
+}
+
+.off:not(.glyph) {
+  opacity: 0.08 !important;
+}
+.glyph.off {
+  fill-opacity: 0.08 !important;
+  stroke-opacity: 0.08 !important;
+}
+
+/* The timeline of citations: a row for each hub, the years above, the slider below. */
+.axis {
+  display: block;
+  width: 100%;
+  height: 22px;
+  flex: none;
+}
+.axis .tick {
+  font:
+    11px "IBM Plex Sans",
+    sans-serif;
+  fill: var(--ink-3);
+}
+.slider {
+  position: relative;
+}
+/* All years: in the left margin of the trim bar, level with its track. */
+.s-all {
+  position: absolute;
+  left: 0;
+  top: 27px;
+  height: 26px;
+  padding: 0 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink-2);
+  font:
+    500 0.76rem "IBM Plex Sans",
+    sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.s-all:hover:not(:disabled) {
+  color: var(--ink);
+  border-color: var(--ink-3);
+}
+.s-all:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.overview {
+  display: block;
+  width: 100%;
+  height: 62px;
+  touch-action: none;
+  cursor: pointer;
+  user-select: none;
+}
+.ov-track {
+  fill: color-mix(in oklab, var(--ink) 3%, transparent);
+}
+.ov-bar {
+  fill: color-mix(in oklab, var(--ink) 20%, transparent);
+}
+.ov-shade {
+  fill: var(--paper);
+  fill-opacity: 0.6;
+  pointer-events: none;
+}
+.ov-win {
+  fill: transparent;
+  cursor: grab;
+}
+.ov-win:active {
+  cursor: grabbing;
+}
+.ov-frame {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  pointer-events: none;
+}
+.ov-handle {
+  fill: var(--paper);
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  cursor: ew-resize;
+}
+.ov-handle:hover {
+  stroke: var(--ink);
+}
+.ov-handle:focus-visible {
+  stroke: var(--focus);
+  stroke-width: 2;
+  outline: none;
+}
+.ov-grip {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.ov-tag {
+  pointer-events: none;
+}
+.ov-tag rect {
+  fill: none;
+}
+.ov-tag text {
+  font:
+    500 11px "IBM Plex Sans",
+    sans-serif;
+  fill: var(--ink-2);
+}
+#graph .gridline {
+  stroke: var(--faint);
+}
+#graph .year {
+  font:
+    13px "IBM Plex Sans",
+    sans-serif;
+  fill: var(--ink-3);
+}
+#graph .lanebg {
+  fill: transparent;
+}
+#graph .lanebg.alt {
+  fill: color-mix(in oklab, var(--ink) 3.5%, transparent);
+}
+#graph .lanename {
+  font:
+    500 13px "Literata",
+    Georgia,
+    serif;
+  fill: var(--c);
+}
+#graph .lanename.subname {
+  font-size: 12px;
+}
+/* the names of the starred papers, over their rows, in the face that names things; marked as their
+   glyphs are, and dimmed with them */
+#graph .keyname {
+  font:
+    500 10.5px "Literata",
+    Georgia,
+    serif;
+  fill: var(--ink-2);
+  cursor: pointer;
+}
+#graph.focus .keyname {
+  fill-opacity: 0.22;
+}
+#graph .keyname:is(.sel, .out, .in, .grp) {
+  fill-opacity: 1;
+}
+#graph .keyname:is(.sel, .out, .grp) {
+  fill: var(--ink);
+}
+#graph .keyname.in {
+  fill: var(--amber);
+}
+#graph .keyname.off {
+  fill-opacity: 0.14 !important;
+}
+/* the citations at rest, drawn on a canvas under the timeline at the opacity --edge; when an entry or
+   a group is marked they fall back to a fraction of it (--edge-dim) and the marked ones are drawn
+   over them as paths */
+.tl-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.tl-links.focus {
+  opacity: var(--edge-dim);
+}
+#graph .edge {
+  fill: none;
+  stroke: var(--ink);
+  stroke-opacity: 0.85;
+  stroke-width: 1.4;
+}
+#graph .edge.in {
+  stroke: var(--amber);
+}
+#graph .glyph {
+  cursor: pointer;
+}
+/* what is dimmed fades as one group, which restyles none of the papers in it; what is marked is
+   lifted out of it (timeline.js). A paper the search dims is as faint in the group as out of it:
+   half of the group's 0.16 is the search's 0.08. */
+#graph.focus .nodes {
+  opacity: 0.16;
+}
+#graph.focus .nodes .off {
+  fill-opacity: 0.5 !important;
+  stroke-opacity: 0.5 !important;
+}
+/* a pinned group: its entries, and the citations between two of them */
+#graph .glyph.grp {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+#graph .edge.grp {
+  stroke-opacity: 0.6;
+  stroke-width: 1.1;
+}
+#graph .glyph.sel {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+#graph .glyph.out {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+#graph .glyph.in {
+  stroke: var(--amber);
+  stroke-width: 2;
+}
+
+/* The timeline in motion: the citations of a pinned paper draw out from it; a change of the range
+   lets the papers glide while the citations step aside. */
+#graph .glyph {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #graph .edges.draw :is(.edge.out, .edge.in) {
+    stroke-dasharray: 1;
+    animation: draw 0.5s cubic-bezier(0.25, 0.7, 0.2, 1) both;
+  }
+  #graph .edges.draw .edge.in {
+    animation-name: draw-back;
+  }
+  #graph.glide .glyph {
+    transition:
+      cx 0.38s cubic-bezier(0.25, 0.7, 0.2, 1),
+      cy 0.38s cubic-bezier(0.25, 0.7, 0.2, 1),
+      x 0.38s cubic-bezier(0.25, 0.7, 0.2, 1),
+      y 0.38s cubic-bezier(0.25, 0.7, 0.2, 1),
+      transform 0.38s cubic-bezier(0.25, 0.7, 0.2, 1),
+      fill-opacity 0.2s,
+      stroke-opacity 0.2s;
+  }
+  #graph.glide .edges,
+  #graph.glide .keynames,
+  .tl-links.glide {
+    opacity: 0;
+  }
+  #graph .edges,
+  #graph .keynames,
+  .tl-links.glide {
+    transition: opacity 0.3s ease;
+  }
+  /* the entrance: the papers and their names come in from the left, as time runs, all of them under
+     one edge that crosses the rows; then the citations between them */
+  #graph.pending :is(.nodes, .lift, .keynames) {
+    clip-path: inset(0 100% 0 0) view-box;
+  }
+  #graph.enter :is(.nodes, .lift, .keynames) {
+    animation: reveal 1.4s cubic-bezier(0.45, 0.05, 0.25, 1) both;
+  }
+  #graph.pending .edges,
+  .tl-links.pending {
+    opacity: 0;
+  }
+  #graph.enter .edges,
+  .tl-links.enter {
+    animation: fade 0.9s ease 0.9s both;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes reveal {
+  from {
+    clip-path: inset(0 calc(100% - var(--plot-left, 0px)) 0 0) view-box;
+  }
+  to {
+    clip-path: inset(0 0 0 0) view-box;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes draw-back {
+  from {
+    stroke-dashoffset: -1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* The list of the hubs: a row each, opening to its families. */
+.hubs h2 {
+  margin: var(--s6) 0 var(--s2);
+  font:
+    600 0.7rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.hubs h2:first-child {
+  margin-top: var(--s5);
+}
+.hub > summary {
+  display: grid;
+  grid-template-columns: 1fr auto 12px;
+  grid-template-areas: "name count chev";
+  align-items: center;
+  gap: 6px var(--s3);
+  padding: var(--s3) var(--s2) 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  list-style: none;
+}
+.h-name {
+  grid-area: name;
+}
+.h-count {
+  grid-area: count;
+}
+.hub > summary .chev {
+  grid-area: chev;
+}
+.hub > summary::-webkit-details-marker {
+  display: none;
+}
+.hub > summary:hover {
+  background: color-mix(in oklab, var(--c) 7%, transparent);
+}
+.hub > summary:focus-visible {
+  outline-offset: -2px;
+}
+.h-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    500 0.98rem/1.3 "Literata",
+    Georgia,
+    serif;
+}
+.h-name::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.hub.sub > summary .h-name {
+  padding-left: 20px;
+  font-size: 0.92rem;
+}
+.h-count {
+  text-align: right;
+  font:
+    0.78rem "IBM Plex Sans",
+    sans-serif;
+  color: var(--ink-3);
+}
+.chev {
+  width: 12px;
+  height: 12px;
+  color: var(--ink-3);
+  transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hub[open] > summary .chev {
+  transform: rotate(90deg);
+}
+.hub.miss {
+  opacity: 0.4;
+}
+.h-body {
+  padding: var(--s1) var(--s2) var(--s4);
+}
+.hub.sub .h-body {
+  padding-left: 28px;
+}
+.h-repo {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: var(--s2);
+  font:
+    0.76rem "IBM Plex Sans",
+    sans-serif;
+  color: var(--ink-3);
+  text-decoration: none;
+}
+.h-repo:hover {
+  color: var(--ink);
+}
+/* The libraries under a hub, a line each under the hub's repository: the library's repository, its
+   package, and the other hubs it is under, each after its dot as a hub's row has it. */
+.h-libs {
+  margin: calc(-1 * var(--s1)) 0 var(--s2);
+  font:
+    0.76rem/1.6 "IBM Plex Sans",
+    sans-serif;
+  color: var(--ink-3);
+}
+.h-lib {
+  margin: 0;
+}
+.h-lib-k {
+  margin-right: 2px;
+  font-weight: 600;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.h-lib a {
+  color: inherit;
+  text-decoration: none;
+}
+.h-lib a:hover {
+  color: var(--ink);
+}
+.h-lib-repo {
+  display: inline-flex;
+  align-items: center;
+}
+.h-lib-pkg {
+  color: var(--ink-2);
+}
+.h-lib-hub {
+  white-space: nowrap;
+}
+.h-lib-hub::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 5px 1px 0;
+  border-radius: 50%;
+  background: var(--c);
+}
+.family {
+  display: grid;
+  grid-template-columns: minmax(180px, 260px) 1fr;
+  gap: 6px var(--s5);
+  padding: var(--s2) 0;
+}
+.family h4 {
+  margin: 0;
+  padding-top: 5px;
+  font:
+    400 0.78rem/1.35 "IBM Plex Sans",
+    sans-serif;
+  color: var(--ink-3);
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.empty {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 0.9rem;
+}
+
+/* Chips: one shape for every entry; the glyph inside carries the kind and the status, as in the
+   views; a formalized entry is tinted with its hub. */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 26px;
+  padding: 0 10px 0 9px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font:
+    500 0.8rem/1 "IBM Plex Sans",
+    sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s,
+    background 0.15s;
+}
+.tag::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--c);
+  border-radius: 50%;
+}
+.tag.k-theory::before {
+  border-radius: 1.5px;
+}
+.tag.s-formalized {
+  border-color: color-mix(in oklab, var(--c) 45%, var(--rule));
+  background: color-mix(in oklab, var(--c) 11%, var(--card));
+}
+.tag.s-formalized::before {
+  background: var(--c);
+}
+.tag.s-in-progress::before {
+  background: linear-gradient(90deg, var(--c) 50%, transparent 50%);
+}
+.tag.s-partial::before {
+  border-style: dotted;
+}
+/* The kinds drawn by a mask, in the chips and in the key: a triangle for empirical work, a
+   diamond for a survey. The mask cuts the shape from the colour: outlined to do, dotted when
+   partly covered, half filled in progress, solid once formalized. */
+.k-empirical {
+  --k-w: 10px;
+  --k-h: 9px;
+  --k-line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 9'%3E%3Cpath d='M5 .75 9.25 8.25H.75Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --k-dots: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 9'%3E%3Cpath d='M5 .75 9.25 8.25H.75Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='0 2.4'/%3E%3C/svg%3E");
+  --k-half: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 9'%3E%3CclipPath id='h'%3E%3Crect width='5' height='9'/%3E%3C/clipPath%3E%3Cpath d='M5 .75 9.25 8.25H.75Z' clip-path='url(%23h)'/%3E%3Cpath d='M5 .75 9.25 8.25H.75Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --k-solid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 9'%3E%3Cpath d='M5 .75 9.25 8.25H.75Z' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.k-survey {
+  --k-w: 10px;
+  --k-h: 10px;
+  --k-line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 .75 9.25 5 5 9.25 .75 5Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --k-dots: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 .75 9.25 5 5 9.25 .75 5Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='0 2.4'/%3E%3C/svg%3E");
+  --k-half: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3CclipPath id='h'%3E%3Crect width='5' height='10'/%3E%3C/clipPath%3E%3Cpath d='M5 .75 9.25 5 5 9.25 .75 5Z' clip-path='url(%23h)'/%3E%3Cpath d='M5 .75 9.25 5 5 9.25 .75 5Z' fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --k-solid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 .75 9.25 5 5 9.25 .75 5Z' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+:is(.tag.k-empirical, .tag.k-survey)::before,
+.sw:is(.k-empirical, .k-survey) {
+  width: var(--k-w);
+  height: var(--k-h);
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--c);
+  -webkit-mask: var(--k-line) center / 100% 100% no-repeat;
+  mask: var(--k-line) center / 100% 100% no-repeat;
+}
+.sw:is(.k-empirical, .k-survey) {
+  background: var(--ink-3);
+}
+.tag.s-partial:is(.k-empirical, .k-survey)::before {
+  -webkit-mask-image: var(--k-dots);
+  mask-image: var(--k-dots);
+}
+.tag.s-in-progress:is(.k-empirical, .k-survey)::before {
+  -webkit-mask-image: var(--k-half);
+  mask-image: var(--k-half);
+}
+.tag.s-formalized:is(.k-empirical, .k-survey)::before {
+  -webkit-mask-image: var(--k-solid);
+  mask-image: var(--k-solid);
+}
+/* a starred entry, on the shorter route through the field: a small star after its name */
+.tag.starred::after {
+  content: "★";
+  margin-left: -3px;
+  color: var(--ink-3);
+  font-size: 0.72rem;
+}
+a.tag:hover {
+  border-color: var(--c);
+}
+.tag.sel {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 1.5px var(--ink);
+}
+.tag.out {
+  box-shadow: 0 0 0 1.5px color-mix(in oklab, var(--ink) 70%, transparent);
+}
+.tag.in {
+  box-shadow: 0 0 0 1.5px var(--amber);
+}
+.tag.grp {
+  box-shadow: 0 0 0 1.5px color-mix(in oklab, var(--ink) 55%, transparent);
+}
+.tag.mini {
+  height: 24px;
+  font-size: 0.76rem;
+}
+
+/* The card of an entry, under the pointer. */
+.card {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  pointer-events: none;
+  will-change: transform;
+  width: min(420px, calc(100vw - 24px));
+  padding: 12px 15px;
+  background: var(--card);
+  border: 1px solid color-mix(in oklab, var(--c) 38%, var(--rule));
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.card .t-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.card .t-name {
+  color: var(--c);
+  font:
+    600 1rem "Literata",
+    Georgia,
+    serif;
+}
+.card .t-kind,
+.card .t-status {
+  font:
+    600 0.66rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.card .t-status {
+  color: var(--c);
+}
+.card .t-title {
+  margin-top: 3px;
+  font:
+    500 0.95rem/1.35 "Literata",
+    Georgia,
+    serif;
+}
+.card .t-by {
+  margin-top: 3px;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+.card .t-abstract {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+  max-height: 11.5em;
+  overflow: hidden;
+  mask-image: linear-gradient(180deg, #000 78%, transparent);
+}
+.card .t-wait {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+.card .t-hint {
+  margin-top: 6px;
+  font-size: 0.74rem;
+  color: var(--ink-3);
+}
+.card .t-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin-top: 9px;
+  font-size: 0.76rem;
+  color: var(--ink-3);
+}
+
+.foot {
+  margin-top: var(--s7);
+  padding-top: var(--s5);
+  padding-bottom: var(--s6);
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+.foot a {
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--ink-4);
+  text-underline-offset: 2px;
+}
+.foot a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink-3);
+}
+
+@media (max-width: 899px) {
+  .hero {
+    display: block;
+  }
+  .cover {
+    margin-top: var(--s3);
+  }
+}
+@media (max-width: 760px) {
+  .top,
+  #app,
+  .foot {
+    padding: 0 14px;
+  }
+  .side-top {
+    top: 0;
+  }
+  .family {
+    grid-template-columns: 1fr;
+  }
+  .key {
+    justify-content: flex-start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* the figures under the title */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3) var(--s5);
+  /* one row of figures, held before they are counted */
+  min-height: calc(1.3rem * 1.15 + 0.7rem * 1.55);
+  margin: var(--s4) 0 0;
+}
+.stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.stats dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.stats dd {
+  margin: 0;
+  font-family: Literata, Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.15;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink);
+}
+
+/* the switches: what the stage shows, and how the list is grouped */
+.side-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2) var(--s4);
+}
+.side-top > .slider {
+  flex-basis: 100%;
+}
+.views,
+.lists,
+.q-seg {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--ink) 5%, transparent);
+}
+.views button,
+.lists button,
+.q-seg button {
+  white-space: nowrap;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.views button:hover,
+.lists button:hover,
+.q-seg button:hover {
+  color: var(--ink);
+}
+.views button[aria-selected="true"],
+.lists button[aria-selected="true"],
+.q-seg button[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--ink) 12%, transparent);
+}
+.views button:focus-visible,
+.lists button:focus-visible,
+.q-seg button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.find .lists {
+  margin-left: auto;
+}
+
+/* the graphs of the people */
+svg[hidden] {
+  display: none;
+}
+.net {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+/* the links of the graphs, drawn under their nodes: those at rest on one canvas, which fades when
+   something is marked, and the marked ones on a second over it */
+.net-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.net-links.dim {
+  opacity: 0.2;
+}
+.net .n-band {
+  fill: color-mix(in oklab, var(--ink) 3%, transparent);
+  cursor: pointer;
+}
+.net .n-band.alt {
+  fill: color-mix(in oklab, var(--ink) 6%, transparent);
+}
+.net .n-band.hot,
+.net .n-band:hover {
+  fill: color-mix(in oklab, var(--ink) 10%, transparent);
+}
+.net .n-plabel {
+  font:
+    600 10px "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.04em;
+  fill: var(--ink-3);
+  text-anchor: middle;
+  cursor: pointer;
+}
+.k-band {
+  display: inline-block;
+  width: 16px;
+  height: 10px;
+  border-radius: 2px;
+  background: color-mix(in oklab, var(--ink) 9%, transparent);
+}
+.net .n-node.author {
+  fill: var(--c);
+  fill-opacity: 0.85;
+  stroke: var(--paper);
+  stroke-width: 0.6;
+  cursor: pointer;
+}
+.net .n-node.venue {
+  fill: var(--card);
+  stroke: var(--ink-2);
+  stroke-width: 1.3;
+  cursor: pointer;
+}
+.net .n-label {
+  font:
+    500 10.5px "IBM Plex Sans",
+    sans-serif;
+  fill: var(--ink-2);
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.net .n-node.rest {
+  fill: var(--paper);
+  stroke: var(--ink-3);
+  stroke-width: 1.3;
+  stroke-dasharray: 2 1.6;
+}
+.net .n-label.venue {
+  font-weight: 600;
+  fill: var(--ink);
+}
+.net .n-label.rest {
+  font-style: italic;
+  fill: var(--ink-3);
+}
+.net .gone {
+  display: none;
+}
+/* what is dimmed fades by its fill and stroke, which repaints far less than opacity would */
+.net .n-band.off {
+  opacity: 0.4;
+}
+.net .n-node.off,
+.net.focus .n-node {
+  fill-opacity: 0.18;
+  stroke-opacity: 0.18;
+}
+.net.focus .n-node:is(.hot, .near) {
+  fill-opacity: 1;
+  stroke-opacity: 1;
+}
+.net.focus .n-node.author:is(.hot, .near) {
+  fill-opacity: 0.85;
+}
+.net .n-node.hot {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+.net.focus .n-label {
+  fill-opacity: 0.3;
+  stroke-opacity: 0.3;
+}
+.net.focus .n-label:is(.hot, .near) {
+  fill-opacity: 1;
+  stroke-opacity: 1;
+}
+.net .n-label.hot,
+.net .n-label.hot.gone {
+  display: inline;
+  font-weight: 600;
+  fill: var(--ink);
+}
+.k-size.pub {
+  width: 12px;
+}
+.ln.co {
+  background: var(--ink-3);
+}
+
+/* the lists of the authors and of the publishers, and their panel; a row out of sight is not laid
+   out until it comes near */
+.hubs.people > .grp > summary .h-name {
+  color: var(--ink);
+}
+.hubs.people > details {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 46px;
+}
+
+/* the pages of a long list (the authors, the open questions), above it and below it: where the
+   reader is, and the pages near it in the track of the switches */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2) var(--s4);
+  margin: var(--s4) 0 var(--s2);
+}
+.pager.below {
+  margin: var(--s4) 0 0;
+}
+.pg-at {
+  margin: 0;
+  padding-left: var(--s2);
+  font-size: 0.8rem;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.pg-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--ink) 5%, transparent);
+}
+.pg-track button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  min-height: 28px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.pg-track button:hover:not(:disabled) {
+  color: var(--ink);
+}
+.pg-track button[aria-current="page"] {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--ink) 12%, transparent);
+  cursor: default;
+}
+.pg-track button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.pg-track button:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+.pg-prev .chev {
+  transform: rotate(180deg);
+}
+.pg-gap {
+  min-width: 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--ink-3);
+}
+
+@media (max-width: 760px) {
+  .find {
+    flex-wrap: wrap;
+  }
+  .find .search-row {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .adv .adv-words {
+    grid-column: 1 / -1;
+  }
+  .find .lists {
+    margin-left: 0;
+  }
+  .fold-all {
+    margin-left: auto;
+  }
+}
+
+/* The open questions: the open problems of the papers, a page at a time, under their hubs and
+   families; each paper with its questions, each question with where the paper poses it. A pinned
+   paper shows all its questions, its open problems and then the further work it proposes. */
+.qs {
+  margin-top: var(--s7);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--rule);
+}
+.q-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0;
+  font:
+    600 0.7rem "IBM Plex Sans",
+    sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.q-heading::before {
+  content: "";
+  width: 14px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ink-4);
+}
+.q-about {
+  max-width: 38rem;
+  margin: var(--s4) 0 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+/* the switches, a label before each */
+.q-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s5);
+  margin-top: var(--s4);
+  scroll-margin-top: var(--s4);
+}
+.q-filter {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-width: 0;
+  max-width: 100%;
+}
+/* where a switch does not fit on its line, its segments wrap inside its track */
+.q-seg {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.q-filter > span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.q-n {
+  margin-left: 6px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.q-n:empty {
+  display: none;
+}
+.q-seg button[aria-pressed="true"] .q-n {
+  color: var(--ink-2);
+}
+/* a hub's switch carries its colour, as its row does */
+.q-seg button.hub-c::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--c);
+  vertical-align: 0.05em;
+}
+/* the pinned paper, by its name, cut short where the name is long */
+.q-pname {
+  display: inline-block;
+  max-width: 16em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: bottom;
+}
+.q-main > .q-wait,
+.q-body > .empty {
+  margin-top: var(--s5);
+}
+.q-body > .pager.above {
+  margin-top: var(--s5);
+}
+/* the papers of a hub on the page, under the hub's name */
+.q-hub {
+  margin-top: var(--s5);
+}
+.q-hub + .q-hub {
+  margin-top: var(--s6);
+}
+.q-hub > .h-name {
+  margin: 0;
+  padding: 0 var(--s2);
+}
+.q-fam {
+  padding: var(--s3) 0 0;
+}
+.q-srcs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+  min-width: 0;
+}
+/* each line of text near 75 characters at its own size */
+.q-cite {
+  max-width: 36.6rem;
+}
+.q-cite > h4 {
+  margin: 0;
+  font: inherit;
+}
+.q-title {
+  font:
+    500 0.95rem/1.35 "Literata",
+    Georgia,
+    serif;
+  color: var(--ink);
+  text-decoration: none;
+}
+a.q-title:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--ink-3);
+}
+.q-by {
+  margin: 3px 0 0;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+/* the parts of a line, a faint dot between them, which ends the line where the line wraps */
+.q-by > span:has(+ span)::after,
+.q-meta > span:has(+ span)::after {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+.q-last {
+  white-space: nowrap;
+}
+.q-by > .tag {
+  margin: 3px 0 0 var(--s2);
+  vertical-align: middle;
+}
+.q-by a,
+.q-meta a {
+  color: var(--ink-2);
+  text-decoration-color: var(--ink-4);
+}
+.q-by a:hover,
+.q-meta a:hover {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+/* the parts of a pinned paper's questions, each under its name and count */
+.q-part {
+  display: flex;
+  align-items: baseline;
+  margin: var(--s4) 0 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.q-part .q-n {
+  letter-spacing: 0;
+}
+.q-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s4);
+  margin: var(--s3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.q-part + .q-list {
+  margin-top: var(--s2);
+}
+/* a question hung on its number in its paper, where the paper poses it under it; then what has
+   happened to it since, under it, or beside it where the page is wide */
+.q-item {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 33rem);
+  grid-template-areas:
+    "id ask"
+    ". since";
+  margin: -6px -8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  scroll-margin-top: 30vh;
+}
+.q-id {
+  grid-area: id;
+  align-self: start;
+  justify-self: end;
+  padding: 0.2rem 0.7rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+.q-id:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.q-ask {
+  grid-area: ask;
+}
+.q-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.q-meta {
+  margin: 3px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+/* what has happened to a question since: its status, what is known now, and the works that settle
+   or advance it, each what it shows and then the work */
+.q-since {
+  grid-area: since;
+  margin-top: var(--s3);
+}
+.q-since > :first-child {
+  margin-top: 0;
+}
+.q-state {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--ink);
+}
+.q-answer {
+  margin: 2px 0 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.q-works {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin: var(--s2) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+.q-since > .q-state + .q-works {
+  margin-top: 2px;
+}
+.q-shows,
+.q-work {
+  margin: 0;
+  text-wrap: pretty;
+}
+.q-works a {
+  color: var(--ink-2);
+  text-decoration-color: var(--ink-4);
+}
+.q-works a:hover {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+.q-who {
+  white-space: nowrap;
+}
+.q-who::before {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+/* an answer: its works, then who made it, its Lean formalizations, and the strip of its stages */
+/* the answers, under their label and count, each hung on its number and led by how it bears on
+   the question */
+.q-since > .q-answers {
+  margin: var(--s4) 0 0;
+}
+/* the answers' label opens and closes their list, which is closed until asked for */
+.q-since > .q-answers {
+  margin: var(--s4) 0 0 -4px;
+}
+.q-answers {
+  gap: var(--s1);
+  padding: 2px 4px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+.q-answers:hover {
+  color: var(--ink-2);
+  background: color-mix(in oklab, var(--ink) 5%, transparent);
+}
+.q-answers:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.q-answers .chev {
+  align-self: center;
+  width: 0.72rem;
+  height: 0.72rem;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.q-answers[aria-expanded="true"] .chev {
+  transform: rotate(90deg);
+}
+.q-answers + .q-works {
+  gap: var(--s5);
+  margin-top: var(--s2);
+}
+.q-answers + .q-works[hidden] {
+  display: none;
+}
+/* an answer hung on its number and led by how it bears on the question */
+.q-ans {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+}
+.q-an {
+  padding-top: 0.05rem;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.q-ab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  min-width: 0;
+}
+.q-rel {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.q-name {
+  white-space: nowrap;
+}
+.q-cred {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+.q-cred > span:has(+ span)::after {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+/* the lines of stages: "Paper", then each Lean formalization, its "Lean" linked; each stage a mark
+   and its name; a line opens on its chevron, or on a click anywhere outside its link, to list each
+   stage with its checks */
+.q-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  margin-top: var(--s1);
+}
+.q-row {
+  display: grid;
+  grid-template-columns: minmax(2.6rem, max-content) minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: var(--s3);
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 -4px;
+  padding: 1px 4px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.q-row:hover {
+  color: var(--ink-2);
+  background: color-mix(in oklab, var(--ink) 5%, transparent);
+}
+.q-row.q-none {
+  cursor: default;
+}
+.q-row.q-none:hover {
+  color: var(--ink-3);
+  background: none;
+}
+.q-k {
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.q-sts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--s3);
+  row-gap: var(--s1);
+}
+.q-k a {
+  color: var(--ink-2);
+  text-decoration-color: var(--ink-4);
+}
+.q-k a:hover {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+.q-made {
+  margin-left: calc(2.6rem + var(--s3));
+}
+.q-st {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  white-space: nowrap;
+}
+.q-st:not(.s-none) {
+  color: var(--ink-2);
+}
+.q-kind::before {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+.q-kind {
+  color: var(--ink-3);
+}
+.q-mark {
+  flex: none;
+  width: 0.78rem;
+  height: 0.78rem;
+}
+.q-open {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 0 var(--s1);
+  padding: 2px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.q-open:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.q-open .chev {
+  width: 0.72rem;
+  height: 0.72rem;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.q-checks.open .chev {
+  transform: rotate(90deg);
+}
+.q-hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.q-stages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin: var(--s2) 0 var(--s2) calc(2.6rem + var(--s3));
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+.q-stages[hidden] {
+  display: none;
+}
+.q-sh {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--s2);
+  margin: 0;
+}
+.q-sh > .q-mark {
+  margin-top: 0.17rem;
+}
+.q-sn {
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.q-cn::before {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+.q-cn {
+  white-space: nowrap;
+}
+.q-chk {
+  margin: 0 0 0 calc(0.78rem + var(--s2));
+}
+.q-cf,
+.q-cnote,
+.q-cev {
+  margin: 0;
+}
+.q-cf > span:has(+ span)::after {
+  content: "\00a0· ";
+  word-spacing: 0.14em;
+  color: var(--ink-4);
+}
+.q-cf > span:first-child {
+  color: var(--ink-2);
+}
+.q-cnote {
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.q-chk.old {
+  opacity: 0.7;
+}
+.q-chk + .q-chk {
+  margin-top: var(--s1);
+}
+/* a status other than open: partial or claimed a step lighter; solved lighter again, its question
+   with it */
+.q-item.s-partial .q-state,
+.q-item.s-claimed .q-state {
+  color: var(--ink-2);
+}
+.q-item.s-solved .q-state {
+  color: var(--ink-3);
+}
+.q-item.s-solved .q-text {
+  color: var(--ink-2);
+}
+/* the question the address names: marked, the mark settling to a tint */
+.q-item.hit {
+  background: color-mix(in oklab, var(--ink) 5%, transparent);
+  animation: q-hit 2.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes q-hit {
+  from {
+    background: color-mix(in oklab, var(--ink) 13%, transparent);
+  }
+}
+
+@media (min-width: 1180px) {
+  .q-item {
+    grid-template-columns: 2.2rem minmax(0, 27rem) var(--s6) minmax(0, 36rem);
+    grid-template-areas: "id ask . since";
+  }
+  .q-since {
+    margin-top: 0;
+    padding-top: 0.12rem;
+  }
+}
+

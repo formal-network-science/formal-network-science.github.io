@@ -1,0 +1,33 @@
+{
+ "hubs": [
+  {
+   "name": "lean4-netsci-community-detection",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "inference",
+   "title": "Community detection",
+   "package": "NetSciCommunityDetection",
+   "url": "https://github.com/formal-network-science/lean4-netsci-community-detection"
+  },
+  {
+   "name": "lean4-netsci-network-generation",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "theory",
+   "title": "Network generation",
+   "package": "NetSciNetworkGeneration",
+   "url": "https://github.com/formal-network-science/lean4-netsci-network-generation"
+  }
+ ],
+ "libraries": [],
+ "catalogs": {
+  "lean4-netsci-community-detection": {
+   "family": [],
+   "paper": []
+  },
+  "lean4-netsci-network-generation": {
+   "family": [],
+   "paper": []
+  }
+ }
+}
