@@ -1,10 +1,7189 @@
 {
- "institutions": [],
+ "institutions": [
+  {
+   "name": "University of Illinois Urbana-Champaign",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/047426m28",
+   "country": "US",
+   "authors": [
+    [
+     1,
+     2022,
+     2026,
+     [0, 1, 2, 3, 4, 5, 6, 8, 9]
+    ],
+    [
+     2,
+     2022,
+     2026,
+     [0, 1, 2, 3, 5, 6, 8, 9]
+    ],
+    [
+     3,
+     2022,
+     2026,
+     [0, 1, 2, 3, 4, 5, 6, 9]
+    ],
+    [
+     6,
+     2025,
+     2026,
+     [2, 3, 4, 5, 8, 9]
+    ],
+    [
+     23,
+     2022,
+     2026,
+     [2, 3, 7]
+    ],
+    [
+     22,
+     2026,
+     2026,
+     [2, 3, 4]
+    ],
+    [
+     37,
+     2025,
+     2025,
+     [8, 9]
+    ],
+    [
+     56,
+     2024,
+     2024,
+     [0, 1]
+    ],
+    [
+     61,
+     2024,
+     2024,
+     [0, 1]
+    ],
+    [
+     171,
+     2024,
+     2024,
+     [0]
+    ],
+    [
+     98,
+     2022,
+     2022,
+     [7]
+    ],
+    [
+     114,
+     2025,
+     2025,
+     [5]
+    ],
+    [
+     261,
+     2022,
+     2022,
+     [6]
+    ],
+    [
+     206,
+     2024,
+     2024,
+     [0]
+    ],
+    [
+     105,
+     2025,
+     2025,
+     [5]
+    ],
+    [
+     239,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-graph-theory/harb2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Catholic University of Louvain",
+   "earlier": ["Université catholique de Louvain"],
+   "other": ["UCLouvain"],
+   "ror": "https://ror.org/02495e989",
+   "country": "BE",
+   "authors": [
+    [
+     164,
+     2008,
+     2008,
+     [1]
+    ],
+    [
+     102,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     127,
+     2008,
+     2008,
+     [1]
+    ],
+    [
+     197,
+     2017,
+     2017,
+     [2]
+    ],
+    [
+     108,
+     2011,
+     2011,
+     [3]
+    ],
+    [
+     159,
+     2008,
+     2008,
+     [1]
+    ],
+    [
+     64,
+     2011,
+     2011,
+     [3]
+    ],
+    [
+     85,
+     2008,
+     2008,
+     [1]
+    ],
+    [
+     190,
+     2011,
+     2011,
+     [3]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/louvain", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/traag2011"]
+  },
+  {
+   "name": "French National Centre for Scientific Research",
+   "earlier": [],
+   "other": ["Centre National de la Recherche Scientifique"],
+   "ror": "https://ror.org/02feahw73",
+   "country": "FR",
+   "authors": [
+    [
+     25,
+     2011,
+     2014,
+     [0, 1, 4]
+    ],
+    [
+     31,
+     2011,
+     2014,
+     [0, 1, 4]
+    ],
+    [
+     65,
+     2013,
+     2014,
+     [1, 4]
+    ],
+    [
+     100,
+     2011,
+     2011,
+     [0]
+    ],
+    [
+     182,
+     2011,
+     2011,
+     [3]
+    ],
+    [
+     162,
+     2006,
+     2006,
+     [2]
+    ],
+    [
+     199,
+     2006,
+     2006,
+     [2]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/walktrap", "lean4-netsci-statistics/allman2011", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Indiana University Bloomington",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02k40bc56",
+   "country": "US",
+   "authors": [
+    [
+     4,
+     2016,
+     2025,
+     [0, 2]
+    ],
+    [
+     73,
+     2025,
+     2025,
+     [2]
+    ],
+    [
+     15,
+     2025,
+     2025,
+     [2]
+    ],
+    [
+     265,
+     2019,
+     2019,
+     [1]
+    ],
+    [
+     143,
+     2025,
+     2025,
+     [2]
+    ],
+    [
+     136,
+     2019,
+     2019,
+     [1]
+    ],
+    [
+     33,
+     2019,
+     2019,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2016", "lean4-netsci-community-detection/gates2019", "lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "Santa Fe Institute",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01arysc35",
+   "country": "US",
+   "authors": [
+    [
+     20,
+     2008,
+     2011,
+     [5, 6, 7]
+    ],
+    [
+     14,
+     2011,
+     2014,
+     [0, 2, 10]
+    ],
+    [
+     10,
+     2009,
+     2017,
+     [4, 9]
+    ],
+    [
+     51,
+     2017,
+     2018,
+     [4, 8]
+    ],
+    [
+     5,
+     2002,
+     2004,
+     [1, 3]
+    ],
+    [
+     47,
+     2002,
+     2004,
+     [1, 3]
+    ],
+    [
+     65,
+     2013,
+     2013,
+     [2]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Stanford University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00f54p054",
+   "country": "US",
+   "authors": [
+    [
+     218,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     246,
+     2018,
+     2018,
+     [1]
+    ],
+    [
+     166,
+     2020,
+     2020,
+     [3]
+    ],
+    [
+     243,
+     2014,
+     2014,
+     [2]
+    ],
+    [
+     82,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     121,
+     2014,
+     2014,
+     [2]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/bayati2010", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-spectral/lee2014", "lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "Yale University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03v76x132",
+   "country": "US",
+   "authors": [
+    [
+     18,
+     2015,
+     2018,
+     [1, 2, 3, 4]
+    ],
+    [
+     32,
+     2016,
+     2018,
+     [2, 3, 4]
+    ],
+    [
+     11,
+     2015,
+     2018,
+     [1, 3]
+    ],
+    [
+     231,
+     2011,
+     2011,
+     [0]
+    ],
+    [
+     232,
+     2011,
+     2011,
+     [0]
+    ],
+    [
+     177,
+     2015,
+     2015,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-spectral/spielman2011", "lean4-netsci-statistics/gao2015", "lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhang2016"]
+  },
+  {
+   "name": "Eötvös Loránd University",
+   "earlier": [],
+   "other": ["Eötvös Loránd Tudományegyetem"],
+   "ror": "https://ror.org/01jsq2704",
+   "country": "HU",
+   "authors": [
+    [
+     57,
+     2005,
+     2023,
+     [0, 1]
+    ],
+    [
+     156,
+     2023,
+     2023,
+     [1]
+    ],
+    [
+     103,
+     2005,
+     2005,
+     [0]
+    ],
+    [
+     76,
+     2023,
+     2023,
+     [1]
+    ],
+    [
+     253,
+     2005,
+     2005,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/palla2005", "lean4-netsci-random-graphs/balogh2023"]
+  },
+  {
+   "name": "Institute for Scientific Interchange",
+   "earlier": ["ISI Foundation"],
+   "other": ["Istituto per l'Interscambio Scientifico"],
+   "ror": "https://ror.org/00te2x188",
+   "country": "IT",
+   "authors": [
+    [
+     0,
+     2017,
+     2021,
+     [4, 5, 6, 7, 8, 9, 11]
+    ],
+    [
+     4,
+     2007,
+     2012,
+     [0, 1, 2, 3, 10]
+    ],
+    [
+     12,
+     2008,
+     2012,
+     [1, 2, 3, 10]
+    ],
+    [
+     15,
+     2008,
+     2008,
+     [10]
+    ],
+    [
+     207,
+     2011,
+     2011,
+     [3]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-network-generation/lfr", "lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "University of California, Berkeley",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01an7q238",
+   "country": "US",
+   "authors": [
+    [
+     27,
+     2013,
+     2018,
+     [0, 3, 4]
+    ],
+    [
+     30,
+     2013,
+     2018,
+     [0, 4]
+    ],
+    [
+     28,
+     2013,
+     2015,
+     [0, 3]
+    ],
+    [
+     21,
+     2011,
+     2017,
+     [2, 5]
+    ],
+    [
+     123,
+     1984,
+     1984,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-graph-theory/goldberg1984", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018", "lean4-netsci-statistics/wang2017"]
+  },
+  {
+   "name": "University of California, Davis",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05rrcem69",
+   "country": "US",
+   "authors": [
+    [
+     52,
+     2017,
+     2022,
+     [0, 2]
+    ],
+    [
+     70,
+     2026,
+     2026,
+     [1]
+    ],
+    [
+     172,
+     2026,
+     2026,
+     [1]
+    ],
+    [
+     170,
+     2020,
+     2020,
+     [3]
+    ],
+    [
+     174,
+     2020,
+     2020,
+     [3]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/le2022", "lean4-netsci-network-generation/almendra-hernandez2026", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "University of Michigan",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00jmfr291",
+   "country": "US",
+   "authors": [
+    [
+     5,
+     2004,
+     2016,
+     [0, 1, 3, 4, 5, 8]
+    ],
+    [
+     13,
+     2011,
+     2022,
+     [2, 6, 7, 9]
+    ],
+    [
+     151,
+     2011,
+     2011,
+     [1]
+    ],
+    [
+     276,
+     2012,
+     2012,
+     [9]
+    ],
+    [
+     252,
+     2017,
+     2017,
+     [6]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/karrer2011", "lean4-netsci-community-detection/le2022", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/newman2006", "lean4-netsci-community-detection/newman2016", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05x2bcf33",
+   "country": "US",
+   "authors": [
+    [
+     62,
+     2009,
+     2014,
+     [1, 2]
+    ],
+    [
+     86,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     78,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     97,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bansal2004", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Harvard University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03vek6s52",
+   "country": "US",
+   "authors": [
+    [
+     99,
+     2012,
+     2012,
+     [1]
+    ],
+    [
+     67,
+     2012,
+     2012,
+     [1]
+    ],
+    [
+     264,
+     2012,
+     2012,
+     [1]
+    ],
+    [
+     165,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "Northeastern University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/04t5xt781",
+   "country": "US",
+   "authors": [
+    [
+     119,
+     2019,
+     2019,
+     [1]
+    ],
+    [
+     74,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     165,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     33,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-community-detection/gates2019"]
+  },
+  {
+   "name": "Princeton University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00hx57361",
+   "country": "US",
+   "authors": [
+    [
+     19,
+     2015,
+     2018,
+     [0, 1, 2]
+    ],
+    [
+     77,
+     2016,
+     2016,
+     [1]
+    ],
+    [
+     222,
+     2015,
+     2015,
+     [0]
+    ],
+    [
+     133,
+     2016,
+     2016,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/abbe2015", "lean4-netsci-statistics/abbe2016", "lean4-netsci-statistics/abbe2018"]
+  },
+  {
+   "name": "Swiss Federal Institute of Technology in Lausanne",
+   "earlier": [],
+   "other": ["École Polytechnique Fédérale de Lausanne"],
+   "ror": "https://ror.org/02s376052",
+   "country": "CH",
+   "authors": [
+    [
+     158,
+     2026,
+     2026,
+     [0]
+    ],
+    [
+     126,
+     2026,
+     2026,
+     [0]
+    ],
+    [
+     109,
+     2026,
+     2026,
+     [0]
+    ],
+    [
+     241,
+     2026,
+     2026,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/dreveton2026"]
+  },
+  {
+   "name": "Toronto Metropolitan University",
+   "earlier": ["Ryerson University"],
+   "other": [],
+   "ror": "https://ror.org/05g13zd79",
+   "country": "CA",
+   "authors": [
+    [
+     8,
+     2021,
+     2026,
+     [0, 1, 2, 4]
+    ],
+    [
+     194,
+     2022,
+     2022,
+     [4]
+    ],
+    [
+     39,
+     2025,
+     2025,
+     [3]
+    ],
+    [
+     104,
+     2026,
+     2026,
+     [2]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "University of New Mexico",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05fs6jp91",
+   "country": "US",
+   "authors": [
+    [
+     10,
+     2004,
+     2009,
+     [0, 1, 3]
+    ],
+    [
+     14,
+     2004,
+     2014,
+     [0, 2, 4]
+    ],
+    [
+     270,
+     2014,
+     2014,
+     [4]
+    ],
+    [
+     277,
+     2014,
+     2014,
+     [4]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/clauset2005", "lean4-netsci-community-detection/decelle2011", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Central China Normal University",
+   "earlier": [],
+   "other": ["华中师范大学"],
+   "ror": "https://ror.org/03x1jna21",
+   "country": "CN",
+   "authors": [
+    [
+     201,
+     2020,
+     2020,
+     [0]
+    ],
+    [
+     140,
+     2020,
+     2020,
+     [0]
+    ],
+    [
+     269,
+     2020,
+     2020,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/hu2020"]
+  },
+  {
+   "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
+   "earlier": ["MTA Rényi Institute of Mathematics"],
+   "other": ["HUN-REN Rényi Alfréd Matematikai Kutatóintézet"],
+   "ror": "https://ror.org/03vw74f64",
+   "country": "HU",
+   "authors": [
+    [
+     245,
+     2001,
+     2001,
+     [1]
+    ],
+    [
+     185,
+     2017,
+     2017,
+     [0]
+    ],
+    [
+     45,
+     2017,
+     2017,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/erdos2017", "lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "Helsinki Institute for Information Technology",
+   "earlier": [],
+   "other": ["Forskningsinstitutet för informationsteknologi", "Tietotekniikan tutkimuslaitos"],
+   "ror": "https://ror.org/05kph4940",
+   "country": "FI",
+   "authors": [
+    [
+     46,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     181,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     244,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/gionis2007"]
+  },
+  {
+   "name": "Hungarian Academy of Sciences",
+   "earlier": [],
+   "other": ["Magyar Tudományos Akadémia"],
+   "ror": "https://ror.org/02ks8qq67",
+   "country": "HU",
+   "authors": [
+    [
+     57,
+     2005,
+     2005,
+     [0]
+    ],
+    [
+     113,
+     2005,
+     2005,
+     [0]
+    ],
+    [
+     253,
+     2005,
+     2005,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/palla2005"]
+  },
+  {
+   "name": "Imperial College London",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/041kmwe10",
+   "country": "GB",
+   "authors": [
+    [
+     102,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     80,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     159,
+     2008,
+     2008,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/louvain"]
+  },
+  {
+   "name": "Insper",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02nmavx05",
+   "country": "BR",
+   "authors": [
+    [
+     26,
+     2024,
+     2026,
+     [1, 2, 3]
+    ],
+    [
+     38,
+     2024,
+     2024,
+     [0, 1]
+    ],
+    [
+     35,
+     2026,
+     2026,
+     [2, 3]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+  },
+  {
+   "name": "Leiden University",
+   "earlier": [],
+   "other": ["Universiteit Leiden"],
+   "ror": "https://ror.org/027bh9e22",
+   "country": "NL",
+   "authors": [
+    [
+     257,
+     2019,
+     2019,
+     [0]
+    ],
+    [
+     110,
+     2019,
+     2019,
+     [0]
+    ],
+    [
+     64,
+     2019,
+     2019,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/leiden"]
+  },
+  {
+   "name": "Microsoft",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00d0nc645",
+   "country": "US",
+   "authors": [
+    [
+     238,
+     2006,
+     2006,
+     [0]
+    ],
+    [
+     54,
+     2014,
+     2014,
+     [1]
+    ],
+    [
+     175,
+     2006,
+     2006,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/lovasz2006", "lean4-netsci-statistics/massoulie2014"]
+  },
+  {
+   "name": "Pennsylvania State University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/04p491231",
+   "country": "US",
+   "authors": [
+    [
+     34,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     157,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     204,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/lpa"]
+  },
+  {
+   "name": "Texas A&M University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01f5ytq51",
+   "country": "US",
+   "authors": [
+    [
+     59,
+     2019,
+     2024,
+     [1, 2]
+    ],
+    [
+     84,
+     2019,
+     2019,
+     [2]
+    ],
+    [
+     73,
+     2025,
+     2025,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/hussain2025", "lean4-netsci-community-detection/karwa2024", "lean4-netsci-statistics/geng2019"]
+  },
+  {
+   "name": "The University of Texas at Austin",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00hj54h04",
+   "country": "US",
+   "authors": [
+    [
+     235,
+     2002,
+     2002,
+     [0]
+    ],
+    [
+     28,
+     2018,
+     2018,
+     [1]
+    ],
+    [
+     122,
+     2002,
+     2002,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/strehl2002", "lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Universitat Rovira i Virgili",
+   "earlier": [],
+   "other": ["Universidad Rovira i Virgili"],
+   "ror": "https://ror.org/00g5sqv46",
+   "country": "ES",
+   "authors": [
+    [
+     219,
+     2018,
+     2018,
+     [0]
+    ],
+    [
+     128,
+     2018,
+     2018,
+     [0]
+    ],
+    [
+     250,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "University of Bremen",
+   "earlier": [],
+   "other": ["Universität Bremen"],
+   "ror": "https://ror.org/04ers2y35",
+   "country": "DE",
+   "authors": [
+    [
+     0,
+     2012,
+     2014,
+     [0, 1, 2, 3]
+    ],
+    [
+     210,
+     2006,
+     2006,
+     [4]
+    ],
+    [
+     90,
+     2006,
+     2006,
+     [4]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peixoto2012", "lean4-netsci-community-detection/peixoto2013", "lean4-netsci-community-detection/peixoto2014-efficient", "lean4-netsci-community-detection/peixoto2014-hierarchical", "lean4-netsci-community-detection/reichardt2006"]
+  },
+  {
+   "name": "University of California San Diego",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0168r3w48",
+   "country": "US",
+   "authors": [
+    [
+     50,
+     2010,
+     2012,
+     [0, 1]
+    ],
+    [
+     48,
+     2010,
+     2012,
+     [0, 1]
+    ],
+    [
+     249,
+     2010,
+     2010,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "University of Helsinki",
+   "earlier": [],
+   "other": ["Helsingfors Universitet", "Helsingin Yliopisto"],
+   "ror": "https://ror.org/040af2s02",
+   "country": "FI",
+   "authors": [
+    [
+     46,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     181,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     244,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/gionis2007"]
+  },
+  {
+   "name": "University of Vienna",
+   "earlier": [],
+   "other": ["Universität Wien"],
+   "ror": "https://ror.org/03prydq77",
+   "country": "AT",
+   "authors": [
+    [
+     29,
+     2018,
+     2020,
+     [0, 1, 2]
+    ],
+    [
+     17,
+     2018,
+     2020,
+     [0, 1, 2]
+    ],
+    [
+     24,
+     2018,
+     2020,
+     [0, 1, 2]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
+  },
+  {
+   "name": "University of Washington",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00cvxb145",
+   "country": "US",
+   "authors": [
+    [
+     20,
+     2008,
+     2011,
+     [0, 1, 2]
+    ],
+    [
+     163,
+     2014,
+     2014,
+     [3]
+    ],
+    [
+     16,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-spectral/lee2014"]
+  },
+  {
+   "name": "University of Wisconsin–Madison",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01y2jtd41",
+   "country": "US",
+   "authors": [
+    [
+     112,
+     2014,
+     2014,
+     [0]
+    ],
+    [
+     216,
+     2014,
+     2014,
+     [0]
+    ],
+    [
+     202,
+     2014,
+     2014,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "Aalto University",
+   "earlier": [],
+   "other": ["Aalto-yliopisto"],
+   "ror": "https://ror.org/020hwjq30",
+   "country": "FI",
+   "authors": [
+    [
+     4,
+     2012,
+     2016,
+     [0, 1]
+    ],
+    [
+     139,
+     2016,
+     2016,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2016", "lean4-netsci-community-detection/lancichinetti2012"]
+  },
+  {
+   "name": "Arizona State University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03efmqc40",
+   "country": "US",
+   "authors": [
+    [
+     192,
+     2018,
+     2018,
+     [0]
+    ],
+    [
+     66,
+     2020,
+     2020,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/hu2020"]
+  },
+  {
+   "name": "CENTAI",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "IT",
+   "authors": [
+    [
+     188,
+     2025,
+     2025,
+     [0]
+    ],
+    [
+     200,
+     2025,
+     2025,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Central European University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02zx40v98",
+   "country": "HU",
+   "authors": [
+    [
+     0,
+     2020,
+     2023,
+     [0, 1, 2, 3, 4, 5]
+    ],
+    [
+     248,
+     2022,
+     2022,
+     [4]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/peixoto2023", "lean4-netsci-community-detection/vaca-ramirez2022", "lean4-netsci-community-detection/zhang2020"]
+  },
+  {
+   "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00jjx8s55",
+   "country": "FR",
+   "authors": [
+    [
+     31,
+     2013,
+     2014,
+     [1, 2]
+    ],
+    [
+     81,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Dana-Farber Cancer Institute",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02jzgtq86",
+   "country": "US",
+   "authors": [
+    [
+     74,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     33,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/ahn2010"]
+  },
+  {
+   "name": "Duke University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00py81415",
+   "country": "US",
+   "authors": [
+    [
+     148,
+     2021,
+     2021,
+     [0]
+    ],
+    [
+     242,
+     2021,
+     2021,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/jiang2021"]
+  },
+  {
+   "name": "ESPCI Paris",
+   "earlier": [],
+   "other": ["Ecole Supérieure de Physique et de Chimie Industrielles de la Ville de Paris"],
+   "ror": "https://ror.org/03zx86w41",
+   "country": "FR",
+   "authors": [
+    [
+     25,
+     2011,
+     2014,
+     [0, 1, 2]
+    ],
+    [
+     65,
+     2013,
+     2014,
+     [1, 2]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Indiana University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01kg8sb98",
+   "country": "US",
+   "authors": [
+    [
+     81,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     4,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2007"]
+  },
+  {
+   "name": "Institute of Cognitive Sciences and Technologies",
+   "earlier": [],
+   "other": ["Istituto di Scienze e Tecnologie della Cognizione"],
+   "ror": "https://ror.org/05w9g2j85",
+   "country": "IT",
+   "authors": [
+    [
+     195,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     93,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "Institute of Mathematics, Physics, and Mechanics",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01eb3qa50",
+   "country": "SI",
+   "authors": [
+    [
+     273,
+     2003,
+     2003,
+     [0]
+    ],
+    [
+     40,
+     2003,
+     2003,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/batagelj2003"]
+  },
+  {
+   "name": "Istituto Nazionale per la Fisica della Materia",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "IT",
+   "authors": [
+    [
+     92,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     173,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "KTH Royal Institute of Technology",
+   "earlier": [],
+   "other": ["Kungliga Tekniska högskolan"],
+   "ror": "https://ror.org/026vcq606",
+   "country": "SE",
+   "authors": [
+    [
+     46,
+     2025,
+     2025,
+     [1]
+    ],
+    [
+     229,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024", "lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Karlsruhe Institute of Technology",
+   "earlier": [],
+   "other": ["Karlsruher Institut für Technologie"],
+   "ror": "https://ror.org/04t3en479",
+   "country": "DE",
+   "authors": [
+    [
+     17,
+     2016,
+     2018,
+     [0, 1]
+    ],
+    [
+     221,
+     2016,
+     2016,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-network-generation/sanders2016"]
+  },
+  {
+   "name": "Pacific Northwest National Laboratory",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05h992307",
+   "country": "US",
+   "authors": [
+    [
+     132,
+     2025,
+     2025,
+     [0]
+    ],
+    [
+     96,
+     2025,
+     2025,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "Sapienza University of Rome",
+   "earlier": [],
+   "other": ["Sapienza – Università di Roma"],
+   "ror": "https://ror.org/02be6w209",
+   "country": "IT",
+   "authors": [
+    [
+     92,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     173,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "TUD Dresden University of Technology",
+   "earlier": [],
+   "other": ["Technische Universität Dresden"],
+   "ror": "https://ror.org/042aqky30",
+   "country": "DE",
+   "authors": [
+    [
+     189,
+     2018,
+     2018,
+     [0]
+    ],
+    [
+     91,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/npso"]
+  },
+  {
+   "name": "UNSW Sydney",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03r8z3t63",
+   "country": "AU",
+   "authors": [
+    [
+     111,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     254,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/vinh2010"]
+  },
+  {
+   "name": "Umeå University",
+   "earlier": [],
+   "other": ["Umeå Universitet"],
+   "ror": "https://ror.org/05kb8h459",
+   "country": "SE",
+   "authors": [
+    [
+     16,
+     2009,
+     2015,
+     [0, 1, 2]
+    ],
+    [
+     72,
+     2009,
+     2009,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/kawamoto2015", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011"]
+  },
+  {
+   "name": "University of Alaska Fairbanks",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01j7nq853",
+   "country": "US",
+   "authors": [
+    [
+     69,
+     2011,
+     2011,
+     [0]
+    ],
+    [
+     212,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/allman2011"]
+  },
+  {
+   "name": "University of Barcelona",
+   "earlier": [],
+   "other": ["Universitat de Barcelona", "Universidad de Barcelona"],
+   "ror": "https://ror.org/021018s57",
+   "country": "ES",
+   "authors": [
+    [
+     41,
+     2010,
+     2012,
+     [0, 1]
+    ],
+    [
+     224,
+     2012,
+     2012,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "University of Bath",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/002h8g185",
+   "country": "GB",
+   "authors": [
+    [
+     0,
+     2017,
+     2021,
+     [0, 1, 2, 3, 4, 5, 6]
+    ],
+    [
+     274,
+     2020,
+     2020,
+     [5]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "University of Chicago",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/024mw5h28",
+   "country": "US",
+   "authors": [
+    [
+     11,
+     2017,
+     2021,
+     [0, 1]
+    ],
+    [
+     278,
+     2021,
+     2021,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/zhuo2021"]
+  },
+  {
+   "name": "University of Colorado Boulder",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02ttsq026",
+   "country": "US",
+   "authors": [
+    [
+     10,
+     2017,
+     2017,
+     [0]
+    ],
+    [
+     51,
+     2018,
+     2018,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peel2017", "lean4-netsci-network-generation/fosdick2018"]
+  },
+  {
+   "name": "University of Ljubljana",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05njb9z20",
+   "country": "SI",
+   "authors": [
+    [
+     40,
+     2003,
+     2005,
+     [0, 1]
+    ],
+    [
+     273,
+     2003,
+     2003,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/batagelj2003", "lean4-netsci-network-generation/batagelj2005"]
+  },
+  {
+   "name": "University of Notre Dame",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00mkhxb43",
+   "country": "US",
+   "authors": [
+    [
+     79,
+     1999,
+     1999,
+     [0]
+    ],
+    [
+     34,
+     1999,
+     1999,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/barabasi1999"]
+  },
+  {
+   "name": "Université Paris Cité",
+   "earlier": ["Université Paris Diderot - Paris 7"],
+   "other": [],
+   "ror": "https://ror.org/05f82e368",
+   "country": "FR",
+   "authors": [
+    [
+     162,
+     2006,
+     2006,
+     [0]
+    ],
+    [
+     199,
+     2006,
+     2006,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/walktrap"]
+  },
+  {
+   "name": "Amherst College",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/028vqfs63",
+   "country": "US",
+   "authors": [
+    [
+     213,
+     2025,
+     2025,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Australian National University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/019wvm592",
+   "country": "AU",
+   "authors": [
+    [
+     30,
+     2015,
+     2018,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Bielefeld University",
+   "earlier": [],
+   "other": ["Universität Bielefeld"],
+   "ror": "https://ror.org/02hpadn98",
+   "country": "DE",
+   "authors": [
+    [
+     4,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/fortunato2007"]
+  },
+  {
+   "name": "Catalan Institution for Research and Advanced Studies",
+   "earlier": [],
+   "other": ["Institució Catalana de Recerca i Estudis Avançats", "Institución Catalana de Investigación y Estudios Avanzados"],
+   "ror": "https://ror.org/0371hy230",
+   "country": "ES",
+   "authors": [
+    [
+     128,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "Centro Neurolesi Bonino Pulejo",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05tzq2c96",
+   "country": "IT",
+   "authors": [
+    [
+     91,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/npso"]
+  },
+  {
+   "name": "Citadel",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "US",
+   "authors": [
+    [
+     268,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Colgate University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05d23ve83",
+   "country": "US",
+   "authors": [
+    [
+     63,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/henzinger2018"]
+  },
+  {
+   "name": "Colorado State University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03k1gpj17",
+   "country": "US",
+   "authors": [
+    [
+     117,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/fosdick2018"]
+  },
+  {
+   "name": "Columbia University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00hj8s172",
+   "country": "US",
+   "authors": [
+    [
+     147,
+     2014,
+     2014,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Cornell University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05bnh6r87",
+   "country": "US",
+   "authors": [
+    [
+     47,
+     2002,
+     2004,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/newman2004"]
+  },
+  {
+   "name": "Cyprus University of Technology",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05qt8tf94",
+   "country": "CY",
+   "authors": [
+    [
+     58,
+     2012,
+     2012,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012"]
+  },
+  {
+   "name": "Czech Academy of Sciences, Institute of Mathematics",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02tv1yf50",
+   "country": "CZ",
+   "authors": [
+    [
+     115,
+     1973,
+     1973,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-spectral/fiedler1973"]
+  },
+  {
+   "name": "Dalhousie University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01e6qks80",
+   "country": "CA",
+   "authors": [
+    [
+     39,
+     2026,
+     2026,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd-o2"]
+  },
+  {
+   "name": "Florida State University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05g3dte14",
+   "country": "US",
+   "authors": [
+    [
+     120,
+     2019,
+     2019,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/geng2019"]
+  },
+  {
+   "name": "George Mason University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02jqj7156",
+   "country": "US",
+   "authors": [
+    [
+     66,
+     2012,
+     2012,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "Google",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00njsd438",
+   "country": "US",
+   "authors": [
+    [
+     43,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/bickel2011"]
+  },
+  {
+   "name": "Hamilton College",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05709zb94",
+   "country": "US",
+   "authors": [
+    [
+     63,
+     2020,
+     2020,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/henzinger2020"]
+  },
+  {
+   "name": "Howard Hughes Medical Institute",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/006w34k90",
+   "country": "US",
+   "authors": [
+    [
+     15,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Illinois Institute of Technology",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/037t3ry66",
+   "country": "US",
+   "authors": [
+    [
+     60,
+     2024,
+     2026,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024", "lean4-netsci-network-generation/almendra-hernandez2026"]
+  },
+  {
+   "name": "Institute of Science Tokyo",
+   "earlier": ["Tokyo Institute of Technology"],
+   "other": ["東京科学大学"],
+   "ror": "https://ror.org/05dqf9946",
+   "country": "JP",
+   "authors": [
+    [
+     153,
+     2015,
+     2015,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/kawamoto2015"]
+  },
+  {
+   "name": "Kyoto University",
+   "earlier": [],
+   "other": ["京都大学"],
+   "ror": "https://ror.org/02kpeqv85",
+   "country": "JP",
+   "authors": [
+    [
+     55,
+     1996,
+     1996,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/nagamochi1996"]
+  },
+  {
+   "name": "Max Planck Institute for Biological Cybernetics",
+   "earlier": [],
+   "other": ["Max-Planck-Institut für Biologische Kybernetik"],
+   "ror": "https://ror.org/026nmvv73",
+   "country": "DE",
+   "authors": [
+    [
+     178,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/von-luxburg2007"]
+  },
+  {
+   "name": "Mitre",
+   "earlier": ["The MITRE Corporation"],
+   "other": [],
+   "ror": "https://ror.org/03ks2a131",
+   "country": "US",
+   "authors": [
+    [
+     262,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "NTT DATA Group Corporation (Japan)",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/055m49s16",
+   "country": "US",
+   "authors": [
+    [
+     49,
+     2022,
+     2024,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
+  },
+  {
+   "name": "National Institute for Research in Digital Science and Technology",
+   "earlier": [],
+   "other": ["Institut national de recherche en sciences et technologies du numérique"],
+   "ror": "https://ror.org/02kvxyf05",
+   "country": "FR",
+   "authors": [
+    [
+     54,
+     2014,
+     2014,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/massoulie2014"]
+  },
+  {
+   "name": "National Laboratory for Health Security",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "HU",
+   "authors": [
+    [
+     57,
+     2023,
+     2023,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/balogh2023"]
+  },
+  {
+   "name": "New York University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0190ak572",
+   "country": "US",
+   "authors": [
+    [
+     230,
+     2001,
+     2001,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "Northwestern University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/000e0be47",
+   "country": "US",
+   "authors": [
+    [
+     15,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Polytechnic University of Turin",
+   "earlier": [],
+   "other": ["Politecnico di Torino"],
+   "ror": "https://ror.org/00bgk9508",
+   "country": "IT",
+   "authors": [
+    [
+     12,
+     2009,
+     2012,
+     [0, 1, 2]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Purdue University West Lafayette",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02dqehb95",
+   "country": "US",
+   "authors": [
+    [
+     203,
+     2022,
+     2022,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/harb2022"]
+  },
+  {
+   "name": "Rose–Hulman Institute of Technology",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00mp6e841",
+   "country": "US",
+   "authors": [
+    [
+     263,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "SGH Warsaw School of Economics",
+   "earlier": [],
+   "other": ["Szkoła Główna Handlowa w Warszawie"],
+   "ror": "https://ror.org/032cph770",
+   "country": "PL",
+   "authors": [
+    [
+     7,
+     2021,
+     2026,
+     [0, 1, 2, 3]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "Saclay Nuclear Research Centre",
+   "earlier": ["CEA Saclay"],
+   "other": ["CEA Paris-Saclay - Etablissement de Saclay"],
+   "ror": "https://ror.org/01fv25t22",
+   "country": "FR",
+   "authors": [
+    [
+     31,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011"]
+  },
+  {
+   "name": "Semmelweis University",
+   "earlier": [],
+   "other": ["Semmelweis Egyetem"],
+   "ror": "https://ror.org/01g9ty582",
+   "country": "HU",
+   "authors": [
+    [
+     57,
+     2023,
+     2023,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/balogh2023"]
+  },
+  {
+   "name": "Simon Fraser University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0213rcc28",
+   "country": "CA",
+   "authors": [
+    [
+     150,
+     1996,
+     1996,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/nagamochi1996"]
+  },
+  {
+   "name": "Singapore Management University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/050qmg959",
+   "country": "SG",
+   "authors": [
+    [
+     275,
+     2021,
+     2021,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "Sorbonne University",
+   "earlier": ["Université Pierre et Marie Curie"],
+   "other": ["Sorbonne Université"],
+   "ror": "https://ror.org/02en5vm52",
+   "country": "FR",
+   "authors": [
+    [
+     127,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/louvain"]
+  },
+  {
+   "name": "Spanish National Research Council",
+   "earlier": [],
+   "other": ["Consejo Superior de Investigaciones Científicas", "Consell Superior d'Investigacions Científiques", "Consello Superior de Investigacións Científicas"],
+   "ror": "https://ror.org/02gfc7t72",
+   "country": "ES",
+   "authors": [
+    [
+     207,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Temple University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00kx1jb78",
+   "country": "US",
+   "authors": [
+    [
+     152,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "The Alan Turing Institute",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/035dkdb55",
+   "country": "GB",
+   "authors": [
+    [
+     274,
+     2020,
+     2020,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/zhang2020"]
+  },
+  {
+   "name": "The University of Melbourne",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01ej9dk98",
+   "country": "AU",
+   "authors": [
+    [
+     75,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/vinh2010"]
+  },
+  {
+   "name": "Tsinghua University",
+   "earlier": [],
+   "other": ["清华大学"],
+   "ror": "https://ror.org/03cve4549",
+   "country": "CN",
+   "authors": [
+    [
+     237,
+     2021,
+     2021,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "Tutte Institute for Mathematics and Computing",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02mwjkd72",
+   "country": "CA",
+   "authors": [
+    [
+     9,
+     2021,
+     2026,
+     [0, 1, 2, 3, 4]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "University of Bonn",
+   "earlier": [],
+   "other": ["Rheinische Friedrich-Wilhelms-Universität Bonn"],
+   "ror": "https://ror.org/041nas322",
+   "country": "DE",
+   "authors": [
+    [
+     28,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "University of Bristol",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0524sp257",
+   "country": "GB",
+   "authors": [
+    [
+     125,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/copra"]
+  },
+  {
+   "name": "University of California, Riverside",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03nawhv43",
+   "country": "US",
+   "authors": [
+    [
+     179,
+     2021,
+     2021,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "University of Cambridge",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/013meh722",
+   "country": "GB",
+   "authors": [
+    [
+     214,
+     2001,
+     2001,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "University of Colorado Denver",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02hh7en24",
+   "country": "US",
+   "authors": [
+    [
+     134,
+     2017,
+     2017,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/erdos2017"]
+  },
+  {
+   "name": "University of Cyprus",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02qjrjx09",
+   "country": "CY",
+   "authors": [
+    [
+     58,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "University of Hong Kong",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02zhqgq86",
+   "country": "HK",
+   "authors": [
+    [
+     155,
+     2023,
+     2023,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peixoto2023"]
+  },
+  {
+   "name": "University of Illinois Chicago",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02mpq6x41",
+   "country": "US",
+   "authors": [
+    [
+     205,
+     2024,
+     2024,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "University of Konstanz",
+   "earlier": [],
+   "other": ["Universität Konstanz"],
+   "ror": "https://ror.org/0546hnb39",
+   "country": "DE",
+   "authors": [
+    [
+     42,
+     2005,
+     2005,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/batagelj2005"]
+  },
+  {
+   "name": "University of Namur",
+   "earlier": [],
+   "other": ["Université de Namur"],
+   "ror": "https://ror.org/03d1maw17",
+   "country": "BE",
+   "authors": [
+    [
+     197,
+     2017,
+     2017,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/peel2017"]
+  },
+  {
+   "name": "University of Ottawa",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03c4mmv16",
+   "country": "CA",
+   "authors": [
+    [
+     228,
+     2026,
+     2026,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd-o2"]
+  },
+  {
+   "name": "University of Pennsylvania",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00b30xv10",
+   "country": "US",
+   "authors": [
+    [
+     53,
+     2017,
+     2018,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+  },
+  {
+   "name": "University of Rome Tor Vergata",
+   "earlier": [],
+   "other": ["Università degli Studi di Roma Tor Vergata"],
+   "ror": "https://ror.org/02p77k626",
+   "country": "IT",
+   "authors": [
+    [
+     15,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "University of the Balearic Islands",
+   "earlier": [],
+   "other": ["Universitat de les Illes Balears", "Universidad de las Illes Balears", "Universidade das Illas Baleares"],
+   "ror": "https://ror.org/03e10x626",
+   "country": "ES",
+   "authors": [
+    [
+     207,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Université Paris-Sud",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "FR",
+   "authors": [
+    [
+     100,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011"]
+  },
+  {
+   "name": "Uppsala University",
+   "earlier": [],
+   "other": ["Uppsala universitet"],
+   "ror": "https://ror.org/048a87296",
+   "country": "SE",
+   "authors": [
+    [
+     146,
+     2009,
+     2009,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/janson2009"]
+  },
+  {
+   "name": "Yonsei University",
+   "earlier": [],
+   "other": ["연세대학교"],
+   "ror": "https://ror.org/01wjejq96",
+   "country": "KR",
+   "authors": [
+    [
+     154,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/bayati2010"]
+  },
+  {
+   "name": "Zhongnan University of Economics and Law",
+   "earlier": [],
+   "other": ["中南财经政法大学"],
+   "ror": "https://ror.org/04yqxxq63",
+   "country": "CN",
+   "authors": [
+    [
+     201,
+     2020,
+     2020,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/hu2020"]
+  }
+ ],
  "publishers": {},
- "authors": [],
- "venues": [],
+ "authors": [
+  {
+   "name": "Tiago P. Peixoto",
+   "papers": ["lean4-netsci-community-detection/peixoto2012", "lean4-netsci-community-detection/peixoto2013", "lean4-netsci-community-detection/peixoto2014-efficient", "lean4-netsci-community-detection/peixoto2014-hierarchical", "lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/peixoto2023", "lean4-netsci-community-detection/vaca-ramirez2022", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-statistics/valles-catala2018"],
+   "short": "Tiago Peixoto"
+  },
+  {
+   "name": "Tandy Warnow",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "George Chacko",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Minhyuk Park",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Santo Fortunato",
+   "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/fortunato2016", "lean4-netsci-community-detection/hussain2025", "lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-network-generation/lfr"]
+  },
+  {
+   "name": "M. E. J. Newman",
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/karrer2011", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/newman2006", "lean4-netsci-community-detection/newman2016", "lean4-netsci-statistics/clauset2009"]
+  },
+  {
+   "name": "The-Anh Vu-Le",
+   "papers": ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Bogumił Kamiński",
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "Paweł Prałat",
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "François Théberge",
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "Aaron Clauset",
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/clauset2005", "lean4-netsci-community-detection/peel2017", "lean4-netsci-statistics/clauset2009"]
+  },
+  {
+   "name": "Chao Gao",
+   "papers": ["lean4-netsci-statistics/gao2015", "lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhuo2021"]
+  },
+  {
+   "name": "Andrea Lancichinetti",
+   "papers": ["lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-network-generation/lfr"]
+  },
+  {
+   "name": "Elizaveta Levina",
+   "papers": ["lean4-netsci-community-detection/le2022", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "Cristopher Moore",
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Filippo Radicchi",
+   "papers": ["lean4-netsci-community-detection/hussain2025", "lean4-netsci-community-detection/oslom", "lean4-netsci-community-detection/radicchi2004", "lean4-netsci-network-generation/lfr"]
+  },
+  {
+   "name": "Martin Rosvall",
+   "papers": ["lean4-netsci-community-detection/kawamoto2015", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011"]
+  },
+  {
+   "name": "Christian Schulz",
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020", "lean4-netsci-network-generation/sanders2016"]
+  },
+  {
+   "name": "Harrison H. Zhou",
+   "papers": ["lean4-netsci-statistics/gao2015", "lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhang2016"],
+   "short": "Harrison Zhou"
+  },
+  {
+   "name": "Emmanuel Abbe",
+   "papers": ["lean4-netsci-statistics/abbe2015", "lean4-netsci-statistics/abbe2016", "lean4-netsci-statistics/abbe2018"]
+  },
+  {
+   "name": "Carl T. Bergstrom",
+   "papers": ["lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011"],
+   "short": "Carl Bergstrom"
+  },
+  {
+   "name": "Peter J. Bickel",
+   "papers": ["lean4-netsci-statistics/bickel2009", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/wang2017"],
+   "short": "Peter Bickel"
+  },
+  {
+   "name": "Ian Chen",
+   "papers": ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm"]
+  },
+  {
+   "name": "Elfarouk Harb",
+   "papers": ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-graph-theory/harb2022"]
+  },
+  {
+   "name": "Monika Rauch Henzinger",
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"],
+   "short": "Monika Henzinger"
+  },
+  {
+   "name": "Florent Krzakala",
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "João Alfredo Cardoso Lamy",
+   "papers": ["lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"],
+   "short": "João Lamy"
+  },
+  {
+   "name": "Elchanan Mossel",
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Joe Neeman",
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Alexander Noe",
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
+  },
+  {
+   "name": "Allan Sly",
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Lenka Zdeborová",
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Anderson Y. Zhang",
+   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhang2016"],
+   "short": "Anderson Zhang"
+  },
+  {
+   "name": "Yong-Yeol Ahn",
+   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-community-detection/gates2019"]
+  },
+  {
+   "name": "Réka Albert",
+   "papers": ["lean4-netsci-community-detection/lpa", "lean4-netsci-random-graphs/barabasi1999"]
+  },
+  {
+   "name": "Tomás Alessi",
+   "papers": ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+  },
+  {
+   "name": "Reid Andersen",
+   "papers": ["lean4-netsci-community-detection/andersen2006", "lean4-netsci-community-detection/andersen2009"]
+  },
+  {
+   "name": "Lahari Anne",
+   "papers": ["lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Fábio Jose Ayres",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"],
+   "short": "Fábio Ayres"
+  },
+  {
+   "name": "Jordan Barrett",
+   "papers": ["lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025"]
+  },
+  {
+   "name": "Vladimir Batagelj",
+   "papers": ["lean4-netsci-graph-theory/batagelj2003", "lean4-netsci-network-generation/batagelj2005"]
+  },
+  {
+   "name": "Marián Boguñá",
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "Ulrik Brandes",
+   "papers": ["lean4-netsci-community-detection/brandes2008", "lean4-netsci-network-generation/batagelj2005"]
+  },
+  {
+   "name": "Aiyou Chen",
+   "papers": ["lean4-netsci-statistics/bickel2009", "lean4-netsci-statistics/bickel2011"]
+  },
+  {
+   "name": "Fan Chung",
+   "papers": ["lean4-netsci-community-detection/andersen2006", "lean4-netsci-random-graphs/chung2002"]
+  },
+  {
+   "name": "Péter L. Erdős",
+   "papers": ["lean4-netsci-graph-theory/erdos2017", "lean4-netsci-random-graphs/erdos1960"],
+   "short": "Péter Erdős"
+  },
+  {
+   "name": "Aristides Gionis",
+   "papers": ["lean4-netsci-community-detection/gionis2007", "lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Michelle Girvan",
+   "papers": ["lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/newman2004"]
+  },
+  {
+   "name": "Maksim Kitsak",
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "Dmitriy Korobskiy",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
+  },
+  {
+   "name": "Dmitri Krioukov",
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "Daniel B. Larremore",
+   "papers": ["lean4-netsci-community-detection/peel2017", "lean4-netsci-network-generation/fosdick2018"],
+   "short": "Daniel Larremore"
+  },
+  {
+   "name": "Can M. Le",
+   "papers": ["lean4-netsci-community-detection/le2022", "lean4-netsci-spectral/le2017"],
+   "short": "Can Le"
+  },
+  {
+   "name": "Zongming Ma",
+   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+  },
+  {
+   "name": "Laurent Massoulié",
+   "papers": ["lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/massoulie2014"]
+  },
+  {
+   "name": "Hiroshi Nagamochi",
+   "papers": ["lean4-netsci-graph-theory/nagamochi1992", "lean4-netsci-graph-theory/nagamochi1996"]
+  },
+  {
+   "name": "Vidya Kamath Pailodi",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"],
+   "short": "Vidya Pailodi"
+  },
+  {
+   "name": "Gergely Palla",
+   "papers": ["lean4-netsci-community-detection/palla2005", "lean4-netsci-random-graphs/balogh2023"]
+  },
+  {
+   "name": "Fragkiskos Papadopoulos",
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "Debdeep Pati",
+   "papers": ["lean4-netsci-community-detection/karwa2024", "lean4-netsci-statistics/geng2019"]
+  },
+  {
+   "name": "Sonja Petrović",
+   "papers": ["lean4-netsci-community-detection/karwa2024", "lean4-netsci-network-generation/almendra-hernandez2026"]
+  },
+  {
+   "name": "Vikram Ramavarapu",
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+  },
+  {
+   "name": "Cosma Rohilla Shalizi",
+   "papers": ["lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"],
+   "short": "Cosma Shalizi"
+  },
+  {
+   "name": "Darren Strash",
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2020"]
+  },
+  {
+   "name": "Vincent Antonio Traag",
+   "papers": ["lean4-netsci-community-detection/leiden", "lean4-netsci-community-detection/traag2011"],
+   "short": "Vincent Traag"
+  },
+  {
+   "name": "Pan Zhang",
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Yunpeng Zhao",
+   "papers": ["lean4-netsci-statistics/hu2020", "lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "Edoardo Airoldi",
+   "papers": ["lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "Nikita Alexeev",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Elizabeth S. Allman",
+   "papers": ["lean4-netsci-statistics/allman2011"],
+   "short": "Elizabeth Allman"
+  },
+  {
+   "name": "Félix Almendra-Hernández",
+   "papers": ["lean4-netsci-network-generation/almendra-hernandez2026"]
+  },
+  {
+   "name": "Phipps Arabie",
+   "papers": ["lean4-netsci-community-detection/hubert1985"]
+  },
+  {
+   "name": "D. Axelsson",
+   "papers": ["lean4-netsci-community-detection/rosvall2009"]
+  },
+  {
+   "name": "Ariful Azad",
+   "papers": ["lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "James P. Bagrow",
+   "papers": ["lean4-netsci-community-detection/ahn2010"],
+   "short": "James Bagrow"
+  },
+  {
+   "name": "James Bailey",
+   "papers": ["lean4-netsci-community-detection/vinh2010"]
+  },
+  {
+   "name": "Sámuel G. Balogh",
+   "papers": ["lean4-netsci-random-graphs/balogh2023"],
+   "short": "Sámuel Balogh"
+  },
+  {
+   "name": "Afonso S. Bandeira",
+   "papers": ["lean4-netsci-statistics/abbe2016"],
+   "short": "Afonso Bandeira"
+  },
+  {
+   "name": "Nikhil Bansal",
+   "papers": ["lean4-netsci-community-detection/bansal2004"]
+  },
+  {
+   "name": "Albert-László Barabási",
+   "papers": ["lean4-netsci-random-graphs/barabasi1999"]
+  },
+  {
+   "name": "Mauricio Barahona",
+   "papers": ["lean4-netsci-community-detection/delvenne2010"]
+  },
+  {
+   "name": "Marc Barthélemy",
+   "papers": ["lean4-netsci-community-detection/fortunato2007"]
+  },
+  {
+   "name": "Mohsen Bayati",
+   "papers": ["lean4-netsci-network-generation/bayati2010"]
+  },
+  {
+   "name": "Fülöp Bazsó",
+   "papers": ["lean4-netsci-statistics/norros2022"]
+  },
+  {
+   "name": "Anirban Bhattacharya",
+   "papers": ["lean4-netsci-statistics/geng2019"]
+  },
+  {
+   "name": "Vincent D. Blondel",
+   "papers": ["lean4-netsci-community-detection/louvain"],
+   "short": "Vincent Blondel"
+  },
+  {
+   "name": "Avrim Blum",
+   "papers": ["lean4-netsci-community-detection/bansal2004"]
+  },
+  {
+   "name": "B´ela Bollobás",
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "Paola Bonizzoni",
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"]
+  },
+  {
+   "name": "Charles Bordenave",
+   "papers": ["lean4-netsci-spectral/bordenave2018"]
+  },
+  {
+   "name": "Stefan Bornholdt",
+   "papers": ["lean4-netsci-community-detection/reichardt2006"]
+  },
+  {
+   "name": "Carlo Vittorio Cannistraci",
+   "papers": ["lean4-netsci-network-generation/npso"],
+   "short": "Carlo Cannistraci"
+  },
+  {
+   "name": "Claudio Castellano",
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "Federico Cecconi",
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "Seth Chaiken",
+   "papers": ["lean4-netsci-graph-theory/chaiken1982"]
+  },
+  {
+   "name": "Moses Charikar",
+   "papers": ["lean4-netsci-graph-theory/charikar2000"]
+  },
+  {
+   "name": "Samrat Chatterjee",
+   "papers": ["lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "Shuchi Chawla",
+   "papers": ["lean4-netsci-community-detection/bansal2004"]
+  },
+  {
+   "name": "Chandra Chekuri",
+   "papers": ["lean4-netsci-graph-theory/harb2022"]
+  },
+  {
+   "name": "D. S. Choi",
+   "papers": ["lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "Aurelien Decelle",
+   "papers": ["lean4-netsci-community-detection/decelle2011"]
+  },
+  {
+   "name": "Daniel Delling",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Jean-Charles Delvenne",
+   "papers": ["lean4-netsci-community-detection/delvenne2010"]
+  },
+  {
+   "name": "Imre Derényi",
+   "papers": ["lean4-netsci-community-detection/palla2005"]
+  },
+  {
+   "name": "Ryan DeWolfe",
+   "papers": ["lean4-netsci-network-generation/abcd-o2"]
+  },
+  {
+   "name": "Siya Digra",
+   "papers": ["lean4-netsci-community-detection/wcc"]
+  },
+  {
+   "name": "Riccardo Dondi",
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"]
+  },
+  {
+   "name": "Stijn Van Dongen",
+   "papers": ["lean4-netsci-community-detection/van-dongen2008"]
+  },
+  {
+   "name": "P. Van Dooren",
+   "papers": ["lean4-netsci-community-detection/traag2011"]
+  },
+  {
+   "name": "Maximilien Dreveton",
+   "papers": ["lean4-netsci-statistics/dreveton2026"]
+  },
+  {
+   "name": "Nees Jan van Eck",
+   "papers": ["lean4-netsci-community-detection/leiden"],
+   "short": "Nees van Eck"
+  },
+  {
+   "name": "Julien Epps",
+   "papers": ["lean4-netsci-community-detection/vinh2010"]
+  },
+  {
+   "name": "Haoyang Fan",
+   "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "Illés Farkas",
+   "papers": ["lean4-netsci-community-detection/palla2005"]
+  },
+  {
+   "name": "Daniel Wang Feng",
+   "papers": ["lean4-netsci-community-detection/wcc"],
+   "short": "Daniel Feng"
+  },
+  {
+   "name": "Miroslav Fiedler",
+   "papers": ["lean4-netsci-spectral/fiedler1973"]
+  },
+  {
+   "name": "Vladimir Filkov",
+   "papers": ["lean4-netsci-community-detection/filkov2004"]
+  },
+  {
+   "name": "Bailey K. Fosdick",
+   "papers": ["lean4-netsci-network-generation/fosdick2018"],
+   "short": "Bailey Fosdick"
+  },
+  {
+   "name": "M. Gaertler",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Alexander J. Gates",
+   "papers": ["lean4-netsci-community-detection/gates2019"],
+   "short": "Alexander Gates"
+  },
+  {
+   "name": "Junxian Geng",
+   "papers": ["lean4-netsci-statistics/geng2019"]
+  },
+  {
+   "name": "Shayan Oveis Gharan",
+   "papers": ["lean4-netsci-spectral/lee2014"],
+   "short": "Shayan Gharan"
+  },
+  {
+   "name": "Joydeep Ghosh",
+   "papers": ["lean4-netsci-community-detection/strehl2002"]
+  },
+  {
+   "name": "A. V. Goldberg",
+   "papers": ["lean4-netsci-graph-theory/goldberg1984"]
+  },
+  {
+   "name": "R. E. Gomory",
+   "papers": ["lean4-netsci-graph-theory/gomory1961"]
+  },
+  {
+   "name": "Steve Gregory",
+   "papers": ["lean4-netsci-community-detection/copra"]
+  },
+  {
+   "name": "Matthias Grossglauser",
+   "papers": ["lean4-netsci-statistics/dreveton2026"]
+  },
+  {
+   "name": "Jean-Loup Guillaume",
+   "papers": ["lean4-netsci-community-detection/louvain"]
+  },
+  {
+   "name": "Roger Guimerà",
+   "papers": ["lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "Robert Görke",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Aric Hagberg",
+   "papers": ["lean4-netsci-network-generation/miller2011"]
+  },
+  {
+   "name": "S. L. Hakimi",
+   "papers": ["lean4-netsci-graph-theory/hakimi1962"]
+  },
+  {
+   "name": "Mahantesh Halappanavar",
+   "papers": ["lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "Georgina Hall",
+   "papers": ["lean4-netsci-statistics/abbe2016"]
+  },
+  {
+   "name": "Stephen G. Hartke",
+   "papers": ["lean4-netsci-graph-theory/erdos2017"],
+   "short": "Stephen Hartke"
+  },
+  {
+   "name": "W. K. Hastings",
+   "papers": ["lean4-netsci-statistics/hastings1970"]
+  },
+  {
+   "name": "William P. Hetrick",
+   "papers": ["lean4-netsci-community-detection/gates2019"],
+   "short": "William Hetrick"
+  },
+  {
+   "name": "Martin Hoefer",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Paul W. Holland",
+   "papers": ["lean4-netsci-community-detection/holland1983"],
+   "short": "Paul Holland"
+  },
+  {
+   "name": "Darko Hric",
+   "papers": ["lean4-netsci-community-detection/fortunato2016"]
+  },
+  {
+   "name": "Jianwei Hu",
+   "papers": ["lean4-netsci-statistics/hu2020"]
+  },
+  {
+   "name": "T. C. Hu",
+   "papers": ["lean4-netsci-graph-theory/gomory1961"]
+  },
+  {
+   "name": "Lawrence Hubert",
+   "papers": ["lean4-netsci-community-detection/hubert1985"]
+  },
+  {
+   "name": "Md Taufique Hussain",
+   "papers": ["lean4-netsci-community-detection/hussain2025"],
+   "short": "Taufique Hussain"
+  },
+  {
+   "name": "Toshihide Ibaraki",
+   "papers": ["lean4-netsci-graph-theory/nagamochi1992"]
+  },
+  {
+   "name": "Leo Van Iersel",
+   "papers": ["lean4-netsci-graph-theory/erdos2017"]
+  },
+  {
+   "name": "Svante Janson",
+   "papers": ["lean4-netsci-random-graphs/janson2009"]
+  },
+  {
+   "name": "Jacob E. Jensen",
+   "papers": ["lean4-netsci-statistics/yan2014"],
+   "short": "Jacob Jensen"
+  },
+  {
+   "name": "Sheng Jiang",
+   "papers": ["lean4-netsci-statistics/jiang2021"]
+  },
+  {
+   "name": "Tao Jiang",
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"]
+  },
+  {
+   "name": "Tiko Kameda",
+   "papers": ["lean4-netsci-graph-theory/nagamochi1996"]
+  },
+  {
+   "name": "Brian Karrer",
+   "papers": ["lean4-netsci-community-detection/karrer2011"]
+  },
+  {
+   "name": "Vishesh Karwa",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Tatsuro Kawamoto",
+   "papers": ["lean4-netsci-community-detection/kawamoto2015"]
+  },
+  {
+   "name": "Jeong Han Kim",
+   "papers": ["lean4-netsci-network-generation/bayati2010"],
+   "short": "Jeong Kim"
+  },
+  {
+   "name": "Alec Kirkley",
+   "papers": ["lean4-netsci-community-detection/peixoto2023"]
+  },
+  {
+   "name": "Bianka Kovács",
+   "papers": ["lean4-netsci-random-graphs/balogh2023"]
+  },
+  {
+   "name": "Soundar Kumara",
+   "papers": ["lean4-netsci-community-detection/lpa"]
+  },
+  {
+   "name": "Daichi Kuroda",
+   "papers": ["lean4-netsci-statistics/dreveton2026"]
+  },
+  {
+   "name": "Renaud Lambiotte",
+   "papers": ["lean4-netsci-community-detection/louvain"]
+  },
+  {
+   "name": "Kevin Lang",
+   "papers": ["lean4-netsci-community-detection/andersen2006"]
+  },
+  {
+   "name": "Kathryn Blackmond Laskey",
+   "papers": ["lean4-netsci-community-detection/holland1983"],
+   "short": "Kathryn Laskey"
+  },
+  {
+   "name": "Matthieu Latapy",
+   "papers": ["lean4-netsci-community-detection/walktrap"]
+  },
+  {
+   "name": "James R. Lee",
+   "papers": ["lean4-netsci-spectral/lee2014"],
+   "short": "James Lee"
+  },
+  {
+   "name": "Etienne Lefebvre",
+   "papers": ["lean4-netsci-community-detection/louvain"]
+  },
+  {
+   "name": "Sune Lehmann",
+   "papers": ["lean4-netsci-community-detection/ahn2010"]
+  },
+  {
+   "name": "Lihua Lei",
+   "papers": ["lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "Samuel Leinhardt",
+   "papers": ["lean4-netsci-community-detection/holland1983"]
+  },
+  {
+   "name": "Marc Lelarge",
+   "papers": ["lean4-netsci-spectral/bordenave2018"]
+  },
+  {
+   "name": "Jure Leskovec",
+   "papers": ["lean4-netsci-community-detection/bigclam"]
+  },
+  {
+   "name": "Xiaodong Li",
+   "papers": ["lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "Baqiao Liu",
+   "papers": ["lean4-netsci-community-detection/cm"]
+  },
+  {
+   "name": "Jesús A. De Loera",
+   "papers": ["lean4-netsci-network-generation/almendra-hernandez2026"],
+   "short": "Jesús De Loera"
+  },
+  {
+   "name": "Vittorio Loreto",
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "Xingmei Lou",
+   "papers": ["lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "László Lovász",
+   "papers": ["lean4-netsci-random-graphs/lovasz2006"]
+  },
+  {
+   "name": "Linyuan Lu",
+   "papers": ["lean4-netsci-random-graphs/chung2002"]
+  },
+  {
+   "name": "Yu Lu",
+   "papers": ["lean4-netsci-statistics/gao2015"]
+  },
+  {
+   "name": "Ulrike von Luxburg",
+   "papers": ["lean4-netsci-community-detection/von-luxburg2007"]
+  },
+  {
+   "name": "Shujie Ma",
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "Jitendra Malik",
+   "papers": ["lean4-netsci-community-detection/ncut"]
+  },
+  {
+   "name": "Heikki Mannila",
+   "papers": ["lean4-netsci-community-detection/gionis2007"]
+  },
+  {
+   "name": "Catherine Matias",
+   "papers": ["lean4-netsci-statistics/allman2011"]
+  },
+  {
+   "name": "Marina Meilă",
+   "papers": ["lean4-netsci-community-detection/meila2007"]
+  },
+  {
+   "name": "Karl Menger",
+   "papers": ["lean4-netsci-graph-theory/menger1927"]
+  },
+  {
+   "name": "István Miklós",
+   "papers": ["lean4-netsci-graph-theory/erdos2017"]
+  },
+  {
+   "name": "Joel C. Miller",
+   "papers": ["lean4-netsci-network-generation/miller2011"],
+   "short": "Joel Miller"
+  },
+  {
+   "name": "Michael Molloy",
+   "papers": ["lean4-netsci-random-graphs/molloy1995"]
+  },
+  {
+   "name": "Gianmarco De Francisci Morales",
+   "papers": ["lean4-netsci-network-generation/polaris"],
+   "short": "Gianmarco Morales"
+  },
+  {
+   "name": "Alessandro Muscoloni",
+   "papers": ["lean4-netsci-network-generation/npso"]
+  },
+  {
+   "name": "Yurii Nesterov",
+   "papers": ["lean4-netsci-community-detection/traag2011"]
+  },
+  {
+   "name": "Zoran Nikoloski",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Joel Nishimura",
+   "papers": ["lean4-netsci-network-generation/fosdick2018"]
+  },
+  {
+   "name": "Ilkka Norros",
+   "papers": ["lean4-netsci-statistics/norros2022"]
+  },
+  {
+   "name": "Bartosz Pankratz",
+   "papers": ["lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "Domenico Parisi",
+   "papers": ["lean4-netsci-community-detection/radicchi2004"]
+  },
+  {
+   "name": "Stéphanie van der Pas",
+   "papers": ["lean4-netsci-statistics/van-der-pas2018"]
+  },
+  {
+   "name": "Leto Peel",
+   "papers": ["lean4-netsci-community-detection/peel2017"]
+  },
+  {
+   "name": "Yuval Peres",
+   "papers": ["lean4-netsci-community-detection/andersen2009"]
+  },
+  {
+   "name": "Pascal Pons",
+   "papers": ["lean4-netsci-community-detection/walktrap"]
+  },
+  {
+   "name": "Giulia Preti",
+   "papers": ["lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Hong Qin",
+   "papers": ["lean4-netsci-statistics/hu2020"]
+  },
+  {
+   "name": "Tai Qin",
+   "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "Kent Quanrud",
+   "papers": ["lean4-netsci-graph-theory/harb2022"]
+  },
+  {
+   "name": "Usha Nandini Raghavan",
+   "papers": ["lean4-netsci-community-detection/lpa"],
+   "short": "Usha Raghavan"
+  },
+  {
+   "name": "Mateja Raič",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Rajiv Ramachandran",
+   "papers": ["lean4-netsci-community-detection/cm"]
+  },
+  {
+   "name": "José J. Ramasco",
+   "papers": ["lean4-netsci-community-detection/oslom"],
+   "short": "José Ramasco"
+  },
+  {
+   "name": "William M. Rand",
+   "papers": ["lean4-netsci-community-detection/rand1971"],
+   "short": "William Rand"
+  },
+  {
+   "name": "Bruce Reed",
+   "papers": ["lean4-netsci-random-graphs/molloy1995"]
+  },
+  {
+   "name": "Jörg Reichardt",
+   "papers": ["lean4-netsci-community-detection/reichardt2006"]
+  },
+  {
+   "name": "Hannu Reittu",
+   "papers": ["lean4-netsci-statistics/norros2022"]
+  },
+  {
+   "name": "John A. Rhodes",
+   "papers": ["lean4-netsci-statistics/allman2011"],
+   "short": "John Rhodes"
+  },
+  {
+   "name": "Matteo Riondato",
+   "papers": ["lean4-netsci-network-generation/polaris"]
+  },
+  {
+   "name": "Oliver Riordan",
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "J. Rissanen",
+   "papers": ["lean4-netsci-statistics/rissanen1978"]
+  },
+  {
+   "name": "Karl Rohe",
+   "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "A. Rényi",
+   "papers": ["lean4-netsci-random-graphs/erdos1960"]
+  },
+  {
+   "name": "Amin Saberi",
+   "papers": ["lean4-netsci-network-generation/bayati2010"]
+  },
+  {
+   "name": "Marta Sales-Pardo",
+   "papers": ["lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "Richard Samworth",
+   "papers": ["lean4-netsci-spectral/yu2015"]
+  },
+  {
+   "name": "Peter Sanders",
+   "papers": ["lean4-netsci-network-generation/sanders2016"]
+  },
+  {
+   "name": "Colin Sandon",
+   "papers": ["lean4-netsci-statistics/abbe2015"]
+  },
+  {
+   "name": "Stephen B. Seidman",
+   "papers": ["lean4-netsci-graph-theory/seidman1983"],
+   "short": "Stephen Seidman"
+  },
+  {
+   "name": "M. Ángeles Serrano",
+   "papers": ["lean4-netsci-network-generation/papadopoulos2012"],
+   "short": "Ángeles Serrano"
+  },
+  {
+   "name": "C. E. Shannon",
+   "papers": ["lean4-netsci-statistics/shannon1948"]
+  },
+  {
+   "name": "Jianbo Shi",
+   "papers": ["lean4-netsci-community-detection/ncut"]
+  },
+  {
+   "name": "Steven Skiena",
+   "papers": ["lean4-netsci-community-detection/filkov2004"]
+  },
+  {
+   "name": "Aaron Smith",
+   "papers": ["lean4-netsci-network-generation/abcd-o2"]
+  },
+  {
+   "name": "Liam Solus",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Joel Spencer",
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "Daniel A. Spielman",
+   "papers": ["lean4-netsci-spectral/spielman2011"],
+   "short": "Daniel Spielman"
+  },
+  {
+   "name": "Nikhil Srivastava",
+   "papers": ["lean4-netsci-spectral/spielman2011"]
+  },
+  {
+   "name": "A. Steger",
+   "papers": ["lean4-netsci-network-generation/steger1999"]
+  },
+  {
+   "name": "Mechthild Stoer",
+   "papers": ["lean4-netsci-graph-theory/stoer1997"]
+  },
+  {
+   "name": "Alexander Strehl",
+   "papers": ["lean4-netsci-community-detection/strehl2002"]
+  },
+  {
+   "name": "Steven H. Strogatz",
+   "papers": ["lean4-netsci-random-graphs/watts1998"],
+   "short": "Steven Strogatz"
+  },
+  {
+   "name": "Liangjun Su",
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "Balázs Szegedy",
+   "papers": ["lean4-netsci-random-graphs/lovasz2006"]
+  },
+  {
+   "name": "Yasamin Tabatabaee",
+   "papers": ["lean4-netsci-community-detection/cm"]
+  },
+  {
+   "name": "Robert Tarjan",
+   "papers": ["lean4-netsci-graph-theory/tarjan1972"]
+  },
+  {
+   "name": "Patrick Thiran",
+   "papers": ["lean4-netsci-statistics/dreveton2026"]
+  },
+  {
+   "name": "Surya T. Tokdar",
+   "papers": ["lean4-netsci-statistics/jiang2021"],
+   "short": "Surya Tokdar"
+  },
+  {
+   "name": "Luca Trevisan",
+   "papers": ["lean4-netsci-spectral/lee2014"]
+  },
+  {
+   "name": "Panayiotis Tsaparas",
+   "papers": ["lean4-netsci-community-detection/gionis2007"]
+  },
+  {
+   "name": "Gábor Tusnády",
+   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+  },
+  {
+   "name": "Johan Ugander",
+   "papers": ["lean4-netsci-network-generation/fosdick2018"]
+  },
+  {
+   "name": "Aad van der Vaart",
+   "papers": ["lean4-netsci-statistics/van-der-pas2018"]
+  },
+  {
+   "name": "Felipe Vaca-Ramírez",
+   "papers": ["lean4-netsci-community-detection/vaca-ramirez2022"]
+  },
+  {
+   "name": "Amin Vahdat",
+   "papers": ["lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "Toni Vallès-Català",
+   "papers": ["lean4-netsci-statistics/valles-catala2018"]
+  },
+  {
+   "name": "Gianluca Della Vedova",
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"],
+   "short": "Gianluca Vedova"
+  },
+  {
+   "name": "Roman Vershynin",
+   "papers": ["lean4-netsci-spectral/le2017"]
+  },
+  {
+   "name": "Tamás Vicsek",
+   "papers": ["lean4-netsci-community-detection/palla2005"]
+  },
+  {
+   "name": "Nguyen Xuan Vinh",
+   "papers": ["lean4-netsci-community-detection/vinh2010"],
+   "short": "Nguyen Vinh"
+  },
+  {
+   "name": "Dorothea Wagner",
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
+   "name": "Frank Wagner",
+   "papers": ["lean4-netsci-graph-theory/stoer1997"]
+  },
+  {
+   "name": "Ludo Waltman",
+   "papers": ["lean4-netsci-community-detection/leiden"]
+  },
+  {
+   "name": "T. Wang",
+   "papers": ["lean4-netsci-spectral/yu2015"]
+  },
+  {
+   "name": "Y. X. Rachel Wang",
+   "papers": ["lean4-netsci-statistics/wang2017"],
+   "short": "Rachel Wang"
+  },
+  {
+   "name": "Duncan J. Watts",
+   "papers": ["lean4-netsci-random-graphs/watts1998"],
+   "short": "Duncan Watts"
+  },
+  {
+   "name": "Eleanor Wedell",
+   "papers": ["lean4-netsci-community-detection/wedell2022"]
+  },
+  {
+   "name": "Dane Wilburne",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Robert Williams",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "P. J. Wolfe",
+   "papers": ["lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "Ian B. Wood",
+   "papers": ["lean4-netsci-community-detection/gates2019"],
+   "short": "Ian Wood"
+  },
+  {
+   "name": "N. C. Wormald",
+   "papers": ["lean4-netsci-network-generation/steger1999"]
+  },
+  {
+   "name": "Sophia N. Yaliraki",
+   "papers": ["lean4-netsci-community-detection/delvenne2010"],
+   "short": "Sophia Yaliraki"
+  },
+  {
+   "name": "Bowei Yan",
+   "papers": ["lean4-netsci-community-detection/karwa2024"]
+  },
+  {
+   "name": "Ting Yan",
+   "papers": ["lean4-netsci-statistics/hu2020"]
+  },
+  {
+   "name": "Xiaoran Yan",
+   "papers": ["lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Jaewon Yang",
+   "papers": ["lean4-netsci-community-detection/bigclam"]
+  },
+  {
+   "name": "Y. Yu",
+   "papers": ["lean4-netsci-spectral/yu2015"]
+  },
+  {
+   "name": "Matjaž Zaveršnik",
+   "papers": ["lean4-netsci-graph-theory/batagelj2003"]
+  },
+  {
+   "name": "Lizhi Zhang",
+   "papers": ["lean4-netsci-community-detection/zhang2020"]
+  },
+  {
+   "name": "Yichong Zhang",
+   "papers": ["lean4-netsci-statistics/ma2021"]
+  },
+  {
+   "name": "Ji Zhu",
+   "papers": ["lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "Yaojia Zhu",
+   "papers": ["lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Bumeng Zhuo",
+   "papers": ["lean4-netsci-statistics/zhuo2021"]
+  }
+ ],
+ "venues": [
+  {
+   "name": "Physical Review E",
+   "publisher": "American Physical Society (APS)",
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/clauset2005", "lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/karrer2011", "lean4-netsci-community-detection/kawamoto2015", "lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lpa", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/newman2016", "lean4-netsci-community-detection/peixoto2012", "lean4-netsci-community-detection/peixoto2014-efficient", "lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2023", "lean4-netsci-community-detection/reichardt2006", "lean4-netsci-community-detection/traag2011", "lean4-netsci-community-detection/vaca-ramirez2022", "lean4-netsci-network-generation/batagelj2005", "lean4-netsci-network-generation/lfr", "lean4-netsci-random-graphs/krioukov2010", "lean4-netsci-statistics/valles-catala2018"],
+   "short": "Phys. Rev. E"
+  },
+  {
+   "name": "Proceedings of the National Academy of Sciences",
+   "publisher": "National Academy of Sciences",
+   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/newman2006", "lean4-netsci-community-detection/radicchi2004", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-random-graphs/chung2002", "lean4-netsci-statistics/bickel2009"],
+   "short": "PNAS"
+  },
+  {
+   "name": "The Annals of Statistics",
+   "publisher": "Institute of Mathematical Statistics",
+   "papers": ["lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/gao2015", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/wang2017", "lean4-netsci-statistics/zhang2016", "lean4-netsci-statistics/zhao2012"],
+   "short": "Ann. Stat."
+  },
+  {
+   "name": "Applied Network Science",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/ec-sbm"],
+   "short": "Appl. Netw. Sci."
+  },
+  {
+   "name": "Journal of the American Statistical Association",
+   "publisher": "Informa UK Limited",
+   "papers": ["lean4-netsci-community-detection/rand1971", "lean4-netsci-statistics/dreveton2026", "lean4-netsci-statistics/geng2019", "lean4-netsci-statistics/hu2020"],
+   "short": "J. Am. Stat. Assoc."
+  },
+  {
+   "name": "Nature",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-community-detection/palla2005", "lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/watts1998"]
+  },
+  {
+   "name": "Scientific Reports",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/gates2019", "lean4-netsci-community-detection/hussain2025", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/leiden"],
+   "short": "Sci. Rep."
+  },
+  {
+   "name": "Biometrika",
+   "publisher": "Oxford University Press (OUP)",
+   "papers": ["lean4-netsci-spectral/yu2015", "lean4-netsci-statistics/choi2012", "lean4-netsci-statistics/hastings1970"]
+  },
+  {
+   "name": "Random Structures & Algorithms",
+   "publisher": "Wiley",
+   "papers": ["lean4-netsci-random-graphs/bollobas2001", "lean4-netsci-random-graphs/molloy1995", "lean4-netsci-spectral/le2017"],
+   "short": "Random Struct. Algorithms"
+  },
+  {
+   "name": "arXiv",
+   "publisher": "Preprint",
+   "papers": ["lean4-netsci-graph-theory/batagelj2003", "lean4-netsci-statistics/jiang2021", "lean4-netsci-statistics/lei2020"]
+  },
+  {
+   "name": "2006 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS'06)",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-community-detection/andersen2006", "lean4-netsci-statistics/abbe2015"],
+   "short": "2006 47th Annual IEEE Symposium Foundations Comput. Sci. (FOCS'06)"
+  },
+  {
+   "name": "Combinatorics, Probability and Computing",
+   "publisher": "Cambridge University Press (CUP)",
+   "papers": ["lean4-netsci-network-generation/steger1999", "lean4-netsci-random-graphs/janson2009"],
+   "short": "Comb. Probab. Comput."
+  },
+  {
+   "name": "Journal of Complex Networks",
+   "publisher": "Oxford University Press (OUP)",
+   "papers": ["lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/kaminski2022"],
+   "short": "J Complex Netw"
+  },
+  {
+   "name": "Journal of Statistical Mechanics: Theory and Experiment",
+   "publisher": "IOP Publishing",
+   "papers": ["lean4-netsci-community-detection/louvain", "lean4-netsci-statistics/yan2014"],
+   "short": "J. Stat. Mech. Theor. Exp."
+  },
+  {
+   "name": "Journal of the ACM",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-graph-theory/stoer1997", "lean4-netsci-spectral/lee2014"],
+   "short": "J. ACM"
+  },
+  {
+   "name": "Journal of the Society for Industrial and Applied Mathematics",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-graph-theory/gomory1961", "lean4-netsci-graph-theory/hakimi1962"],
+   "short": "J. Soc. Industrial Appl. Math."
+  },
+  {
+   "name": "Lecture Notes in Computer Science",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-graph-theory/charikar2000", "lean4-netsci-network-generation/miller2011"],
+   "short": "LNCS"
+  },
+  {
+   "name": "New Journal of Physics",
+   "publisher": "IOP Publishing",
+   "papers": ["lean4-netsci-community-detection/copra", "lean4-netsci-network-generation/npso"],
+   "short": "New J. Phys."
+  },
+  {
+   "name": "PLoS ONE",
+   "publisher": "Public Library of Science (PLoS)",
+   "papers": ["lean4-netsci-community-detection/oslom", "lean4-netsci-community-detection/rosvall2011"],
+   "short": "PLOS ONE"
+  },
+  {
+   "name": "Physical Review X",
+   "publisher": "American Physical Society (APS)",
+   "papers": ["lean4-netsci-community-detection/peixoto2014-hierarchical", "lean4-netsci-community-detection/peixoto2021"],
+   "short": "Phys. Rev. X"
+  },
+  {
+   "name": "SIAM Journal on Computing",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-graph-theory/tarjan1972", "lean4-netsci-spectral/spielman2011"],
+   "short": "SIAM J. Comput."
+  },
+  {
+   "name": "SIAM Review",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/clauset2009"],
+   "short": "SIAM Rev."
+  },
+  {
+   "name": "Social Networks",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-community-detection/holland1983", "lean4-netsci-graph-theory/seidman1983"],
+   "short": "Soc. Networks"
+  },
+  {
+   "name": "Studies in Computational Intelligence",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/wcc"],
+   "short": "Studies Comput. Intell."
+  },
+  {
+   "name": "2019 IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-graph-theory/henzinger2019"],
+   "short": "2019 IEEE Int. Parallel Distributed Process. Symposium (IPDPS)"
+  },
+  {
+   "name": "ACM Journal of Experimental Algorithmics",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-graph-theory/henzinger2018"],
+   "short": "ACM J. Exp. Algorithmics"
+  },
+  {
+   "name": "ACM Transactions on Knowledge Discovery from Data",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-community-detection/gionis2007"],
+   "short": "ACM Trans. Knowledge Discovery from Data"
+  },
+  {
+   "name": "Advances in Applied Probability",
+   "publisher": "Cambridge University Press (CUP)",
+   "papers": ["lean4-netsci-statistics/norros2022"],
+   "short": "Adv. Appl. Probab."
+  },
+  {
+   "name": "Advances in Complex Systems",
+   "publisher": "World Scientific Pub Co Pte Ltd",
+   "papers": ["lean4-netsci-network-generation/reccs"],
+   "short": "Adv. Complex Syst."
+  },
+  {
+   "name": "Advances in Network Clustering and Blockmodeling",
+   "publisher": "Wiley",
+   "papers": ["lean4-netsci-community-detection/peixoto2019"],
+   "short": "Adv. Netw. Clustering Blockmodeling"
+  },
+  {
+   "name": "Algebraic Statistics",
+   "publisher": "Mathematical Sciences Publishers",
+   "papers": ["lean4-netsci-network-generation/almendra-hernandez2026"],
+   "short": "Algebr. Stat."
+  },
+  {
+   "name": "Algorithmica",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-network-generation/bayati2010"]
+  },
+  {
+   "name": "Automatica",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-statistics/rissanen1978"]
+  },
+  {
+   "name": "Bayesian Analysis",
+   "publisher": "Institute of Mathematical Statistics",
+   "papers": ["lean4-netsci-statistics/van-der-pas2018"],
+   "short": "Bayesian Anal."
+  },
+  {
+   "name": "Bell System Technical Journal",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-statistics/shannon1948"],
+   "short": "Bell Syst. Tech. J."
+  },
+  {
+   "name": "Combinatorica",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-statistics/mossel2018"]
+  },
+  {
+   "name": "Communications Physics",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-random-graphs/balogh2023"],
+   "short": "Commun. Phys."
+  },
+  {
+   "name": "Czechoslovak Mathematical Journal",
+   "publisher": "Institute of Mathematics, Czech Academy of Sciences",
+   "papers": ["lean4-netsci-spectral/fiedler1973"],
+   "short": "Czechoslovak Math. J."
+  },
+  {
+   "name": "Electronic Journal of Statistics",
+   "publisher": "Institute of Mathematical Statistics",
+   "papers": ["lean4-netsci-community-detection/le2022"],
+   "short": "Electronic J. Stat."
+  },
+  {
+   "name": "Fundamenta Mathematicae",
+   "publisher": "Institute of Mathematics, Polish Academy of Sciences",
+   "papers": ["lean4-netsci-graph-theory/menger1927"]
+  },
+  {
+   "name": "IEEE Transactions on Information Theory",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-statistics/abbe2016"],
+   "short": "IEEE Trans. Inf. Theory"
+  },
+  {
+   "name": "IEEE Transactions on Knowledge and Data Engineering",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-community-detection/brandes2008"],
+   "short": "IEEE Trans. Knowledge Data Eng."
+  },
+  {
+   "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "papers": ["lean4-netsci-community-detection/ncut"],
+   "short": "IEEE Trans. Pattern Anal. Mach. Intell."
+  },
+  {
+   "name": "Information Processing Letters",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-network-generation/sanders2016"],
+   "short": "Inform. Process. Lett."
+  },
+  {
+   "name": "International Journal on Artificial Intelligence Tools",
+   "publisher": "World Scientific Pub Co Pte Ltd",
+   "papers": ["lean4-netsci-community-detection/filkov2004"],
+   "short": "Int. J. Artif. Intell. Tools"
+  },
+  {
+   "name": "Journal of Classification",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/hubert1985"],
+   "short": "J. Classif."
+  },
+  {
+   "name": "Journal of Combinatorial Theory, Series B",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-random-graphs/lovasz2006"],
+   "short": "J. Comb. Theory Ser. B"
+  },
+  {
+   "name": "Journal of Computer and System Sciences",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"],
+   "short": "J. Comput. System Sci."
+  },
+  {
+   "name": "Journal of Graph Algorithms and Applications",
+   "publisher": "Journal of Graph Algorithms and Applications",
+   "papers": ["lean4-netsci-community-detection/walktrap"],
+   "short": "J. Graph Algorithms Appl."
+  },
+  {
+   "name": "Journal of Multivariate Analysis",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-community-detection/meila2007"],
+   "short": "J. Multivar. Anal."
+  },
+  {
+   "name": "Journal of Open Source Software",
+   "publisher": "The Open Journal",
+   "papers": ["lean4-netsci-community-detection/cm-plus-plus"],
+   "short": "J. Open Source Software"
+  },
+  {
+   "name": "Journal of Statistical Planning and Inference",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-statistics/allman2011"],
+   "short": "J. Stat. Plan. Inference"
+  },
+  {
+   "name": "Journal of the Operations Research Society of Japan",
+   "publisher": "The Operations Research Society of Japan",
+   "papers": ["lean4-netsci-graph-theory/nagamochi1996"],
+   "short": "J. Operations Res. Soc. Japan"
+  },
+  {
+   "name": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+   "publisher": "Oxford University Press (OUP)",
+   "papers": ["lean4-netsci-community-detection/karwa2024"],
+   "short": "J. R. Stat. Soc. Ser. B: Stat. Methodology"
+  },
+  {
+   "name": "Machine Learning",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/bansal2004"],
+   "short": "Mach. Learn."
+  },
+  {
+   "name": "Network Science",
+   "publisher": "Cambridge University Press (CUP)",
+   "papers": ["lean4-netsci-network-generation/abcd"],
+   "short": "Netw. Sci."
+  },
+  {
+   "name": "PLOS Complex Systems",
+   "publisher": "Public Library of Science (PLoS)",
+   "papers": ["lean4-netsci-community-detection/cm"],
+   "short": "PLOS Complex Syst."
+  },
+  {
+   "name": "Physical Review Letters",
+   "publisher": "American Physical Society (APS)",
+   "papers": ["lean4-netsci-community-detection/peixoto2013"],
+   "short": "Phys. Rev. Lett."
+  },
+  {
+   "name": "Physical Review Research",
+   "publisher": "American Physical Society (APS)",
+   "papers": ["lean4-netsci-community-detection/zhang2020"],
+   "short": "Phys. Rev. Res."
+  },
+  {
+   "name": "Physics Reports",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-community-detection/fortunato2016"],
+   "short": "Phys. Rep."
+  },
+  {
+   "name": "Probability Theory and Related Fields",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-statistics/mossel2015"],
+   "short": "Probab. Theory Related Fields"
+  },
+  {
+   "name": "Proceedings of the Eighteenth ACM International Conference on Web Search and Data Mining",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-network-generation/polaris"],
+   "short": "Proc. Eighteenth ACM Int. Conf. Web Search Data Mining"
+  },
+  {
+   "name": "Proceedings of the forty-first annual ACM symposium on Theory of computing",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-community-detection/andersen2009"],
+   "short": "Proc. forty-first annual ACM symposium Theory Comput."
+  },
+  {
+   "name": "Proceedings of the forty-sixth annual ACM symposium on Theory of computing",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-statistics/massoulie2014"],
+   "short": "Proc. forty-sixth annual ACM symposium Theory Comput."
+  },
+  {
+   "name": "Proceedings of the sixth ACM international conference on Web search and data mining",
+   "publisher": "Association for Computing Machinery (ACM)",
+   "papers": ["lean4-netsci-community-detection/bigclam"],
+   "short": "Proc. sixth ACM Int. Conf. Web search Data mining"
+  },
+  {
+   "name": "Quantitative Science Studies",
+   "publisher": "MIT Press",
+   "papers": ["lean4-netsci-community-detection/wedell2022"],
+   "short": "Quantitative Sci. Studies"
+  },
+  {
+   "name": "SIAM Journal on Algebraic Discrete Methods",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-graph-theory/chaiken1982"],
+   "short": "SIAM J. Algebr. Discrete Methods"
+  },
+  {
+   "name": "SIAM Journal on Discrete Mathematics",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-graph-theory/nagamochi1992"],
+   "short": "SIAM J. Discrete Math."
+  },
+  {
+   "name": "SIAM Journal on Matrix Analysis and Applications",
+   "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+   "papers": ["lean4-netsci-community-detection/van-dongen2008"],
+   "short": "SIAM J. Matrix Anal. Appl."
+  },
+  {
+   "name": "Science",
+   "publisher": "American Association for the Advancement of Science (AAAS)",
+   "papers": ["lean4-netsci-random-graphs/barabasi1999"]
+  },
+  {
+   "name": "Science Advances",
+   "publisher": "American Association for the Advancement of Science (AAAS)",
+   "papers": ["lean4-netsci-community-detection/peel2017"],
+   "short": "Sci. Adv."
+  },
+  {
+   "name": "Statistics and Computing",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/von-luxburg2007"],
+   "short": "Stat. Comput."
+  },
+  {
+   "name": "The Annals of Probability",
+   "publisher": "Institute of Mathematical Statistics",
+   "papers": ["lean4-netsci-spectral/bordenave2018"],
+   "short": "Ann. Prob."
+  },
+  {
+   "name": "The Electronic Journal of Combinatorics",
+   "publisher": "The Electronic Journal of Combinatorics",
+   "papers": ["lean4-netsci-graph-theory/erdos2017"],
+   "short": "Electron. J. Comb."
+  },
+  {
+   "name": "The European Physical Journal Special Topics",
+   "publisher": "Springer Science and Business Media LLC",
+   "papers": ["lean4-netsci-community-detection/rosvall2009"],
+   "short": "Eur. Phys. J. Special Topics"
+  },
+  {
+   "name": "Theoretical Computer Science",
+   "publisher": "Elsevier BV",
+   "papers": ["lean4-netsci-random-graphs/barrett2025"],
+   "short": "Theor. Comput. Sci."
+  },
+  {
+   "name": "statistica Sinica",
+   "publisher": "Statistica Sinica (Institute of Statistical Science)",
+   "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "Venue not recorded",
+   "publisher": "Other",
+   "papers": ["lean4-netsci-community-detection/strehl2002", "lean4-netsci-community-detection/vinh2010", "lean4-netsci-graph-theory/goldberg1984", "lean4-netsci-graph-theory/harb2022", "lean4-netsci-graph-theory/henzinger2020", "lean4-netsci-random-graphs/erdos1960", "lean4-netsci-statistics/abbe2018", "lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/ma2021", "lean4-netsci-statistics/zhuo2021"]
+  }
+ ],
  "coauthors": {
-  "pos": [],
-  "edges": []
+  "pos": [
+   [0.1413, 0.3959],
+   [0.1608, 0.5995],
+   [0.1549, 0.5831],
+   [0.1773, 0.5902],
+   [0.7597, 0.2161],
+   [0.6887, 0.8234],
+   [0.1504, 0.6367],
+   [0.3407, 0.7419],
+   [0.3716, 0.7311],
+   [0.3856, 0.7559],
+   [0.6941, 0.8736],
+   [0.1096, 0.7436],
+   [0.708, 0.2344],
+   [0.6893, 0.4252],
+   [0.616, 0.88],
+   [0.7172, 0.184],
+   [0.833, 0.7992],
+   [0.0419, 0.3529],
+   [0.0806, 0.7617],
+   [0.1655, 0.1852],
+   [0.792, 0.7851],
+   [0.7203, 0.3672],
+   [0.1738, 0.6541],
+   [0.2, 0.6693],
+   [0.0539, 0.3012],
+   [0.5924, 0.8963],
+   [0.2127, 0.6111],
+   [0.5731, 0.9306],
+   [0.5467, 0.9241],
+   [0.0301, 0.323],
+   [0.5317, 0.8981],
+   [0.5865, 0.8745],
+   [0.0605, 0.7308],
+   [0.4371, 0.2853],
+   [0.4947, 0.9662],
+   [0.2152, 0.643],
+   [0.6733, 0.064],
+   [0.1054, 0.6238],
+   [0.214, 0.5691],
+   [0.3427, 0.6997],
+   [0.8656, 0.3697],
+   [0.538, 0.1592],
+   [0.888, 0.4208],
+   [0.7449, 0.404],
+   [0.6517, 0.0225],
+   [0.4953, 0.0003],
+   [0.8537, 0.5979],
+   [0.6976, 0.7748],
+   [0.5075, 0.1732],
+   [0.1443, 0.544],
+   [0.567, 0.1924],
+   [0.7399, 0.8889],
+   [0.6459, 0.3821],
+   [0.0863, 0.7114],
+   [0.9282, 0.3136],
+   [0.2093, 0.2939],
+   [0.1833, 0.5487],
+   [0.28, 0.1963],
+   [0.5195, 0.2049],
+   [0.6673, 0.672],
+   [0.5702, 0.6969],
+   [0.2164, 0.5472],
+   [0.6383, 0.8524],
+   [0.0763, 0.3257],
+   [0.2634, 0.8325],
+   [0.5588, 0.8691],
+   [0.7304, 0.4901],
+   [0.0, 0.5692],
+   [0.6291, 0.6254],
+   [0.9788, 0.6397],
+   [0.5099, 0.7463],
+   [0.3478, 0.3338],
+   [0.7996, 0.8292],
+   [0.797, 0.1883],
+   [0.4183, 0.2295],
+   [0.5867, 0.0434],
+   [0.3144, 0.2309],
+   [0.1623, 0.1397],
+   [0.1183, 0.2374],
+   [0.519, 0.997],
+   [0.6174, 0.9826],
+   [0.8226, 0.2342],
+   [0.8151, 0.1081],
+   [0.4727, 0.8172],
+   [0.736, 0.6399],
+   [0.3499, 0.1252],
+   [0.1147, 0.2807],
+   [0.7929, 0.7269],
+   [0.0398, 0.4435],
+   [0.9711, 0.3183],
+   [0.99, 0.4091],
+   [0.4052, 0.897],
+   [0.6906, 0.1426],
+   [0.6406, 0.1607],
+   [0.8041, 0.4238],
+   [0.9447, 0.73],
+   [0.7596, 0.1784],
+   [0.1504, 0.2602],
+   [0.2194, 0.7324],
+   [0.0161, 0.6235],
+   [0.6434, 0.9203],
+   [0.9356, 0.4598],
+   [0.5792, 0.9902],
+   [0.2591, 0.1571],
+   [0.4112, 0.7093],
+   [0.0935, 0.5972],
+   [0.0504, 0.4816],
+   [0.9039, 0.6914],
+   [0.2378, 0.7879],
+   [0.397, 0.0662],
+   [0.2948, 0.8591],
+   [0.6218, 0.0683],
+   [0.3587, 0.5779],
+   [0.2224, 0.1723],
+   [0.1123, 0.6518],
+   [0.1954, 0.1175],
+   [0.1371, 0.8337],
+   [0.7831, 0.9163],
+   [0.8782, 0.4855],
+   [0.4885, 0.3391],
+   [0.7334, 0.6888],
+   [0.2616, 0.0598],
+   [0.4883, 0.1041],
+   [0.4066, 0.4274],
+   [0.9695, 0.5177],
+   [0.3122, 0.0358],
+   [0.4075, 0.1055],
+   [0.3069, 0.0887],
+   [0.0839, 0.386],
+   [0.9001, 0.4551],
+   [0.2091, 0.8605],
+   [0.8804, 0.3212],
+   [0.7882, 0.1554],
+   [0.1283, 0.1643],
+   [0.5374, 0.0],
+   [0.2571, 0.2676],
+   [0.4883, 0.2939],
+   [0.9229, 0.4292],
+   [0.601, 0.3094],
+   [0.7868, 0.2743],
+   [0.7779, 0.5458],
+   [1.0, 0.495],
+   [0.3095, 0.3019],
+   [0.7528, 0.1454],
+   [0.1657, 0.3084],
+   [0.5348, 0.0377],
+   [0.0273, 0.5287],
+   [0.6159, 0.8282],
+   [0.2152, 0.9075],
+   [0.0058, 0.4499],
+   [0.2395, 0.3303],
+   [0.7394, 0.787],
+   [0.5768, 0.6594],
+   [0.8725, 0.7915],
+   [0.7895, 0.0855],
+   [0.1975, 0.409],
+   [0.332, 0.1924],
+   [0.4663, 0.9353],
+   [0.4423, 0.0894],
+   [0.3436, 0.0825],
+   [0.6992, 0.0359],
+   [0.654, 0.3015],
+   [0.3576, 0.0214],
+   [0.2519, 0.1026],
+   [0.3114, 0.1277],
+   [0.3804, 0.2612],
+   [0.2618, 0.4152],
+   [0.6225, 0.2658],
+   [0.9498, 0.2775],
+   [0.8969, 0.7443],
+   [0.2976, 0.3804],
+   [0.1534, 0.517],
+   [0.4932, 0.699],
+   [0.6583, 0.1256],
+   [0.3104, 0.4321],
+   [0.9991, 0.5509],
+   [0.6083, 0.0045],
+   [0.1124, 0.795],
+   [0.339, 0.967],
+   [0.9025, 0.2569],
+   [0.4374, 0.1638],
+   [0.84, 0.5476],
+   [0.9653, 0.6838],
+   [0.0669, 0.246],
+   [0.6996, 0.9494],
+   [0.4907, 0.0404],
+   [0.1964, 0.8207],
+   [0.8815, 0.176],
+   [0.8824, 0.6283],
+   [0.3655, 0.9135],
+   [0.2817, 0.7884],
+   [0.9151, 0.4885],
+   [0.7863, 0.8797],
+   [0.4581, 0.8647],
+   [0.3506, 0.7904],
+   [0.661, 0.1922],
+   [0.3445, 0.8608],
+   [0.7392, 0.8463],
+   [0.7114, 0.0815],
+   [0.3974, 0.0084],
+   [0.8184, 0.62],
+   [0.7824, 0.4996],
+   [0.403, 0.5442],
+   [0.2587, 0.7081],
+   [0.4624, 0.983],
+   [0.6109, 0.7095],
+   [0.1813, 0.5104],
+   [0.7303, 0.2615],
+   [0.8254, 0.3114],
+   [0.8557, 0.1504],
+   [0.9968, 0.4449],
+   [0.4341, 0.8256],
+   [0.9371, 0.6526],
+   [0.8498, 0.6482],
+   [0.8331, 0.7391],
+   [0.0964, 0.1986],
+   [0.3503, 0.5231],
+   [0.4521, 0.001],
+   [0.7562, 0.0745],
+   [0.0923, 0.4178],
+   [0.418, 0.9453],
+   [0.0163, 0.3937],
+   [0.186, 0.2235],
+   [0.1708, 0.7886],
+   [0.5693, 0.1461],
+   [0.0359, 0.6728],
+   [0.3951, 0.1723],
+   [0.1638, 0.8701],
+   [0.3768, 0.6772],
+   [0.6417, 0.6998],
+   [0.8048, 0.6903],
+   [0.2965, 0.9505],
+   [0.3129, 0.9164],
+   [0.9766, 0.3667],
+   [0.9369, 0.6],
+   [0.5318, 0.0861],
+   [0.8717, 0.8369],
+   [0.8651, 0.2665],
+   [0.9888, 0.5921],
+   [0.2105, 0.5175],
+   [0.9223, 0.2177],
+   [0.4315, 0.051],
+   [0.2549, 0.9281],
+   [0.2226, 0.0793],
+   [0.8858, 0.5587],
+   [0.8462, 0.7052],
+   [0.7431, 0.9288],
+   [0.3815, 0.8492],
+   [0.1831, 0.3596],
+   [0.5465, 0.2328],
+   [0.1179, 0.3633],
+   [0.0084, 0.4885],
+   [0.6153, 0.4251],
+   [0.2372, 0.2131],
+   [0.5894, 0.0866],
+   [0.8632, 0.4512],
+   [0.9385, 0.5615],
+   [0.2611, 0.8786],
+   [0.3848, 0.9658],
+   [0.7564, 0.3293],
+   [0.838, 0.8645],
+   [0.0986, 0.5488],
+   [0.6431, 0.6524],
+   [0.5945, 0.6303],
+   [0.0299, 0.5898],
+   [0.443, 0.3351],
+   [0.9317, 0.366],
+   [0.6496, 0.9744],
+   [0.6111, 0.6744],
+   [0.7344, 0.5443],
+   [0.5623, 0.8335],
+   [0.9176, 0.7757],
+   [0.4145, 0.9894],
+   [0.8223, 0.3624],
+   [0.1276, 0.4431],
+   [0.8734, 0.2235],
+   [0.6734, 0.4861],
+   [0.5888, 0.8207],
+   [0.158, 0.7452]
+  ],
+  "edges": [
+   [
+    0,
+    128,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    0,
+    155,
+    ["lean4-netsci-community-detection/peixoto2023"]
+   ],
+   [
+    0,
+    219,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    0,
+    248,
+    ["lean4-netsci-community-detection/vaca-ramirez2022"]
+   ],
+   [
+    0,
+    250,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    0,
+    274,
+    ["lean4-netsci-community-detection/zhang2020"]
+   ],
+   [
+    1,
+    2,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    1,
+    3,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    1,
+    6,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    1,
+    22,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm"]
+   ],
+   [
+    1,
+    23,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    1,
+    26,
+    ["lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    1,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    1,
+    37,
+    ["lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    1,
+    38,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    1,
+    49,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    1,
+    56,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    1,
+    61,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    1,
+    105,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    1,
+    114,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    1,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    1,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    1,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    1,
+    261,
+    ["lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    2,
+    3,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    2,
+    6,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/wcc", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    2,
+    22,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    2,
+    23,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    2,
+    26,
+    ["lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    2,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    2,
+    37,
+    ["lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    2,
+    38,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    2,
+    49,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    2,
+    56,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    2,
+    61,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    2,
+    105,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    2,
+    114,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    2,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    2,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    2,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    2,
+    261,
+    ["lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    3,
+    6,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    3,
+    22,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm"]
+   ],
+   [
+    3,
+    23,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    3,
+    26,
+    ["lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    3,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    3,
+    37,
+    ["lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    3,
+    38,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    3,
+    49,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    3,
+    56,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    3,
+    61,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    3,
+    105,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    3,
+    114,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    3,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    3,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    3,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    3,
+    261,
+    ["lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    4,
+    12,
+    ["lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-network-generation/lfr"]
+   ],
+   [
+    4,
+    15,
+    ["lean4-netsci-community-detection/hussain2025", "lean4-netsci-community-detection/oslom", "lean4-netsci-network-generation/lfr"]
+   ],
+   [
+    4,
+    73,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    4,
+    81,
+    ["lean4-netsci-community-detection/fortunato2007"]
+   ],
+   [
+    4,
+    96,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    4,
+    132,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    4,
+    139,
+    ["lean4-netsci-community-detection/fortunato2016"]
+   ],
+   [
+    4,
+    143,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    4,
+    207,
+    ["lean4-netsci-community-detection/oslom"]
+   ],
+   [
+    5,
+    10,
+    ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-statistics/clauset2009"]
+   ],
+   [
+    5,
+    14,
+    ["lean4-netsci-community-detection/clauset2004"]
+   ],
+   [
+    5,
+    47,
+    ["lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/newman2004"]
+   ],
+   [
+    5,
+    62,
+    ["lean4-netsci-statistics/clauset2009"]
+   ],
+   [
+    5,
+    151,
+    ["lean4-netsci-community-detection/karrer2011"]
+   ],
+   [
+    6,
+    22,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm"]
+   ],
+   [
+    6,
+    23,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    6,
+    26,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    6,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    6,
+    37,
+    ["lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   ],
+   [
+    6,
+    105,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    6,
+    114,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    7,
+    8,
+    ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    7,
+    9,
+    ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    7,
+    39,
+    ["lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025"]
+   ],
+   [
+    7,
+    104,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    7,
+    194,
+    ["lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    7,
+    228,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    8,
+    9,
+    ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    8,
+    39,
+    ["lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025"]
+   ],
+   [
+    8,
+    104,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    8,
+    194,
+    ["lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    8,
+    228,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    9,
+    39,
+    ["lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025"]
+   ],
+   [
+    9,
+    104,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    9,
+    194,
+    ["lean4-netsci-random-graphs/kaminski2022"]
+   ],
+   [
+    9,
+    228,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    10,
+    14,
+    ["lean4-netsci-community-detection/clauset2004"]
+   ],
+   [
+    10,
+    51,
+    ["lean4-netsci-community-detection/peel2017"]
+   ],
+   [
+    10,
+    62,
+    ["lean4-netsci-statistics/clauset2009"]
+   ],
+   [
+    10,
+    197,
+    ["lean4-netsci-community-detection/peel2017"]
+   ],
+   [
+    11,
+    18,
+    ["lean4-netsci-statistics/gao2015", "lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+   ],
+   [
+    11,
+    32,
+    ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+   ],
+   [
+    11,
+    53,
+    ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+   ],
+   [
+    11,
+    177,
+    ["lean4-netsci-statistics/gao2015"]
+   ],
+   [
+    11,
+    278,
+    ["lean4-netsci-statistics/zhuo2021"]
+   ],
+   [
+    12,
+    15,
+    ["lean4-netsci-community-detection/oslom", "lean4-netsci-network-generation/lfr"]
+   ],
+   [
+    12,
+    207,
+    ["lean4-netsci-community-detection/oslom"]
+   ],
+   [
+    13,
+    21,
+    ["lean4-netsci-statistics/bickel2011"]
+   ],
+   [
+    13,
+    43,
+    ["lean4-netsci-statistics/bickel2011"]
+   ],
+   [
+    13,
+    52,
+    ["lean4-netsci-community-detection/le2022", "lean4-netsci-spectral/le2017"]
+   ],
+   [
+    13,
+    66,
+    ["lean4-netsci-statistics/zhao2012"]
+   ],
+   [
+    13,
+    252,
+    ["lean4-netsci-spectral/le2017"]
+   ],
+   [
+    13,
+    276,
+    ["lean4-netsci-statistics/zhao2012"]
+   ],
+   [
+    14,
+    25,
+    ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    27,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    14,
+    28,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    14,
+    30,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    14,
+    31,
+    ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    62,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    100,
+    ["lean4-netsci-community-detection/decelle2011"]
+   ],
+   [
+    14,
+    147,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    14,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    15,
+    73,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    15,
+    92,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    15,
+    93,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    15,
+    96,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    15,
+    132,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    15,
+    143,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    15,
+    173,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    15,
+    195,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    15,
+    207,
+    ["lean4-netsci-community-detection/oslom"]
+   ],
+   [
+    16,
+    20,
+    ["lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011"]
+   ],
+   [
+    16,
+    72,
+    ["lean4-netsci-community-detection/rosvall2009"]
+   ],
+   [
+    16,
+    153,
+    ["lean4-netsci-community-detection/kawamoto2015"]
+   ],
+   [
+    17,
+    24,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    17,
+    29,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    17,
+    63,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    17,
+    221,
+    ["lean4-netsci-network-generation/sanders2016"]
+   ],
+   [
+    18,
+    32,
+    ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhang2016"]
+   ],
+   [
+    18,
+    53,
+    ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+   ],
+   [
+    18,
+    177,
+    ["lean4-netsci-statistics/gao2015"]
+   ],
+   [
+    19,
+    77,
+    ["lean4-netsci-statistics/abbe2016"]
+   ],
+   [
+    19,
+    133,
+    ["lean4-netsci-statistics/abbe2016"]
+   ],
+   [
+    19,
+    222,
+    ["lean4-netsci-statistics/abbe2015"]
+   ],
+   [
+    20,
+    72,
+    ["lean4-netsci-community-detection/rosvall2009"]
+   ],
+   [
+    21,
+    43,
+    ["lean4-netsci-statistics/bickel2009", "lean4-netsci-statistics/bickel2011"]
+   ],
+   [
+    21,
+    259,
+    ["lean4-netsci-statistics/wang2017"]
+   ],
+   [
+    22,
+    23,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    22,
+    26,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    22,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    23,
+    26,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    23,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    23,
+    98,
+    ["lean4-netsci-graph-theory/harb2022"]
+   ],
+   [
+    23,
+    203,
+    ["lean4-netsci-graph-theory/harb2022"]
+   ],
+   [
+    24,
+    29,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    24,
+    63,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    25,
+    27,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    25,
+    28,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    25,
+    30,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    25,
+    31,
+    ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    25,
+    62,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    25,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    25,
+    100,
+    ["lean4-netsci-community-detection/decelle2011"]
+   ],
+   [
+    25,
+    147,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    25,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    25,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    26,
+    35,
+    ["lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
+   ],
+   [
+    26,
+    38,
+    ["lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    26,
+    56,
+    ["lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    26,
+    61,
+    ["lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    27,
+    28,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+   ],
+   [
+    27,
+    30,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+   ],
+   [
+    27,
+    31,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    27,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    28,
+    30,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+   ],
+   [
+    28,
+    31,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    28,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    29,
+    63,
+    ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2020"]
+   ],
+   [
+    30,
+    31,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    30,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013"]
+   ],
+   [
+    31,
+    62,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    31,
+    65,
+    ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    31,
+    100,
+    ["lean4-netsci-community-detection/decelle2011"]
+   ],
+   [
+    31,
+    147,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    31,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    31,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    32,
+    53,
+    ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018"]
+   ],
+   [
+    33,
+    74,
+    ["lean4-netsci-community-detection/ahn2010"]
+   ],
+   [
+    33,
+    119,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    33,
+    136,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    33,
+    165,
+    ["lean4-netsci-community-detection/ahn2010"]
+   ],
+   [
+    33,
+    265,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    34,
+    79,
+    ["lean4-netsci-random-graphs/barabasi1999"]
+   ],
+   [
+    34,
+    157,
+    ["lean4-netsci-community-detection/lpa"]
+   ],
+   [
+    34,
+    204,
+    ["lean4-netsci-community-detection/lpa"]
+   ],
+   [
+    36,
+    44,
+    ["lean4-netsci-community-detection/andersen2006"]
+   ],
+   [
+    36,
+    160,
+    ["lean4-netsci-community-detection/andersen2006"]
+   ],
+   [
+    36,
+    198,
+    ["lean4-netsci-community-detection/andersen2009"]
+   ],
+   [
+    38,
+    49,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    38,
+    56,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    38,
+    61,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    38,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    38,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    38,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    39,
+    104,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    39,
+    228,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    40,
+    42,
+    ["lean4-netsci-network-generation/batagelj2005"]
+   ],
+   [
+    40,
+    273,
+    ["lean4-netsci-graph-theory/batagelj2003"]
+   ],
+   [
+    41,
+    48,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    41,
+    50,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    41,
+    58,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    41,
+    224,
+    ["lean4-netsci-network-generation/papadopoulos2012"]
+   ],
+   [
+    41,
+    249,
+    ["lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    42,
+    101,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    42,
+    118,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    42,
+    129,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    42,
+    137,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    42,
+    191,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    42,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    44,
+    160,
+    ["lean4-netsci-community-detection/andersen2006"]
+   ],
+   [
+    44,
+    176,
+    ["lean4-netsci-random-graphs/chung2002"]
+   ],
+   [
+    45,
+    134,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    45,
+    145,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    45,
+    185,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    45,
+    217,
+    ["lean4-netsci-random-graphs/erdos1960"]
+   ],
+   [
+    46,
+    181,
+    ["lean4-netsci-community-detection/gionis2007"]
+   ],
+   [
+    46,
+    188,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    46,
+    200,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    46,
+    213,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    46,
+    244,
+    ["lean4-netsci-community-detection/gionis2007"]
+   ],
+   [
+    48,
+    50,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    48,
+    58,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    48,
+    224,
+    ["lean4-netsci-network-generation/papadopoulos2012"]
+   ],
+   [
+    48,
+    249,
+    ["lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    49,
+    56,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    49,
+    61,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    49,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    49,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    49,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    49,
+    261,
+    ["lean4-netsci-community-detection/wedell2022"]
+   ],
+   [
+    50,
+    58,
+    ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    50,
+    224,
+    ["lean4-netsci-network-generation/papadopoulos2012"]
+   ],
+   [
+    50,
+    249,
+    ["lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    51,
+    117,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    51,
+    192,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    51,
+    197,
+    ["lean4-netsci-community-detection/peel2017"]
+   ],
+   [
+    51,
+    246,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    52,
+    252,
+    ["lean4-netsci-spectral/le2017"]
+   ],
+   [
+    54,
+    89,
+    ["lean4-netsci-spectral/bordenave2018"]
+   ],
+   [
+    54,
+    168,
+    ["lean4-netsci-spectral/bordenave2018"]
+   ],
+   [
+    55,
+    144,
+    ["lean4-netsci-graph-theory/nagamochi1992"]
+   ],
+   [
+    55,
+    150,
+    ["lean4-netsci-graph-theory/nagamochi1996"]
+   ],
+   [
+    56,
+    61,
+    ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus"]
+   ],
+   [
+    56,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    56,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    56,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    57,
+    76,
+    ["lean4-netsci-random-graphs/balogh2023"]
+   ],
+   [
+    57,
+    103,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    57,
+    113,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    57,
+    156,
+    ["lean4-netsci-random-graphs/balogh2023"]
+   ],
+   [
+    57,
+    253,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    58,
+    224,
+    ["lean4-netsci-network-generation/papadopoulos2012"]
+   ],
+   [
+    58,
+    249,
+    ["lean4-netsci-random-graphs/krioukov2010"]
+   ],
+   [
+    59,
+    60,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    68,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    84,
+    ["lean4-netsci-statistics/geng2019"]
+   ],
+   [
+    59,
+    120,
+    ["lean4-netsci-statistics/geng2019"]
+   ],
+   [
+    59,
+    152,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    205,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    229,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    59,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    68,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    70,
+    ["lean4-netsci-network-generation/almendra-hernandez2026"]
+   ],
+   [
+    60,
+    152,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    172,
+    ["lean4-netsci-network-generation/almendra-hernandez2026"]
+   ],
+   [
+    60,
+    205,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    229,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    60,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    61,
+    171,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    61,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    61,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    62,
+    65,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    62,
+    147,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    62,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    62,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    64,
+    108,
+    ["lean4-netsci-community-detection/traag2011"]
+   ],
+   [
+    64,
+    110,
+    ["lean4-netsci-community-detection/leiden"]
+   ],
+   [
+    64,
+    190,
+    ["lean4-netsci-community-detection/traag2011"]
+   ],
+   [
+    64,
+    257,
+    ["lean4-netsci-community-detection/leiden"]
+   ],
+   [
+    65,
+    147,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    65,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    65,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    66,
+    140,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    66,
+    201,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    66,
+    269,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    66,
+    276,
+    ["lean4-netsci-statistics/zhao2012"]
+   ],
+   [
+    67,
+    99,
+    ["lean4-netsci-statistics/choi2012"]
+   ],
+   [
+    67,
+    264,
+    ["lean4-netsci-statistics/choi2012"]
+   ],
+   [
+    68,
+    152,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    68,
+    205,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    68,
+    229,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    68,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    68,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    68,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    69,
+    182,
+    ["lean4-netsci-statistics/allman2011"]
+   ],
+   [
+    69,
+    212,
+    ["lean4-netsci-statistics/allman2011"]
+   ],
+   [
+    70,
+    172,
+    ["lean4-netsci-network-generation/almendra-hernandez2026"]
+   ],
+   [
+    71,
+    142,
+    ["lean4-netsci-community-detection/hubert1985"]
+   ],
+   [
+    73,
+    96,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    73,
+    132,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    73,
+    143,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    74,
+    165,
+    ["lean4-netsci-community-detection/ahn2010"]
+   ],
+   [
+    75,
+    111,
+    ["lean4-netsci-community-detection/vinh2010"]
+   ],
+   [
+    75,
+    254,
+    ["lean4-netsci-community-detection/vinh2010"]
+   ],
+   [
+    76,
+    156,
+    ["lean4-netsci-random-graphs/balogh2023"]
+   ],
+   [
+    77,
+    133,
+    ["lean4-netsci-statistics/abbe2016"]
+   ],
+   [
+    78,
+    86,
+    ["lean4-netsci-community-detection/bansal2004"]
+   ],
+   [
+    78,
+    97,
+    ["lean4-netsci-community-detection/bansal2004"]
+   ],
+   [
+    80,
+    102,
+    ["lean4-netsci-community-detection/delvenne2010"]
+   ],
+   [
+    80,
+    267,
+    ["lean4-netsci-community-detection/delvenne2010"]
+   ],
+   [
+    82,
+    154,
+    ["lean4-netsci-network-generation/bayati2010"]
+   ],
+   [
+    82,
+    218,
+    ["lean4-netsci-network-generation/bayati2010"]
+   ],
+   [
+    83,
+    193,
+    ["lean4-netsci-statistics/norros2022"]
+   ],
+   [
+    83,
+    211,
+    ["lean4-netsci-statistics/norros2022"]
+   ],
+   [
+    84,
+    120,
+    ["lean4-netsci-statistics/geng2019"]
+   ],
+   [
+    85,
+    127,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    85,
+    159,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    85,
+    164,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    86,
+    97,
+    ["lean4-netsci-community-detection/bansal2004"]
+   ],
+   [
+    87,
+    214,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    87,
+    230,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    87,
+    245,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    88,
+    106,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    88,
+    149,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    88,
+    251,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    89,
+    168,
+    ["lean4-netsci-spectral/bordenave2018"]
+   ],
+   [
+    90,
+    210,
+    ["lean4-netsci-community-detection/reichardt2006"]
+   ],
+   [
+    91,
+    189,
+    ["lean4-netsci-network-generation/npso"]
+   ],
+   [
+    92,
+    93,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    92,
+    173,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    92,
+    195,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    93,
+    173,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    93,
+    195,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    96,
+    132,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    96,
+    143,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    98,
+    203,
+    ["lean4-netsci-graph-theory/harb2022"]
+   ],
+   [
+    99,
+    264,
+    ["lean4-netsci-statistics/choi2012"]
+   ],
+   [
+    101,
+    118,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    101,
+    129,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    101,
+    137,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    101,
+    191,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    101,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    102,
+    267,
+    ["lean4-netsci-community-detection/delvenne2010"]
+   ],
+   [
+    103,
+    113,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    103,
+    253,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    104,
+    228,
+    ["lean4-netsci-network-generation/abcd-o2"]
+   ],
+   [
+    105,
+    114,
+    ["lean4-netsci-community-detection/wcc"]
+   ],
+   [
+    106,
+    149,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    106,
+    251,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    108,
+    190,
+    ["lean4-netsci-community-detection/traag2011"]
+   ],
+   [
+    109,
+    126,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    109,
+    158,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    109,
+    241,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    110,
+    257,
+    ["lean4-netsci-community-detection/leiden"]
+   ],
+   [
+    111,
+    254,
+    ["lean4-netsci-community-detection/vinh2010"]
+   ],
+   [
+    112,
+    202,
+    ["lean4-netsci-statistics/rohe2014"]
+   ],
+   [
+    112,
+    216,
+    ["lean4-netsci-statistics/rohe2014"]
+   ],
+   [
+    113,
+    253,
+    ["lean4-netsci-community-detection/palla2005"]
+   ],
+   [
+    116,
+    227,
+    ["lean4-netsci-community-detection/filkov2004"]
+   ],
+   [
+    117,
+    192,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    117,
+    246,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    118,
+    129,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    118,
+    137,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    118,
+    191,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    118,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    119,
+    136,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    119,
+    265,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    121,
+    163,
+    ["lean4-netsci-spectral/lee2014"]
+   ],
+   [
+    121,
+    243,
+    ["lean4-netsci-spectral/lee2014"]
+   ],
+   [
+    122,
+    235,
+    ["lean4-netsci-community-detection/strehl2002"]
+   ],
+   [
+    124,
+    141,
+    ["lean4-netsci-graph-theory/gomory1961"]
+   ],
+   [
+    126,
+    158,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    126,
+    241,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    127,
+    159,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    127,
+    164,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    128,
+    219,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    128,
+    250,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    129,
+    137,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    129,
+    191,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    129,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    130,
+    186,
+    ["lean4-netsci-network-generation/miller2011"]
+   ],
+   [
+    132,
+    143,
+    ["lean4-netsci-community-detection/hussain2025"]
+   ],
+   [
+    134,
+    145,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    134,
+    185,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    136,
+    265,
+    ["lean4-netsci-community-detection/gates2019"]
+   ],
+   [
+    137,
+    191,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    137,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    138,
+    161,
+    ["lean4-netsci-community-detection/holland1983"]
+   ],
+   [
+    138,
+    167,
+    ["lean4-netsci-community-detection/holland1983"]
+   ],
+   [
+    140,
+    201,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    140,
+    269,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    145,
+    185,
+    ["lean4-netsci-graph-theory/erdos2017"]
+   ],
+   [
+    147,
+    270,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    147,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ],
+   [
+    148,
+    242,
+    ["lean4-netsci-statistics/jiang2021"]
+   ],
+   [
+    149,
+    251,
+    ["lean4-netsci-community-detection/bonizzoni2008"]
+   ],
+   [
+    152,
+    205,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    152,
+    229,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    152,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    152,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    152,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    154,
+    218,
+    ["lean4-netsci-network-generation/bayati2010"]
+   ],
+   [
+    157,
+    204,
+    ["lean4-netsci-community-detection/lpa"]
+   ],
+   [
+    158,
+    241,
+    ["lean4-netsci-statistics/dreveton2026"]
+   ],
+   [
+    159,
+    164,
+    ["lean4-netsci-community-detection/louvain"]
+   ],
+   [
+    161,
+    167,
+    ["lean4-netsci-community-detection/holland1983"]
+   ],
+   [
+    162,
+    199,
+    ["lean4-netsci-community-detection/walktrap"]
+   ],
+   [
+    163,
+    243,
+    ["lean4-netsci-spectral/lee2014"]
+   ],
+   [
+    166,
+    170,
+    ["lean4-netsci-statistics/lei2020"]
+   ],
+   [
+    166,
+    174,
+    ["lean4-netsci-statistics/lei2020"]
+   ],
+   [
+    169,
+    271,
+    ["lean4-netsci-community-detection/bigclam"]
+   ],
+   [
+    170,
+    174,
+    ["lean4-netsci-statistics/lei2020"]
+   ],
+   [
+    171,
+    206,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    171,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    173,
+    195,
+    ["lean4-netsci-community-detection/radicchi2004"]
+   ],
+   [
+    175,
+    238,
+    ["lean4-netsci-random-graphs/lovasz2006"]
+   ],
+   [
+    179,
+    237,
+    ["lean4-netsci-statistics/ma2021"]
+   ],
+   [
+    179,
+    275,
+    ["lean4-netsci-statistics/ma2021"]
+   ],
+   [
+    180,
+    226,
+    ["lean4-netsci-community-detection/ncut"]
+   ],
+   [
+    181,
+    244,
+    ["lean4-netsci-community-detection/gionis2007"]
+   ],
+   [
+    182,
+    212,
+    ["lean4-netsci-statistics/allman2011"]
+   ],
+   [
+    187,
+    209,
+    ["lean4-netsci-random-graphs/molloy1995"]
+   ],
+   [
+    188,
+    200,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    188,
+    213,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    191,
+    255,
+    ["lean4-netsci-community-detection/brandes2008"]
+   ],
+   [
+    192,
+    246,
+    ["lean4-netsci-network-generation/fosdick2018"]
+   ],
+   [
+    193,
+    211,
+    ["lean4-netsci-statistics/norros2022"]
+   ],
+   [
+    196,
+    247,
+    ["lean4-netsci-statistics/van-der-pas2018"]
+   ],
+   [
+    200,
+    213,
+    ["lean4-netsci-network-generation/polaris"]
+   ],
+   [
+    201,
+    269,
+    ["lean4-netsci-statistics/hu2020"]
+   ],
+   [
+    202,
+    216,
+    ["lean4-netsci-statistics/rohe2014"]
+   ],
+   [
+    205,
+    229,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    205,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    205,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    205,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    206,
+    239,
+    ["lean4-netsci-community-detection/cm"]
+   ],
+   [
+    214,
+    230,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    214,
+    245,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    219,
+    250,
+    ["lean4-netsci-statistics/valles-catala2018"]
+   ],
+   [
+    220,
+    258,
+    ["lean4-netsci-spectral/yu2015"]
+   ],
+   [
+    220,
+    272,
+    ["lean4-netsci-spectral/yu2015"]
+   ],
+   [
+    229,
+    262,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    229,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    229,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    230,
+    245,
+    ["lean4-netsci-random-graphs/bollobas2001"]
+   ],
+   [
+    231,
+    232,
+    ["lean4-netsci-spectral/spielman2011"]
+   ],
+   [
+    233,
+    266,
+    ["lean4-netsci-network-generation/steger1999"]
+   ],
+   [
+    234,
+    256,
+    ["lean4-netsci-graph-theory/stoer1997"]
+   ],
+   [
+    236,
+    260,
+    ["lean4-netsci-random-graphs/watts1998"]
+   ],
+   [
+    237,
+    275,
+    ["lean4-netsci-statistics/ma2021"]
+   ],
+   [
+    258,
+    272,
+    ["lean4-netsci-spectral/yu2015"]
+   ],
+   [
+    262,
+    263,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    262,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    263,
+    268,
+    ["lean4-netsci-community-detection/karwa2024"]
+   ],
+   [
+    270,
+    277,
+    ["lean4-netsci-statistics/yan2014"]
+   ]
+  ]
  }
 }
