@@ -1,9 +1,9 @@
 # formal-network-science.github.io
 
 The site of the collection of Lean 4 formalizations of network science, at
-<https://formal-network-science.github.io/>. Beside the title, a network grows from its seed, its
-nodes in communities, theory on the left and inference on the right; it is the same drawing whatever
-the catalogs hold. Under the title come the figures of the collection (papers, citations, authors, venues). Below come, in order: a trim bar, which
+<https://formal-network-science.github.io/>. Beside the title, a network grows out from a core of
+central nodes, its communities around the core, theory on the left and methods on the right; it is
+the same drawing whatever the catalogs hold. Under the title come the figures of the collection (papers, citations, authors, venues). Below come, in order: a trim bar, which
 chooses the years shown by dragging its ends or the range between them, each year as wide as its
 papers need; a view of the entries for those years: the timeline, where time runs from left to
 right, each hub is a row, and the citations between the entries are drawn between them; the graph
@@ -113,14 +113,16 @@ few seconds.
   network-science-open-questions that the page falls back on: `<hub>.json`, the questions each paper
   of a hub poses, its open problems and the further work it proposes, each where the paper poses it,
   and `answered.json`, the questions of other papers that each paper answers;
-- `assets/`: `network.svg`, the drawing of the cover: a network over a half-disc, its seed at the
-  foot and its nodes in communities, each community a sector over which its nodes spread evenly,
-  the two unequal sides of the half-disc in the warm and the cool hues of the palette, swept along
-  each side, with its animation (the network grows out from its seed, each edge at its own rate, each node appearing
-  when the first edge reaches it and then reaching to its other neighbours, the seed's glow
-  pulses), so that it animates wherever it is shown; `share.png`, the image shown when the page is
-  shared, that drawing with the name and the line of the site; `icon.svg` and
-  `apple-touch-icon.png`, the icon, the same network, small. None depends on the catalogs, so none
+- `assets/`: `network.svg`, the drawing of the cover: a network around a core of central nodes
+  joined to one another, its communities over an ellipse around the core, each community a sector
+  over which its nodes spread evenly, joined to the core by its nodes nearest it and sparsely to the
+  communities beside it; the side of theory, on the left, in the warm hues of the palette and the
+  side of methods in the cool ones, swept along each side; with its animation (the network grows
+  out from its core, each edge at its own rate, each node appearing when the first edge reaches it
+  and then reaching to its other neighbours, the glow of the core pulses), so that it animates
+  wherever it is shown; `share.png`, the image shown when the page is shared, that drawing with the
+  name and the line of the site; `icon.svg` and `apple-touch-icon.png`, the icon, the same network,
+  small, its ellipse drawn as a disc. None depends on the catalogs, so none
   changes when a hub or an entry is added. `fonts/`, the faces of the page, IBM Plex Sans and
   Literata, served with it: one variable file for each script, which `style.css` declares and a
   page fetches only when its text needs it, with their licence (`OFL-*.txt`).

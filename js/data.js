@@ -228,11 +228,11 @@ export function model(data) {
     return hub;
   };
   const top = children(ROOT);
-  const groups = [...new Set(top.map((h) => h.kind || "inference"))].map(
+  const groups = [...new Set(top.map((h) => h.kind || "method"))].map(
     (group) => ({
       group,
       hubs: top
-        .filter((h) => (h.kind || "inference") === group)
+        .filter((h) => (h.kind || "method") === group)
         .map((h) => visit(h, 0, group, null)),
     }),
   );

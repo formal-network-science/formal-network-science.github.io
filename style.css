@@ -299,12 +299,12 @@ a:hover {
   isolation: isolate;
   margin: 0;
 }
-/* the glow of the seed, under the network: a box of the drawing's proportions, centred in the figure
-   as the drawing is, and in it the glow at the seed, sized and placed as fractions of the drawing */
+/* the glow of the core, under the network: a box of the drawing's proportions, centred in the figure
+   as the drawing is, and in it the glow at the core, sized and placed as fractions of the drawing */
 .cover.glows .nw .glow {
   display: none;
 }
-.seed-box {
+.core-box {
   position: absolute;
   top: 0;
   left: 50%;
@@ -313,7 +313,7 @@ a:hover {
   translate: -50% 0;
   pointer-events: none;
 }
-.seed-glow {
+.core-glow {
   position: absolute;
   left: calc(var(--gx) * 100%);
   top: calc(var(--gy) * 100%);
@@ -329,18 +329,18 @@ a:hover {
   );
 }
 @media (prefers-reduced-motion: no-preference) {
-  .seed-glow {
-    animation: seed-pulse 3.6s ease-in-out 1.2s infinite;
+  .core-glow {
+    animation: core-pulse 3.6s ease-in-out 1.2s infinite;
   }
 }
-@keyframes seed-pulse {
+@keyframes core-pulse {
   50% {
     transform: scale(1.18);
     opacity: 0.75;
   }
 }
 .cover.away .glow,
-.cover.away .seed-glow {
+.cover.away .core-glow {
   animation-play-state: paused;
 }
 .cover #drawing {

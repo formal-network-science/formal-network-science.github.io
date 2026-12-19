@@ -19,7 +19,11 @@ colors:
   night-hairline: "#34403a"
   night-amber: "#f5a524"
   hub-community-detection: "#0e7490"
-  hub-network-generation: "#b91c1c"
+  hub-network-generation: "#4338ca"
+  hub-graph-theory: "#b91c1c"
+  hub-random-graphs: "#be185d"
+  hub-spectral: "#c2410c"
+  hub-statistics: "#9f1239"
 typography:
   display:
     fontFamily: "Literata, Georgia, serif"
@@ -173,9 +177,9 @@ these encodings once can read the timeline, the graphs and the lists without a l
 
 The density is that of a well-set reference work: compact, labelled, legible at a glance and in
 bulk. Nothing is raised, glowing or ornamental; the data carries the colour, and the chrome stays
-paper and ink. The cover is the one ornament: a network grown from one seed, its communities in the
-palette's warm hues on its theory side and the cool ones on its inference side, which encodes no
-data and stays the same whatever the catalogs hold.
+paper and ink. The cover is the one ornament: a network around a core of central nodes, its
+communities in the palette's warm hues on its theory side and the cool ones on its methods side,
+which encodes no data and stays the same whatever the catalogs hold.
 
 **Key Characteristics:**
 - Warm archive paper and iron-gall ink by day; forest night by dark, chosen by the reader or the system.
@@ -197,10 +201,11 @@ A restrained paper-and-ink palette, with hub colours and one amber as the only v
   the panel; by night **Night Amber** (night-amber). It means one direction and nothing else.
 
 ### Tertiary
-- **Hub colours** (hub-community-detection, hub-network-generation): each hub's identity, set on
-  the marks of its entries, its row of the timeline, the border of a formalized tag and the name in
-  a panel's head. A hub of inference takes a cool hue and a hub of theory a warm one, as the two
-  sides of the cover do. Each has a lighter night variant (see the sidecar). A hub added later
+- **Hub colours** (hub-community-detection, hub-network-generation, hub-graph-theory,
+  hub-random-graphs, hub-spectral, hub-statistics): each hub's identity, set on the marks of its
+  entries, its row of the timeline, the border of a formalized tag and the name in a panel's head.
+  A hub of methods takes a cool hue and a hub of theory a warm one, as the two sides of the cover
+  do. Each has a lighter night variant (see the sidecar). A hub added later
   takes the next spare colour.
 
 ### Neutral

@@ -28,7 +28,11 @@ export const FRESH = { cache: "no-cache" };
 // The colour of each hub, for light and for dark pages; a hub not named here takes a spare colour.
 export const COLOURS = {
   "lean4-netsci-community-detection": ["#0e7490", "#4cc9e0"],
-  "lean4-netsci-network-generation": ["#b91c1c", "#ff8f8f"],
+  "lean4-netsci-network-generation": ["#4338ca", "#a5a5ff"],
+  "lean4-netsci-graph-theory": ["#b91c1c", "#ff8f8f"],
+  "lean4-netsci-random-graphs": ["#be185d", "#ff8cc6"],
+  "lean4-netsci-spectral": ["#c2410c", "#ff9c66"],
+  "lean4-netsci-statistics": ["#9f1239", "#fb7185"],
 };
 
 export const SPARE = [
@@ -56,7 +60,7 @@ export const KIND = {
   survey: "survey",
 };
 
-export const GROUP = { inference: "inference", theory: "theory" };
+export const GROUP = { method: "Methods", theory: "Theory" };
 
 export const ARROW =
   '<svg class="ico" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';

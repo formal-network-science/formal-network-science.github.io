@@ -8,18 +8,18 @@ web
 
 ## Users
 
-- **Network science researchers** (primary): people who work on methods and theory for detecting
-  the communities of a network and for generating networks from random models, and on the
-  probability, statistics and combinatorics behind them. They come to see how the literature of
-  their field connects: who cites whom, who wrote with whom, where it was published, where its
-  authors were.
+- **Network science researchers** (primary): people who work on methods for detecting the
+  communities of a network and for generating networks, and on the theory behind them: graph
+  theory, random graphs, spectral graph theory and the statistics of networks. They come to see how
+  the literature of their field connects: who cites whom, who wrote with whom, where it was
+  published, where its authors were.
 - **Lean and formal-methods people**: the Lean and Mathlib community, looking at a field of applied
   mathematics laid out for formalization and at what is formalized in it.
 
 ## Product Purpose
 
 The site of Formal Network Science, a collection of Lean 4 formalizations of network science
-organized as a tree of repositories (a root library, hubs of inference and of theory, each with its
+organized as a tree of repositories (a root library, hubs of methods and of theory, each with its
 families of papers, the libraries under a hub, and a repository for each paper formalized). Its
 purpose is to map the literature the collection draws on: the papers of every hub's catalog, the
 citations between them, their authors and co-authors, their venues and publishers, and the
@@ -61,9 +61,11 @@ others named in the footer) are references for that curation, credited, not mirr
 - Current implementation, not a commitment: a static page with no build step (HTML, CSS and ES
   modules served by GitHub Pages at formal-network-science.github.io), and embeddable, since
   `app.js` draws into `#app` so another site can load `style.css` and `app.js` with its own page.
-- Terminology: a *hub* holds the papers of a field and their shared library; an *entry* is a paper
-  of a catalog; a *method* is an entry named by the method it introduces, a *theory* paper one named
-  by its authors and year; an entry's status is to do, in progress, partly covered or formalized.
+- Terminology: a *hub* holds the papers of a field and their shared library, a hub of methods those
+  on the methods of one task on networks, a hub of theory those of one kind of general result; an
+  *entry* is a paper of a catalog; a *method* is an entry named by the method it introduces, a
+  *theory* paper one named by its authors and year; an entry's status is to do, in progress, partly
+  covered or formalized.
 
 ## Brand Commitments
 

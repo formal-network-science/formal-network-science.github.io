@@ -352,7 +352,7 @@ export function wireList(ui) {
   });
 }
 
-// The cover: a network in communities, which grows from its seed on arrival. It is the same
+// The cover: a network around a core, which grows out from its core on arrival. It is the same
 // drawing whatever the catalogs hold; inlined, it follows the theme of the page.
 async function drawCover(figure) {
   const r = await fetch(HERE("assets/network.svg"));
@@ -362,7 +362,7 @@ async function drawCover(figure) {
   svg.id = "drawing";
   svg.removeAttribute("width");
   svg.removeAttribute("height");
-  // the glow of the seed, drawn under the network by an element of the page in its place: the
+  // the glow of the core, drawn under the network by an element of the page in its place: the
   // browser runs the pulse of such an element apart from the page's own work, which it cannot do
   // for a part of a drawing. A box of the drawing's proportions, centred as the drawing is, holds it.
   const dot = svg.querySelector(".glow");
@@ -370,16 +370,16 @@ async function drawCover(figure) {
   if (dot && vb && vb.width && vb.height) {
     const at = (name) => dot[name].baseVal.value;
     const box = document.createElement("span");
-    box.className = "seed-box";
+    box.className = "core-box";
     box.style.aspectRatio = `${vb.width} / ${vb.height}`;
     const glow = document.createElement("span");
-    glow.className = "seed-glow";
+    glow.className = "core-glow";
     glow.style.cssText = `--gx:${(at("cx") - vb.x) / vb.width};--gy:${(at("cy") - vb.y) / vb.height};--gd:${(2 * at("r")) / vb.width}`;
     box.append(glow);
     figure.prepend(box);
     figure.classList.add("glows");
   }
-  // the glow of the seed pulses while the cover is in sight, and rests once it is scrolled past
+  // the glow of the core pulses while the cover is in sight, and rests once it is scrolled past
   if ("IntersectionObserver" in window)
     new IntersectionObserver(([seen]) =>
       figure.classList.toggle("away", !seen.isIntersecting),
