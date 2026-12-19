@@ -2,7 +2,7 @@
  "institutions": [
   {
    "name": "University of Illinois Urbana-Champaign",
-   "earlier": [],
+   "earlier": ["University of Illinois at Urbana-Champaign"],
    "other": [],
    "ror": "https://ror.org/047426m28",
    "country": "US",
@@ -11,43 +11,43 @@
      1,
      2022,
      2026,
-     [0, 1, 2, 3, 4, 5, 6, 8, 9]
+     [0, 1, 2, 4, 5, 6, 7, 10, 11]
     ],
     [
      2,
      2022,
      2026,
-     [0, 1, 2, 3, 5, 6, 8, 9]
+     [0, 1, 2, 4, 6, 7, 10, 11]
     ],
     [
      3,
      2022,
      2026,
-     [0, 1, 2, 3, 4, 5, 6, 9]
+     [0, 1, 2, 4, 5, 6, 7, 11]
     ],
     [
      6,
      2025,
      2026,
-     [2, 3, 4, 5, 8, 9]
+     [2, 4, 5, 6, 10, 11]
     ],
     [
      23,
      2022,
      2026,
-     [2, 3, 7]
+     [2, 4, 9]
     ],
     [
      22,
      2026,
      2026,
-     [2, 3, 4]
+     [2, 4, 5]
     ],
     [
      37,
      2025,
      2025,
-     [8, 9]
+     [10, 11]
     ],
     [
      56,
@@ -71,19 +71,25 @@
      98,
      2022,
      2022,
-     [7]
+     [9]
     ],
     [
      114,
      2025,
      2025,
-     [5]
+     [6]
     ],
     [
      261,
      2022,
      2022,
-     [6]
+     [7]
+    ],
+    [
+     71,
+     1985,
+     1985,
+     [3]
     ],
     [
      206,
@@ -92,10 +98,16 @@
      [0]
     ],
     [
+     131,
+     1962,
+     1962,
+     [8]
+    ],
+    [
      105,
      2025,
      2025,
-     [5]
+     [6]
     ],
     [
      239,
@@ -104,11 +116,145 @@
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-graph-theory/harb2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+   "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/hubert1985", "lean4-netsci-community-detection/vu-le2026-dense", "lean4-netsci-community-detection/vu-le2026-sbm", "lean4-netsci-community-detection/wcc", "lean4-netsci-community-detection/wedell2022", "lean4-netsci-graph-theory/hakimi1962", "lean4-netsci-graph-theory/harb2022", "lean4-netsci-network-generation/ec-sbm", "lean4-netsci-network-generation/reccs"]
+  },
+  {
+   "name": "Stanford University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00f54p054",
+   "country": "US",
+   "authors": [
+    [
+     218,
+     2010,
+     2010,
+     [2]
+    ],
+    [
+     147,
+     2014,
+     2014,
+     [7]
+    ],
+    [
+     271,
+     2013,
+     2013,
+     [0]
+    ],
+    [
+     246,
+     2018,
+     2018,
+     [3]
+    ],
+    [
+     169,
+     2013,
+     2013,
+     [0]
+    ],
+    [
+     166,
+     2020,
+     2020,
+     [5]
+    ],
+    [
+     243,
+     2014,
+     2014,
+     [4]
+    ],
+    [
+     82,
+     2010,
+     2010,
+     [2]
+    ],
+    [
+     95,
+     2000,
+     2000,
+     [1]
+    ],
+    [
+     121,
+     2014,
+     2014,
+     [4]
+    ],
+    [
+     259,
+     2017,
+     2017,
+     [6]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bigclam", "lean4-netsci-graph-theory/charikar2000", "lean4-netsci-network-generation/bayati2010", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-spectral/lee2014", "lean4-netsci-statistics/lei2020", "lean4-netsci-statistics/wang2017", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05x2bcf33",
+   "country": "US",
+   "authors": [
+    [
+     62,
+     2009,
+     2014,
+     [4, 5]
+    ],
+    [
+     86,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     226,
+     2000,
+     2000,
+     [2]
+    ],
+    [
+     161,
+     1983,
+     1983,
+     [1]
+    ],
+    [
+     187,
+     1995,
+     1995,
+     [3]
+    ],
+    [
+     78,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     167,
+     1983,
+     1983,
+     [1]
+    ],
+    [
+     97,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bansal2004", "lean4-netsci-community-detection/holland1983", "lean4-netsci-community-detection/ncut", "lean4-netsci-random-graphs/molloy1995", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
   },
   {
    "name": "Catholic University of Louvain",
-   "earlier": ["Université catholique de Louvain"],
+   "earlier": [],
    "other": ["UCLouvain"],
    "ror": "https://ror.org/02495e989",
    "country": "BE",
@@ -117,58 +263,52 @@
      164,
      2008,
      2008,
-     [1]
-    ],
-    [
-     102,
-     2010,
-     2010,
      [0]
     ],
     [
      127,
      2008,
      2008,
-     [1]
+     [0]
     ],
     [
      197,
      2017,
      2017,
-     [2]
+     [1]
     ],
     [
      108,
      2011,
      2011,
-     [3]
+     [2]
     ],
     [
      159,
      2008,
      2008,
-     [1]
+     [0]
     ],
     [
      64,
      2011,
      2011,
-     [3]
+     [2]
     ],
     [
      85,
      2008,
      2008,
-     [1]
+     [0]
     ],
     [
      190,
      2011,
      2011,
-     [3]
+     [2]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/louvain", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/traag2011"]
+   "papers": ["lean4-netsci-community-detection/louvain", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/traag2011"]
   },
   {
    "name": "French National Centre for Scientific Research",
@@ -178,22 +318,10 @@
    "country": "FR",
    "authors": [
     [
-     25,
-     2011,
-     2014,
-     [0, 1, 4]
-    ],
-    [
      31,
      2011,
      2014,
-     [0, 1, 4]
-    ],
-    [
-     65,
-     2013,
-     2014,
-     [1, 4]
+     [0, 1, 6]
     ],
     [
      100,
@@ -202,10 +330,28 @@
      [0]
     ],
     [
+     209,
+     1995,
+     1995,
+     [3]
+    ],
+    [
      182,
      2011,
      2011,
-     [3]
+     [5]
+    ],
+    [
+     89,
+     2018,
+     2018,
+     [4]
+    ],
+    [
+     25,
+     2011,
+     2011,
+     [0]
     ],
     [
      162,
@@ -220,7 +366,7 @@
      [2]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/walktrap", "lean4-netsci-statistics/allman2011", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/walktrap", "lean4-netsci-random-graphs/molloy1995", "lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/allman2011", "lean4-netsci-statistics/yan2014"]
   },
   {
    "name": "Indiana University Bloomington",
@@ -231,48 +377,112 @@
    "authors": [
     [
      4,
-     2016,
+     2007,
      2025,
-     [0, 2]
+     [0, 1, 3]
     ],
     [
      73,
      2025,
      2025,
-     [2]
+     [3]
     ],
     [
      15,
      2025,
      2025,
-     [2]
+     [3]
     ],
     [
      265,
      2019,
      2019,
-     [1]
+     [2]
+    ],
+    [
+     81,
+     2007,
+     2007,
+     [0]
     ],
     [
      143,
      2025,
      2025,
-     [2]
+     [3]
     ],
     [
      136,
      2019,
      2019,
-     [1]
+     [2]
     ],
     [
      33,
      2019,
      2019,
-     [1]
+     [2]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/fortunato2016", "lean4-netsci-community-detection/gates2019", "lean4-netsci-community-detection/hussain2025"]
+   "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/fortunato2016", "lean4-netsci-community-detection/gates2019", "lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "University of California, Berkeley",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01an7q238",
+   "country": "US",
+   "authors": [
+    [
+     21,
+     2009,
+     2017,
+     [4, 5, 7]
+    ],
+    [
+     27,
+     2013,
+     2015,
+     [0, 6]
+    ],
+    [
+     28,
+     2013,
+     2015,
+     [0, 6]
+    ],
+    [
+     123,
+     1984,
+     1984,
+     [2]
+    ],
+    [
+     30,
+     2013,
+     2013,
+     [0]
+    ],
+    [
+     180,
+     2000,
+     2000,
+     [1]
+    ],
+    [
+     243,
+     2014,
+     2014,
+     [3]
+    ],
+    [
+     121,
+     2014,
+     2014,
+     [3]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/ncut", "lean4-netsci-graph-theory/goldberg1984", "lean4-netsci-spectral/lee2014", "lean4-netsci-statistics/bickel2009", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/wang2017"]
   },
   {
    "name": "Santa Fe Institute",
@@ -282,28 +492,28 @@
    "country": "US",
    "authors": [
     [
-     20,
-     2008,
-     2011,
-     [5, 6, 7]
-    ],
-    [
      14,
      2011,
      2014,
-     [0, 2, 10]
+     [0, 2, 9]
     ],
     [
      10,
      2009,
      2017,
-     [4, 9]
+     [4, 8]
+    ],
+    [
+     20,
+     2008,
+     2011,
+     [5, 6]
     ],
     [
      51,
      2017,
      2018,
-     [4, 8]
+     [4, 7]
     ],
     [
      5,
@@ -320,57 +530,149 @@
     [
      65,
      2013,
-     2013,
-     [2]
+     2014,
+     [2, 9]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
   },
   {
-   "name": "Stanford University",
+   "name": "Microsoft",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/00f54p054",
+   "ror": "https://ror.org/00d0nc645",
    "country": "US",
    "authors": [
     [
-     218,
-     2010,
-     2010,
-     [0]
+     54,
+     2014,
+     2018,
+     [2, 3]
     ],
     [
-     246,
-     2018,
-     2018,
+     238,
+     2006,
+     2006,
      [1]
     ],
     [
-     166,
-     2020,
-     2020,
-     [3]
+     175,
+     2006,
+     2006,
+     [1]
     ],
     [
-     243,
-     2014,
-     2014,
-     [2]
-    ],
-    [
-     82,
-     2010,
-     2010,
+     36,
+     2009,
+     2009,
      [0]
     ],
     [
-     121,
+     277,
      2014,
      2014,
-     [2]
+     [4]
+    ],
+    [
+     198,
+     2009,
+     2009,
+     [0]
     ]
    ],
-   "papers": ["lean4-netsci-network-generation/bayati2010", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-spectral/lee2014", "lean4-netsci-statistics/lei2020"]
+   "papers": ["lean4-netsci-community-detection/andersen2009", "lean4-netsci-random-graphs/lovasz2006", "lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/massoulie2014", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "University of California San Diego",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0168r3w48",
+   "country": "US",
+   "authors": [
+    [
+     50,
+     2010,
+     2012,
+     [1, 3]
+    ],
+    [
+     44,
+     2002,
+     2006,
+     [0, 2]
+    ],
+    [
+     48,
+     2010,
+     2012,
+     [1, 3]
+    ],
+    [
+     249,
+     2010,
+     2010,
+     [3]
+    ],
+    [
+     176,
+     2002,
+     2002,
+     [2]
+    ],
+    [
+     36,
+     2006,
+     2006,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/andersen2006", "lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/chung2002", "lean4-netsci-random-graphs/krioukov2010"]
+  },
+  {
+   "name": "University of California, Davis",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05rrcem69",
+   "country": "US",
+   "authors": [
+    [
+     52,
+     2017,
+     2022,
+     [1, 3]
+    ],
+    [
+     70,
+     2026,
+     2026,
+     [2]
+    ],
+    [
+     172,
+     2026,
+     2026,
+     [2]
+    ],
+    [
+     116,
+     2004,
+     2004,
+     [0]
+    ],
+    [
+     170,
+     2020,
+     2020,
+     [4]
+    ],
+    [
+     174,
+     2020,
+     2020,
+     [4]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/filkov2004", "lean4-netsci-community-detection/le2022", "lean4-netsci-network-generation/almendra-hernandez2026", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/lei2020"]
   },
   {
    "name": "Yale University",
@@ -394,8 +696,8 @@
     [
      11,
      2015,
-     2018,
-     [1, 3]
+     2015,
+     [1]
     ],
     [
      231,
@@ -460,7 +762,7 @@
   },
   {
    "name": "Institute for Scientific Interchange",
-   "earlier": ["ISI Foundation"],
+   "earlier": [],
    "other": ["Istituto per l'Interscambio Scientifico"],
    "ror": "https://ror.org/00te2x188",
    "country": "IT",
@@ -499,84 +801,84 @@
    "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-network-generation/lfr", "lean4-netsci-statistics/valles-catala2018"]
   },
   {
-   "name": "University of California, Berkeley",
+   "name": "Leiden University",
+   "earlier": [],
+   "other": ["Universiteit Leiden"],
+   "ror": "https://ror.org/027bh9e22",
+   "country": "NL",
+   "authors": [
+    [
+     247,
+     2018,
+     2018,
+     [1]
+    ],
+    [
+     257,
+     2019,
+     2019,
+     [0]
+    ],
+    [
+     110,
+     2019,
+     2019,
+     [0]
+    ],
+    [
+     196,
+     2018,
+     2018,
+     [1]
+    ],
+    [
+     64,
+     2019,
+     2019,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/leiden", "lean4-netsci-statistics/van-der-pas2018"]
+  },
+  {
+   "name": "Princeton University",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/01an7q238",
+   "ror": "https://ror.org/00hx57361",
    "country": "US",
    "authors": [
     [
-     27,
-     2013,
+     19,
+     2015,
      2018,
-     [0, 3, 4]
+     [0, 1, 2]
+    ],
+    [
+     77,
+     2016,
+     2016,
+     [1]
     ],
     [
      30,
-     2013,
      2018,
-     [0, 4]
+     2018,
+     [3]
     ],
     [
-     28,
-     2013,
+     222,
      2015,
-     [0, 3]
+     2015,
+     [0]
     ],
     [
-     21,
-     2011,
-     2017,
-     [2, 5]
-    ],
-    [
-     123,
-     1984,
-     1984,
+     133,
+     2016,
+     2016,
      [1]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-graph-theory/goldberg1984", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018", "lean4-netsci-statistics/wang2017"]
-  },
-  {
-   "name": "University of California, Davis",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/05rrcem69",
-   "country": "US",
-   "authors": [
-    [
-     52,
-     2017,
-     2022,
-     [0, 2]
-    ],
-    [
-     70,
-     2026,
-     2026,
-     [1]
-    ],
-    [
-     172,
-     2026,
-     2026,
-     [1]
-    ],
-    [
-     170,
-     2020,
-     2020,
-     [3]
-    ],
-    [
-     174,
-     2020,
-     2020,
-     [3]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/le2022", "lean4-netsci-network-generation/almendra-hernandez2026", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/lei2020"]
+   "papers": ["lean4-netsci-statistics/abbe2015", "lean4-netsci-statistics/abbe2016", "lean4-netsci-statistics/abbe2018", "lean4-netsci-statistics/mossel2018"]
   },
   {
    "name": "University of Michigan",
@@ -587,70 +889,70 @@
    "authors": [
     [
      5,
-     2004,
+     2002,
      2016,
-     [0, 1, 3, 4, 5, 8]
+     [0, 1, 2, 4, 5, 6, 9]
     ],
     [
      13,
      2011,
      2022,
-     [2, 6, 7, 9]
+     [3, 7, 8, 10]
     ],
     [
      151,
      2011,
      2011,
-     [1]
+     [2]
     ],
     [
      276,
      2012,
      2012,
-     [9]
+     [10]
     ],
     [
      252,
      2017,
      2017,
-     [6]
+     [7]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/karrer2011", "lean4-netsci-community-detection/le2022", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/newman2006", "lean4-netsci-community-detection/newman2016", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/zhao2012"]
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/karrer2011", "lean4-netsci-community-detection/le2022", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/newman2006", "lean4-netsci-community-detection/newman2016", "lean4-netsci-spectral/le2017", "lean4-netsci-statistics/bickel2011", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/zhao2012"]
   },
   {
-   "name": "Carnegie Mellon University",
+   "name": "Cornell University",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/05x2bcf33",
+   "ror": "https://ror.org/05bnh6r87",
    "country": "US",
    "authors": [
     [
-     62,
-     2009,
-     2014,
-     [1, 2]
+     47,
+     2002,
+     2004,
+     [0, 1]
     ],
     [
-     86,
-     2004,
-     2004,
-     [0]
+     260,
+     1998,
+     1998,
+     [3]
     ],
     [
-     78,
-     2004,
-     2004,
-     [0]
+     240,
+     1972,
+     1972,
+     [2]
     ],
     [
-     97,
-     2004,
-     2004,
-     [0]
+     236,
+     1998,
+     1998,
+     [3]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/bansal2004", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/newman2004", "lean4-netsci-graph-theory/tarjan1972", "lean4-netsci-random-graphs/watts1998"]
   },
   {
    "name": "Harvard University",
@@ -663,18 +965,18 @@
      99,
      2012,
      2012,
-     [1]
+     [2]
     ],
     [
      67,
      2012,
      2012,
-     [1]
+     [2]
     ],
     [
-     264,
-     2012,
-     2012,
+     186,
+     2011,
+     2011,
      [1]
     ],
     [
@@ -684,7 +986,41 @@
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-statistics/choi2012"]
+   "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-network-generation/miller2011", "lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "Imperial College London",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/041kmwe10",
+   "country": "GB",
+   "authors": [
+    [
+     102,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     80,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     159,
+     2008,
+     2008,
+     [1]
+    ],
+    [
+     267,
+     2010,
+     2010,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/louvain"]
   },
   {
    "name": "Northeastern University",
@@ -719,40 +1055,6 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/ahn2010", "lean4-netsci-community-detection/gates2019"]
-  },
-  {
-   "name": "Princeton University",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/00hx57361",
-   "country": "US",
-   "authors": [
-    [
-     19,
-     2015,
-     2018,
-     [0, 1, 2]
-    ],
-    [
-     77,
-     2016,
-     2016,
-     [1]
-    ],
-    [
-     222,
-     2015,
-     2015,
-     [0]
-    ],
-    [
-     133,
-     2016,
-     2016,
-     [1]
-    ]
-   ],
-   "papers": ["lean4-netsci-statistics/abbe2015", "lean4-netsci-statistics/abbe2016", "lean4-netsci-statistics/abbe2018"]
   },
   {
    "name": "Swiss Federal Institute of Technology in Lausanne",
@@ -823,38 +1125,106 @@
    "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
   },
   {
-   "name": "University of New Mexico",
+   "name": "University of Cambridge",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/05fs6jp91",
+   "ror": "https://ror.org/013meh722",
+   "country": "GB",
+   "authors": [
+    [
+     214,
+     2001,
+     2001,
+     [0]
+    ],
+    [
+     220,
+     2015,
+     2015,
+     [1]
+    ],
+    [
+     258,
+     2015,
+     2015,
+     [1]
+    ],
+    [
+     272,
+     2015,
+     2015,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-random-graphs/bollobas2001", "lean4-netsci-spectral/yu2015"]
+  },
+  {
+   "name": "University of Helsinki",
+   "earlier": [],
+   "other": ["Helsingfors Universitet", "Helsingin Yliopisto"],
+   "ror": "https://ror.org/040af2s02",
+   "country": "FI",
+   "authors": [
+    [
+     46,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     181,
+     2007,
+     2007,
+     [0]
+    ],
+    [
+     193,
+     2022,
+     2022,
+     [1]
+    ],
+    [
+     244,
+     2007,
+     2007,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/gionis2007", "lean4-netsci-statistics/norros2022"]
+  },
+  {
+   "name": "University of Washington",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00cvxb145",
    "country": "US",
    "authors": [
     [
-     10,
-     2004,
-     2009,
-     [0, 1, 3]
+     20,
+     2008,
+     2011,
+     [1, 2]
     ],
     [
-     14,
-     2004,
+     163,
      2014,
-     [0, 2, 4]
+     2014,
+     [3]
     ],
     [
-     270,
-     2014,
-     2014,
-     [4]
+     183,
+     2007,
+     2007,
+     [0]
     ],
     [
-     277,
-     2014,
-     2014,
-     [4]
+     16,
+     2008,
+     2008,
+     [1]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/clauset2005", "lean4-netsci-community-detection/decelle2011", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/meila2007", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-spectral/lee2014"]
   },
   {
    "name": "Central China Normal University",
@@ -969,34 +1339,6 @@
    "papers": ["lean4-netsci-community-detection/palla2005"]
   },
   {
-   "name": "Imperial College London",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/041kmwe10",
-   "country": "GB",
-   "authors": [
-    [
-     102,
-     2010,
-     2010,
-     [0]
-    ],
-    [
-     80,
-     2010,
-     2010,
-     [0]
-    ],
-    [
-     159,
-     2008,
-     2008,
-     [1]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/delvenne2010", "lean4-netsci-community-detection/louvain"]
-  },
-  {
    "name": "Insper",
    "earlier": [],
    "other": [],
@@ -1025,60 +1367,32 @@
    "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/cm-plus-plus", "lean4-netsci-community-detection/cvc", "lean4-netsci-community-detection/vu-le2026-dense"]
   },
   {
-   "name": "Leiden University",
-   "earlier": [],
-   "other": ["Universiteit Leiden"],
-   "ror": "https://ror.org/027bh9e22",
-   "country": "NL",
-   "authors": [
-    [
-     257,
-     2019,
-     2019,
-     [0]
-    ],
-    [
-     110,
-     2019,
-     2019,
-     [0]
-    ],
-    [
-     64,
-     2019,
-     2019,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/leiden"]
-  },
-  {
-   "name": "Microsoft",
+   "name": "Massachusetts Institute of Technology",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/00d0nc645",
+   "ror": "https://ror.org/042nb2s44",
    "country": "US",
    "authors": [
     [
-     238,
-     2006,
-     2006,
-     [0]
-    ],
-    [
-     54,
-     2014,
-     2014,
+     77,
+     2016,
+     2016,
      [1]
     ],
     [
-     175,
-     2006,
-     2006,
+     27,
+     2018,
+     2018,
+     [2]
+    ],
+    [
+     208,
+     1971,
+     1971,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-random-graphs/lovasz2006", "lean4-netsci-statistics/massoulie2014"]
+   "papers": ["lean4-netsci-community-detection/rand1971", "lean4-netsci-statistics/abbe2016", "lean4-netsci-statistics/mossel2018"]
   },
   {
    "name": "Pennsylvania State University",
@@ -1221,62 +1535,6 @@
    "papers": ["lean4-netsci-community-detection/peixoto2012", "lean4-netsci-community-detection/peixoto2013", "lean4-netsci-community-detection/peixoto2014-efficient", "lean4-netsci-community-detection/peixoto2014-hierarchical", "lean4-netsci-community-detection/reichardt2006"]
   },
   {
-   "name": "University of California San Diego",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/0168r3w48",
-   "country": "US",
-   "authors": [
-    [
-     50,
-     2010,
-     2012,
-     [0, 1]
-    ],
-    [
-     48,
-     2010,
-     2012,
-     [0, 1]
-    ],
-    [
-     249,
-     2010,
-     2010,
-     [1]
-    ]
-   ],
-   "papers": ["lean4-netsci-network-generation/papadopoulos2012", "lean4-netsci-random-graphs/krioukov2010"]
-  },
-  {
-   "name": "University of Helsinki",
-   "earlier": [],
-   "other": ["Helsingfors Universitet", "Helsingin Yliopisto"],
-   "ror": "https://ror.org/040af2s02",
-   "country": "FI",
-   "authors": [
-    [
-     46,
-     2007,
-     2007,
-     [0]
-    ],
-    [
-     181,
-     2007,
-     2007,
-     [0]
-    ],
-    [
-     244,
-     2007,
-     2007,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/gionis2007"]
-  },
-  {
    "name": "University of Vienna",
    "earlier": [],
    "other": ["Universität Wien"],
@@ -1305,34 +1563,6 @@
    "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2019", "lean4-netsci-graph-theory/henzinger2020"]
   },
   {
-   "name": "University of Washington",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/00cvxb145",
-   "country": "US",
-   "authors": [
-    [
-     20,
-     2008,
-     2011,
-     [0, 1, 2]
-    ],
-    [
-     163,
-     2014,
-     2014,
-     [3]
-    ],
-    [
-     16,
-     2008,
-     2008,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2009", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-spectral/lee2014"]
-  },
-  {
    "name": "University of Wisconsin–Madison",
    "earlier": [],
    "other": [],
@@ -1359,6 +1589,34 @@
     ]
    ],
    "papers": ["lean4-netsci-statistics/rohe2014"]
+  },
+  {
+   "name": "Universität Karlsruhe (TH)",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "DE",
+   "authors": [
+    [
+     101,
+     2008,
+     2008,
+     [0]
+    ],
+    [
+     255,
+     2008,
+     2008,
+     [0]
+    ],
+    [
+     129,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
   },
   {
    "name": "Aalto University",
@@ -1457,18 +1715,18 @@
    "authors": [
     [
      31,
-     2013,
+     2011,
      2014,
-     [1, 2]
+     [0, 2, 3]
     ],
     [
      81,
      2007,
      2007,
-     [0]
+     [1]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
   },
   {
    "name": "Dana-Farber Cancer Institute",
@@ -1524,39 +1782,61 @@
     [
      25,
      2011,
-     2014,
-     [0, 1, 2]
+     2013,
+     [0, 1]
     ],
     [
      65,
      2013,
-     2014,
-     [1, 2]
+     2013,
+     [1]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-statistics/yan2014"]
+   "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/krzakala2013"]
   },
   {
-   "name": "Indiana University",
+   "name": "George Mason University",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/01kg8sb98",
+   "ror": "https://ror.org/02jqj7156",
    "country": "US",
    "authors": [
     [
-     81,
-     2007,
-     2007,
+     223,
+     1983,
+     1983,
      [0]
     ],
     [
-     4,
-     2007,
-     2007,
+     66,
+     2012,
+     2012,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/seidman1983", "lean4-netsci-statistics/zhao2012"]
+  },
+  {
+   "name": "IBM Research - Thomas J. Watson Research Center",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0265w5591",
+   "country": "US",
+   "authors": [
+    [
+     124,
+     1961,
+     1961,
+     [0]
+    ],
+    [
+     141,
+     1961,
+     1961,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/fortunato2007"]
+   "papers": ["lean4-netsci-graph-theory/gomory1961"]
   },
   {
    "name": "Institute of Cognitive Sciences and Technologies",
@@ -1656,17 +1936,83 @@
     [
      17,
      2016,
-     2018,
-     [0, 1]
+     2016,
+     [0]
     ],
     [
      221,
      2016,
      2016,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/sanders2016"]
+  },
+  {
+   "name": "Kyoto University",
+   "earlier": [],
+   "other": ["京都大学"],
+   "ror": "https://ror.org/02kpeqv85",
+   "country": "JP",
+   "authors": [
+    [
+     55,
+     1992,
+     1996,
+     [0, 1]
+    ],
+    [
+     144,
+     1992,
+     1992,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/nagamochi1992", "lean4-netsci-graph-theory/nagamochi1996"]
+  },
+  {
+   "name": "National Institute for Research in Digital Science and Technology",
+   "earlier": [],
+   "other": ["Institut national de recherche en sciences et technologies du numérique"],
+   "ror": "https://ror.org/02kvxyf05",
+   "country": "FR",
+   "authors": [
+    [
+     54,
+     2014,
+     2018,
+     [0, 1]
+    ],
+    [
+     168,
+     2018,
+     2018,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/massoulie2014"]
+  },
+  {
+   "name": "Northwestern University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/000e0be47",
+   "country": "US",
+   "authors": [
+    [
+     15,
+     2011,
+     2011,
+     [0]
+    ],
+    [
+     131,
+     1962,
+     1962,
      [1]
     ]
    ],
-   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-network-generation/sanders2016"]
+   "papers": ["lean4-netsci-community-detection/oslom", "lean4-netsci-graph-theory/hakimi1962"]
   },
   {
    "name": "Pacific Northwest National Laboratory",
@@ -1689,6 +2035,50 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/hussain2025"]
+  },
+  {
+   "name": "Pierre and Marie Curie University",
+   "earlier": [],
+   "other": ["Université Pierre-et-Marie-Curie"],
+   "ror": "https://ror.org/01yvrd251",
+   "country": "FR",
+   "authors": [
+    [
+     209,
+     1995,
+     1995,
+     [1]
+    ],
+    [
+     127,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/louvain", "lean4-netsci-random-graphs/molloy1995"]
+  },
+  {
+   "name": "SGH Warsaw School of Economics",
+   "earlier": [],
+   "other": ["Szkoła Główna Handlowa w Warszawie"],
+   "ror": "https://ror.org/032cph770",
+   "country": "PL",
+   "authors": [
+    [
+     7,
+     2021,
+     2026,
+     [0, 1, 2, 3, 4]
+    ],
+    [
+     8,
+     2025,
+     2025,
+     [3]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
   },
   {
    "name": "Sapienza University of Rome",
@@ -1733,6 +2123,50 @@
     ]
    ],
    "papers": ["lean4-netsci-network-generation/npso"]
+  },
+  {
+   "name": "The University of Melbourne",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/01ej9dk98",
+   "country": "AU",
+   "authors": [
+    [
+     75,
+     2010,
+     2010,
+     [0]
+    ],
+    [
+     266,
+     1999,
+     1999,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/vinh2010", "lean4-netsci-network-generation/steger1999"]
+  },
+  {
+   "name": "Tsinghua University",
+   "earlier": [],
+   "other": ["清华大学"],
+   "ror": "https://ror.org/03cve4549",
+   "country": "CN",
+   "authors": [
+    [
+     237,
+     2021,
+     2021,
+     [1]
+    ],
+    [
+     149,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008", "lean4-netsci-statistics/ma2021"]
   },
   {
    "name": "UNSW Sydney",
@@ -1845,6 +2279,28 @@
    "papers": ["lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-statistics/valles-catala2018"]
   },
   {
+   "name": "University of California, Riverside",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03nawhv43",
+   "country": "US",
+   "authors": [
+    [
+     179,
+     2021,
+     2021,
+     [1]
+    ],
+    [
+     149,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008", "lean4-netsci-statistics/ma2021"]
+  },
+  {
    "name": "University of Chicago",
    "earlier": [],
    "other": [],
@@ -1855,38 +2311,16 @@
      11,
      2017,
      2021,
-     [0, 1]
+     [0, 1, 2]
     ],
     [
      278,
      2021,
      2021,
-     [1]
+     [2]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/zhuo2021"]
-  },
-  {
-   "name": "University of Colorado Boulder",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/02ttsq026",
-   "country": "US",
-   "authors": [
-    [
-     10,
-     2017,
-     2017,
-     [0]
-    ],
-    [
-     51,
-     2018,
-     2018,
-     [1]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/peel2017", "lean4-netsci-network-generation/fosdick2018"]
+   "papers": ["lean4-netsci-statistics/gao2017", "lean4-netsci-statistics/gao2018", "lean4-netsci-statistics/zhuo2021"]
   },
   {
    "name": "University of Ljubljana",
@@ -1909,6 +2343,50 @@
     ]
    ],
    "papers": ["lean4-netsci-graph-theory/batagelj2003", "lean4-netsci-network-generation/batagelj2005"]
+  },
+  {
+   "name": "University of Milano-Bicocca",
+   "earlier": [],
+   "other": ["Università degli Studi di Milano-Bicocca"],
+   "ror": "https://ror.org/01ynf4891",
+   "country": "IT",
+   "authors": [
+    [
+     251,
+     2008,
+     2008,
+     [0]
+    ],
+    [
+     88,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"]
+  },
+  {
+   "name": "University of New Mexico",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05fs6jp91",
+   "country": "US",
+   "authors": [
+    [
+     10,
+     2004,
+     2009,
+     [0, 1, 3]
+    ],
+    [
+     14,
+     2004,
+     2011,
+     [0, 2]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/clauset2004", "lean4-netsci-community-detection/clauset2005", "lean4-netsci-community-detection/decelle2011", "lean4-netsci-statistics/clauset2009"]
   },
   {
    "name": "University of Notre Dame",
@@ -1955,6 +2433,44 @@
    "papers": ["lean4-netsci-community-detection/walktrap"]
   },
   {
+   "name": "École Normale Supérieure - PSL",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05a0dhs15",
+   "country": "FR",
+   "authors": [
+    [
+     25,
+     2013,
+     2014,
+     [0, 2]
+    ],
+    [
+     168,
+     2018,
+     2018,
+     [1]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/krzakala2013", "lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "Alcatel-Lucent",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02e2xqg93",
+   "country": "US",
+   "authors": [
+    [
+     43,
+     2009,
+     2009,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/bickel2009"]
+  },
+  {
    "name": "Amherst College",
    "earlier": [],
    "other": [],
@@ -1980,11 +2496,11 @@
     [
      30,
      2015,
-     2018,
-     [0, 1]
+     2015,
+     [0]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/mossel2015", "lean4-netsci-statistics/mossel2018"]
+   "papers": ["lean4-netsci-statistics/mossel2015"]
   },
   {
    "name": "Bielefeld University",
@@ -2051,22 +2567,6 @@
    "papers": ["lean4-netsci-community-detection/karwa2024"]
   },
   {
-   "name": "Colgate University",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/05d23ve83",
-   "country": "US",
-   "authors": [
-    [
-     63,
-     2018,
-     2018,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-graph-theory/henzinger2018"]
-  },
-  {
    "name": "Colorado State University",
    "earlier": [],
    "other": [],
@@ -2090,29 +2590,13 @@
    "country": "US",
    "authors": [
     [
-     147,
-     2014,
-     2014,
+     260,
+     1998,
+     1998,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/yan2014"]
-  },
-  {
-   "name": "Cornell University",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/05bnh6r87",
-   "country": "US",
-   "authors": [
-    [
-     47,
-     2002,
-     2004,
-     [0, 1]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/newman2004"]
+   "papers": ["lean4-netsci-random-graphs/watts1998"]
   },
   {
    "name": "Cyprus University of Technology",
@@ -2163,6 +2647,22 @@
    "papers": ["lean4-netsci-network-generation/abcd-o2"]
   },
   {
+   "name": "Educational Testing Service",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03b5q4637",
+   "country": "US",
+   "authors": [
+    [
+     138,
+     1983,
+     1983,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/holland1983"]
+  },
+  {
    "name": "Florida State University",
    "earlier": [],
    "other": [],
@@ -2179,20 +2679,20 @@
    "papers": ["lean4-netsci-statistics/geng2019"]
   },
   {
-   "name": "George Mason University",
+   "name": "Freie Universität Berlin",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/02jqj7156",
-   "country": "US",
+   "ror": "https://ror.org/046ak2485",
+   "country": "DE",
    "authors": [
     [
-     66,
-     2012,
-     2012,
+     256,
+     1997,
+     1997,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/zhao2012"]
+   "papers": ["lean4-netsci-graph-theory/stoer1997"]
   },
   {
    "name": "Google",
@@ -2211,6 +2711,22 @@
    "papers": ["lean4-netsci-statistics/bickel2011"]
   },
   {
+   "name": "HUN-REN Wigner Research Centre for Physics",
+   "earlier": [],
+   "other": ["HUN-REN Wigner Fizikai Kutatóközpont"],
+   "ror": "https://ror.org/035dsb084",
+   "country": "HU",
+   "authors": [
+    [
+     83,
+     2022,
+     2022,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/norros2022"]
+  },
+  {
    "name": "Hamilton College",
    "earlier": [],
    "other": [],
@@ -2219,12 +2735,12 @@
    "authors": [
     [
      63,
+     2018,
      2020,
-     2020,
-     [0]
+     [0, 1]
     ]
    ],
-   "papers": ["lean4-netsci-graph-theory/henzinger2020"]
+   "papers": ["lean4-netsci-graph-theory/henzinger2018", "lean4-netsci-graph-theory/henzinger2020"]
   },
   {
    "name": "Howard Hughes Medical Institute",
@@ -2241,6 +2757,22 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "IBM Research - Almaden",
+   "earlier": ["IBM San Jose Research Laboratory"],
+   "other": [],
+   "ror": "https://ror.org/005w8dd04",
+   "country": "US",
+   "authors": [
+    [
+     215,
+     1978,
+     1978,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/rissanen1978"]
   },
   {
    "name": "Illinois Institute of Technology",
@@ -2275,20 +2807,20 @@
    "papers": ["lean4-netsci-community-detection/kawamoto2015"]
   },
   {
-   "name": "Kyoto University",
+   "name": "Los Alamos National Laboratory",
    "earlier": [],
-   "other": ["京都大学"],
-   "ror": "https://ror.org/02kpeqv85",
-   "country": "JP",
+   "other": [],
+   "ror": "https://ror.org/01e41cf67",
+   "country": "US",
    "authors": [
     [
-     55,
-     1996,
-     1996,
+     130,
+     2011,
+     2011,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-graph-theory/nagamochi1996"]
+   "papers": ["lean4-netsci-network-generation/miller2011"]
   },
   {
    "name": "Max Planck Institute for Biological Cybernetics",
@@ -2305,6 +2837,22 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/von-luxburg2007"]
+  },
+  {
+   "name": "Max Planck Institute of Molecular Plant Physiology",
+   "earlier": [],
+   "other": ["Max-Planck-Institut für molekulare Pflanzenphysiologie"],
+   "ror": "https://ror.org/01fbde567",
+   "country": "DE",
+   "authors": [
+    [
+     191,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
   },
   {
    "name": "Mitre",
@@ -2339,20 +2887,20 @@
    "papers": ["lean4-netsci-community-detection/cm", "lean4-netsci-community-detection/wedell2022"]
   },
   {
-   "name": "National Institute for Research in Digital Science and Technology",
+   "name": "National Institutes of Health",
    "earlier": [],
-   "other": ["Institut national de recherche en sciences et technologies du numérique"],
-   "ror": "https://ror.org/02kvxyf05",
-   "country": "FR",
+   "other": [],
+   "ror": "https://ror.org/01cwqze88",
+   "country": "US",
    "authors": [
     [
-     54,
-     2014,
-     2014,
+     186,
+     2011,
+     2011,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/massoulie2014"]
+   "papers": ["lean4-netsci-network-generation/miller2011"]
   },
   {
    "name": "National Laboratory for Health Security",
@@ -2387,22 +2935,6 @@
    "papers": ["lean4-netsci-random-graphs/bollobas2001"]
   },
   {
-   "name": "Northwestern University",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/000e0be47",
-   "country": "US",
-   "authors": [
-    [
-     15,
-     2011,
-     2011,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/oslom"]
-  },
-  {
    "name": "Polytechnic University of Turin",
    "earlier": [],
    "other": ["Politecnico di Torino"],
@@ -2435,6 +2967,22 @@
    "papers": ["lean4-netsci-graph-theory/harb2022"]
   },
   {
+   "name": "RWTH Aachen University",
+   "earlier": [],
+   "other": ["Rheinisch-Westfälische Technische Hochschule Aachen"],
+   "ror": "https://ror.org/04xfq0f34",
+   "country": "DE",
+   "authors": [
+    [
+     137,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/brandes2008"]
+  },
+  {
    "name": "Rose–Hulman Institute of Technology",
    "earlier": [],
    "other": [],
@@ -2449,38 +2997,6 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/karwa2024"]
-  },
-  {
-   "name": "SGH Warsaw School of Economics",
-   "earlier": [],
-   "other": ["Szkoła Główna Handlowa w Warszawie"],
-   "ror": "https://ror.org/032cph770",
-   "country": "PL",
-   "authors": [
-    [
-     7,
-     2021,
-     2026,
-     [0, 1, 2, 3]
-    ]
-   ],
-   "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/kaminski2022"]
-  },
-  {
-   "name": "Saclay Nuclear Research Centre",
-   "earlier": ["CEA Saclay"],
-   "other": ["CEA Paris-Saclay - Etablissement de Saclay"],
-   "ror": "https://ror.org/01fv25t22",
-   "country": "FR",
-   "authors": [
-    [
-     31,
-     2011,
-     2011,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/decelle2011"]
   },
   {
    "name": "Semmelweis University",
@@ -2531,22 +3047,6 @@
    "papers": ["lean4-netsci-statistics/ma2021"]
   },
   {
-   "name": "Sorbonne University",
-   "earlier": ["Université Pierre et Marie Curie"],
-   "other": ["Sorbonne Université"],
-   "ror": "https://ror.org/02en5vm52",
-   "country": "FR",
-   "authors": [
-    [
-     127,
-     2008,
-     2008,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/louvain"]
-  },
-  {
    "name": "Spanish National Research Council",
    "earlier": [],
    "other": ["Consejo Superior de Investigaciones Científicas", "Consell Superior d'Investigacions Científiques", "Consello Superior de Investigacións Científicas"],
@@ -2561,6 +3061,54 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/oslom"]
+  },
+  {
+   "name": "Stony Brook University",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/05qghxh33",
+   "country": "US",
+   "authors": [
+    [
+     227,
+     2004,
+     2004,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/filkov2004"]
+  },
+  {
+   "name": "Technical University of Munich",
+   "earlier": [],
+   "other": ["Technische Universität München"],
+   "ror": "https://ror.org/02kkvpp62",
+   "country": "DE",
+   "authors": [
+    [
+     233,
+     1999,
+     1999,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-network-generation/steger1999"]
+  },
+  {
+   "name": "Televerkets Forskningsinstitutt",
+   "earlier": [],
+   "other": [],
+   "ror": null,
+   "country": "NO",
+   "authors": [
+    [
+     234,
+     1997,
+     1997,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/stoer1997"]
   },
   {
    "name": "Temple University",
@@ -2595,38 +3143,6 @@
    "papers": ["lean4-netsci-community-detection/zhang2020"]
   },
   {
-   "name": "The University of Melbourne",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/01ej9dk98",
-   "country": "AU",
-   "authors": [
-    [
-     75,
-     2010,
-     2010,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/vinh2010"]
-  },
-  {
-   "name": "Tsinghua University",
-   "earlier": [],
-   "other": ["清华大学"],
-   "ror": "https://ror.org/03cve4549",
-   "country": "CN",
-   "authors": [
-    [
-     237,
-     2021,
-     2021,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-statistics/ma2021"]
-  },
-  {
    "name": "Tutte Institute for Mathematics and Computing",
    "earlier": [],
    "other": [],
@@ -2641,6 +3157,54 @@
     ]
    ],
    "papers": ["lean4-netsci-network-generation/abcd", "lean4-netsci-network-generation/abcd-o", "lean4-netsci-network-generation/abcd-o2", "lean4-netsci-random-graphs/barrett2025", "lean4-netsci-random-graphs/kaminski2022"]
+  },
+  {
+   "name": "University College London",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/02jx3x895",
+   "country": "GB",
+   "authors": [
+    [
+     264,
+     2012,
+     2012,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/choi2012"]
+  },
+  {
+   "name": "University at Albany, State University of New York",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/012zs8222",
+   "country": "US",
+   "authors": [
+    [
+     94,
+     1982,
+     1982,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-graph-theory/chaiken1982"]
+  },
+  {
+   "name": "University of Bergamo",
+   "earlier": [],
+   "other": ["Università degli Studi di Bergamo"],
+   "ror": "https://ror.org/02mbd5571",
+   "country": "IT",
+   "authors": [
+    [
+     106,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/bonizzoni2008"]
   },
   {
    "name": "University of Bonn",
@@ -2675,36 +3239,36 @@
    "papers": ["lean4-netsci-community-detection/copra"]
   },
   {
-   "name": "University of California, Riverside",
+   "name": "University of California, Santa Barbara",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/03nawhv43",
+   "ror": "https://ror.org/02t274463",
    "country": "US",
    "authors": [
     [
-     179,
-     2021,
-     2021,
+     142,
+     1985,
+     1985,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-statistics/ma2021"]
+   "papers": ["lean4-netsci-community-detection/hubert1985"]
   },
   {
-   "name": "University of Cambridge",
+   "name": "University of Colorado Boulder",
    "earlier": [],
    "other": [],
-   "ror": "https://ror.org/013meh722",
-   "country": "GB",
+   "ror": "https://ror.org/02ttsq026",
+   "country": "US",
    "authors": [
     [
-     214,
-     2001,
-     2001,
+     10,
+     2017,
+     2017,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-random-graphs/bollobas2001"]
+   "papers": ["lean4-netsci-community-detection/peel2017"]
   },
   {
    "name": "University of Colorado Denver",
@@ -2780,11 +3344,11 @@
     [
      42,
      2005,
-     2005,
-     [0]
+     2008,
+     [0, 1]
     ]
    ],
-   "papers": ["lean4-netsci-network-generation/batagelj2005"]
+   "papers": ["lean4-netsci-community-detection/brandes2008", "lean4-netsci-network-generation/batagelj2005"]
   },
   {
    "name": "University of Namur",
@@ -2819,6 +3383,22 @@
    "papers": ["lean4-netsci-network-generation/abcd-o2"]
   },
   {
+   "name": "University of Paris-Sud",
+   "earlier": [],
+   "other": ["Université Paris-Sud"],
+   "ror": "https://ror.org/028rypz17",
+   "country": "FR",
+   "authors": [
+    [
+     100,
+     2011,
+     2011,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/decelle2011"]
+  },
+  {
    "name": "University of Pennsylvania",
    "earlier": [],
    "other": [],
@@ -2851,6 +3431,38 @@
    "papers": ["lean4-netsci-community-detection/radicchi2004"]
   },
   {
+   "name": "University of Southern California",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03taz7m60",
+   "country": "US",
+   "authors": [
+    [
+     270,
+     2014,
+     2014,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/yan2014"]
+  },
+  {
+   "name": "University of Toronto",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/03dbr7087",
+   "country": "CA",
+   "authors": [
+    [
+     135,
+     1970,
+     1970,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/hastings1970"]
+  },
+  {
    "name": "University of the Balearic Islands",
    "earlier": [],
    "other": ["Universitat de les Illes Balears", "Universidad de las Illes Balears", "Universidade das Illas Baleares"],
@@ -2867,20 +3479,20 @@
    "papers": ["lean4-netsci-community-detection/oslom"]
   },
   {
-   "name": "Université Paris-Sud",
+   "name": "Université Toulouse III - Paul Sabatier",
    "earlier": [],
-   "other": [],
-   "ror": null,
+   "other": ["Université Paul-Sabatier"],
+   "ror": "https://ror.org/02v6kpv12",
    "country": "FR",
    "authors": [
     [
-     100,
-     2011,
-     2011,
+     89,
+     2018,
+     2018,
      [0]
     ]
    ],
-   "papers": ["lean4-netsci-community-detection/decelle2011"]
+   "papers": ["lean4-netsci-spectral/bordenave2018"]
   },
   {
    "name": "Uppsala University",
@@ -2897,6 +3509,38 @@
     ]
    ],
    "papers": ["lean4-netsci-random-graphs/janson2009"]
+  },
+  {
+   "name": "VTT Technical Research Centre of Finland",
+   "earlier": [],
+   "other": ["Teknologian Tutkimuskeskus VTT"],
+   "ror": "https://ror.org/04b181w54",
+   "country": "FI",
+   "authors": [
+    [
+     211,
+     2022,
+     2022,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-statistics/norros2022"]
+  },
+  {
+   "name": "Yahoo",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/040dkzz12",
+   "country": "US",
+   "authors": [
+    [
+     160,
+     2006,
+     2006,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/andersen2006"]
   },
   {
    "name": "Yonsei University",
