@@ -1,7 +1,7 @@
 # formal-network-science.github.io
 
 The site of the collection of Lean 4 formalizations of network science, at
-<https://formal-network-science.github.io/>. Beside the title, a network grows out from a core of
+<https://formal-network-science.vltanh.me/>. Beside the title, a network grows out from a core of
 central nodes, its communities around the core, theory on the left and methods on the right; it is
 the same drawing whatever the catalogs hold. Under the title come the figures of the collection (papers, citations, authors, venues). Below come, in order: a trim bar, which
 chooses the years shown by dragging its ends or the range between them, each year as wide as its

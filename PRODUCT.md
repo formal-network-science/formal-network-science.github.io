@@ -59,7 +59,7 @@ others named in the footer) are references for that curation, credited, not mirr
   institute printed alone is not credited to a university the paper does not print); an identifier
   is shown only when it is the person's.
 - Current implementation, not a commitment: a static page with no build step (HTML, CSS and ES
-  modules served by GitHub Pages at formal-network-science.github.io), and embeddable, since
+  modules served by GitHub Pages at formal-network-science.vltanh.me), and embeddable, since
   `app.js` draws into `#app` so another site can load `style.css` and `app.js` with its own page.
 - Terminology: a *hub* holds the papers of a field and their shared library, a hub of methods those
   on the methods of one task on networks, a hub of theory those of one kind of general result; an
