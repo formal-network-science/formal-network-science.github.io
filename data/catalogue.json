@@ -122,7 +122,8 @@
      "year": "2004",
      "title": "Finding and evaluating community structure in networks",
      "url": "https://doi.org/10.1103/PhysRevE.69.026113",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "radicchi2004",
@@ -155,7 +156,8 @@
      "year": "2007",
      "title": "Resolution limit in community detection",
      "url": "https://doi.org/10.1073/pnas.0605965104",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "brandes2008",
@@ -211,7 +213,8 @@
      "year": "2002",
      "title": "Community structure in social and biological networks",
      "url": "https://doi.org/10.1073/pnas.122653799",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "clauset2004",
@@ -246,7 +249,8 @@
      "year": "2008",
      "title": "Fast unfolding of communities in large networks",
      "url": "https://doi.org/10.1088/1742-5468/2008/10/P10008",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "leiden",
@@ -258,7 +262,8 @@
      "year": "2019",
      "title": "From Louvain to Leiden: guaranteeing well-connected communities",
      "url": "https://doi.org/10.1038/s41598-019-41695-z",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "ncut",
@@ -303,7 +308,8 @@
      "year": "2013",
      "title": "Spectral redemption in clustering sparse networks",
      "url": "https://doi.org/10.1073/pnas.1312486110",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "le2022",
@@ -337,7 +343,8 @@
      "year": "2008",
      "title": "Maps of random walks on complex networks reveal community structure",
      "url": "https://doi.org/10.1073/pnas.0706851105",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "van-dongen2008",
@@ -492,8 +499,7 @@
      "title": "Systematic assessment of the quality of fit of the stochastic block model for empirical networks",
      "url": "https://doi.org/10.1103/PhysRevE.105.054311",
      "status": "todo",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     },
     {
      "id": "karwa2024",
@@ -518,7 +524,8 @@
      "title": "Well-connectedness and community detection",
      "url": "https://doi.org/10.1371/journal.pcsy.0000009",
      "status": "todo",
-     "repo": "lean4-sbm"
+     "repo": "lean4-sbm",
+     "starred": true
     },
     {
      "id": "cm-plus-plus",
@@ -544,8 +551,7 @@
      "title": "Improved Community Detection Using Stochastic Block Models",
      "url": "https://doi.org/10.1007/978-3-031-82435-7_9",
      "status": "todo",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     },
     {
      "id": "vu-le2026-sbm",
@@ -601,7 +607,8 @@
      "year": "2005",
      "title": "Uncovering the overlapping community structure of complex networks in nature and society",
      "url": "https://doi.org/10.1038/nature03607",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "ahn2010",
@@ -660,7 +667,8 @@
      "title": "Stochastic blockmodels: First steps",
      "url": "https://doi.org/10.1016/0378-8733(83)90021-7",
      "status": "todo",
-     "repo": "lean4-sbm"
+     "repo": "lean4-sbm",
+     "starred": true
     },
     {
      "id": "karrer2011",
@@ -685,8 +693,7 @@
      "title": "Entropy of stochastic blockmodel ensembles",
      "url": "https://doi.org/10.1103/PhysRevE.85.056122",
      "status": "in-progress",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     },
     {
      "id": "peixoto2019",
@@ -883,8 +890,7 @@
      "title": "Statistical inference of assortative community structures",
      "url": "https://doi.org/10.1103/PhysRevResearch.2.043271",
      "status": "todo",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     },
     {
      "id": "decelle2011",
@@ -895,7 +901,8 @@
      "year": "2011",
      "title": "Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications",
      "url": "https://doi.org/10.1103/PhysRevE.84.066106",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "peixoto2014-efficient",
@@ -907,8 +914,7 @@
      "title": "Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models",
      "url": "https://doi.org/10.1103/PhysRevE.89.012804",
      "status": "todo",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     },
     {
      "id": "peixoto2020-merge-split",
@@ -920,8 +926,7 @@
      "title": "Merge-split Markov chain Monte Carlo for community detection",
      "url": "https://doi.org/10.1103/PhysRevE.102.012305",
      "status": "todo",
-     "repo": "lean4-sbm",
-     "starred": true
+     "repo": "lean4-sbm"
     }
    ]
   },
@@ -973,7 +978,8 @@
      "year": "2011",
      "title": "Efficient Generation of Networks with Given Expected Degrees",
      "url": "https://doi.org/10.1007/978-3-642-21286-4_10",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "sanders2016",
@@ -1017,7 +1023,8 @@
      "year": "2018",
      "title": "Configuring Random Graph Models with Fixed Degree Sequences",
      "url": "https://doi.org/10.1137/16M1087175",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "polaris",
@@ -1052,7 +1059,8 @@
      "year": "2008",
      "title": "Benchmark graphs for testing community detection algorithms",
      "url": "https://doi.org/10.1103/PhysRevE.78.046110",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "abcd",
@@ -1124,7 +1132,8 @@
      "year": "2012",
      "title": "Popularity versus similarity in growing networks",
      "url": "https://doi.org/10.1038/nature11459",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "npso",
@@ -1169,7 +1178,8 @@
      "year": "1962",
      "title": "On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I",
      "url": "https://doi.org/10.1137/0110037",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "erdos2017",
@@ -1191,7 +1201,8 @@
      "year": "1927",
      "title": "Zur allgemeinen Kurventheorie",
      "url": "https://doi.org/10.4064/fm-10-1-96-115",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "gomory1961",
@@ -1246,7 +1257,8 @@
      "year": "1997",
      "title": "A simple min-cut algorithm",
      "url": "https://doi.org/10.1145/263867.263872",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "henzinger2018",
@@ -1301,7 +1313,8 @@
      "year": "1983",
      "title": "Network structure and minimum degree",
      "url": "https://doi.org/10.1016/0378-8733(83)90028-X",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "goldberg1984",
@@ -1382,7 +1395,8 @@
      "year": "1960",
      "title": "On the evolution of random graphs",
      "url": "https://static.renyi.hu/~p_erdos/1960-10.pdf",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "molloy1995",
@@ -1393,7 +1407,8 @@
      "year": "1995",
      "title": "A critical point for random graphs with a given degree sequence",
      "url": "https://doi.org/10.1002/rsa.3240060204",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "chung2002",
@@ -1437,7 +1452,8 @@
      "year": "1999",
      "title": "Emergence of scaling in random networks",
      "url": "https://doi.org/10.1126/science.286.5439.509",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "bollobas2001",
@@ -1459,7 +1475,8 @@
      "year": "2006",
      "title": "Limits of dense graph sequences",
      "url": "https://doi.org/10.1016/j.jctb.2006.05.002",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "krioukov2010",
@@ -1536,7 +1553,8 @@
      "year": "1973",
      "title": "Algebraic connectivity of graphs",
      "url": "https://doi.org/10.21136/CMJ.1973.101168",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "lee2014",
@@ -1580,7 +1598,8 @@
      "year": "2018",
      "title": "Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs",
      "url": "https://doi.org/10.1214/16-AOP1142",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "spielman2011",
@@ -1677,7 +1696,8 @@
      "year": "2014",
      "title": "Community detection thresholds and the weak Ramanujan property",
      "url": "https://doi.org/10.1145/2591796.2591857",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "mossel2015",
@@ -1699,7 +1719,8 @@
      "year": "2018",
      "title": "Community Detection and Stochastic Block Models: Recent Developments",
      "url": "https://www.jmlr.org/papers/v18/16-480.html",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "mossel2018",
@@ -1710,7 +1731,8 @@
      "year": "2018",
      "title": "A Proof of the Block Model Threshold Conjecture",
      "url": "https://doi.org/10.1007/s00493-016-3238-8",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "clauset2009",
@@ -1776,7 +1798,8 @@
      "year": "1978",
      "title": "Modeling by shortest data description",
      "url": "https://doi.org/10.1016/0005-1098(78)90005-5",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "bickel2009",
@@ -1787,7 +1810,8 @@
      "year": "2009",
      "title": "A nonparametric view of network models and Newman–Girvan and other modularities",
      "url": "https://doi.org/10.1073/pnas.0907096106",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "choi2012",
@@ -1930,7 +1954,8 @@
      "year": "2016",
      "title": "Exact Recovery in the Stochastic Block Model",
      "url": "https://doi.org/10.1109/TIT.2015.2490670",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "zhang2016",
@@ -1941,7 +1966,8 @@
      "year": "2016",
      "title": "Minimax Rates of Community Detection in Stochastic Block Models",
      "url": "https://doi.org/10.1214/15-AOS1428",
-     "status": "todo"
+     "status": "todo",
+     "starred": true
     },
     {
      "id": "gao2017",

@@ -537,52 +537,6 @@
    "papers": ["lean4-netsci-community-detection/decelle2011", "lean4-netsci-community-detection/girvan2002", "lean4-netsci-community-detection/krzakala2013", "lean4-netsci-community-detection/newman2004", "lean4-netsci-community-detection/peel2017", "lean4-netsci-community-detection/rosvall2008", "lean4-netsci-community-detection/rosvall2011", "lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/clauset2009", "lean4-netsci-statistics/yan2014"]
   },
   {
-   "name": "Microsoft",
-   "earlier": [],
-   "other": [],
-   "ror": "https://ror.org/00d0nc645",
-   "country": "US",
-   "authors": [
-    [
-     54,
-     2014,
-     2018,
-     [2, 3]
-    ],
-    [
-     238,
-     2006,
-     2006,
-     [1]
-    ],
-    [
-     175,
-     2006,
-     2006,
-     [1]
-    ],
-    [
-     36,
-     2009,
-     2009,
-     [0]
-    ],
-    [
-     277,
-     2014,
-     2014,
-     [4]
-    ],
-    [
-     198,
-     2009,
-     2009,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/andersen2009", "lean4-netsci-random-graphs/lovasz2006", "lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/massoulie2014", "lean4-netsci-statistics/yan2014"]
-  },
-  {
    "name": "University of California San Diego",
    "earlier": [],
    "other": [],
@@ -801,6 +755,46 @@
    "papers": ["lean4-netsci-community-detection/fortunato2007", "lean4-netsci-community-detection/lancichinetti2009", "lean4-netsci-community-detection/lancichinetti2012", "lean4-netsci-community-detection/oslom", "lean4-netsci-community-detection/peixoto2017", "lean4-netsci-community-detection/peixoto2019", "lean4-netsci-community-detection/peixoto2020-latent-poisson", "lean4-netsci-community-detection/peixoto2020-merge-split", "lean4-netsci-community-detection/peixoto2021", "lean4-netsci-community-detection/zhang2020", "lean4-netsci-network-generation/lfr", "lean4-netsci-statistics/valles-catala2018"]
   },
   {
+   "name": "Karlsruhe Institute of Technology",
+   "earlier": ["Universität Karlsruhe (TH)"],
+   "other": ["Karlsruher Institut für Technologie"],
+   "ror": "https://ror.org/04t3en479",
+   "country": "DE",
+   "authors": [
+    [
+     17,
+     2016,
+     2016,
+     [1]
+    ],
+    [
+     101,
+     2008,
+     2008,
+     [0]
+    ],
+    [
+     255,
+     2008,
+     2008,
+     [0]
+    ],
+    [
+     221,
+     2016,
+     2016,
+     [1]
+    ],
+    [
+     129,
+     2008,
+     2008,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/brandes2008", "lean4-netsci-network-generation/sanders2016"]
+  },
+  {
    "name": "Leiden University",
    "earlier": [],
    "other": ["Universiteit Leiden"],
@@ -839,6 +833,46 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/leiden", "lean4-netsci-statistics/van-der-pas2018"]
+  },
+  {
+   "name": "Microsoft",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/00d0nc645",
+   "country": "US",
+   "authors": [
+    [
+     238,
+     2006,
+     2006,
+     [1]
+    ],
+    [
+     175,
+     2006,
+     2006,
+     [1]
+    ],
+    [
+     36,
+     2009,
+     2009,
+     [0]
+    ],
+    [
+     277,
+     2014,
+     2014,
+     [2]
+    ],
+    [
+     198,
+     2009,
+     2009,
+     [0]
+    ]
+   ],
+   "papers": ["lean4-netsci-community-detection/andersen2009", "lean4-netsci-random-graphs/lovasz2006", "lean4-netsci-statistics/yan2014"]
   },
   {
    "name": "Princeton University",
@@ -1591,34 +1625,6 @@
    "papers": ["lean4-netsci-statistics/rohe2014"]
   },
   {
-   "name": "Universität Karlsruhe (TH)",
-   "earlier": [],
-   "other": [],
-   "ror": null,
-   "country": "DE",
-   "authors": [
-    [
-     101,
-     2008,
-     2008,
-     [0]
-    ],
-    [
-     255,
-     2008,
-     2008,
-     [0]
-    ],
-    [
-     129,
-     2008,
-     2008,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-community-detection/brandes2008"]
-  },
-  {
    "name": "Aalto University",
    "earlier": [],
    "other": ["Aalto-yliopisto"],
@@ -1663,10 +1669,10 @@
    "papers": ["lean4-netsci-network-generation/fosdick2018", "lean4-netsci-statistics/hu2020"]
   },
   {
-   "name": "CENTAI",
+   "name": "CENTAI Institute S.p.A. (Italy)",
    "earlier": [],
    "other": [],
-   "ror": null,
+   "ror": "https://ror.org/0301n3s91",
    "country": "IT",
    "authors": [
     [
@@ -1886,7 +1892,7 @@
    "name": "Istituto Nazionale per la Fisica della Materia",
    "earlier": [],
    "other": [],
-   "ror": null,
+   "ror": "https://ror.org/02kswma64",
    "country": "IT",
    "authors": [
     [
@@ -1925,28 +1931,6 @@
     ]
    ],
    "papers": ["lean4-netsci-community-detection/karwa2024", "lean4-netsci-network-generation/polaris"]
-  },
-  {
-   "name": "Karlsruhe Institute of Technology",
-   "earlier": [],
-   "other": ["Karlsruher Institut für Technologie"],
-   "ror": "https://ror.org/04t3en479",
-   "country": "DE",
-   "authors": [
-    [
-     17,
-     2016,
-     2016,
-     [0]
-    ],
-    [
-     221,
-     2016,
-     2016,
-     [0]
-    ]
-   ],
-   "papers": ["lean4-netsci-network-generation/sanders2016"]
   },
   {
    "name": "Kyoto University",
@@ -2855,6 +2839,22 @@
    "papers": ["lean4-netsci-community-detection/brandes2008"]
   },
   {
+   "name": "Microsoft",
+   "earlier": [],
+   "other": [],
+   "ror": "https://ror.org/0521n7n83",
+   "country": "FR",
+   "authors": [
+    [
+     54,
+     2014,
+     2018,
+     [0, 1]
+    ]
+   ],
+   "papers": ["lean4-netsci-spectral/bordenave2018", "lean4-netsci-statistics/massoulie2014"]
+  },
+  {
    "name": "Mitre",
    "earlier": ["The MITRE Corporation"],
    "other": [],
@@ -3095,10 +3095,10 @@
    "papers": ["lean4-netsci-network-generation/steger1999"]
   },
   {
-   "name": "Televerkets Forskningsinstitutt",
-   "earlier": [],
+   "name": "Telenor (Norway)",
+   "earlier": ["Televerkets Forskningsinstitutt"],
    "other": [],
-   "ror": null,
+   "ror": "https://ror.org/02jsp2z03",
    "country": "NO",
    "authors": [
     [

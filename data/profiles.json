@@ -13,21 +13,21 @@
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 12,
      "country": "IT",
      "from": 2017,
      "to": 2021
     },
     {
      "name": "University of Bath",
-     "at": 69,
+     "at": 68,
      "country": "GB",
      "from": 2017,
      "to": 2021
     },
     {
      "name": "University of Bremen",
-     "at": 36,
+     "at": 37,
      "country": "DE",
      "from": 2012,
      "to": 2014
@@ -97,14 +97,14 @@
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 12,
      "country": "IT",
      "from": 2007,
      "to": 2012
     },
     {
      "name": "Bielefeld University",
-     "at": 81,
+     "at": 80,
      "country": "DE",
      "from": 2007,
      "to": 2007
@@ -118,7 +118,7 @@
    "institutions": [
     {
      "name": "University of Michigan",
-     "at": 16,
+     "at": 17,
      "country": "US",
      "from": 2002,
      "to": 2016
@@ -154,7 +154,7 @@
    "institutions": [
     {
      "name": "SGH Warsaw School of Economics",
-     "at": 60,
+     "at": 59,
      "country": "PL",
      "from": 2021,
      "to": 2026
@@ -169,14 +169,14 @@
    "institutions": [
     {
      "name": "Toronto Metropolitan University",
-     "at": 22,
+     "at": 23,
      "country": "CA",
      "from": 2021,
      "to": 2026
     },
     {
      "name": "SGH Warsaw School of Economics",
-     "at": 60,
+     "at": 59,
      "country": "PL",
      "from": 2025,
      "to": 2025
@@ -219,7 +219,7 @@
     },
     {
      "name": "University of New Mexico",
-     "at": 74,
+     "at": 73,
      "country": "US",
      "from": 2004,
      "to": 2009
@@ -231,14 +231,14 @@
    "institutions": [
     {
      "name": "University of Chicago",
-     "at": 71,
+     "at": 70,
      "country": "US",
      "from": 2017,
      "to": 2021
     },
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2015,
      "to": 2015
@@ -257,7 +257,7 @@
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 12,
      "country": "IT",
      "from": 2008,
      "to": 2012
@@ -271,7 +271,7 @@
    "institutions": [
     {
      "name": "University of Michigan",
-     "at": 16,
+     "at": 17,
      "country": "US",
      "from": 2011,
      "to": 2022
@@ -291,7 +291,7 @@
     },
     {
      "name": "University of New Mexico",
-     "at": 74,
+     "at": 73,
      "country": "US",
      "from": 2004,
      "to": 2011
@@ -311,21 +311,21 @@
     },
     {
      "name": "Howard Hughes Medical Institute",
-     "at": 96,
+     "at": 95,
      "country": "US",
      "from": 2011,
      "to": 2011
     },
     {
      "name": "Northwestern University",
-     "at": 57,
+     "at": 56,
      "country": "US",
      "from": 2011,
      "to": 2011
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 12,
      "country": "IT",
      "from": 2008,
      "to": 2008
@@ -345,14 +345,14 @@
    "institutions": [
     {
      "name": "Umeå University",
-     "at": 66,
+     "at": 65,
      "country": "SE",
      "from": 2009,
      "to": 2015
     },
     {
      "name": "University of Washington",
-     "at": 25,
+     "at": 26,
      "country": "US",
      "from": 2008,
      "to": 2008
@@ -367,14 +367,14 @@
    "institutions": [
     {
      "name": "University of Vienna",
-     "at": 37,
+     "at": 38,
      "country": "AT",
      "from": 2018,
      "to": 2020
     },
     {
      "name": "Karlsruhe Institute of Technology",
-     "at": 54,
+     "at": 13,
      "country": "DE",
      "from": 2016,
      "to": 2016
@@ -386,7 +386,7 @@
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2015,
      "to": 2018
@@ -398,7 +398,7 @@
    "institutions": [
     {
      "name": "Princeton University",
-     "at": 15,
+     "at": 16,
      "country": "US",
      "from": 2015,
      "to": 2018
@@ -418,7 +418,7 @@
     },
     {
      "name": "University of Washington",
-     "at": 25,
+     "at": 26,
      "country": "US",
      "from": 2008,
      "to": 2011
@@ -473,7 +473,7 @@
    "institutions": [
     {
      "name": "University of Vienna",
-     "at": 37,
+     "at": 38,
      "country": "AT",
      "from": 2018,
      "to": 2020
@@ -486,7 +486,7 @@
    "institutions": [
     {
      "name": "École Normale Supérieure - PSL",
-     "at": 77,
+     "at": 76,
      "country": "FR",
      "from": 2013,
      "to": 2014
@@ -514,7 +514,7 @@
    "institutions": [
     {
      "name": "Insper",
-     "at": 30,
+     "at": 31,
      "country": "BR",
      "from": 2024,
      "to": 2026
@@ -528,7 +528,7 @@
    "institutions": [
     {
      "name": "Massachusetts Institute of Technology",
-     "at": 31,
+     "at": 32,
      "country": "US",
      "from": 2018,
      "to": 2018
@@ -548,7 +548,7 @@
    "institutions": [
     {
      "name": "The University of Texas at Austin",
-     "at": 34,
+     "at": 35,
      "country": "US",
      "from": 2018,
      "to": 2018
@@ -576,7 +576,7 @@
    "institutions": [
     {
      "name": "University of Vienna",
-     "at": 37,
+     "at": 38,
      "country": "AT",
      "from": 2018,
      "to": 2020
@@ -589,14 +589,14 @@
    "institutions": [
     {
      "name": "Princeton University",
-     "at": 15,
+     "at": 16,
      "country": "US",
      "from": 2018,
      "to": 2018
     },
     {
      "name": "Australian National University",
-     "at": 80,
+     "at": 79,
      "country": "AU",
      "from": 2015,
      "to": 2015
@@ -634,7 +634,7 @@
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2016,
      "to": 2018
@@ -661,7 +661,7 @@
     },
     {
      "name": "Northeastern University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2010,
      "to": 2010
@@ -674,14 +674,14 @@
    "institutions": [
     {
      "name": "Pennsylvania State University",
-     "at": 32,
+     "at": 33,
      "country": "US",
      "from": 2007,
      "to": 2007
     },
     {
      "name": "University of Notre Dame",
-     "at": 75,
+     "at": 74,
      "country": "US",
      "from": 1999,
      "to": 1999
@@ -695,7 +695,7 @@
    "institutions": [
     {
      "name": "Insper",
-     "at": 30,
+     "at": 31,
      "country": "BR",
      "from": 2026,
      "to": 2026
@@ -708,14 +708,14 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
+     "at": 15,
      "country": "US",
      "from": 2009,
      "to": 2009
     },
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2006,
      "to": 2006
@@ -743,7 +743,7 @@
    "institutions": [
     {
      "name": "Insper",
-     "at": 30,
+     "at": 31,
      "country": "BR",
      "from": 2024,
      "to": 2024
@@ -757,14 +757,14 @@
    "institutions": [
     {
      "name": "Dalhousie University",
-     "at": 89,
+     "at": 88,
      "country": "CA",
      "from": 2026,
      "to": 2026
     },
     {
      "name": "Toronto Metropolitan University",
-     "at": 22,
+     "at": 23,
      "country": "CA",
      "from": 2025,
      "to": 2025
@@ -779,7 +779,7 @@
    "institutions": [
     {
      "name": "University of Ljubljana",
-     "at": 72,
+     "at": 71,
      "country": "SI",
      "from": 2003,
      "to": 2005
@@ -799,7 +799,7 @@
    "institutions": [
     {
      "name": "University of Barcelona",
-     "at": 68,
+     "at": 67,
      "country": "ES",
      "from": 2010,
      "to": 2012
@@ -826,14 +826,14 @@
    "institutions": [
     {
      "name": "Google",
-     "at": 93,
+     "at": 92,
      "country": "US",
      "from": 2011,
      "to": 2011
     },
     {
      "name": "Alcatel-Lucent",
-     "at": 78,
+     "at": 77,
      "country": "US",
      "from": 2009,
      "to": 2009
@@ -846,7 +846,7 @@
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2002,
      "to": 2006
@@ -860,7 +860,7 @@
    "institutions": [
     {
      "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
-     "at": 27,
+     "at": 28,
      "country": "HU",
      "from": 2017,
      "to": 2017
@@ -882,14 +882,14 @@
     },
     {
      "name": "Helsinki Institute for Information Technology",
-     "at": 28,
+     "at": 29,
      "country": "FI",
      "from": 2007,
      "to": 2007
     },
     {
      "name": "University of Helsinki",
-     "at": 24,
+     "at": 25,
      "country": "FI",
      "from": 2007,
      "to": 2007
@@ -902,7 +902,7 @@
    "institutions": [
     {
      "name": "Cornell University",
-     "at": 17,
+     "at": 18,
      "country": "US",
      "from": 2002,
      "to": 2004
@@ -921,7 +921,7 @@
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2010,
      "to": 2012
@@ -948,7 +948,7 @@
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2010,
      "to": 2012
@@ -976,7 +976,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2017,
      "to": 2022
@@ -1003,14 +1003,14 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
-     "country": "US",
+     "at": 102,
+     "country": "FR",
      "from": 2014,
      "to": 2018
     },
     {
      "name": "National Institute for Research in Digital Science and Technology",
-     "at": 56,
+     "at": 55,
      "country": "FR",
      "from": 2014,
      "to": 2018
@@ -1024,7 +1024,7 @@
    "institutions": [
     {
      "name": "Kyoto University",
-     "at": 55,
+     "at": 54,
      "country": "JP",
      "from": 1992,
      "to": 1996
@@ -1065,14 +1065,14 @@
     },
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 11,
      "country": "HU",
      "from": 2005,
      "to": 2023
     },
     {
      "name": "Hungarian Academy of Sciences",
-     "at": 29,
+     "at": 30,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -1085,7 +1085,7 @@
    "institutions": [
     {
      "name": "Cyprus University of Technology",
-     "at": 87,
+     "at": 86,
      "country": "CY",
      "from": 2012,
      "to": 2012
@@ -1105,7 +1105,7 @@
    "institutions": [
     {
      "name": "Texas A&M University",
-     "at": 33,
+     "at": 34,
      "country": "US",
      "from": 2019,
      "to": 2024
@@ -1117,7 +1117,7 @@
    "institutions": [
     {
      "name": "Illinois Institute of Technology",
-     "at": 98,
+     "at": 97,
      "country": "US",
      "from": 2024,
      "to": 2026
@@ -1160,7 +1160,7 @@
    "institutions": [
     {
      "name": "Hamilton College",
-     "at": 95,
+     "at": 94,
      "country": "US",
      "from": 2018,
      "to": 2020
@@ -1233,7 +1233,7 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 18,
+     "at": 19,
      "country": "US",
      "from": 2012,
      "to": 2012
@@ -1250,7 +1250,7 @@
    "institutions": [
     {
      "name": "University of Alaska Fairbanks",
-     "at": 67,
+     "at": 66,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -1262,7 +1262,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2026,
      "to": 2026
@@ -1286,7 +1286,7 @@
    "institutions": [
     {
      "name": "Umeå University",
-     "at": 66,
+     "at": 65,
      "country": "SE",
      "from": 2009,
      "to": 2009
@@ -1306,7 +1306,7 @@
     },
     {
      "name": "Texas A&M University",
-     "at": 33,
+     "at": 34,
      "country": "US",
      "from": 2025,
      "to": 2025
@@ -1326,7 +1326,7 @@
     },
     {
      "name": "Northeastern University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2010,
      "to": 2010
@@ -1337,7 +1337,7 @@
    "institutions": [
     {
      "name": "The University of Melbourne",
-     "at": 63,
+     "at": 62,
      "country": "AU",
      "from": 2010,
      "to": 2010
@@ -1350,7 +1350,7 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 11,
      "country": "HU",
      "from": 2023,
      "to": 2023
@@ -1365,14 +1365,14 @@
    "institutions": [
     {
      "name": "Massachusetts Institute of Technology",
-     "at": 31,
+     "at": 32,
      "country": "US",
      "from": 2016,
      "to": 2016
     },
     {
      "name": "Princeton University",
-     "at": 15,
+     "at": 16,
      "country": "US",
      "from": 2016,
      "to": 2016
@@ -1400,7 +1400,7 @@
    "institutions": [
     {
      "name": "University of Notre Dame",
-     "at": 75,
+     "at": 74,
      "country": "US",
      "from": 1999,
      "to": 1999
@@ -1413,7 +1413,7 @@
    "institutions": [
     {
      "name": "Imperial College London",
-     "at": 19,
+     "at": 20,
      "country": "GB",
      "from": 2010,
      "to": 2010
@@ -1458,7 +1458,7 @@
    "institutions": [
     {
      "name": "HUN-REN Wigner Research Centre for Physics",
-     "at": 94,
+     "at": 93,
      "country": "HU",
      "from": 2022,
      "to": 2022
@@ -1470,7 +1470,7 @@
    "institutions": [
     {
      "name": "Texas A&M University",
-     "at": 33,
+     "at": 34,
      "country": "US",
      "from": 2019,
      "to": 2019
@@ -1516,7 +1516,7 @@
    "institutions": [
     {
      "name": "University of Milano-Bicocca",
-     "at": 73,
+     "at": 72,
      "country": "IT",
      "from": 2008,
      "to": 2008
@@ -1547,7 +1547,7 @@
    "institutions": [
     {
      "name": "University of Bremen",
-     "at": 36,
+     "at": 37,
      "country": "DE",
      "from": 2006,
      "to": 2006
@@ -1560,14 +1560,14 @@
    "institutions": [
     {
      "name": "Centro Neurolesi Bonino Pulejo",
-     "at": 83,
+     "at": 82,
      "country": "IT",
      "from": 2018,
      "to": 2018
     },
     {
      "name": "TUD Dresden University of Technology",
-     "at": 62,
+     "at": 61,
      "country": "DE",
      "from": 2018,
      "to": 2018
@@ -1587,7 +1587,7 @@
     },
     {
      "name": "Sapienza University of Rome",
-     "at": 61,
+     "at": 60,
      "country": "IT",
      "from": 2004,
      "to": 2004
@@ -1639,7 +1639,7 @@
    "institutions": [
     {
      "name": "Pacific Northwest National Laboratory",
-     "at": 58,
+     "at": 57,
      "country": "US",
      "from": 2025,
      "to": 2025
@@ -1676,7 +1676,7 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 18,
+     "at": 19,
      "country": "US",
      "from": 2012,
      "to": 2012
@@ -1709,8 +1709,8 @@
    "openalex": "A5060646771",
    "institutions": [
     {
-     "name": "Universität Karlsruhe (TH)",
-     "at": 39,
+     "name": "Karlsruhe Institute of Technology",
+     "at": 13,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -1722,7 +1722,7 @@
    "institutions": [
     {
      "name": "Imperial College London",
-     "at": 19,
+     "at": 20,
      "country": "GB",
      "from": 2010,
      "to": 2010
@@ -1735,7 +1735,7 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 11,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -1748,7 +1748,7 @@
    "institutions": [
     {
      "name": "Toronto Metropolitan University",
-     "at": 22,
+     "at": 23,
      "country": "CA",
      "from": 2026,
      "to": 2026
@@ -1805,7 +1805,7 @@
    "institutions": [
     {
      "name": "Swiss Federal Institute of Technology in Lausanne",
-     "at": 21,
+     "at": 22,
      "country": "CH",
      "from": 2026,
      "to": 2026
@@ -1830,7 +1830,7 @@
    "institutions": [
     {
      "name": "UNSW Sydney",
-     "at": 65,
+     "at": 64,
      "country": "AU",
      "from": 2010,
      "to": 2010
@@ -1842,7 +1842,7 @@
    "institutions": [
     {
      "name": "University of Wisconsin–Madison",
-     "at": 38,
+     "at": 39,
      "country": "US",
      "from": 2014,
      "to": 2014
@@ -1854,7 +1854,7 @@
    "institutions": [
     {
      "name": "Hungarian Academy of Sciences",
-     "at": 29,
+     "at": 30,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -1879,7 +1879,7 @@
    "institutions": [
     {
      "name": "Czech Academy of Sciences, Institute of Mathematics",
-     "at": 88,
+     "at": 87,
      "country": "CZ",
      "from": 1973,
      "to": 1973
@@ -1893,7 +1893,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2004,
      "to": 2004
@@ -1908,7 +1908,7 @@
    "institutions": [
     {
      "name": "Colorado State University",
-     "at": 85,
+     "at": 84,
      "country": "US",
      "from": 2018,
      "to": 2018
@@ -1925,7 +1925,7 @@
    "institutions": [
     {
      "name": "Northeastern University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2019,
      "to": 2019
@@ -1937,7 +1937,7 @@
    "institutions": [
     {
      "name": "Florida State University",
-     "at": 91,
+     "at": 90,
      "country": "US",
      "from": 2019,
      "to": 2019
@@ -1968,7 +1968,7 @@
    "institutions": [
     {
      "name": "The University of Texas at Austin",
-     "at": 34,
+     "at": 35,
      "country": "US",
      "from": 2002,
      "to": 2002
@@ -2015,7 +2015,7 @@
    "institutions": [
     {
      "name": "Swiss Federal Institute of Technology in Lausanne",
-     "at": 21,
+     "at": 22,
      "country": "CH",
      "from": 2026,
      "to": 2026
@@ -2035,7 +2035,7 @@
     },
     {
      "name": "Pierre and Marie Curie University",
-     "at": 59,
+     "at": 58,
      "country": "FR",
      "from": 2008,
      "to": 2008
@@ -2048,14 +2048,14 @@
    "institutions": [
     {
      "name": "Catalan Institution for Research and Advanced Studies",
-     "at": 82,
+     "at": 81,
      "country": "ES",
      "from": 2018,
      "to": 2018
     },
     {
      "name": "Universitat Rovira i Virgili",
-     "at": 35,
+     "at": 36,
      "country": "ES",
      "from": 2018,
      "to": 2018
@@ -2067,8 +2067,8 @@
    "openalex": "A5067676371",
    "institutions": [
     {
-     "name": "Universität Karlsruhe (TH)",
-     "at": 39,
+     "name": "Karlsruhe Institute of Technology",
+     "at": 13,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -2081,7 +2081,7 @@
    "institutions": [
     {
      "name": "Los Alamos National Laboratory",
-     "at": 100,
+     "at": 99,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -2093,7 +2093,7 @@
    "institutions": [
     {
      "name": "Northwestern University",
-     "at": 57,
+     "at": 56,
      "country": "US",
      "from": 1962,
      "to": 1962
@@ -2113,7 +2113,7 @@
    "institutions": [
     {
      "name": "Pacific Northwest National Laboratory",
-     "at": 58,
+     "at": 57,
      "country": "US",
      "from": 2025,
      "to": 2025
@@ -2125,7 +2125,7 @@
    "institutions": [
     {
      "name": "Princeton University",
-     "at": 15,
+     "at": 16,
      "country": "US",
      "from": 2016,
      "to": 2016
@@ -2190,7 +2190,7 @@
    "institutions": [
     {
      "name": "Educational Testing Service",
-     "at": 90,
+     "at": 89,
      "country": "US",
      "from": 1983,
      "to": 1983
@@ -2213,7 +2213,7 @@
    "institutions": [
     {
      "name": "Central China Normal University",
-     "at": 26,
+     "at": 27,
      "country": "CN",
      "from": 2020,
      "to": 2020
@@ -2262,7 +2262,7 @@
    "institutions": [
     {
      "name": "Kyoto University",
-     "at": 55,
+     "at": 54,
      "country": "JP",
      "from": 1992,
      "to": 1992
@@ -2321,14 +2321,14 @@
    "institutions": [
     {
      "name": "Tsinghua University",
-     "at": 64,
+     "at": 63,
      "country": "CN",
      "from": 2008,
      "to": 2008
     },
     {
      "name": "University of California, Riverside",
-     "at": 70,
+     "at": 69,
      "country": "US",
      "from": 2008,
      "to": 2008
@@ -2352,7 +2352,7 @@
    "institutions": [
     {
      "name": "University of Michigan",
-     "at": 16,
+     "at": 17,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -2377,7 +2377,7 @@
    "institutions": [
     {
      "name": "Institute of Science Tokyo",
-     "at": 99,
+     "at": 98,
      "country": "JP",
      "from": 2015,
      "to": 2015
@@ -2415,7 +2415,7 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 11,
      "country": "HU",
      "from": 2023,
      "to": 2023
@@ -2427,7 +2427,7 @@
    "institutions": [
     {
      "name": "Pennsylvania State University",
-     "at": 32,
+     "at": 33,
      "country": "US",
      "from": 2007,
      "to": 2007
@@ -2440,7 +2440,7 @@
    "institutions": [
     {
      "name": "Swiss Federal Institute of Technology in Lausanne",
-     "at": 21,
+     "at": 22,
      "country": "CH",
      "from": 2026,
      "to": 2026
@@ -2460,7 +2460,7 @@
     },
     {
      "name": "Imperial College London",
-     "at": 19,
+     "at": 20,
      "country": "GB",
      "from": 2008,
      "to": 2008
@@ -2505,7 +2505,7 @@
     },
     {
      "name": "Université Paris Cité",
-     "at": 76,
+     "at": 75,
      "country": "FR",
      "from": 2006,
      "to": 2006
@@ -2520,7 +2520,7 @@
    "institutions": [
     {
      "name": "University of Washington",
-     "at": 25,
+     "at": 26,
      "country": "US",
      "from": 2014,
      "to": 2014
@@ -2545,14 +2545,14 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 18,
+     "at": 19,
      "country": "US",
      "from": 2010,
      "to": 2010
     },
     {
      "name": "Northeastern University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2010,
      "to": 2010
@@ -2589,14 +2589,14 @@
    "institutions": [
     {
      "name": "National Institute for Research in Digital Science and Technology",
-     "at": 56,
+     "at": 55,
      "country": "FR",
      "from": 2018,
      "to": 2018
     },
     {
      "name": "École Normale Supérieure - PSL",
-     "at": 77,
+     "at": 76,
      "country": "FR",
      "from": 2018,
      "to": 2018
@@ -2623,7 +2623,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2020,
      "to": 2020
@@ -2648,7 +2648,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2026,
      "to": 2026
@@ -2667,7 +2667,7 @@
     },
     {
      "name": "Sapienza University of Rome",
-     "at": 61,
+     "at": 60,
      "country": "IT",
      "from": 2004,
      "to": 2004
@@ -2679,7 +2679,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 9,
      "country": "US",
      "from": 2020,
      "to": 2020
@@ -2694,7 +2694,7 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
+     "at": 15,
      "country": "US",
      "from": 2006,
      "to": 2006
@@ -2708,7 +2708,7 @@
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2002,
      "to": 2002
@@ -2720,7 +2720,7 @@
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2015,
      "to": 2015
@@ -2735,7 +2735,7 @@
    "institutions": [
     {
      "name": "Max Planck Institute for Biological Cybernetics",
-     "at": 101,
+     "at": 100,
      "country": "DE",
      "from": 2007,
      "to": 2007
@@ -2746,7 +2746,7 @@
    "institutions": [
     {
      "name": "University of California, Riverside",
-     "at": 70,
+     "at": 69,
      "country": "US",
      "from": 2021,
      "to": 2021
@@ -2774,14 +2774,14 @@
    "institutions": [
     {
      "name": "Helsinki Institute for Information Technology",
-     "at": 28,
+     "at": 29,
      "country": "FI",
      "from": 2007,
      "to": 2007
     },
     {
      "name": "University of Helsinki",
-     "at": 24,
+     "at": 25,
      "country": "FI",
      "from": 2007,
      "to": 2007
@@ -2805,7 +2805,7 @@
    "institutions": [
     {
      "name": "University of Washington",
-     "at": 25,
+     "at": 26,
      "country": "US",
      "from": 2007,
      "to": 2007
@@ -2820,7 +2820,7 @@
    "institutions": [
     {
      "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
-     "at": 27,
+     "at": 28,
      "country": "HU",
      "from": 2017,
      "to": 2017
@@ -2834,7 +2834,7 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 18,
+     "at": 19,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -2868,7 +2868,7 @@
    "openalex": "A5041680508",
    "institutions": [
     {
-     "name": "CENTAI",
+     "name": "CENTAI Institute S.p.A. (Italy)",
      "at": 42,
      "country": "IT",
      "from": 2025,
@@ -2882,7 +2882,7 @@
    "institutions": [
     {
      "name": "TUD Dresden University of Technology",
-     "at": 62,
+     "at": 61,
      "country": "DE",
      "from": 2018,
      "to": 2018
@@ -2909,7 +2909,7 @@
    "institutions": [
     {
      "name": "Max Planck Institute of Molecular Plant Physiology",
-     "at": 102,
+     "at": 101,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -2936,7 +2936,7 @@
    "institutions": [
     {
      "name": "University of Helsinki",
-     "at": 24,
+     "at": 25,
      "country": "FI",
      "from": 2022,
      "to": 2022
@@ -2950,7 +2950,7 @@
    "institutions": [
     {
      "name": "Toronto Metropolitan University",
-     "at": 22,
+     "at": 23,
      "country": "CA",
      "from": 2022,
      "to": 2022
@@ -3008,7 +3008,7 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
+     "at": 15,
      "country": "US",
      "from": 2009,
      "to": 2009
@@ -3028,7 +3028,7 @@
     },
     {
      "name": "Université Paris Cité",
-     "at": 76,
+     "at": 75,
      "country": "FR",
      "from": 2006,
      "to": 2006
@@ -3041,7 +3041,7 @@
    "openalex": "A5071915935",
    "institutions": [
     {
-     "name": "CENTAI",
+     "name": "CENTAI Institute S.p.A. (Italy)",
      "at": 42,
      "country": "IT",
      "from": 2025,
@@ -3054,7 +3054,7 @@
    "institutions": [
     {
      "name": "Central China Normal University",
-     "at": 26,
+     "at": 27,
      "country": "CN",
      "from": 2020,
      "to": 2020
@@ -3073,7 +3073,7 @@
    "institutions": [
     {
      "name": "University of Wisconsin–Madison",
-     "at": 38,
+     "at": 39,
      "country": "US",
      "from": 2014,
      "to": 2014
@@ -3096,7 +3096,7 @@
    "institutions": [
     {
      "name": "Pennsylvania State University",
-     "at": 32,
+     "at": 33,
      "country": "US",
      "from": 2007,
      "to": 2007
@@ -3133,7 +3133,7 @@
    "institutions": [
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 12,
      "country": "IT",
      "from": 2011,
      "to": 2011
@@ -3158,7 +3158,7 @@
    "institutions": [
     {
      "name": "Massachusetts Institute of Technology",
-     "at": 31,
+     "at": 32,
      "country": "US",
      "from": 1971,
      "to": 1971
@@ -3179,7 +3179,7 @@
     },
     {
      "name": "Pierre and Marie Curie University",
-     "at": 59,
+     "at": 58,
      "country": "FR",
      "from": 1995,
      "to": 1995
@@ -3190,7 +3190,7 @@
    "institutions": [
     {
      "name": "University of Bremen",
-     "at": 36,
+     "at": 37,
      "country": "DE",
      "from": 2006,
      "to": 2006
@@ -3216,7 +3216,7 @@
    "institutions": [
     {
      "name": "University of Alaska Fairbanks",
-     "at": 67,
+     "at": 66,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -3231,7 +3231,7 @@
    "institutions": [
     {
      "name": "Amherst College",
-     "at": 79,
+     "at": 78,
      "country": "US",
      "from": 2025,
      "to": 2025
@@ -3244,7 +3244,7 @@
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 23,
+     "at": 24,
      "country": "GB",
      "from": 2001,
      "to": 2001
@@ -3257,7 +3257,7 @@
    "institutions": [
     {
      "name": "IBM Research - Almaden",
-     "at": 97,
+     "at": 96,
      "country": "US",
      "from": 1978,
      "to": 1978
@@ -3270,7 +3270,7 @@
    "institutions": [
     {
      "name": "University of Wisconsin–Madison",
-     "at": 38,
+     "at": 39,
      "country": "US",
      "from": 2014,
      "to": 2014
@@ -3297,7 +3297,7 @@
    "institutions": [
     {
      "name": "Universitat Rovira i Virgili",
-     "at": 35,
+     "at": 36,
      "country": "ES",
      "from": 2018,
      "to": 2018
@@ -3309,7 +3309,7 @@
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 23,
+     "at": 24,
      "country": "GB",
      "from": 2015,
      "to": 2015
@@ -3324,7 +3324,7 @@
    "institutions": [
     {
      "name": "Karlsruhe Institute of Technology",
-     "at": 54,
+     "at": 13,
      "country": "DE",
      "from": 2016,
      "to": 2016
@@ -3337,7 +3337,7 @@
    "institutions": [
     {
      "name": "Princeton University",
-     "at": 15,
+     "at": 16,
      "country": "US",
      "from": 2015,
      "to": 2015
@@ -3362,7 +3362,7 @@
    "institutions": [
     {
      "name": "University of Barcelona",
-     "at": 68,
+     "at": 67,
      "country": "ES",
      "from": 2012,
      "to": 2012
@@ -3446,7 +3446,7 @@
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -3459,7 +3459,7 @@
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 10,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -3483,7 +3483,7 @@
    "openalex": "A5026406330",
    "institutions": [
     {
-     "name": "Televerkets Forskningsinstitutt",
+     "name": "Telenor (Norway)",
      "at": 118,
      "country": "NO",
      "from": 1997,
@@ -3495,7 +3495,7 @@
    "institutions": [
     {
      "name": "The University of Texas at Austin",
-     "at": 34,
+     "at": 35,
      "country": "US",
      "from": 2002,
      "to": 2002
@@ -3508,7 +3508,7 @@
    "institutions": [
     {
      "name": "Cornell University",
-     "at": 17,
+     "at": 18,
      "country": "US",
      "from": 1998,
      "to": 1998
@@ -3519,7 +3519,7 @@
    "institutions": [
     {
      "name": "Tsinghua University",
-     "at": 64,
+     "at": 63,
      "country": "CN",
      "from": 2021,
      "to": 2021
@@ -3532,7 +3532,7 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
+     "at": 15,
      "country": "US",
      "from": 2006,
      "to": 2006
@@ -3560,7 +3560,7 @@
    "institutions": [
     {
      "name": "Cornell University",
-     "at": 17,
+     "at": 18,
      "country": "US",
      "from": 1972,
      "to": 1972
@@ -3573,7 +3573,7 @@
    "institutions": [
     {
      "name": "Swiss Federal Institute of Technology in Lausanne",
-     "at": 21,
+     "at": 22,
      "country": "CH",
      "from": 2026,
      "to": 2026
@@ -3622,14 +3622,14 @@
    "institutions": [
     {
      "name": "Helsinki Institute for Information Technology",
-     "at": 28,
+     "at": 29,
      "country": "FI",
      "from": 2007,
      "to": 2007
     },
     {
      "name": "University of Helsinki",
-     "at": 24,
+     "at": 25,
      "country": "FI",
      "from": 2007,
      "to": 2007
@@ -3641,7 +3641,7 @@
    "institutions": [
     {
      "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
-     "at": 27,
+     "at": 28,
      "country": "HU",
      "from": 2001,
      "to": 2001
@@ -3692,7 +3692,7 @@
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 8,
      "country": "US",
      "from": 2010,
      "to": 2010
@@ -3705,7 +3705,7 @@
    "institutions": [
     {
      "name": "Universitat Rovira i Virgili",
-     "at": 35,
+     "at": 36,
      "country": "ES",
      "from": 2018,
      "to": 2018
@@ -3719,7 +3719,7 @@
    "institutions": [
     {
      "name": "University of Milano-Bicocca",
-     "at": 73,
+     "at": 72,
      "country": "IT",
      "from": 2008,
      "to": 2008
@@ -3732,7 +3732,7 @@
    "institutions": [
     {
      "name": "University of Michigan",
-     "at": 16,
+     "at": 17,
      "country": "US",
      "from": 2017,
      "to": 2017
@@ -3745,14 +3745,14 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 11,
      "country": "HU",
      "from": 2005,
      "to": 2005
     },
     {
      "name": "Hungarian Academy of Sciences",
-     "at": 29,
+     "at": 30,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -3763,7 +3763,7 @@
    "institutions": [
     {
      "name": "UNSW Sydney",
-     "at": 65,
+     "at": 64,
      "country": "AU",
      "from": 2010,
      "to": 2010
@@ -3774,8 +3774,8 @@
    "openalex": "A5045460793",
    "institutions": [
     {
-     "name": "Universität Karlsruhe (TH)",
-     "at": 39,
+     "name": "Karlsruhe Institute of Technology",
+     "at": 13,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -3787,7 +3787,7 @@
    "institutions": [
     {
      "name": "Freie Universität Berlin",
-     "at": 92,
+     "at": 91,
      "country": "DE",
      "from": 1997,
      "to": 1997
@@ -3813,7 +3813,7 @@
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 23,
+     "at": 24,
      "country": "GB",
      "from": 2015,
      "to": 2015
@@ -3837,14 +3837,14 @@
    "institutions": [
     {
      "name": "Columbia University",
-     "at": 86,
+     "at": 85,
      "country": "US",
      "from": 1998,
      "to": 1998
     },
     {
      "name": "Cornell University",
-     "at": 17,
+     "at": 18,
      "country": "US",
      "from": 1998,
      "to": 1998
@@ -3918,7 +3918,7 @@
    "institutions": [
     {
      "name": "The University of Melbourne",
-     "at": 63,
+     "at": 62,
      "country": "AU",
      "from": 1999,
      "to": 1999
@@ -3931,7 +3931,7 @@
    "institutions": [
     {
      "name": "Imperial College London",
-     "at": 19,
+     "at": 20,
      "country": "GB",
      "from": 2010,
      "to": 2010
@@ -3943,7 +3943,7 @@
    "institutions": [
     {
      "name": "Citadel",
-     "at": 84,
+     "at": 83,
      "country": "US",
      "from": 2024,
      "to": 2024
@@ -3956,7 +3956,7 @@
    "institutions": [
     {
      "name": "Central China Normal University",
-     "at": 26,
+     "at": 27,
      "country": "CN",
      "from": 2020,
      "to": 2020
@@ -3993,7 +3993,7 @@
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 23,
+     "at": 24,
      "country": "GB",
      "from": 2015,
      "to": 2015
@@ -4013,7 +4013,7 @@
     },
     {
      "name": "University of Ljubljana",
-     "at": 72,
+     "at": 71,
      "country": "SI",
      "from": 2003,
      "to": 2003
@@ -4031,7 +4031,7 @@
     },
     {
      "name": "University of Bath",
-     "at": 69,
+     "at": 68,
      "country": "GB",
      "from": 2020,
      "to": 2020
@@ -4055,7 +4055,7 @@
    "institutions": [
     {
      "name": "University of Michigan",
-     "at": 16,
+     "at": 17,
      "country": "US",
      "from": 2012,
      "to": 2012
@@ -4067,7 +4067,7 @@
    "institutions": [
     {
      "name": "Microsoft",
-     "at": 8,
+     "at": 15,
      "country": "US",
      "from": 2014,
      "to": 2014
@@ -4078,7 +4078,7 @@
    "institutions": [
     {
      "name": "University of Chicago",
-     "at": 71,
+     "at": 70,
      "country": "US",
      "from": 2021,
      "to": 2021
