@@ -173,21 +173,118 @@
    "text": "Whether there exists a most comprehensive regular curve, that is, a regular curve containing a homeomorphic image of every regular curve.",
    "kind": "theoretical",
    "tag": "problem",
-   "at": "Section II (Über umfassendste Kurven), p. 107"
+   "state": "solved",
+   "at": "Section II (Über umfassendste Kurven), p. 107",
+   "answer": "Nöbeling (1931) answers the question in the negative: for every regular one-dimensional space there is a regular curve that is homeomorphic to no subset of it.",
+   "by": [
+    {
+     "relation": "resolution",
+     "scope": "Settles Menger's question in the negative: there is no regular curve that contains a homeomorphic image of every regular curve.",
+     "publication": "published",
+     "check": "unchecked",
+     "works": [
+      {
+       "title": "Über regulär-eindimensionale Räume",
+       "url": "https://doi.org/10.1007/BF01457922",
+       "authors": "G. Nöbeling",
+       "year": "1931",
+       "shows": "Proves that every regular one-dimensional space $R$ misses some regular curve, that is, a regular curve homeomorphic to no subset of $R$, and concludes that there is no universal regular curve; the footnote names Menger's question of p. 107."
+      }
+     ],
+     "stages": {}
+    }
+   ]
   },
   {
    "id": "menger1927.4",
    "text": "Whether, at least for certain n, there exist most comprehensive curves of order n, that is, curves of order n containing a homeomorphic image of every curve of order n.",
    "kind": "theoretical",
    "tag": "problem",
-   "at": "Section II (Über umfassendste Kurven), p. 107"
+   "state": "partial",
+   "at": "Section II (Über umfassendste Kurven), p. 107",
+   "answer": "Nöbeling (1930, 1931) sketches proofs that for every n some regular curve contains a homeomorphic image of every curve of order at most n, and states no order for it. Menger's book Kurventheorie (1932, p. 369) states that there is such a curve of an order f(n) that depends on n alone, and refers to the note of 1931, which does not say this. The book lists as unsolved whether f(n) = n is possible, for every n or for certain n, and suspects 2n - 2 to be the least order. For n = 2 the circle is of order n.",
+   "by": [
+    {
+     "relation": "partial_answer",
+     "scope": "States, for every $n$, that a curve of some finite order $f(n)$ contains all curves of order at most $n$; the source cited for it does not give the order. Whether $f(n) = n$ is possible for $n \\ge 3$ is not determined.",
+     "publication": "published",
+     "check": "unchecked",
+     "works": [
+      {
+       "title": "Kurventheorie",
+       "url": "https://archive.org/details/kurventheorie0000meng",
+       "authors": "K. Menger",
+       "year": "1932",
+       "shows": "States the result with the function $f$, without a proof, and refers to Nöbeling's note of 1931. The least such function is called unknown, with a certain probability for $f(n) = 2n - 2$."
+      },
+      {
+       "title": "Eine reguläre Kurve, die jede Kurve beschränkter Ordnung topologisch enthält",
+       "url": "https://zbmath.org/2557733",
+       "authors": "G. Nöbeling",
+       "year": "1931",
+       "shows": "The note to which the book refers. It sketches a proof that for every $n$ a regular curve contains a homeomorphic image of every curve of order at most $n$, and states no order for this curve."
+      }
+     ],
+     "stages": {}
+    },
+    {
+     "relation": "partial_answer",
+     "scope": "Gives, for every $n$, a regular curve that contains all regular curves of order at most $n$, and a curve of order $n$ with this property for $n = 2$, the circle. Whether a curve of order $n$ contains all curves of order $n$ is not determined for $n \\ge 3$.",
+     "publication": "published",
+     "check": "unchecked",
+     "works": [
+      {
+       "title": "Über Universalkurven endlicher Ordnung",
+       "url": "https://zbmath.org/2564366",
+       "authors": "G. Nöbeling",
+       "year": "1930",
+       "shows": "States the theorem and sketches a proof: $K_n$ is a quotient of an intersection of finite unions of polyhedra in the unit cube, in which the decompositions of a given curve of order at most $n$ are realized step by step. The note says nothing of the order of $K_n$ for $n > 2$."
+      },
+      {
+       "title": "Eine reguläre Kurve, die jede Kurve beschränkter Ordnung topologisch enthält",
+       "url": "https://zbmath.org/2557733",
+       "authors": "G. Nöbeling",
+       "year": "1931",
+       "shows": "Sketches a proof of the same, by decompositions whose number of pieces and of common points at step $k$ are bounded by functions of $n$ and $k$, and a regular curve that contains the curves of order at most $n$ for all $n$ together. It states no order for these curves."
+      }
+     ],
+     "stages": {}
+    }
+   ]
   },
   {
    "id": "menger1927.5",
    "text": "Whether the Sierpiński triangle curve contains a homeomorphic image of every plane curve of order 3.",
    "kind": "theoretical",
    "tag": "problem",
-   "at": "Section II (Über umfassendste Kurven), p. 107"
+   "state": "solved",
+   "at": "Section II (Über umfassendste Kurven), p. 107",
+   "answer": "Sieczka (1931) answers the question in the negative: the triangle curve does not contain all plane curves of order at most 3. Menger's book Kurventheorie (1932, p. 369) cites the result.",
+   "by": [
+    {
+     "relation": "resolution",
+     "scope": "Settles the question in the negative: some plane curve of order at most $3$ has no homeomorphic image in the triangle curve.",
+     "publication": "published",
+     "check": "unchecked",
+     "works": [
+      {
+       "title": "Sur la courbe de M. Sierpiński",
+       "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094234_1930_001",
+       "authors": "F. Sieczka",
+       "year": "1931",
+       "shows": "Proves that the triangle curve contains no homeomorphic image of a curve $C_n$, $n > 4$: a chain of $n$ disjoint simple closed curves in the plane in which three disjoint arcs join each two consecutive ones, with ends that alternate on the intermediate ones. Such a curve is of order $3$. A remark states the same for $n > 2$ without a proof. The lecture that announced the result (Annales 8 (1930), 324) is reviewed at https://zbmath.org/2564353."
+      },
+      {
+       "title": "Kurventheorie",
+       "url": "https://archive.org/details/kurventheorie0000meng",
+       "authors": "K. Menger",
+       "year": "1932",
+       "shows": "States that the triangle curve does not contain all plane curves of order $3$, with reference to Sieczka."
+      }
+     ],
+     "stages": {}
+    }
+   ]
   },
   {
    "id": "menger1927.6",

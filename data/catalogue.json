@@ -132,7 +132,7 @@
      "year": "2004",
      "title": "Finding and evaluating community structure in networks",
      "url": "https://doi.org/10.1103/PhysRevE.69.026113",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -144,7 +144,7 @@
      "year": "2004",
      "title": "Defining and identifying communities in networks",
      "url": "https://doi.org/10.1073/pnas.0400054101",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "guimera2004",
@@ -155,7 +155,7 @@
      "year": "2004",
      "title": "Modularity from fluctuations in random graphs and complex networks",
      "url": "https://doi.org/10.1103/PhysRevE.70.025101",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "reichardt2004",
@@ -189,7 +189,8 @@
      "year": "2007",
      "title": "Resolution limit in community detection",
      "url": "https://doi.org/10.1073/pnas.0605965104",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "9ac0f53369bd64a26cc407a3e5b8deab47201d73",
      "starred": true
     },
     {
@@ -212,7 +213,7 @@
      "year": "2008",
      "title": "On Modularity Clustering",
      "url": "https://doi.org/10.1109/TKDE.2007.190689",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -246,7 +247,7 @@
      "year": "2011",
      "title": "Narrow scope for resolution-limit-free community detection",
      "url": "https://doi.org/10.1103/PhysRevE.84.016114",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "lancichinetti2011",
@@ -403,7 +404,8 @@
      "year": "2008",
      "title": "Fast unfolding of communities in large networks",
      "url": "https://doi.org/10.1088/1742-5468/2008/10/P10008",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "c3c4e3ca54344d798532183136a172e7b161e61e",
      "starred": true
     },
     {
@@ -427,7 +429,8 @@
      "year": "2019",
      "title": "From Louvain to Leiden: guaranteeing well-connected communities",
      "url": "https://doi.org/10.1038/s41598-019-41695-z",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "0c00300354115f77f58438b397aeb5aa6825d890",
      "starred": true
     },
     {
@@ -733,7 +736,7 @@
      "year": "2005",
      "title": "Comparing community structure identification",
      "url": "https://doi.org/10.1088/1742-5468/2005/09/p09008",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "meila2005",
@@ -4515,7 +4518,9 @@
      "year": "1978",
      "title": "Modeling by shortest data description",
      "url": "https://doi.org/10.1016/0005-1098(78)90005-5",
-     "status": "todo",
+     "status": "formalized",
+     "repo": "vltanh/lean4-rissanen1978",
+     "commit": "1b00f72ad8272af9be03b73611a27073f50d3882",
      "starred": true
     },
     {
