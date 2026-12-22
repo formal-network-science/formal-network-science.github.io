@@ -716,9 +716,20 @@
      "status": "todo"
     },
     {
-     "id": "hubert1985",
+     "id": "fowlkes1983",
      "family": 5,
      "order": 2,
+     "kind": "theory+method",
+     "authors": "Fowlkes, Mallows",
+     "year": "1983",
+     "title": "A Method for Comparing Two Hierarchical Clusterings",
+     "url": "https://doi.org/10.1080/01621459.1983.10478008",
+     "status": "todo"
+    },
+    {
+     "id": "hubert1985",
+     "family": 5,
+     "order": 3,
      "kind": "theory",
      "authors": "Hubert, Arabie",
      "year": "1985",
@@ -730,7 +741,7 @@
     {
      "id": "danon2005",
      "family": 5,
-     "order": 3,
+     "order": 4,
      "kind": "empirical",
      "authors": "Danon, Díaz-Guilera, Duch, Arenas",
      "year": "2005",
@@ -741,7 +752,7 @@
     {
      "id": "meila2005",
      "family": 5,
-     "order": 4,
+     "order": 5,
      "kind": "theory",
      "authors": "Meilă",
      "year": "2005",
@@ -752,7 +763,7 @@
     {
      "id": "meila2007",
      "family": 5,
-     "order": 5,
+     "order": 6,
      "kind": "theory",
      "authors": "Meilă",
      "year": "2007",
@@ -764,7 +775,7 @@
     {
      "id": "lancichinetti2009",
      "family": 5,
-     "order": 6,
+     "order": 7,
      "kind": "empirical",
      "authors": "Lancichinetti, Fortunato",
      "year": "2009",
@@ -775,7 +786,7 @@
     {
      "id": "leskovec2009",
      "family": 5,
-     "order": 7,
+     "order": 8,
      "kind": "empirical",
      "authors": "Leskovec, Lang, Dasgupta, Mahoney",
      "year": "2009",
@@ -786,7 +797,7 @@
     {
      "id": "vinh2009",
      "family": 5,
-     "order": 8,
+     "order": 9,
      "kind": "theory",
      "authors": "Vinh, Epps, Bailey",
      "year": "2009",
@@ -797,7 +808,7 @@
     {
      "id": "vinh2010",
      "family": 5,
-     "order": 9,
+     "order": 10,
      "kind": "theory",
      "authors": "Vinh, Epps, Bailey",
      "year": "2010",
@@ -808,7 +819,7 @@
     {
      "id": "fortunato2010",
      "family": 5,
-     "order": 10,
+     "order": 11,
      "kind": "survey",
      "authors": "Fortunato",
      "year": "2010",
@@ -820,7 +831,7 @@
     {
      "id": "hric2014",
      "family": 5,
-     "order": 11,
+     "order": 12,
      "kind": "empirical",
      "authors": "Hric, Darst, Fortunato",
      "year": "2014",
@@ -831,7 +842,7 @@
     {
      "id": "yang2015",
      "family": 5,
-     "order": 12,
+     "order": 13,
      "kind": "empirical",
      "authors": "Yang, Leskovec",
      "year": "2015",
@@ -842,7 +853,7 @@
     {
      "id": "fortunato2016",
      "family": 5,
-     "order": 13,
+     "order": 14,
      "kind": "survey",
      "authors": "Fortunato, Hric",
      "year": "2016",
@@ -853,7 +864,7 @@
     {
      "id": "yang2016",
      "family": 5,
-     "order": 14,
+     "order": 15,
      "kind": "empirical",
      "authors": "Yang, Algesheimer, Tessone",
      "year": "2016",
@@ -864,7 +875,7 @@
     {
      "id": "peel2017",
      "family": 5,
-     "order": 15,
+     "order": 16,
      "kind": "theory+empirical",
      "authors": "Peel, Larremore, Clauset",
      "year": "2017",
@@ -876,7 +887,7 @@
     {
      "id": "gates2019",
      "family": 5,
-     "order": 16,
+     "order": 17,
      "kind": "theory+method",
      "authors": "Gates, Wood, Hetrick, Ahn",
      "year": "2019",
@@ -887,7 +898,7 @@
     {
      "id": "newman2020",
      "family": 5,
-     "order": 17,
+     "order": 18,
      "kind": "theory+method",
      "authors": "Newman, Cantwell, Young",
      "year": "2020",
@@ -898,7 +909,7 @@
     {
      "id": "gosgens2021",
      "family": 5,
-     "order": 18,
+     "order": 19,
      "kind": "theory",
      "authors": "Gösgens, Tikhonov, Prokhorenkova",
      "year": "2021",
@@ -909,7 +920,7 @@
     {
      "id": "vaca-ramirez2022",
      "family": 5,
-     "order": 19,
+     "order": 20,
      "kind": "empirical",
      "authors": "Vaca-Ramírez, Peixoto",
      "year": "2022",
@@ -920,7 +931,7 @@
     {
      "id": "fortunato2022",
      "family": 5,
-     "order": 20,
+     "order": 21,
      "kind": "survey",
      "authors": "Fortunato, Newman",
      "year": "2022",
@@ -931,7 +942,7 @@
     {
      "id": "peixoto2023-descriptive",
      "family": 5,
-     "order": 21,
+     "order": 22,
      "kind": "survey",
      "authors": "Peixoto",
      "year": "2023",
@@ -942,7 +953,7 @@
     {
      "id": "karwa2024",
      "family": 5,
-     "order": 22,
+     "order": 23,
      "kind": "theory+method",
      "authors": "Karwa et al.",
      "year": "2024",
@@ -951,9 +962,21 @@
      "status": "todo"
     },
     {
-     "id": "flake2004",
+     "id": "hcs",
      "family": 6,
      "order": 1,
+     "short": "HCS",
+     "kind": "theory+algorithm",
+     "authors": "Hartuv, Shamir",
+     "year": "2000",
+     "title": "A clustering algorithm based on graph connectivity",
+     "url": "https://doi.org/10.1016/S0020-0190(00)00142-3",
+     "status": "todo"
+    },
+    {
+     "id": "flake2004",
+     "family": 6,
+     "order": 2,
      "kind": "theory+algorithm",
      "authors": "Flake, Tarjan, Tsioutsiouliklis",
      "year": "2004",
@@ -964,7 +987,7 @@
     {
      "id": "cm",
      "family": 6,
-     "order": 2,
+     "order": 3,
      "short": "CM",
      "kind": "method+empirical",
      "authors": "Park et al.",
@@ -977,7 +1000,7 @@
     {
      "id": "cm-plus-plus",
      "family": 6,
-     "order": 3,
+     "order": 4,
      "short": "CM++",
      "kind": "method",
      "authors": "Ramavarapu et al.",
@@ -989,7 +1012,7 @@
     {
      "id": "wcc",
      "family": 6,
-     "order": 4,
+     "order": 5,
      "short": "WCC",
      "kind": "method+empirical",
      "authors": "Park et al.",
@@ -1001,18 +1024,18 @@
     {
      "id": "dindoost2025",
      "family": 6,
-     "order": 5,
+     "order": 6,
      "kind": "method",
      "authors": "Dindoost et al.",
-     "year": "2025",
+     "year": "2026",
      "title": "On the Optimization of Methods for Establishing Well-Connected Communities",
-     "url": "https://arxiv.org/abs/2509.02590",
+     "url": "https://doi.org/10.1007/978-3-032-16719-4_4",
      "status": "todo"
     },
     {
      "id": "vu-le2026-sbm",
      "family": 6,
-     "order": 6,
+     "order": 7,
      "kind": "empirical",
      "authors": "Vu-Le, Park, Chen, Warnow",
      "year": "2026",
@@ -1248,9 +1271,31 @@
      "status": "todo"
     },
     {
-     "id": "holland1983",
+     "id": "lorrain1971",
      "family": 9,
      "order": 1,
+     "kind": "theory",
+     "authors": "Lorrain, White",
+     "year": "1971",
+     "title": "Structural equivalence of individuals in social networks",
+     "url": "https://doi.org/10.1080/0022250X.1971.9989788",
+     "status": "todo"
+    },
+    {
+     "id": "white1976",
+     "family": 9,
+     "order": 2,
+     "kind": "method",
+     "authors": "White, Boorman, Breiger",
+     "year": "1976",
+     "title": "Social Structure from Multiple Networks. I. Blockmodels of Roles and Positions",
+     "url": "https://doi.org/10.1086/226141",
+     "status": "todo"
+    },
+    {
+     "id": "holland1983",
+     "family": 9,
+     "order": 3,
      "kind": "theory",
      "authors": "Holland, Laskey, Leinhardt",
      "year": "1983",
@@ -1263,7 +1308,7 @@
     {
      "id": "wang1987",
      "family": 9,
-     "order": 2,
+     "order": 4,
      "kind": "method",
      "authors": "Wang, Wong",
      "year": "1987",
@@ -1274,7 +1319,7 @@
     {
      "id": "snijders1997",
      "family": 9,
-     "order": 3,
+     "order": 5,
      "kind": "method",
      "authors": "Snijders, Nowicki",
      "year": "1997",
@@ -1284,9 +1329,20 @@
      "starred": true
     },
     {
+     "id": "nowicki2001",
+     "family": 9,
+     "order": 6,
+     "kind": "method",
+     "authors": "Nowicki, Snijders",
+     "year": "2001",
+     "title": "Estimation and Prediction for Stochastic Blockstructures",
+     "url": "https://doi.org/10.1198/016214501753208735",
+     "status": "todo"
+    },
+    {
      "id": "newman2007",
      "family": 9,
-     "order": 4,
+     "order": 7,
      "kind": "method",
      "authors": "Newman, Leicht",
      "year": "2007",
@@ -1297,7 +1353,7 @@
     {
      "id": "airoldi2008",
      "family": 9,
-     "order": 5,
+     "order": 8,
      "kind": "method",
      "authors": "Airoldi, Blei, Fienberg, Xing",
      "year": "2008",
@@ -1309,7 +1365,7 @@
     {
      "id": "bianconi2009",
      "family": 9,
-     "order": 6,
+     "order": 9,
      "kind": "theory",
      "authors": "Bianconi",
      "year": "2009",
@@ -1320,7 +1376,7 @@
     {
      "id": "karrer2011",
      "family": 9,
-     "order": 7,
+     "order": 10,
      "kind": "theory+method",
      "authors": "Karrer, Newman",
      "year": "2011",
@@ -1333,7 +1389,7 @@
     {
      "id": "peixoto2012",
      "family": 9,
-     "order": 8,
+     "order": 11,
      "kind": "theory",
      "authors": "Peixoto",
      "year": "2012",
@@ -1345,7 +1401,7 @@
     {
      "id": "larremore2014",
      "family": 9,
-     "order": 9,
+     "order": 12,
      "kind": "method",
      "authors": "Larremore, Clauset, Jacobs",
      "year": "2014",
@@ -1356,7 +1412,7 @@
     {
      "id": "aicher2015",
      "family": 9,
-     "order": 10,
+     "order": 13,
      "kind": "method",
      "authors": "Aicher, Jacobs, Clauset",
      "year": "2015",
@@ -1367,7 +1423,7 @@
     {
      "id": "peixoto2015-layers",
      "family": 9,
-     "order": 11,
+     "order": 14,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2015",
@@ -1378,7 +1434,7 @@
     {
      "id": "newman2016-annotated",
      "family": 9,
-     "order": 12,
+     "order": 15,
      "kind": "method",
      "authors": "Newman, Clauset",
      "year": "2016",
@@ -1389,7 +1445,7 @@
     {
      "id": "peixoto2018",
      "family": 9,
-     "order": 13,
+     "order": 16,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2018",
@@ -1400,7 +1456,7 @@
     {
      "id": "peixoto2018-errors",
      "family": 9,
-     "order": 14,
+     "order": 17,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2018",
@@ -1411,7 +1467,7 @@
     {
      "id": "peixoto2019",
      "family": 9,
-     "order": 15,
+     "order": 18,
      "kind": "survey",
      "authors": "Peixoto",
      "year": "2019",
@@ -1422,7 +1478,7 @@
     {
      "id": "lee2019",
      "family": 9,
-     "order": 16,
+     "order": 19,
      "kind": "survey",
      "authors": "Lee, Wilkinson",
      "year": "2019",
@@ -1433,7 +1489,7 @@
     {
      "id": "peixoto2020-latent-poisson",
      "family": 9,
-     "order": 17,
+     "order": 20,
      "kind": "theory+method",
      "authors": "Peixoto",
      "year": "2020",
@@ -1444,7 +1500,7 @@
     {
      "id": "peixoto2022",
      "family": 9,
-     "order": 18,
+     "order": 21,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2022",
@@ -1453,9 +1509,20 @@
      "status": "todo"
     },
     {
-     "id": "strehl2002",
+     "id": "krivanek1986",
      "family": 10,
      "order": 1,
+     "kind": "theory",
+     "authors": "Křivánek, Morávek",
+     "year": "1986",
+     "title": "NP-hard problems in hierarchical-tree clustering",
+     "url": "https://doi.org/10.1007/BF00289116",
+     "status": "todo"
+    },
+    {
+     "id": "strehl2002",
+     "family": 10,
+     "order": 2,
      "kind": "method",
      "authors": "Strehl, Ghosh",
      "year": "2002",
@@ -1466,7 +1533,7 @@
     {
      "id": "bansal2004",
      "family": 10,
-     "order": 2,
+     "order": 3,
      "kind": "theory+algorithm",
      "authors": "Bansal, Blum, Chawla",
      "year": "2004",
@@ -1478,7 +1545,7 @@
     {
      "id": "filkov2004",
      "family": 10,
-     "order": 3,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Filkov, Skiena",
      "year": "2004",
@@ -1489,7 +1556,7 @@
     {
      "id": "charikar2005",
      "family": 10,
-     "order": 4,
+     "order": 5,
      "kind": "theory+algorithm",
      "authors": "Charikar, Guruswami, Wirth",
      "year": "2005",
@@ -1498,9 +1565,20 @@
      "status": "todo"
     },
     {
+     "id": "topchy2005",
+     "family": 10,
+     "order": 6,
+     "kind": "method",
+     "authors": "Topchy, Jain, Punch",
+     "year": "2005",
+     "title": "Clustering ensembles: models of consensus and weak partitions",
+     "url": "https://doi.org/10.1109/TPAMI.2005.237",
+     "status": "todo"
+    },
+    {
      "id": "demaine2006",
      "family": 10,
-     "order": 5,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Demaine, Emanuel, Fiat, Immorlica",
      "year": "2006",
@@ -1511,7 +1589,7 @@
     {
      "id": "gionis2007",
      "family": 10,
-     "order": 6,
+     "order": 8,
      "kind": "theory+algorithm",
      "authors": "Gionis, Mannila, Tsaparas",
      "year": "2007",
@@ -1522,7 +1600,7 @@
     {
      "id": "bonizzoni2008",
      "family": 10,
-     "order": 7,
+     "order": 9,
      "kind": "theory",
      "authors": "Bonizzoni, Della Vedova, Dondi, Jiang",
      "year": "2008",
@@ -1533,7 +1611,7 @@
     {
      "id": "goder2008",
      "family": 10,
-     "order": 8,
+     "order": 10,
      "kind": "empirical",
      "authors": "Goder, Filkov",
      "year": "2008",
@@ -1542,9 +1620,20 @@
      "status": "todo"
     },
     {
+     "id": "ailon2008",
+     "family": 10,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Ailon, Charikar, Newman",
+     "year": "2008",
+     "title": "Aggregating inconsistent information: Ranking and clustering",
+     "url": "https://doi.org/10.1145/1411509.1411513",
+     "status": "todo"
+    },
+    {
      "id": "lancichinetti2012",
      "family": 10,
-     "order": 9,
+     "order": 12,
      "kind": "method+empirical",
      "authors": "Lancichinetti, Fortunato",
      "year": "2012",
@@ -1556,7 +1645,7 @@
     {
      "id": "tandon2019",
      "family": 10,
-     "order": 10,
+     "order": 13,
      "kind": "method",
      "authors": "Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato",
      "year": "2019",
@@ -1567,7 +1656,7 @@
     {
      "id": "riolo2020",
      "family": 10,
-     "order": 11,
+     "order": 14,
      "kind": "method",
      "authors": "Riolo, Newman",
      "year": "2020",
@@ -1578,7 +1667,7 @@
     {
      "id": "peixoto2021",
      "family": 10,
-     "order": 12,
+     "order": 15,
      "kind": "theory+method",
      "authors": "Peixoto",
      "year": "2021",
@@ -1589,7 +1678,7 @@
     {
      "id": "kirkley2022",
      "family": 10,
-     "order": 13,
+     "order": 16,
      "kind": "method",
      "authors": "Kirkley, Newman",
      "year": "2022",
@@ -1600,7 +1689,7 @@
     {
      "id": "hussain2025",
      "family": 10,
-     "order": 14,
+     "order": 17,
      "kind": "method",
      "authors": "Hussain, Halappanavar, Chatterjee, Radicchi, Fortunato, Azad",
      "year": "2025",
@@ -1611,7 +1700,7 @@
     {
      "id": "cvc",
      "family": 10,
-     "order": 15,
+     "order": 18,
      "short": "CVC",
      "kind": "method+empirical",
      "authors": "Vu-Le, Park, Chen, Lamy, Alessi, Harb, Chacko, Warnow",
@@ -2003,9 +2092,20 @@
      "status": "todo"
     },
     {
-     "id": "jerrum1990",
+     "id": "wormald1984",
      "family": 2,
      "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Wormald",
+     "year": "1984",
+     "title": "Generating random regular graphs",
+     "url": "https://doi.org/10.1016/0196-6774(84)90030-0",
+     "status": "todo"
+    },
+    {
+     "id": "jerrum1990",
+     "family": 2,
+     "order": 2,
      "kind": "theory+algorithm",
      "authors": "Jerrum, Sinclair",
      "year": "1990",
@@ -2017,7 +2117,7 @@
     {
      "id": "mckay1990",
      "family": 2,
-     "order": 2,
+     "order": 3,
      "kind": "theory+algorithm",
      "authors": "McKay, Wormald",
      "year": "1990",
@@ -2029,7 +2129,7 @@
     {
      "id": "steger1999",
      "family": 2,
-     "order": 3,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Steger, Wormald",
      "year": "1999",
@@ -2040,7 +2140,7 @@
     {
      "id": "kannan1999",
      "family": 2,
-     "order": 4,
+     "order": 5,
      "kind": "theory+algorithm",
      "authors": "Kannan, Tetali, Vempala",
      "year": "1999",
@@ -2051,7 +2151,7 @@
     {
      "id": "maslov2002",
      "family": 2,
-     "order": 5,
+     "order": 6,
      "kind": "method+empirical",
      "authors": "Maslov, Sneppen",
      "year": "2002",
@@ -2062,7 +2162,7 @@
     {
      "id": "milo2003",
      "family": 2,
-     "order": 6,
+     "order": 7,
      "kind": "method+empirical",
      "authors": "Milo, Kashtan, Itzkovitz, Newman, Alon",
      "year": "2003",
@@ -2073,7 +2173,7 @@
     {
      "id": "kim2006",
      "family": 2,
-     "order": 7,
+     "order": 8,
      "kind": "theory",
      "authors": "Kim, Vu",
      "year": "2006",
@@ -2084,7 +2184,7 @@
     {
      "id": "cooper2007",
      "family": 2,
-     "order": 8,
+     "order": 9,
      "kind": "theory",
      "authors": "Cooper, Dyer, Greenhill",
      "year": "2007",
@@ -2095,7 +2195,7 @@
     {
      "id": "bayati2010",
      "family": 2,
-     "order": 9,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Bayati, Kim, Saberi",
      "year": "2010",
@@ -2106,7 +2206,7 @@
     {
      "id": "del-genio2010",
      "family": 2,
-     "order": 10,
+     "order": 11,
      "kind": "theory+algorithm",
      "authors": "Del Genio, Kim, Toroczkai, Bassler",
      "year": "2010",
@@ -2117,7 +2217,7 @@
     {
      "id": "blitzstein2011",
      "family": 2,
-     "order": 11,
+     "order": 12,
      "kind": "theory+algorithm",
      "authors": "Blitzstein, Diaconis",
      "year": "2011",
@@ -2128,7 +2228,7 @@
     {
      "id": "greenhill2015",
      "family": 2,
-     "order": 12,
+     "order": 13,
      "kind": "theory",
      "authors": "Greenhill",
      "year": "2015",
@@ -2139,7 +2239,7 @@
     {
      "id": "viger2016",
      "family": 2,
-     "order": 13,
+     "order": 14,
      "kind": "method",
      "authors": "Viger, Latapy",
      "year": "2016",
@@ -2150,7 +2250,7 @@
     {
      "id": "gao2017-regular",
      "family": 2,
-     "order": 14,
+     "order": 15,
      "kind": "theory+algorithm",
      "authors": "Gao, Wormald",
      "year": "2017",
@@ -2161,19 +2261,20 @@
     {
      "id": "fosdick2018",
      "family": 2,
-     "order": 15,
+     "order": 16,
      "kind": "theory+method",
      "authors": "Fosdick, Larremore, Nishimura, Ugander",
      "year": "2018",
      "title": "Configuring Random Graph Models with Fixed Degree Sequences",
      "url": "https://doi.org/10.1137/16M1087175",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "e59be5776a7675d1759b336c883606ce25afec58",
      "starred": true
     },
     {
      "id": "arman2021",
      "family": 2,
-     "order": 16,
+     "order": 17,
      "kind": "theory+algorithm",
      "authors": "Arman, Gao, Wormald",
      "year": "2021",
@@ -2184,7 +2285,7 @@
     {
      "id": "erdos2022",
      "family": 2,
-     "order": 17,
+     "order": 18,
      "kind": "theory",
      "authors": "Erdős et al.",
      "year": "2022",
@@ -2504,7 +2605,7 @@
      "year": "1955",
      "title": "A remark on the existence of finite graphs",
      "url": "https://doi.org/10.21136/CPM.1955.108220",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -2519,21 +2620,43 @@
      "status": "todo"
     },
     {
-     "id": "hakimi1962",
+     "id": "ryser1957",
      "family": 1,
      "order": 3,
+     "kind": "theory",
+     "authors": "Ryser",
+     "year": "1957",
+     "title": "Combinatorial Properties of Matrices of Zeros and Ones",
+     "url": "https://doi.org/10.4153/CJM-1957-044-3",
+     "status": "todo"
+    },
+    {
+     "id": "hakimi1962",
+     "family": 1,
+     "order": 4,
      "kind": "theory",
      "authors": "Hakimi",
      "year": "1962",
      "title": "On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I",
      "url": "https://doi.org/10.1137/0110037",
-     "status": "todo",
+     "status": "partial",
      "starred": true
+    },
+    {
+     "id": "taylor1981",
+     "family": 1,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Taylor",
+     "year": "1981",
+     "title": "Constrained switchings in graphs",
+     "url": "https://doi.org/10.1007/bfb0091828",
+     "status": "todo"
     },
     {
      "id": "tripathi2010",
      "family": 1,
-     "order": 4,
+     "order": 6,
      "kind": "theory",
      "authors": "Tripathi, Venugopalan, West",
      "year": "2010",
@@ -2544,7 +2667,7 @@
     {
      "id": "erdos2013",
      "family": 1,
-     "order": 5,
+     "order": 7,
      "kind": "theory",
      "authors": "Erdős, Király, Miklós",
      "year": "2013",
@@ -2555,7 +2678,7 @@
     {
      "id": "erdos2017",
      "family": 1,
-     "order": 6,
+     "order": 8,
      "kind": "theory",
      "authors": "Erdős, Hartke, van Iersel, Miklós",
      "year": "2017",
@@ -2577,9 +2700,20 @@
      "starred": true
     },
     {
-     "id": "ford1956",
+     "id": "whitney1932",
      "family": 2,
      "order": 2,
+     "kind": "theory",
+     "authors": "Whitney",
+     "year": "1932",
+     "title": "Congruent Graphs and the Connectivity of Graphs",
+     "url": "https://doi.org/10.2307/2371086",
+     "status": "todo"
+    },
+    {
+     "id": "ford1956",
+     "family": 2,
+     "order": 3,
      "kind": "theory+algorithm",
      "authors": "Ford, Fulkerson",
      "year": "1956",
@@ -2591,7 +2725,7 @@
     {
      "id": "gomory1961",
      "family": 2,
-     "order": 3,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Gomory, Hu",
      "year": "1961",
@@ -2601,9 +2735,31 @@
      "starred": true
     },
     {
+     "id": "nash-williams1961",
+     "family": 2,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Nash-Williams",
+     "year": "1961",
+     "title": "Edge-Disjoint Spanning Trees of Finite Graphs",
+     "url": "https://doi.org/10.1112/jlms/s1-36.1.445",
+     "status": "todo"
+    },
+    {
+     "id": "tutte1961",
+     "family": 2,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Tutte",
+     "year": "1961",
+     "title": "On the Problem of Decomposing a Graph into n Connected Factors",
+     "url": "https://doi.org/10.1112/jlms/s1-36.1.221",
+     "status": "todo"
+    },
+    {
      "id": "tarjan1972",
      "family": 2,
-     "order": 4,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Tarjan",
      "year": "1972",
@@ -2612,9 +2768,20 @@
      "status": "todo"
     },
     {
+     "id": "karzanov1986",
+     "family": 2,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Karzanov, Timofeev",
+     "year": "1986",
+     "title": "Efficient algorithm for finding all minimal edge cuts of a nonoriented graph",
+     "url": "https://doi.org/10.1007/BF01074775",
+     "status": "todo"
+    },
+    {
      "id": "goldberg1988",
      "family": 2,
-     "order": 5,
+     "order": 9,
      "kind": "theory+algorithm",
      "authors": "Goldberg, Tarjan",
      "year": "1988",
@@ -2625,7 +2792,7 @@
     {
      "id": "gallo1989",
      "family": 2,
-     "order": 6,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Gallo, Grigoriadis, Tarjan",
      "year": "1989",
@@ -2634,9 +2801,31 @@
      "status": "todo"
     },
     {
+     "id": "gusfield1990",
+     "family": 2,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Gusfield",
+     "year": "1990",
+     "title": "Very Simple Methods for All Pairs Network Flow Analysis",
+     "url": "https://doi.org/10.1137/0219009",
+     "status": "todo"
+    },
+    {
+     "id": "padberg1990",
+     "family": 2,
+     "order": 12,
+     "kind": "theory+algorithm",
+     "authors": "Padberg, Rinaldi",
+     "year": "1990",
+     "title": "An efficient algorithm for the minimum capacity cut problem",
+     "url": "https://doi.org/10.1007/BF01580850",
+     "status": "todo"
+    },
+    {
      "id": "nagamochi1992",
      "family": 2,
-     "order": 7,
+     "order": 13,
      "kind": "theory+algorithm",
      "authors": "Nagamochi, Ibaraki",
      "year": "1992",
@@ -2645,9 +2834,31 @@
      "status": "todo"
     },
     {
+     "id": "nagamochi1992-sparse",
+     "family": 2,
+     "order": 14,
+     "kind": "theory+algorithm",
+     "authors": "Nagamochi, Ibaraki",
+     "year": "1992",
+     "title": "A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph",
+     "url": "https://doi.org/10.1007/BF01758778",
+     "status": "todo"
+    },
+    {
+     "id": "gabow1995",
+     "family": 2,
+     "order": 15,
+     "kind": "theory+algorithm",
+     "authors": "Gabow",
+     "year": "1995",
+     "title": "A Matroid Approach to Finding Edge Connectivity and Packing Arborescences",
+     "url": "https://doi.org/10.1006/jcss.1995.1022",
+     "status": "todo"
+    },
+    {
      "id": "nagamochi1996",
      "family": 2,
-     "order": 8,
+     "order": 16,
      "kind": "theory+algorithm",
      "authors": "Nagamochi, Kameda",
      "year": "1996",
@@ -2658,7 +2869,7 @@
     {
      "id": "karger1996",
      "family": 2,
-     "order": 9,
+     "order": 17,
      "kind": "theory+algorithm",
      "authors": "Karger, Stein",
      "year": "1996",
@@ -2669,7 +2880,7 @@
     {
      "id": "stoer1997",
      "family": 2,
-     "order": 10,
+     "order": 18,
      "kind": "theory+algorithm",
      "authors": "Stoer, Wagner",
      "year": "1997",
@@ -2681,7 +2892,7 @@
     {
      "id": "karger2000",
      "family": 2,
-     "order": 11,
+     "order": 19,
      "kind": "theory+algorithm",
      "authors": "Karger",
      "year": "2000",
@@ -2692,7 +2903,7 @@
     {
      "id": "henzinger2018",
      "family": 2,
-     "order": 12,
+     "order": 20,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz, Strash",
      "year": "2018",
@@ -2703,7 +2914,7 @@
     {
      "id": "henzinger2019",
      "family": 2,
-     "order": 13,
+     "order": 21,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz",
      "year": "2019",
@@ -2714,7 +2925,7 @@
     {
      "id": "kawarabayashi2019",
      "family": 2,
-     "order": 14,
+     "order": 22,
      "kind": "theory+algorithm",
      "authors": "Kawarabayashi, Thorup",
      "year": "2019",
@@ -2725,7 +2936,7 @@
     {
      "id": "henzinger2020",
      "family": 2,
-     "order": 15,
+     "order": 23,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz, Strash",
      "year": "2020",
@@ -2736,7 +2947,7 @@
     {
      "id": "henzinger2020-flow",
      "family": 2,
-     "order": 16,
+     "order": 24,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Rao, Wang",
      "year": "2020",
@@ -2757,9 +2968,20 @@
      "starred": true
     },
     {
-     "id": "chaiken1982",
+     "id": "tutte1948",
      "family": 3,
      "order": 2,
+     "kind": "theory",
+     "authors": "Tutte",
+     "year": "1948",
+     "title": "The dissection of equilateral triangles into equilateral triangles",
+     "url": "https://doi.org/10.1017/S030500410002449X",
+     "status": "todo"
+    },
+    {
+     "id": "chaiken1982",
+     "family": 3,
+     "order": 3,
      "kind": "theory",
      "authors": "Chaiken",
      "year": "1982",
@@ -2770,7 +2992,7 @@
     {
      "id": "wilson1996",
      "family": 3,
-     "order": 3,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Wilson",
      "year": "1996",
@@ -2779,9 +3001,53 @@
      "status": "todo"
     },
     {
-     "id": "seidman1983",
+     "id": "luce1949",
      "family": 4,
      "order": 1,
+     "kind": "theory",
+     "authors": "Luce, Perry",
+     "year": "1949",
+     "title": "A Method of Matrix Analysis of Group Structure",
+     "url": "https://doi.org/10.1007/BF02289146",
+     "status": "todo"
+    },
+    {
+     "id": "luce1950",
+     "family": 4,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Luce",
+     "year": "1950",
+     "title": "Connectivity and Generalized Cliques in Sociometric Group Structure",
+     "url": "https://doi.org/10.1007/BF02289199",
+     "status": "todo"
+    },
+    {
+     "id": "alba1973",
+     "family": 4,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Alba",
+     "year": "1973",
+     "title": "A graph-theoretic definition of a sociometric clique",
+     "url": "https://doi.org/10.1080/0022250X.1973.9989826",
+     "status": "todo"
+    },
+    {
+     "id": "seidman1978",
+     "family": 4,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Seidman, Foster",
+     "year": "1978",
+     "title": "A graph-theoretic generalization of the clique concept",
+     "url": "https://doi.org/10.1080/0022250X.1978.9989883",
+     "status": "todo"
+    },
+    {
+     "id": "seidman1983",
+     "family": 4,
+     "order": 5,
      "kind": "theory",
      "authors": "Seidman",
      "year": "1983",
@@ -2791,9 +3057,20 @@
      "starred": true
     },
     {
+     "id": "matula1983",
+     "family": 4,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Matula, Beck",
+     "year": "1983",
+     "title": "Smallest-last ordering and clustering and graph coloring algorithms",
+     "url": "https://doi.org/10.1145/2402.322385",
+     "status": "todo"
+    },
+    {
      "id": "goldberg1984",
      "family": 4,
-     "order": 2,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Goldberg",
      "year": "1984",
@@ -2805,7 +3082,7 @@
     {
      "id": "charikar2000",
      "family": 4,
-     "order": 3,
+     "order": 8,
      "kind": "theory+algorithm",
      "authors": "Charikar",
      "year": "2000",
@@ -2817,7 +3094,7 @@
     {
      "id": "batagelj2003",
      "family": 4,
-     "order": 4,
+     "order": 9,
      "kind": "theory+algorithm",
      "authors": "Batagelj, Zaveršnik",
      "year": "2003",
@@ -2828,7 +3105,7 @@
     {
      "id": "khuller2009",
      "family": 4,
-     "order": 5,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Khuller, Saha",
      "year": "2009",
@@ -2837,9 +3114,20 @@
      "status": "todo"
     },
     {
+     "id": "andersen2009-dense",
+     "family": 4,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Andersen, Chellapilla",
+     "year": "2009",
+     "title": "Finding Dense Subgraphs with Size Bounds",
+     "url": "https://doi.org/10.1007/978-3-540-95995-3_3",
+     "status": "todo"
+    },
+    {
      "id": "bahmani2012",
      "family": 4,
-     "order": 6,
+     "order": 12,
      "kind": "theory+algorithm",
      "authors": "Bahmani, Kumar, Vassilvitskii",
      "year": "2012",
@@ -2850,7 +3138,7 @@
     {
      "id": "danisch2017",
      "family": 4,
-     "order": 7,
+     "order": 13,
      "kind": "theory+algorithm",
      "authors": "Danisch, Chan, Sozio",
      "year": "2017",
@@ -2861,7 +3149,7 @@
     {
      "id": "tatti2019",
      "family": 4,
-     "order": 8,
+     "order": 14,
      "kind": "theory+algorithm",
      "authors": "Tatti",
      "year": "2019",
@@ -2872,7 +3160,7 @@
     {
      "id": "boob2020",
      "family": 4,
-     "order": 9,
+     "order": 15,
      "kind": "theory+algorithm",
      "authors": "Boob et al.",
      "year": "2020",
@@ -2883,7 +3171,7 @@
     {
      "id": "harb2022",
      "family": 4,
-     "order": 10,
+     "order": 16,
      "kind": "theory+algorithm",
      "authors": "Harb, Quanrud, Chekuri",
      "year": "2022",
@@ -2894,7 +3182,7 @@
     {
      "id": "chekuri2022",
      "family": 4,
-     "order": 11,
+     "order": 17,
      "kind": "theory+algorithm",
      "authors": "Chekuri, Quanrud, Torres",
      "year": "2022",
@@ -2905,7 +3193,7 @@
     {
      "id": "lanciano2024",
      "family": 4,
-     "order": 12,
+     "order": 18,
      "kind": "survey",
      "authors": "Lanciano, Miyauchi, Fazzone, Bonchi",
      "year": "2024",
@@ -2952,9 +3240,20 @@
      "starred": true
     },
     {
-     "id": "erdos1960",
+     "id": "gilbert1959",
      "family": 1,
      "order": 2,
+     "kind": "theory",
+     "authors": "Gilbert",
+     "year": "1959",
+     "title": "Random Graphs",
+     "url": "https://doi.org/10.1214/aoms/1177706098",
+     "status": "todo"
+    },
+    {
+     "id": "erdos1960",
+     "family": 1,
+     "order": 3,
      "kind": "theory",
      "authors": "Erdős, Rényi",
      "year": "1960",
@@ -2967,7 +3266,7 @@
     {
      "id": "bollobas1984",
      "family": 1,
-     "order": 3,
+     "order": 4,
      "kind": "theory",
      "authors": "Bollobás",
      "year": "1984",
@@ -2976,9 +3275,20 @@
      "status": "todo"
     },
     {
+     "id": "luczak1990",
+     "family": 1,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Łuczak",
+     "year": "1990",
+     "title": "Component behavior near the critical point of the random graph process",
+     "url": "https://doi.org/10.1002/rsa.3240010305",
+     "status": "todo"
+    },
+    {
      "id": "janson1993",
      "family": 1,
-     "order": 4,
+     "order": 6,
      "kind": "theory",
      "authors": "Janson, Knuth, Łuczak, Pittel",
      "year": "1993",
@@ -2989,7 +3299,7 @@
     {
      "id": "aldous1997",
      "family": 1,
-     "order": 5,
+     "order": 7,
      "kind": "theory",
      "authors": "Aldous",
      "year": "1997",
@@ -3000,7 +3310,7 @@
     {
      "id": "soderberg2002",
      "family": 1,
-     "order": 6,
+     "order": 8,
      "kind": "theory",
      "authors": "Söderberg",
      "year": "2002",
@@ -3011,7 +3321,7 @@
     {
      "id": "bollobas2007",
      "family": 1,
-     "order": 7,
+     "order": 9,
      "kind": "theory",
      "authors": "Bollobás, Janson, Riordan",
      "year": "2007",
@@ -3021,9 +3331,32 @@
      "starred": true
     },
     {
-     "id": "mckay1991",
+     "id": "bender1978",
      "family": 2,
      "order": 1,
+     "kind": "theory",
+     "authors": "Bender, Canfield",
+     "year": "1978",
+     "title": "The Asymptotic Number of Labeled Graphs with Given Degree Sequences",
+     "url": "https://doi.org/10.1016/0097-3165(78)90059-6",
+     "status": "todo"
+    },
+    {
+     "id": "bollobas1980",
+     "family": 2,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Bollobás",
+     "year": "1980",
+     "title": "A Probabilistic Proof of an Asymptotic Formula for the Number of Labelled Regular Graphs",
+     "url": "https://doi.org/10.1016/S0195-6698(80)80030-8",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "mckay1991",
+     "family": 2,
+     "order": 3,
      "kind": "theory",
      "authors": "McKay, Wormald",
      "year": "1991",
@@ -3035,7 +3368,7 @@
     {
      "id": "molloy1995",
      "family": 2,
-     "order": 2,
+     "order": 4,
      "kind": "theory",
      "authors": "Molloy, Reed",
      "year": "1995",
@@ -3047,7 +3380,7 @@
     {
      "id": "molloy1998",
      "family": 2,
-     "order": 3,
+     "order": 5,
      "kind": "theory",
      "authors": "Molloy, Reed",
      "year": "1998",
@@ -3058,7 +3391,7 @@
     {
      "id": "wormald1999",
      "family": 2,
-     "order": 4,
+     "order": 6,
      "kind": "survey",
      "authors": "Wormald",
      "year": "1999",
@@ -3069,7 +3402,7 @@
     {
      "id": "newman2001",
      "family": 2,
-     "order": 5,
+     "order": 7,
      "kind": "theory",
      "authors": "Newman, Strogatz, Watts",
      "year": "2001",
@@ -3080,7 +3413,7 @@
     {
      "id": "chung2002",
      "family": 2,
-     "order": 6,
+     "order": 8,
      "kind": "theory",
      "authors": "Chung, Lu",
      "year": "2002",
@@ -3091,7 +3424,7 @@
     {
      "id": "chung2002-components",
      "family": 2,
-     "order": 7,
+     "order": 9,
      "kind": "theory",
      "authors": "Chung, Lu",
      "year": "2002",
@@ -3103,7 +3436,7 @@
     {
      "id": "britton2006",
      "family": 2,
-     "order": 8,
+     "order": 10,
      "kind": "theory",
      "authors": "Britton, Deijfen, Martin-Löf",
      "year": "2006",
@@ -3114,7 +3447,7 @@
     {
      "id": "janson2009",
      "family": 2,
-     "order": 9,
+     "order": 11,
      "kind": "theory",
      "authors": "Janson",
      "year": "2009",
@@ -3125,7 +3458,7 @@
     {
      "id": "janson2009-giant",
      "family": 2,
-     "order": 10,
+     "order": 12,
      "kind": "theory",
      "authors": "Janson, Luczak",
      "year": "2009",
@@ -3136,7 +3469,7 @@
     {
      "id": "janson2014",
      "family": 2,
-     "order": 11,
+     "order": 13,
      "kind": "theory",
      "authors": "Janson",
      "year": "2014",
@@ -3147,7 +3480,7 @@
     {
      "id": "squartini2015",
      "family": 2,
-     "order": 12,
+     "order": 14,
      "kind": "theory",
      "authors": "Squartini, de Mol, den Hollander, Garlaschelli",
      "year": "2015",
@@ -3158,7 +3491,7 @@
     {
      "id": "janson2020",
      "family": 2,
-     "order": 13,
+     "order": 15,
      "kind": "theory",
      "authors": "Janson",
      "year": "2020",
@@ -3414,9 +3747,20 @@
      "status": "todo"
     },
     {
-     "id": "aiello2008",
+     "id": "gilbert1961",
      "family": 5,
      "order": 1,
+     "kind": "theory",
+     "authors": "Gilbert",
+     "year": "1961",
+     "title": "Random Plane Networks",
+     "url": "https://doi.org/10.1137/0109045",
+     "status": "todo"
+    },
+    {
+     "id": "aiello2008",
+     "family": 5,
+     "order": 2,
      "kind": "theory",
      "authors": "Aiello, Bonato, Cooper, Janssen, Prałat",
      "year": "2008",
@@ -3427,7 +3771,7 @@
     {
      "id": "krioukov2010",
      "family": 5,
-     "order": 2,
+     "order": 3,
      "kind": "theory",
      "authors": "Krioukov et al.",
      "year": "2010",
@@ -3439,7 +3783,7 @@
     {
      "id": "gugelmann2012",
      "family": 5,
-     "order": 3,
+     "order": 4,
      "kind": "theory",
      "authors": "Gugelmann, Panagiotou, Peter",
      "year": "2012",
@@ -3450,7 +3794,7 @@
     {
      "id": "bode2015",
      "family": 5,
-     "order": 4,
+     "order": 5,
      "kind": "theory",
      "authors": "Bode, Fountoulakis, Müller",
      "year": "2015",
@@ -3459,9 +3803,20 @@
      "status": "todo"
     },
     {
+     "id": "ostroumova-prokhorenkova2017",
+     "family": 5,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Ostroumova Prokhorenkova, Prałat, Raigorodskii",
+     "year": "2017",
+     "title": "Modularity in several random graph models",
+     "url": "https://doi.org/10.1016/j.endm.2017.07.058",
+     "status": "todo"
+    },
+    {
      "id": "mcdiarmid2018",
      "family": 5,
-     "order": 5,
+     "order": 7,
      "kind": "theory",
      "authors": "McDiarmid, Skerman",
      "year": "2018",
@@ -3472,7 +3827,7 @@
     {
      "id": "mcdiarmid2020",
      "family": 5,
-     "order": 6,
+     "order": 8,
      "kind": "theory",
      "authors": "McDiarmid, Skerman",
      "year": "2020",
@@ -3484,7 +3839,7 @@
     {
      "id": "kaminski2022",
      "family": 5,
-     "order": 7,
+     "order": 9,
      "kind": "theory",
      "authors": "Kamiński, Pankratz, Prałat, Théberge",
      "year": "2022",
@@ -3495,7 +3850,7 @@
     {
      "id": "chellig2022",
      "family": 5,
-     "order": 8,
+     "order": 10,
      "kind": "theory",
      "authors": "Chellig, Fountoulakis, Skerman",
      "year": "2022",
@@ -3506,7 +3861,7 @@
     {
      "id": "balogh2023",
      "family": 5,
-     "order": 9,
+     "order": 11,
      "kind": "theory",
      "authors": "Balogh, Kovács, Palla",
      "year": "2023",
@@ -3517,7 +3872,7 @@
     {
      "id": "barrett2025",
      "family": 5,
-     "order": 10,
+     "order": 12,
      "kind": "theory",
      "authors": "Barrett, Kamiński, Prałat, Théberge",
      "year": "2025",
@@ -3561,9 +3916,20 @@
      "starred": true
     },
     {
-     "id": "fiedler1975",
+     "id": "donath1973",
      "family": 1,
      "order": 2,
+     "kind": "theory",
+     "authors": "Donath, Hoffman",
+     "year": "1973",
+     "title": "Lower Bounds for the Partitioning of Graphs",
+     "url": "https://doi.org/10.1147/rd.175.0420",
+     "status": "todo"
+    },
+    {
+     "id": "fiedler1975",
+     "family": 1,
+     "order": 3,
      "kind": "theory",
      "authors": "Fiedler",
      "year": "1975",
@@ -3572,9 +3938,20 @@
      "status": "todo"
     },
     {
+     "id": "dodziuk1984",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Dodziuk",
+     "year": "1984",
+     "title": "Difference equations, isoperimetric inequality and transience of certain random walks",
+     "url": "https://doi.org/10.1090/S0002-9947-1984-0743744-X",
+     "status": "todo"
+    },
+    {
      "id": "alon1985",
      "family": 1,
-     "order": 3,
+     "order": 5,
      "kind": "theory",
      "authors": "Alon, Milman",
      "year": "1985",
@@ -3586,7 +3963,7 @@
     {
      "id": "alon1986",
      "family": 1,
-     "order": 4,
+     "order": 6,
      "kind": "theory",
      "authors": "Alon",
      "year": "1986",
@@ -3597,7 +3974,7 @@
     {
      "id": "lubotzky1988",
      "family": 1,
-     "order": 5,
+     "order": 7,
      "kind": "theory",
      "authors": "Lubotzky, Phillips, Sarnak",
      "year": "1988",
@@ -3607,9 +3984,20 @@
      "starred": true
     },
     {
+     "id": "lawler1988",
+     "family": 1,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Lawler, Sokal",
+     "year": "1988",
+     "title": "Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality",
+     "url": "https://doi.org/10.1090/S0002-9947-1988-0930082-9",
+     "status": "todo"
+    },
+    {
      "id": "sinclair1989",
      "family": 1,
-     "order": 6,
+     "order": 9,
      "kind": "theory",
      "authors": "Sinclair, Jerrum",
      "year": "1989",
@@ -3618,9 +4006,20 @@
      "status": "todo"
     },
     {
+     "id": "nilli1991",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Nilli",
+     "year": "1991",
+     "title": "On the second eigenvalue of a graph",
+     "url": "https://doi.org/10.1016/0012-365X(91)90112-F",
+     "status": "todo"
+    },
+    {
      "id": "leighton1999",
      "family": 1,
-     "order": 7,
+     "order": 11,
      "kind": "theory+algorithm",
      "authors": "Leighton, Rao",
      "year": "1999",
@@ -3631,7 +4030,7 @@
     {
      "id": "hoory2006",
      "family": 1,
-     "order": 8,
+     "order": 12,
      "kind": "survey",
      "authors": "Hoory, Linial, Wigderson",
      "year": "2006",
@@ -3642,7 +4041,7 @@
     {
      "id": "arora2009",
      "family": 1,
-     "order": 9,
+     "order": 13,
      "kind": "theory+algorithm",
      "authors": "Arora, Rao, Vazirani",
      "year": "2009",
@@ -3653,7 +4052,7 @@
     {
      "id": "louis2012",
      "family": 1,
-     "order": 10,
+     "order": 14,
      "kind": "theory+algorithm",
      "authors": "Louis, Raghavendra, Tetali, Vempala",
      "year": "2012",
@@ -3664,7 +4063,7 @@
     {
      "id": "kwok2013",
      "family": 1,
-     "order": 11,
+     "order": 15,
      "kind": "theory",
      "authors": "Kwok, Lau, Lee, Oveis Gharan, Trevisan",
      "year": "2013",
@@ -3675,7 +4074,7 @@
     {
      "id": "lee2014",
      "family": 1,
-     "order": 12,
+     "order": 16,
      "kind": "theory+algorithm",
      "authors": "Lee, Oveis Gharan, Trevisan",
      "year": "2014",
@@ -3687,7 +4086,7 @@
     {
      "id": "marcus2015",
      "family": 1,
-     "order": 13,
+     "order": 17,
      "kind": "theory",
      "authors": "Marcus, Spielman, Srivastava",
      "year": "2015",
@@ -3698,7 +4097,7 @@
     {
      "id": "peng2017",
      "family": 1,
-     "order": 14,
+     "order": 18,
      "kind": "theory+algorithm",
      "authors": "Peng, Sun, Zanetti",
      "year": "2017",
@@ -3707,16 +4106,15 @@
      "status": "todo"
     },
     {
-     "id": "furedi1981",
+     "id": "friedman1989",
      "family": 2,
      "order": 1,
      "kind": "theory",
-     "authors": "Füredi, Komlós",
-     "year": "1981",
-     "title": "The eigenvalues of random symmetric matrices",
-     "url": "https://doi.org/10.1007/BF02579329",
-     "status": "todo",
-     "starred": true
+     "authors": "Friedman, Kahn, Szemerédi",
+     "year": "1989",
+     "title": "On the Second Eigenvalue in Random Regular Graphs",
+     "url": "https://doi.org/10.1145/73007.73063",
+     "status": "todo"
     },
     {
      "id": "alon1997",
@@ -3786,20 +4184,9 @@
      "status": "todo"
     },
     {
-     "id": "benaych-georges2011",
-     "family": 2,
-     "order": 8,
-     "kind": "theory",
-     "authors": "Benaych-Georges, Nadakuditi",
-     "year": "2011",
-     "title": "The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices",
-     "url": "https://doi.org/10.1016/j.aim.2011.02.007",
-     "status": "todo"
-    },
-    {
      "id": "chung2011",
      "family": 2,
-     "order": 9,
+     "order": 8,
      "kind": "theory",
      "authors": "Chung, Radcliffe",
      "year": "2011",
@@ -3808,31 +4195,9 @@
      "status": "todo"
     },
     {
-     "id": "yu2015",
-     "family": 2,
-     "order": 10,
-     "kind": "theory",
-     "authors": "Yu, Wang, Samworth",
-     "year": "2015",
-     "title": "A useful variant of the Davis–Kahan theorem for statisticians",
-     "url": "https://doi.org/10.1093/biomet/asv008",
-     "status": "todo"
-    },
-    {
-     "id": "bandeira2016",
-     "family": 2,
-     "order": 11,
-     "kind": "theory",
-     "authors": "Bandeira, van Handel",
-     "year": "2016",
-     "title": "Sharp nonasymptotic bounds on the norm of random matrices with independent entries",
-     "url": "https://doi.org/10.1214/15-AOP1025",
-     "status": "todo"
-    },
-    {
      "id": "le2017",
      "family": 2,
-     "order": 12,
+     "order": 9,
      "kind": "theory",
      "authors": "Le, Levina, Vershynin",
      "year": "2017",
@@ -3842,9 +4207,42 @@
      "starred": true
     },
     {
-     "id": "angel2015",
+     "id": "hashimoto1989",
      "family": 3,
      "order": 1,
+     "kind": "theory",
+     "authors": "Hashimoto",
+     "year": "1989",
+     "title": "Zeta Functions of Finite Graphs and Representations of p-Adic Groups",
+     "url": "https://doi.org/10.1016/B978-0-12-330580-0.50015-X",
+     "status": "todo"
+    },
+    {
+     "id": "bass1992",
+     "family": 3,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Bass",
+     "year": "1992",
+     "title": "The Ihara-Selberg Zeta Function of a Tree Lattice",
+     "url": "https://doi.org/10.1142/S0129167X92000357",
+     "status": "todo"
+    },
+    {
+     "id": "stark1996",
+     "family": 3,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Stark, Terras",
+     "year": "1996",
+     "title": "Zeta Functions of Finite Graphs and Coverings",
+     "url": "https://doi.org/10.1006/aima.1996.0050",
+     "status": "todo"
+    },
+    {
+     "id": "angel2015",
+     "family": 3,
+     "order": 4,
      "kind": "theory",
      "authors": "Angel, Friedman, Hoory",
      "year": "2015",
@@ -3855,7 +4253,7 @@
     {
      "id": "bordenave2018",
      "family": 3,
-     "order": 2,
+     "order": 5,
      "kind": "theory",
      "authors": "Bordenave, Lelarge, Massoulié",
      "year": "2018",
@@ -3867,7 +4265,7 @@
     {
      "id": "bordenave2020",
      "family": 3,
-     "order": 3,
+     "order": 6,
      "kind": "theory",
      "authors": "Bordenave",
      "year": "2020",
@@ -3983,30 +4381,26 @@
     },
     {
      "id": 4,
-     "title": "Information, description length and sampling"
-    },
-    {
-     "id": 5,
      "title": "Consistency and growing numbers of blocks"
     },
     {
-     "id": 6,
+     "id": 5,
      "title": "Estimating the number of communities"
     },
     {
-     "id": 7,
+     "id": 6,
      "title": "Bayesian consistency and posterior sampling"
     },
     {
-     "id": 8,
+     "id": 7,
      "title": "Exact recovery and minimax error"
     },
     {
-     "id": 9,
+     "id": 8,
      "title": "Hierarchical community recovery"
     },
     {
-     "id": 10,
+     "id": 9,
      "title": "Exponential random graphs and latent spaces"
     }
    ],
@@ -4170,9 +4564,20 @@
      "status": "todo"
     },
     {
-     "id": "sly2011",
+     "id": "coja-oghlan2010",
      "family": 2,
      "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Coja-Oghlan",
+     "year": "2010",
+     "title": "Graph Partitioning via Adaptive Spectral Techniques",
+     "url": "https://doi.org/10.1017/S0963548309990514",
+     "status": "todo"
+    },
+    {
+     "id": "sly2011",
+     "family": 2,
+     "order": 5,
      "kind": "theory",
      "authors": "Sly",
      "year": "2011",
@@ -4183,7 +4588,7 @@
     {
      "id": "nadakuditi2012",
      "family": 2,
-     "order": 5,
+     "order": 6,
      "kind": "theory",
      "authors": "Nadakuditi, Newman",
      "year": "2012",
@@ -4194,7 +4599,7 @@
     {
      "id": "massoulie2014",
      "family": 2,
-     "order": 6,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Massoulié",
      "year": "2014",
@@ -4206,7 +4611,7 @@
     {
      "id": "arias-castro2014",
      "family": 2,
-     "order": 7,
+     "order": 8,
      "kind": "theory",
      "authors": "Arias-Castro, Verzelen",
      "year": "2014",
@@ -4217,7 +4622,7 @@
     {
      "id": "mossel2015",
      "family": 2,
-     "order": 8,
+     "order": 9,
      "kind": "theory",
      "authors": "Mossel, Neeman, Sly",
      "year": "2015",
@@ -4229,7 +4634,7 @@
     {
      "id": "chin2015",
      "family": 2,
-     "order": 9,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Chin, Rao, Vu",
      "year": "2015",
@@ -4240,7 +4645,7 @@
     {
      "id": "banks2016",
      "family": 2,
-     "order": 10,
+     "order": 11,
      "kind": "theory",
      "authors": "Banks, Moore, Neeman, Netrapalli",
      "year": "2016",
@@ -4251,7 +4656,7 @@
     {
      "id": "ghasemian2016",
      "family": 2,
-     "order": 11,
+     "order": 12,
      "kind": "theory+method",
      "authors": "Ghasemian, Zhang, Clauset, Moore, Peel",
      "year": "2016",
@@ -4262,7 +4667,7 @@
     {
      "id": "guedon2016",
      "family": 2,
-     "order": 12,
+     "order": 13,
      "kind": "theory+algorithm",
      "authors": "Guédon, Vershynin",
      "year": "2016",
@@ -4273,7 +4678,7 @@
     {
      "id": "montanari2016",
      "family": 2,
-     "order": 13,
+     "order": 14,
      "kind": "theory+algorithm",
      "authors": "Montanari, Sen",
      "year": "2016",
@@ -4284,7 +4689,7 @@
     {
      "id": "mossel2016-propagation",
      "family": 2,
-     "order": 14,
+     "order": 15,
      "kind": "theory+algorithm",
      "authors": "Mossel, Neeman, Sly",
      "year": "2016",
@@ -4295,7 +4700,7 @@
     {
      "id": "zdeborova2016",
      "family": 2,
-     "order": 15,
+     "order": 16,
      "kind": "survey",
      "authors": "Zdeborová, Krzakala",
      "year": "2016",
@@ -4306,7 +4711,7 @@
     {
      "id": "deshpande2017",
      "family": 2,
-     "order": 16,
+     "order": 17,
      "kind": "theory",
      "authors": "Deshpande, Abbe, Montanari",
      "year": "2017",
@@ -4317,7 +4722,7 @@
     {
      "id": "hopkins2017",
      "family": 2,
-     "order": 17,
+     "order": 18,
      "kind": "theory+algorithm",
      "authors": "Hopkins, Steurer",
      "year": "2017",
@@ -4328,7 +4733,7 @@
     {
      "id": "moore2017",
      "family": 2,
-     "order": 18,
+     "order": 19,
      "kind": "survey",
      "authors": "Moore",
      "year": "2017",
@@ -4339,7 +4744,7 @@
     {
      "id": "abbe2018-survey",
      "family": 2,
-     "order": 19,
+     "order": 20,
      "kind": "survey",
      "authors": "Abbe",
      "year": "2018",
@@ -4351,7 +4756,7 @@
     {
      "id": "mossel2018",
      "family": 2,
-     "order": 20,
+     "order": 21,
      "kind": "theory+algorithm",
      "authors": "Mossel, Neeman, Sly",
      "year": "2018",
@@ -4363,7 +4768,7 @@
     {
      "id": "abbe2018-achievability",
      "family": 2,
-     "order": 21,
+     "order": 22,
      "kind": "theory+algorithm",
      "authors": "Abbe, Sandon",
      "year": "2018",
@@ -4374,7 +4779,7 @@
     {
      "id": "coja-oghlan2018",
      "family": 2,
-     "order": 22,
+     "order": 23,
      "kind": "theory",
      "authors": "Coja-Oghlan, Krzakala, Perkins, Zdeborová",
      "year": "2018",
@@ -4385,7 +4790,7 @@
     {
      "id": "lelarge2019",
      "family": 2,
-     "order": 23,
+     "order": 24,
      "kind": "theory",
      "authors": "Lelarge, Miolane",
      "year": "2019",
@@ -4394,21 +4799,9 @@
      "status": "todo"
     },
     {
-     "id": "schwarz1978",
-     "family": 3,
-     "order": 1,
-     "kind": "theory",
-     "authors": "Schwarz",
-     "year": "1978",
-     "title": "Estimating the Dimension of a Model",
-     "url": "https://doi.org/10.1214/aos/1176344136",
-     "status": "todo",
-     "starred": true
-    },
-    {
      "id": "hunter2008",
      "family": 3,
-     "order": 2,
+     "order": 1,
      "kind": "method+empirical",
      "authors": "Hunter, Goodreau, Handcock",
      "year": "2008",
@@ -4419,7 +4812,7 @@
     {
      "id": "clauset2009",
      "family": 3,
-     "order": 3,
+     "order": 2,
      "kind": "theory+method",
      "authors": "Clauset, Shalizi, Newman",
      "year": "2009",
@@ -4431,7 +4824,7 @@
     {
      "id": "goldenberg2010",
      "family": 3,
-     "order": 4,
+     "order": 3,
      "kind": "survey",
      "authors": "Goldenberg, Zheng, Fienberg, Airoldi",
      "year": "2010",
@@ -4442,7 +4835,7 @@
     {
      "id": "yan2014",
      "family": 3,
-     "order": 5,
+     "order": 4,
      "kind": "theory+method",
      "authors": "Yan et al.",
      "year": "2014",
@@ -4453,7 +4846,7 @@
     {
      "id": "valles-catala2018",
      "family": 3,
-     "order": 6,
+     "order": 5,
      "kind": "empirical",
      "authors": "Vallès-Català, Peixoto, Sales-Pardo, Guimerà",
      "year": "2018",
@@ -4464,7 +4857,7 @@
     {
      "id": "broido2019",
      "family": 3,
-     "order": 7,
+     "order": 6,
      "kind": "empirical",
      "authors": "Broido, Clauset",
      "year": "2019",
@@ -4473,61 +4866,8 @@
      "status": "todo"
     },
     {
-     "id": "shannon1948",
-     "family": 4,
-     "order": 1,
-     "kind": "theory",
-     "authors": "Shannon",
-     "year": "1948",
-     "title": "A mathematical theory of communication",
-     "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
-     "status": "formalized",
-     "repo": "vltanh/lean4-shannon1948",
-     "commit": "a6cf548ed232f488d0420109eb399043f80890fe",
-     "starred": true
-    },
-    {
-     "id": "metropolis1953",
-     "family": 4,
-     "order": 2,
-     "kind": "method",
-     "authors": "Metropolis, Rosenbluth, Rosenbluth, Teller, Teller",
-     "year": "1953",
-     "title": "Equation of State Calculations by Fast Computing Machines",
-     "url": "https://doi.org/10.1063/1.1699114",
-     "status": "todo"
-    },
-    {
-     "id": "hastings1970",
-     "family": 4,
-     "order": 3,
-     "kind": "theory+method",
-     "authors": "Hastings",
-     "year": "1970",
-     "title": "Monte Carlo sampling methods using Markov chains and their applications",
-     "url": "https://doi.org/10.1093/biomet/57.1.97",
-     "status": "formalized",
-     "repo": "vltanh/lean4-hastings1970",
-     "commit": "ab9a491bfafe5bda231e77f7f951b37d1d6deaca",
-     "starred": true
-    },
-    {
-     "id": "rissanen1978",
-     "family": 4,
-     "order": 4,
-     "kind": "theory+method",
-     "authors": "Rissanen",
-     "year": "1978",
-     "title": "Modeling by shortest data description",
-     "url": "https://doi.org/10.1016/0005-1098(78)90005-5",
-     "status": "formalized",
-     "repo": "vltanh/lean4-rissanen1978",
-     "commit": "1b00f72ad8272af9be03b73611a27073f50d3882",
-     "starred": true
-    },
-    {
      "id": "von-luxburg2008",
-     "family": 5,
+     "family": 4,
      "order": 1,
      "kind": "theory",
      "authors": "von Luxburg, Belkin, Bousquet",
@@ -4538,7 +4878,7 @@
     },
     {
      "id": "bickel2009",
-     "family": 5,
+     "family": 4,
      "order": 2,
      "kind": "theory",
      "authors": "Bickel, Chen",
@@ -4550,7 +4890,7 @@
     },
     {
      "id": "rohe2011",
-     "family": 5,
+     "family": 4,
      "order": 3,
      "kind": "theory",
      "authors": "Rohe, Chatterjee, Yu",
@@ -4562,7 +4902,7 @@
     },
     {
      "id": "zhao2011",
-     "family": 5,
+     "family": 4,
      "order": 4,
      "kind": "theory+method",
      "authors": "Zhao, Levina, Zhu",
@@ -4573,7 +4913,7 @@
     },
     {
      "id": "choi2012",
-     "family": 5,
+     "family": 4,
      "order": 5,
      "kind": "theory",
      "authors": "Choi, Wolfe, Airoldi",
@@ -4584,7 +4924,7 @@
     },
     {
      "id": "zhao2012",
-     "family": 5,
+     "family": 4,
      "order": 6,
      "kind": "theory",
      "authors": "Zhao, Levina, Zhu",
@@ -4596,7 +4936,7 @@
     },
     {
      "id": "celisse2012",
-     "family": 5,
+     "family": 4,
      "order": 7,
      "kind": "theory",
      "authors": "Celisse, Daudin, Pierre",
@@ -4607,7 +4947,7 @@
     },
     {
      "id": "chaudhuri2012",
-     "family": 5,
+     "family": 4,
      "order": 8,
      "kind": "theory+algorithm",
      "authors": "Chaudhuri, Chung, Tsiatas",
@@ -4618,7 +4958,7 @@
     },
     {
      "id": "sussman2012",
-     "family": 5,
+     "family": 4,
      "order": 9,
      "kind": "theory",
      "authors": "Sussman, Tang, Fishkind, Priebe",
@@ -4629,7 +4969,7 @@
     },
     {
      "id": "amini2013",
-     "family": 5,
+     "family": 4,
      "order": 10,
      "kind": "theory+method",
      "authors": "Amini, Chen, Bickel, Levina",
@@ -4640,7 +4980,7 @@
     },
     {
      "id": "bickel2013",
-     "family": 5,
+     "family": 4,
      "order": 11,
      "kind": "theory",
      "authors": "Bickel, Choi, Chang, Zhang",
@@ -4651,7 +4991,7 @@
     },
     {
      "id": "fishkind2013",
-     "family": 5,
+     "family": 4,
      "order": 12,
      "kind": "theory",
      "authors": "Fishkind, Sussman, Tang, Vogelstein, Priebe",
@@ -4662,7 +5002,7 @@
     },
     {
      "id": "qin2013",
-     "family": 5,
+     "family": 4,
      "order": 13,
      "kind": "theory+method",
      "authors": "Qin, Rohe",
@@ -4673,7 +5013,7 @@
     },
     {
      "id": "rohe2014",
-     "family": 5,
+     "family": 4,
      "order": 14,
      "kind": "theory+method",
      "authors": "Rohe, Qin, Fan",
@@ -4684,7 +5024,7 @@
     },
     {
      "id": "cai2015",
-     "family": 5,
+     "family": 4,
      "order": 15,
      "kind": "theory+method",
      "authors": "Cai, Li",
@@ -4695,7 +5035,7 @@
     },
     {
      "id": "score",
-     "family": 5,
+     "family": 4,
      "order": 16,
      "short": "SCORE",
      "kind": "theory+method",
@@ -4707,7 +5047,7 @@
     },
     {
      "id": "lei2015",
-     "family": 5,
+     "family": 4,
      "order": 17,
      "kind": "theory",
      "authors": "Lei, Rinaldo",
@@ -4719,7 +5059,7 @@
     },
     {
      "id": "joseph2016",
-     "family": 5,
+     "family": 4,
      "order": 18,
      "kind": "theory",
      "authors": "Joseph, Yu",
@@ -4730,7 +5070,7 @@
     },
     {
      "id": "athreya2018",
-     "family": 5,
+     "family": 4,
      "order": 19,
      "kind": "survey",
      "authors": "Athreya et al.",
@@ -4741,7 +5081,7 @@
     },
     {
      "id": "zhang2020-variational",
-     "family": 5,
+     "family": 4,
      "order": 20,
      "kind": "theory",
      "authors": "Zhang, Zhou",
@@ -4752,7 +5092,7 @@
     },
     {
      "id": "bickel2016",
-     "family": 6,
+     "family": 5,
      "order": 1,
      "kind": "theory+method",
      "authors": "Bickel, Sarkar",
@@ -4763,7 +5103,7 @@
     },
     {
      "id": "lei2016",
-     "family": 6,
+     "family": 5,
      "order": 2,
      "kind": "theory+method",
      "authors": "Lei",
@@ -4774,7 +5114,7 @@
     },
     {
      "id": "wang2017",
-     "family": 6,
+     "family": 5,
      "order": 3,
      "kind": "theory+method",
      "authors": "Wang, Bickel",
@@ -4786,7 +5126,7 @@
     },
     {
      "id": "saldana2017",
-     "family": 6,
+     "family": 5,
      "order": 4,
      "kind": "theory+method",
      "authors": "Saldaña, Yu, Feng",
@@ -4797,7 +5137,7 @@
     },
     {
      "id": "chen2018",
-     "family": 6,
+     "family": 5,
      "order": 5,
      "kind": "theory+method",
      "authors": "Chen, Lei",
@@ -4809,7 +5149,7 @@
     },
     {
      "id": "hu2020",
-     "family": 6,
+     "family": 5,
      "order": 6,
      "kind": "theory+method",
      "authors": "Hu, Qin, Yan, Zhao",
@@ -4820,7 +5160,7 @@
     },
     {
      "id": "li2020",
-     "family": 6,
+     "family": 5,
      "order": 7,
      "kind": "theory+method",
      "authors": "Li, Levina, Zhu",
@@ -4831,7 +5171,7 @@
     },
     {
      "id": "ma2021",
-     "family": 6,
+     "family": 5,
      "order": 8,
      "kind": "theory+method",
      "authors": "Ma, Su, Zhang",
@@ -4842,7 +5182,7 @@
     },
     {
      "id": "norros2022",
-     "family": 6,
+     "family": 5,
      "order": 9,
      "kind": "theory",
      "authors": "Norros, Reittu, Bazsó",
@@ -4853,7 +5193,7 @@
     },
     {
      "id": "jin2023",
-     "family": 6,
+     "family": 5,
      "order": 10,
      "kind": "theory+method",
      "authors": "Jin, Ke, Luo, Wang",
@@ -4864,7 +5204,7 @@
     },
     {
      "id": "van-der-pas2018",
-     "family": 7,
+     "family": 6,
      "order": 1,
      "kind": "theory",
      "authors": "van der Pas, van der Vaart",
@@ -4876,7 +5216,7 @@
     },
     {
      "id": "geng2019",
-     "family": 7,
+     "family": 6,
      "order": 2,
      "kind": "theory+method",
      "authors": "Geng, Bhattacharya, Pati",
@@ -4887,7 +5227,7 @@
     },
     {
      "id": "jiang2021",
-     "family": 7,
+     "family": 6,
      "order": 3,
      "kind": "theory",
      "authors": "Jiang, Tokdar",
@@ -4898,7 +5238,7 @@
     },
     {
      "id": "zhuo2021",
-     "family": 7,
+     "family": 6,
      "order": 4,
      "kind": "theory",
      "authors": "Zhuo, Gao",
@@ -4908,9 +5248,31 @@
      "status": "todo"
     },
     {
-     "id": "dyer1989",
-     "family": 8,
+     "id": "boppana1987",
+     "family": 7,
      "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Boppana",
+     "year": "1987",
+     "title": "Eigenvalues and graph bisection: An average-case analysis",
+     "url": "https://doi.org/10.1109/SFCS.1987.22",
+     "status": "todo"
+    },
+    {
+     "id": "bui1987",
+     "family": 7,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Bui, Chaudhuri, Leighton, Sipser",
+     "year": "1987",
+     "title": "Graph bisection algorithms with good average case behavior",
+     "url": "https://doi.org/10.1007/BF02579448",
+     "status": "todo"
+    },
+    {
+     "id": "dyer1989",
+     "family": 7,
+     "order": 3,
      "kind": "theory+algorithm",
      "authors": "Dyer, Frieze",
      "year": "1989",
@@ -4920,8 +5282,8 @@
     },
     {
      "id": "alon1998",
-     "family": 8,
-     "order": 2,
+     "family": 7,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Alon, Krivelevich, Sudakov",
      "year": "1998",
@@ -4930,9 +5292,20 @@
      "status": "todo"
     },
     {
+     "id": "jerrum1998",
+     "family": 7,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Jerrum, Sorkin",
+     "year": "1998",
+     "title": "The Metropolis algorithm for graph bisection",
+     "url": "https://doi.org/10.1016/S0166-218X(97)00133-9",
+     "status": "todo"
+    },
+    {
      "id": "condon2001",
-     "family": 8,
-     "order": 3,
+     "family": 7,
+     "order": 6,
      "kind": "theory+algorithm",
      "authors": "Condon, Karp",
      "year": "2001",
@@ -4943,8 +5316,8 @@
     },
     {
      "id": "mcsherry2001",
-     "family": 8,
-     "order": 4,
+     "family": 7,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "McSherry",
      "year": "2001",
@@ -4954,9 +5327,20 @@
      "starred": true
     },
     {
+     "id": "feige2001",
+     "family": 7,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Feige, Kilian",
+     "year": "2001",
+     "title": "Heuristics for Semirandom Graph Problems",
+     "url": "https://doi.org/10.1006/jcss.2001.1773",
+     "status": "todo"
+    },
+    {
      "id": "abbe2014",
-     "family": 8,
-     "order": 5,
+     "family": 7,
+     "order": 9,
      "kind": "theory",
      "authors": "Abbe, Bandeira, Bracher, Singer",
      "year": "2014",
@@ -4966,8 +5350,8 @@
     },
     {
      "id": "chen2014",
-     "family": 8,
-     "order": 6,
+     "family": 7,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Chen, Sanghavi, Xu",
      "year": "2014",
@@ -4977,8 +5361,8 @@
     },
     {
      "id": "abbe2015",
-     "family": 8,
-     "order": 7,
+     "family": 7,
+     "order": 11,
      "kind": "theory+algorithm",
      "authors": "Abbe, Sandon",
      "year": "2015",
@@ -4989,8 +5373,8 @@
     },
     {
      "id": "abbe2015-parameters",
-     "family": 8,
-     "order": 8,
+     "family": 7,
+     "order": 12,
      "kind": "theory+algorithm",
      "authors": "Abbe, Sandon",
      "year": "2015",
@@ -5000,8 +5384,8 @@
     },
     {
      "id": "hajek2015",
-     "family": 8,
-     "order": 9,
+     "family": 7,
+     "order": 13,
      "kind": "theory",
      "authors": "Hajek, Wu, Xu",
      "year": "2015",
@@ -5011,8 +5395,8 @@
     },
     {
      "id": "abbe2016",
-     "family": 8,
-     "order": 10,
+     "family": 7,
+     "order": 14,
      "kind": "theory+algorithm",
      "authors": "Abbe, Bandeira, Hall",
      "year": "2016",
@@ -5024,8 +5408,8 @@
     },
     {
      "id": "zhang2016",
-     "family": 8,
-     "order": 11,
+     "family": 7,
+     "order": 15,
      "kind": "theory",
      "authors": "Zhang, Zhou",
      "year": "2016",
@@ -5036,8 +5420,8 @@
     },
     {
      "id": "hajek2016",
-     "family": 8,
-     "order": 12,
+     "family": 7,
+     "order": 16,
      "kind": "theory+algorithm",
      "authors": "Hajek, Wu, Xu",
      "year": "2016",
@@ -5047,8 +5431,8 @@
     },
     {
      "id": "mossel2016",
-     "family": 8,
-     "order": 13,
+     "family": 7,
+     "order": 17,
      "kind": "theory+algorithm",
      "authors": "Mossel, Neeman, Sly",
      "year": "2016",
@@ -5058,8 +5442,8 @@
     },
     {
      "id": "chen2016",
-     "family": 8,
-     "order": 14,
+     "family": 7,
+     "order": 18,
      "kind": "theory+algorithm",
      "authors": "Chen, Xu",
      "year": "2016",
@@ -5069,8 +5453,8 @@
     },
     {
      "id": "hajek2016-extensions",
-     "family": 8,
-     "order": 15,
+     "family": 7,
+     "order": 19,
      "kind": "theory+algorithm",
      "authors": "Hajek, Wu, Xu",
      "year": "2016",
@@ -5080,8 +5464,8 @@
     },
     {
      "id": "yun2016",
-     "family": 8,
-     "order": 16,
+     "family": 7,
+     "order": 20,
      "kind": "theory+algorithm",
      "authors": "Yun, Proutiere",
      "year": "2016",
@@ -5091,8 +5475,8 @@
     },
     {
      "id": "gao2017",
-     "family": 8,
-     "order": 17,
+     "family": 7,
+     "order": 21,
      "kind": "theory+algorithm",
      "authors": "Gao, Ma, Zhang, Zhou",
      "year": "2017",
@@ -5102,8 +5486,8 @@
     },
     {
      "id": "agarwal2017",
-     "family": 8,
-     "order": 18,
+     "family": 7,
+     "order": 22,
      "kind": "theory+algorithm",
      "authors": "Agarwal, Bandeira, Koiliaris, Kolla",
      "year": "2017",
@@ -5113,8 +5497,8 @@
     },
     {
      "id": "gao2018",
-     "family": 8,
-     "order": 19,
+     "family": 7,
+     "order": 23,
      "kind": "theory+algorithm",
      "authors": "Gao, Ma, Zhang, Zhou",
      "year": "2018",
@@ -5124,8 +5508,8 @@
     },
     {
      "id": "bandeira2018",
-     "family": 8,
-     "order": 20,
+     "family": 7,
+     "order": 24,
      "kind": "theory+algorithm",
      "authors": "Bandeira",
      "year": "2018",
@@ -5135,8 +5519,8 @@
     },
     {
      "id": "amini2018",
-     "family": 8,
-     "order": 21,
+     "family": 7,
+     "order": 25,
      "kind": "theory+algorithm",
      "authors": "Amini, Levina",
      "year": "2018",
@@ -5146,8 +5530,8 @@
     },
     {
      "id": "abbe2020",
-     "family": 8,
-     "order": 22,
+     "family": 7,
+     "order": 26,
      "kind": "theory+algorithm",
      "authors": "Abbe, Fan, Wang, Zhong",
      "year": "2020",
@@ -5157,8 +5541,8 @@
     },
     {
      "id": "su2020",
-     "family": 8,
-     "order": 23,
+     "family": 7,
+     "order": 27,
      "kind": "theory",
      "authors": "Su, Wang, Zhang",
      "year": "2020",
@@ -5168,8 +5552,8 @@
     },
     {
      "id": "abbe2022",
-     "family": 8,
-     "order": 24,
+     "family": 7,
+     "order": 28,
      "kind": "theory+algorithm",
      "authors": "Abbe, Fan, Wang",
      "year": "2022",
@@ -5178,9 +5562,20 @@
      "status": "todo"
     },
     {
-     "id": "dasgupta2016",
-     "family": 9,
+     "id": "dasgupta2006",
+     "family": 8,
      "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Dasgupta, Hopcroft, Kannan, Mitra",
+     "year": "2006",
+     "title": "Spectral Clustering by Recursive Partitioning",
+     "url": "https://doi.org/10.1007/11841036_25",
+     "status": "todo"
+    },
+    {
+     "id": "dasgupta2016",
+     "family": 8,
+     "order": 2,
      "kind": "theory",
      "authors": "Dasgupta",
      "year": "2016",
@@ -5191,8 +5586,8 @@
     },
     {
      "id": "lyzinski2017",
-     "family": 9,
-     "order": 2,
+     "family": 8,
+     "order": 3,
      "kind": "theory+method",
      "authors": "Lyzinski, Tang, Athreya, Park, Priebe",
      "year": "2017",
@@ -5202,8 +5597,8 @@
     },
     {
      "id": "cohen-addad2019",
-     "family": 9,
-     "order": 3,
+     "family": 8,
+     "order": 4,
      "kind": "theory+algorithm",
      "authors": "Cohen-Addad, Kanade, Mallmann-Trenn, Mathieu",
      "year": "2019",
@@ -5213,8 +5608,8 @@
     },
     {
      "id": "lei2020",
-     "family": 9,
-     "order": 4,
+     "family": 8,
+     "order": 5,
      "kind": "theory",
      "authors": "Lei, Li, Lou",
      "year": "2020",
@@ -5224,8 +5619,8 @@
     },
     {
      "id": "li2022",
-     "family": 9,
-     "order": 5,
+     "family": 8,
+     "order": 6,
      "kind": "theory+method",
      "authors": "Li et al.",
      "year": "2022",
@@ -5235,8 +5630,8 @@
     },
     {
      "id": "dreveton2026",
-     "family": 9,
-     "order": 6,
+     "family": 8,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Dreveton, Kuroda, Grossglauser, Thiran",
      "year": "2026",
@@ -5245,9 +5640,32 @@
      "status": "todo"
     },
     {
-     "id": "hoff2002",
-     "family": 10,
+     "id": "holland1981",
+     "family": 9,
      "order": 1,
+     "kind": "theory+method",
+     "authors": "Holland, Leinhardt",
+     "year": "1981",
+     "title": "An Exponential Family of Probability Distributions for Directed Graphs",
+     "url": "https://doi.org/10.1080/01621459.1981.10477598",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "frank1986",
+     "family": 9,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Frank, Strauss",
+     "year": "1986",
+     "title": "Markov Graphs",
+     "url": "https://doi.org/10.1080/01621459.1986.10478342",
+     "status": "todo"
+    },
+    {
+     "id": "hoff2002",
+     "family": 9,
+     "order": 3,
      "kind": "method",
      "authors": "Hoff, Raftery, Handcock",
      "year": "2002",
@@ -5258,8 +5676,8 @@
     },
     {
      "id": "park2004",
-     "family": 10,
-     "order": 2,
+     "family": 9,
+     "order": 4,
      "kind": "theory",
      "authors": "Park, Newman",
      "year": "2004",
@@ -5269,8 +5687,8 @@
     },
     {
      "id": "handcock2007",
-     "family": 10,
-     "order": 3,
+     "family": 9,
+     "order": 5,
      "kind": "method",
      "authors": "Handcock, Raftery, Tantrum",
      "year": "2007",
@@ -5280,8 +5698,8 @@
     },
     {
      "id": "bhamidi2011",
-     "family": 10,
-     "order": 4,
+     "family": 9,
+     "order": 6,
      "kind": "theory",
      "authors": "Bhamidi, Bresler, Sly",
      "year": "2011",
@@ -5291,8 +5709,8 @@
     },
     {
      "id": "chatterjee2011-degrees",
-     "family": 10,
-     "order": 5,
+     "family": 9,
+     "order": 7,
      "kind": "theory",
      "authors": "Chatterjee, Diaconis, Sly",
      "year": "2011",
@@ -5302,8 +5720,8 @@
     },
     {
      "id": "chatterjee2013",
-     "family": 10,
-     "order": 6,
+     "family": 9,
+     "order": 8,
      "kind": "theory",
      "authors": "Chatterjee, Diaconis",
      "year": "2013",
@@ -5314,8 +5732,8 @@
     },
     {
      "id": "rinaldo2013",
-     "family": 10,
-     "order": 7,
+     "family": 9,
+     "order": 9,
      "kind": "theory",
      "authors": "Rinaldo, Petrović, Fienberg",
      "year": "2013",
@@ -5325,8 +5743,8 @@
     },
     {
      "id": "shalizi2013",
-     "family": 10,
-     "order": 8,
+     "family": 9,
+     "order": 10,
      "kind": "theory",
      "authors": "Shalizi, Rinaldo",
      "year": "2013",

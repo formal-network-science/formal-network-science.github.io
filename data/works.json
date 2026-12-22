@@ -5,35 +5,54 @@
   "where": "466(7307):761–764",
   "byline": [
    [
-    96,
-    [36, 109]
+    101,
+    [39, 116]
    ],
    [
-    105,
-    [36, 109]
+    109,
+    [39, 116]
    ],
    [
-    453,
-    [14, 36]
+    486,
+    [10, 39]
    ]
   ]
  },
  "lean4-netsci-community-detection/aicher2015": {
-  "authors": ["C. Aicher", "A. Z. Jacobs", "A. Clauset"],
+  "authors": ["Christopher Aicher", "Abigail Z. Jacobs", "Aaron Clauset"],
   "venue": "Journal of Complex Networks",
   "where": "3(2):221–248",
   "byline": [
    [
-    228,
-    [48]
+    242,
+    [42]
    ],
    [
-    148,
-    [48]
+    156,
+    [42]
    ],
    [
     3,
-    [48, 10]
+    [42, 12]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/ailon2008": {
+  "authors": ["Nir Ailon", "Moses Charikar", "Alantha Newman"],
+  "venue": "Journal of the ACM",
+  "where": "55(5):23:1–23:27",
+  "byline": [
+   [
+    244,
+    [82]
+   ],
+   [
+    58,
+    [6]
+   ],
+   [
+    546,
+    [26]
    ]
   ]
  },
@@ -44,18 +63,18 @@
   "byline": [
    [
     35,
-    [4]
+    [6]
    ],
    [
-    113,
-    [4]
+    117,
+    [6]
    ],
    [
-    59,
+    62,
     [2]
    ],
    [
-    660,
+    704,
     [2]
    ]
   ]
@@ -66,50 +85,50 @@
   "where": "475–486",
   "byline": [
    [
-    101,
+    54,
     [8]
    ],
    [
-    20,
+    21,
     [8]
    ],
    [
-    160,
-    [42]
+    167,
+    [45]
    ]
   ]
  },
  "lean4-netsci-community-detection/andersen2009": {
   "authors": ["Reid Andersen", "Yuval Peres"],
   "venue": "Proceedings of the forty-first annual ACM symposium on Theory of computing",
-  "where": "abs/0811.3779:235–244",
+  "where": "235–244",
   "byline": [
    [
-    101,
+    54,
     [9]
    ],
    [
-    189,
+    198,
     [9]
    ]
   ]
  },
  "lean4-netsci-community-detection/arenas2008": {
-  "authors": ["A Arenas", "A Fernández", "S Gómez"],
+  "authors": ["A. Arenas", "A. Fernández", "S. Gómez"],
   "venue": "New Journal of Physics",
   "where": "10(5):053039",
   "byline": [
    [
-    53,
-    [23, 270, 121]
+    55,
+    [27, 283, 203]
    ],
    [
-    341,
-    [23]
+    365,
+    [27]
    ],
    [
-    376,
-    [23]
+    403,
+    [27]
    ]
   ]
  },
@@ -119,8 +138,8 @@
   "where": "85(6):066118",
   "byline": [
    [
-    105,
-    [26]
+    109,
+    [29]
    ]
   ]
  },
@@ -130,16 +149,16 @@
   "where": "84(3):036103",
   "byline": [
    [
-    247,
-    [6]
+    263,
+    [7]
    ],
    [
-    151,
-    [6]
+    158,
+    [7]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -149,15 +168,15 @@
   "where": "56(1-3):89–113",
   "byline": [
    [
-    250,
+    266,
     [2]
    ],
    [
-    267,
+    285,
     [2]
    ],
    [
-    293,
+    317,
     [2]
    ]
   ]
@@ -168,8 +187,8 @@
   "where": "76(6):066102",
   "byline": [
    [
-    108,
-    [157]
+    112,
+    [158]
    ]
   ]
  },
@@ -179,12 +198,12 @@
   "where": "80(2):026129",
   "byline": [
    [
-    108,
-    [157]
+    112,
+    [158]
    ],
    [
-    297,
-    [101]
+    322,
+    [108]
    ]
   ]
  },
@@ -194,8 +213,8 @@
   "where": "79(3):036114",
   "byline": [
    [
-    112,
-    [241]
+    116,
+    [250]
    ]
   ]
  },
@@ -205,12 +224,12 @@
   "where": "587–596",
   "byline": [
    [
-    93,
-    [3]
+    98,
+    [4]
    ],
    [
     31,
-    [3]
+    [4]
    ]
   ]
  },
@@ -220,70 +239,70 @@
   "where": "74(5):671–696",
   "byline": [
    [
-    271,
-    [146]
+    289,
+    [148]
    ],
    [
-    633,
-    [146]
+    677,
+    [148]
    ],
    [
-    322,
-    [247]
+    347,
+    [257]
    ],
    [
-    410,
-    [138, 133]
+    438,
+    [100, 137]
    ]
   ]
  },
  "lean4-netsci-community-detection/borgatti2000": {
-  "authors": ["Stephen P Borgatti", "Martin G Everett"],
+  "authors": ["Stephen P. Borgatti", "Martin G. Everett"],
   "venue": "Social Networks",
   "where": "21(4):375–395",
   "byline": [
    [
-    273,
-    [164]
+    293,
+    [166]
    ],
    [
-    333,
-    [253]
+    358,
+    [265]
    ]
   ]
  },
  "lean4-netsci-community-detection/brandes2008": {
-  "authors": ["U. Brandes", "D. Delling", "M. Gaertler", "R. Gorke", "M. Hoefer", "Z. Nikoloski", "D. Wagner"],
+  "authors": ["Ulrik Brandes", "Daniel Delling", "Marco Gaertler", "Robert Görke", "Martin Hoefer", "Zoran Nikoloski", "Dorothea Wagner"],
   "venue": "IEEE Transactions on Knowledge and Data Engineering",
   "where": "20(2):172–188",
   "byline": [
    [
-    116,
-    [256]
+    120,
+    [268]
    ],
    [
-    312,
-    [22]
+    335,
+    [24]
    ],
    [
-    352,
-    [22]
+    378,
+    [24]
    ],
    [
-    377,
-    [22]
+    404,
+    [24]
    ],
    [
-    391,
-    [228]
+    418,
+    [233]
    ],
    [
-    510,
-    [205]
+    548,
+    [208]
    ],
    [
-    639,
-    [22]
+    683,
+    [24]
    ]
   ]
  },
@@ -293,16 +312,16 @@
   "where": "71(3):360–383",
   "byline": [
    [
-    119,
-    [4]
+    58,
+    [6]
    ],
    [
-    374,
+    400,
     [11]
    ],
    [
-    657,
-    [4]
+    701,
+    [6]
    ]
   ]
  },
@@ -313,15 +332,15 @@
   "byline": [
    [
     3,
-    [148]
+    [150]
    ],
    [
     0,
-    [6]
+    [7]
    ],
    [
     5,
-    [148]
+    [150]
    ]
   ]
  },
@@ -332,7 +351,7 @@
   "byline": [
    [
     3,
-    [148]
+    [150]
    ]
   ]
  },
@@ -343,15 +362,15 @@
   "byline": [
    [
     3,
-    [148, 10]
+    [150, 12]
    ],
    [
     5,
-    [148, 10]
+    [150, 12]
    ],
    [
     0,
-    [10, 6]
+    [12, 7]
    ]
   ]
  },
@@ -362,43 +381,43 @@
   "byline": [
    [
     9,
-    [1]
+    [0]
    ],
    [
-    602,
-    [1]
+    644,
+    [0]
    ],
    [
-    197,
-    [1]
+    207,
+    [0]
    ],
    [
-    466,
-    [1]
+    497,
+    [0]
    ],
    [
-    182,
-    [1]
+    191,
+    [0]
    ],
    [
-    545,
-    [1]
+    586,
+    [0]
    ],
    [
-    157,
-    [211]
+    164,
+    [213]
    ],
    [
-    104,
-    [78]
+    108,
+    [83]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
@@ -408,32 +427,32 @@
   "where": "9(93):6073",
   "byline": [
    [
-    197,
-    [1]
+    207,
+    [0]
    ],
    [
-    104,
-    [78]
+    108,
+    [83]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
-    182,
-    [1]
+    191,
+    [0]
    ],
    [
-    68,
-    [78]
+    72,
+    [83]
    ],
    [
     6,
-    [1]
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ]
   ]
  },
@@ -443,12 +462,12 @@
   "where": "15(6):564–589",
   "byline": [
    [
-    304,
-    [126, 114]
+    328,
+    [132, 119]
    ],
    [
-    162,
-    [224]
+    169,
+    [227]
    ]
   ]
  },
@@ -458,70 +477,70 @@
   "where": "12(10):103018",
   "byline": [
    [
-    368,
-    [94]
+    394,
+    [68]
    ]
   ]
  },
  "lean4-netsci-community-detection/cvc": {
   "authors": ["The-Anh Vu-Le", "Minhyuk Park", "Ian Chen", "João Alfredo Cardoso Lamy", "Tomás Alessi", "Elfarouk Harb", "George Chacko", "Tandy Warnow"],
   "venue": "Applied Network Science",
-  "where": "11(1)",
+  "where": "11(1):53",
   "byline": [
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
-    58,
-    [1]
+    61,
+    [0]
    ],
    [
-    68,
-    [78]
+    72,
+    [83]
    ],
    [
-    97,
-    [78]
+    102,
+    [83]
    ],
    [
-    65,
-    [1]
+    69,
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
  "lean4-netsci-community-detection/danon2005": {
   "authors": ["Leon Danon", "Albert Díaz-Guilera", "Jordi Duch", "Alex Arenas"],
   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
-  "where": "2005(09):P09008–P09008",
+  "where": "2005(9):P09008",
   "byline": [
    [
-    306,
-    [64, 23]
+    330,
+    [65, 27]
    ],
    [
-    327,
-    [64]
+    352,
+    [65]
    ],
    [
-    128,
-    [23]
+    133,
+    [27]
    ],
    [
-    53,
-    [23]
+    55,
+    [27]
    ]
   ]
  },
@@ -531,12 +550,12 @@
   "where": "79(1):50–67",
   "byline": [
    [
-    309,
-    [144]
+    332,
+    [146]
    ],
    [
-    315,
-    [60]
+    338,
+    [26]
    ]
   ]
  },
@@ -546,16 +565,16 @@
   "where": "18(2):173–183",
   "byline": [
    [
-    124,
-    [85, 57]
+    129,
+    [91, 59]
    ],
    [
-    528,
-    [85, 57]
+    568,
+    [91, 59]
    ],
    [
-    555,
-    [85, 57]
+    596,
+    [91, 59]
    ]
   ]
  },
@@ -565,20 +584,20 @@
   "where": "84(6):066106",
   "byline": [
    [
-    125,
-    [40, 5]
+    130,
+    [44, 5]
    ],
    [
     15,
-    [5, 111]
+    [5, 117]
    ],
    [
     5,
-    [10, 148]
+    [12, 150]
    ],
    [
-    18,
-    [108, 5]
+    19,
+    [114, 5]
    ]
   ]
  },
@@ -588,20 +607,20 @@
   "where": "107(6):065701",
   "byline": [
    [
-    125,
-    [40, 5]
+    130,
+    [44, 5]
    ],
    [
     15,
-    [5, 111]
+    [5, 117]
    ],
    [
     5,
-    [148, 10]
+    [150, 12]
    ],
    [
-    18,
-    [108, 5]
+    19,
+    [114, 5]
    ]
   ]
  },
@@ -611,16 +630,16 @@
   "where": "107(29):12755–12760",
   "byline": [
    [
-    126,
-    [34]
+    131,
+    [36]
    ],
    [
-    662,
-    [34]
+    706,
+    [36]
    ],
    [
-    54,
-    [34]
+    56,
+    [36]
    ]
   ]
  },
@@ -630,20 +649,20 @@
   "where": "361(2-3):172–187",
   "byline": [
    [
-    313,
-    [7]
+    336,
+    [3]
    ],
    [
-    329,
-    [39]
+    354,
+    [19]
    ],
    [
-    342,
-    [39]
+    366,
+    [19]
    ],
    [
-    405,
-    [7]
+    432,
+    [3]
    ]
   ]
  },
@@ -653,50 +672,51 @@
   "where": "29(11):1944–1957",
   "byline": [
    [
-    318,
-    [28]
+    341,
+    [31]
    ],
    [
-    371,
+    397,
     [9]
    ],
    [
-    441,
-    [28]
+    472,
+    [31]
    ]
   ]
  },
  "lean4-netsci-community-detection/dindoost2025": {
   "authors": ["Mohammad Dindoost", "Oliver Alvarado Rodriguez", "Bartosz Bryg", "Minhyuk Park", "George Chacko", "Tandy Warnow", "David A. Bader"],
-  "where": "abs/2509.02590",
+  "venue": "Complex Networks & Their Applications XIV (Studies in Computational Intelligence)",
+  "where": "1266:41–53",
   "byline": [
    [
-    320,
-    [58]
+    343,
+    [60]
    ],
    [
-    556,
-    [58]
+    597,
+    [60]
    ],
    [
-    280,
-    [58]
+    301,
+    [60]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ],
    [
-    245,
-    [58]
+    261,
+    [60]
    ]
   ]
  },
@@ -706,16 +726,16 @@
   "where": "101–110",
   "byline": [
    [
-    321,
-    [276]
+    344,
+    [289]
    ],
    [
-    462,
-    [141]
+    493,
+    [143]
    ],
    [
-    609,
-    [141]
+    651,
+    [143]
    ]
   ]
  },
@@ -725,12 +745,12 @@
   "where": "72(2):027104",
   "byline": [
    [
-    128,
-    [23]
+    133,
+    [27]
    ],
    [
-    53,
-    [23]
+    55,
+    [27]
    ]
   ]
  },
@@ -740,27 +760,27 @@
   "where": "80(1):016105",
   "byline": [
    [
-    331,
-    [34]
+    356,
+    [36]
    ],
    [
-    42,
-    [34]
+    43,
+    [36]
    ]
   ]
  },
  "lean4-netsci-community-detection/filkov2004": {
-  "authors": ["VLADIMIR FILKOV", "STEVEN SKIENA"],
+  "authors": ["Vladimir Filkov", "Steven Skiena"],
   "venue": "International Journal on Artificial Intelligence Tools",
-  "where": "13(04):863–880",
+  "where": "13(4):863–880",
   "byline": [
    [
-    135,
-    [29]
+    141,
+    [28]
    ],
    [
-    583,
-    [235]
+    621,
+    [244]
    ]
   ]
  },
@@ -770,16 +790,16 @@
   "where": "1(4):385–408",
   "byline": [
    [
-    343,
-    [42]
+    367,
+    [45]
    ],
    [
-    47,
-    [4]
+    48,
+    [6]
    ],
    [
-    621,
-    [123]
+    665,
+    [89]
    ]
   ]
  },
@@ -790,11 +810,11 @@
   "byline": [
    [
     2,
-    [17, 163, 35]
+    [17, 164, 37]
    ],
    [
-    251,
-    [17, 108]
+    267,
+    [17, 114]
    ]
   ]
  },
@@ -805,7 +825,7 @@
   "byline": [
    [
     2,
-    [35]
+    [37]
    ]
   ]
  },
@@ -819,7 +839,7 @@
     [17, 52]
    ],
    [
-    147,
+    154,
     [52]
    ]
   ]
@@ -835,7 +855,22 @@
    ],
    [
     0,
-    [6]
+    [7]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/fowlkes1983": {
+  "authors": ["E. B. Fowlkes", "C. L. Mallows"],
+  "venue": "Journal of the American Statistical Association",
+  "where": "78(383):553–569",
+  "byline": [
+   [
+    371,
+    [46]
+   ],
+   [
+    515,
+    [46]
    ]
   ]
  },
@@ -845,34 +880,34 @@
   "where": "14(4):e0215296",
   "byline": [
    [
-    350,
-    [105, 66]
+    376,
+    [111, 67]
    ],
    [
-    255,
-    [105, 244]
+    273,
+    [111, 254]
    ]
   ]
  },
  "lean4-netsci-community-detection/gates2019": {
   "authors": ["Alexander J. Gates", "Ian B. Wood", "William P. Hetrick", "Yong-Yeol Ahn"],
   "venue": "Scientific Reports",
-  "where": "9(1)",
+  "where": "9(1):8574",
   "byline": [
    [
-    356,
-    [36]
+    382,
+    [39]
    ],
    [
-    659,
+    703,
     [17]
    ],
    [
-    390,
+    417,
     [17]
    ],
    [
-    96,
+    101,
     [17]
    ]
   ]
@@ -883,16 +918,16 @@
   "where": "1(1):4",
   "byline": [
    [
-    143,
-    [53, 49]
+    149,
+    [54, 51]
    ],
    [
-    483,
-    [53, 49]
+    516,
+    [54, 51]
    ],
    [
-    619,
-    [53, 49]
+    663,
+    [54, 51]
    ]
   ]
  },
@@ -902,12 +937,12 @@
   "where": "99(12):7821–7826",
   "byline": [
    [
-    144,
-    [10, 19]
+    150,
+    [12, 15]
    ],
    [
     0,
-    [10, 6]
+    [12, 7]
    ]
   ]
  },
@@ -917,12 +952,12 @@
   "where": "109–117",
   "byline": [
    [
-    362,
-    [29]
+    388,
+    [28]
    ],
    [
-    135,
-    [29]
+    141,
+    [28]
    ]
   ]
  },
@@ -932,16 +967,16 @@
   "where": "81(4):046106",
   "byline": [
    [
-    365,
-    [236, 10]
+    391,
+    [245, 12]
    ],
    [
-    501,
-    [13, 10]
+    535,
+    [14, 12]
    ],
    [
     3,
-    [10]
+    [12]
    ]
   ]
  },
@@ -951,31 +986,31 @@
   "where": "110(36):14534–14539",
   "byline": [
    [
-    367,
-    [4]
+    393,
+    [6]
    ],
    [
-    113,
-    [4]
+    117,
+    [6]
    ]
   ]
  },
  "lean4-netsci-community-detection/gosgens2021": {
-  "authors": ["Martijn M Gösgens", "Alexey Tikhonov", "Liudmila Prokhorenkova"],
-  "venue": "International Conference on Machine Learning",
+  "authors": ["Martijn Gösgens", "Alexey Tikhonov", "Liudmila Prokhorenkova"],
+  "venue": "Proceedings of the 38th International Conference on Machine Learning",
   "where": "139:3799–3808",
   "byline": [
    [
-    378,
+    405,
     [181]
    ],
    [
-    613,
-    [156]
+    655,
+    [157]
    ],
    [
-    535,
-    [156, 210, 217]
+    202,
+    [157, 129, 219]
    ]
   ]
  },
@@ -985,31 +1020,31 @@
   "where": "70(2):025101",
   "byline": [
    [
-    62,
-    [26]
+    66,
+    [29]
    ],
    [
-    81,
-    [26]
+    86,
+    [29]
    ],
    [
-    99,
-    [26]
+    104,
+    [29]
    ]
   ]
  },
  "lean4-netsci-community-detection/hagen1992": {
-  "authors": ["L. Hagen", "A.B. Kahng"],
+  "authors": ["Lars Hagen", "Andrew B. Kahng"],
   "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
   "where": "11(9):1074–1085",
   "byline": [
    [
-    380,
-    [95]
+    407,
+    [70]
    ],
    [
-    415,
-    [95]
+    445,
+    [70]
    ]
   ]
  },
@@ -1019,8 +1054,23 @@
   "where": "74(3):035102",
   "byline": [
    [
-    386,
-    [25]
+    414,
+    [86]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/hcs": {
+  "authors": ["Erez Hartuv", "Ron Shamir"],
+  "venue": "Information Processing Letters",
+  "where": "76(4-6):175–181",
+  "byline": [
+   [
+    412,
+    [19]
+   ],
+   [
+    615,
+    [19]
    ]
   ]
  },
@@ -1030,12 +1080,12 @@
   "where": "100(25):258701",
   "byline": [
    [
-    393,
-    [32]
+    421,
+    [20]
    ],
    [
-    652,
-    [32]
+    696,
+    [20]
    ]
   ]
  },
@@ -1045,15 +1095,15 @@
   "where": "5(2):109–137",
   "byline": [
    [
-    394,
+    152,
     [180]
    ],
    [
-    447,
+    479,
     [2]
    ],
    [
-    456,
+    173,
     [2]
    ]
   ]
@@ -1064,11 +1114,11 @@
   "where": "90(6):062805",
   "byline": [
    [
-    147,
+    154,
     [52]
    ],
    [
-    307,
+    331,
     [52]
    ],
    [
@@ -1083,34 +1133,34 @@
   "where": "2(1):193–218",
   "byline": [
    [
-    399,
-    [249]
+    427,
+    [259]
    ],
    [
-    239,
-    [1]
+    255,
+    [0]
    ]
   ]
  },
  "lean4-netsci-community-detection/hussain2025": {
   "authors": ["Md Taufique Hussain", "Mahantesh Halappanavar", "Samrat Chatterjee", "Filippo Radicchi", "Santo Fortunato", "Ariful Azad"],
   "venue": "Scientific Reports",
-  "where": "15(1)",
+  "where": "15(1):3788",
   "byline": [
    [
-    402,
+    430,
     [17]
    ],
    [
-    382,
-    [124]
+    409,
+    [130]
    ],
    [
-    291,
-    [124]
+    314,
+    [130]
    ],
    [
-    45,
+    46,
     [17]
    ],
    [
@@ -1118,8 +1168,8 @@
     [17]
    ],
    [
-    244,
-    [17, 90]
+    260,
+    [17, 95]
    ]
   ]
  },
@@ -1129,16 +1179,16 @@
   "where": "51(3):497–515",
   "byline": [
    [
-    66,
-    [12]
+    42,
+    [13]
    ],
    [
-    89,
-    [7]
+    94,
+    [3]
    ],
    [
-    636,
-    [7]
+    680,
+    [3]
    ]
   ]
  },
@@ -1148,12 +1198,12 @@
   "where": "83(1):016107",
   "byline": [
    [
-    151,
-    [6]
+    158,
+    [7]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1163,40 +1213,40 @@
   "where": "86(1):90–121",
   "byline": [
    [
-    419,
-    [239]
+    449,
+    [248]
    ],
    [
-    186,
-    [90]
+    195,
+    [95]
    ],
    [
-    75,
-    [192]
+    80,
+    [193]
    ],
    [
-    589,
-    [55]
+    627,
+    [57]
    ],
    [
-    232,
+    248,
     []
    ],
    [
-    543,
-    [144]
+    584,
+    [146]
    ],
    [
-    653,
-    [209]
+    697,
+    [212]
    ],
    [
-    655,
-    [230]
+    699,
+    [236]
    ],
    [
-    663,
-    [171]
+    707,
+    [172]
    ]
   ]
  },
@@ -1206,27 +1256,27 @@
   "where": "91(1):012809",
   "byline": [
    [
-    152,
-    [117]
+    159,
+    [122]
    ],
    [
-    24,
-    [93]
+    25,
+    [99]
    ]
   ]
  },
  "lean4-netsci-community-detection/kawamoto2017": {
   "authors": ["Tatsuro Kawamoto", "Yoshiyuki Kabashima"],
   "venue": "Scientific Reports",
-  "where": "7(1)",
+  "where": "7(1):3327",
   "byline": [
    [
-    152,
-    [213]
+    159,
+    [215]
    ],
    [
-    413,
-    [117]
+    442,
+    [122]
    ]
   ]
  },
@@ -1236,11 +1286,11 @@
   "where": "49(2):291–307",
   "byline": [
    [
-    423,
+    454,
     []
    ],
    [
-    463,
+    494,
     []
    ]
   ]
@@ -1248,15 +1298,15 @@
  "lean4-netsci-community-detection/kirkley2022": {
   "authors": ["Alec Kirkley", "M. E. J. Newman"],
   "venue": "Communications Physics",
-  "where": "5(1)",
+  "where": "5(1):40",
   "byline": [
    [
-    154,
-    [6, 172]
+    161,
+    [7, 173]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1266,12 +1316,27 @@
   "where": "1386–1395",
   "byline": [
    [
-    432,
-    [86]
+    464,
+    [92]
    ],
    [
-    361,
-    [86]
+    387,
+    [92]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/krivanek1986": {
+  "authors": ["Mirko Křivánek", "Jaroslav Morávek"],
+  "venue": "Acta Informatica",
+  "where": "23(3):311–323",
+  "byline": [
+   [
+    476,
+    [235]
+   ],
+   [
+    538,
+    [115]
    ]
   ]
  },
@@ -1282,31 +1347,31 @@
   "byline": [
    [
     15,
-    [111, 43]
+    [117, 75]
    ],
    [
     5,
-    [10]
-   ],
-   [
-    22,
-    [0]
+    [12]
    ],
    [
     23,
-    [0]
+    [1]
    ],
    [
-    10,
-    [0]
+    24,
+    [1]
    ],
    [
-    18,
-    [108, 5]
+    11,
+    [1]
    ],
    [
-    51,
-    [111, 10]
+    19,
+    [114, 5]
+   ],
+   [
+    52,
+    [117, 12]
    ]
   ]
  },
@@ -1316,16 +1381,16 @@
   "where": "1(2):76–90",
   "byline": [
    [
-    42,
-    [147]
+    43,
+    [149]
    ],
    [
-    126,
-    [13]
+    131,
+    [14]
    ],
    [
-    54,
-    [34]
+    56,
+    [36]
    ]
   ]
  },
@@ -1336,11 +1401,11 @@
   "byline": [
    [
     16,
-    [35, 227]
+    [37, 230]
    ],
    [
     2,
-    [35]
+    [37]
    ]
   ]
  },
@@ -1351,15 +1416,15 @@
   "byline": [
    [
     16,
-    [35]
+    [37]
    ],
    [
     2,
-    [35]
+    [37]
    ],
    [
-    424,
-    [166]
+    455,
+    [168]
    ]
   ]
  },
@@ -1370,64 +1435,64 @@
   "byline": [
    [
     16,
-    [35, 227]
+    [37, 230]
    ],
    [
     2,
-    [52, 35]
+    [37, 52]
    ]
   ]
  },
  "lean4-netsci-community-detection/lancichinetti2012": {
   "authors": ["Andrea Lancichinetti", "Santo Fortunato"],
   "venue": "Scientific Reports",
-  "where": "2(1)",
+  "where": "2(1):336",
   "byline": [
    [
     16,
-    [35, 227]
+    [37, 230]
    ],
    [
     2,
-    [52, 35]
+    [52, 37]
    ]
   ]
  },
  "lean4-netsci-community-detection/larremore2014": {
   "authors": ["Daniel B. Larremore", "Aaron Clauset", "Abigail Z. Jacobs"],
   "venue": "Physical Review E",
-  "where": "90(1):012805–012805",
+  "where": "90(1):012805",
   "byline": [
    [
-    69,
-    [14]
+    73,
+    [10]
    ],
    [
     3,
-    [48, 10]
+    [42, 12]
    ],
    [
-    148,
-    [48]
+    156,
+    [42]
    ]
   ]
  },
  "lean4-netsci-community-detection/latouche2012": {
-  "authors": ["P Latouche", "E Birmelé", "C Ambroise"],
+  "authors": ["P. Latouche", "E. Birmelé", "C. Ambroise"],
   "venue": "Statistical Modelling",
   "where": "12(1):93–115",
   "byline": [
    [
-    162,
-    [5, 71]
+    169,
+    [5, 74]
    ],
    [
-    264,
-    [5, 71]
+    282,
+    [5, 74]
    ],
    [
-    237,
-    [5, 71]
+    253,
+    [5, 74]
    ]
   ]
  },
@@ -1437,45 +1502,45 @@
   "where": "16(1):3315–3342",
   "byline": [
    [
-    163,
-    [29]
+    170,
+    [28]
    ],
    [
     8,
-    [6]
+    [7]
    ]
   ]
  },
  "lean4-netsci-community-detection/lee2019": {
   "authors": ["Clement Lee", "Darren J. Wilkinson"],
   "venue": "Applied Network Science",
-  "where": "4(1)",
+  "where": "4(1):122",
   "byline": [
    [
-    449,
-    [198]
+    482,
+    [202]
    ],
    [
-    654,
-    [219, 91]
+    698,
+    [221, 136]
    ]
   ]
  },
  "lean4-netsci-community-detection/leiden": {
   "authors": ["V. A. Traag", "L. Waltman", "N. J. van Eck"],
   "venue": "Scientific Reports",
-  "where": "9(1)",
+  "where": "9(1):5233",
   "byline": [
    [
-    48,
+    49,
     [18]
    ],
    [
-    641,
+    685,
     [18]
    ],
    [
-    328,
+    353,
     [18]
    ]
   ]
@@ -1487,42 +1552,57 @@
   "byline": [
    [
     31,
-    [2]
+    [4]
    ],
    [
-    160,
-    [42]
+    167,
+    [45]
    ],
    [
-    308,
-    [42]
+    128,
+    [45]
    ],
    [
-    480,
-    [3]
+    512,
+    [4]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/lorrain1971": {
+  "authors": ["François Lorrain", "Harrison C. White"],
+  "venue": "The Journal of Mathematical Sociology",
+  "where": "1(1):49–80",
+  "byline": [
+   [
+    502,
+    [10]
+   ],
+   [
+    237,
+    [10]
    ]
   ]
  },
  "lean4-netsci-community-detection/louvain": {
-  "authors": ["Vincent D Blondel", "Jean-Loup Guillaume", "Renaud Lambiotte", "Etienne Lefebvre"],
+  "authors": ["Vincent D. Blondel", "Jean-Loup Guillaume", "Renaud Lambiotte", "Etienne Lefebvre"],
   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
   "where": "2008(10):P10008",
   "byline": [
    [
-    266,
-    [13]
+    284,
+    [14]
    ],
    [
-    373,
-    [13, 37]
+    399,
+    [14, 30]
    ],
    [
-    42,
-    [13, 34]
+    43,
+    [14, 36]
    ],
    [
-    452,
-    [13]
+    485,
+    [14]
    ]
   ]
  },
@@ -1532,16 +1612,16 @@
   "where": "76(3):036106",
   "byline": [
    [
-    541,
-    [27]
+    581,
+    [25]
    ],
    [
-    52,
-    [27]
+    53,
+    [25]
    ],
    [
-    442,
-    [27]
+    473,
+    [25]
    ]
   ]
  },
@@ -1551,20 +1631,20 @@
   "where": "60:12–31",
   "byline": [
    [
-    488,
-    [63]
+    522,
+    [64]
    ],
    [
-    504,
-    [63]
+    539,
+    [64]
    ],
    [
-    347,
-    [63]
+    373,
+    [64]
    ],
    [
-    401,
-    [63]
+    429,
+    [64]
    ]
   ]
  },
@@ -1574,7 +1654,7 @@
   "where": "577–584",
   "byline": [
    [
-    175,
+    185,
     [11]
    ]
   ]
@@ -1585,7 +1665,7 @@
   "where": "98(5):873–895",
   "byline": [
    [
-    175,
+    185,
     [11]
    ]
   ]
@@ -1596,39 +1676,39 @@
   "where": "328(5980):876–878",
   "byline": [
    [
-    178,
-    [97]
+    188,
+    [71]
    ],
    [
-    552,
-    [97, 220]
+    593,
+    [71, 223]
    ],
    [
-    478,
-    [97]
+    510,
+    [71]
    ],
    [
-    191,
-    [50]
+    200,
+    [43]
    ],
    [
-    518,
-    [14]
+    556,
+    [10]
    ]
   ]
  },
  "lean4-netsci-community-detection/ncut": {
-  "authors": ["Jianbo Shi", "J. Malik"],
+  "authors": ["Jianbo Shi", "Jitendra Malik"],
   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
   "where": "22(8):888–905",
   "byline": [
    [
-    579,
+    616,
     [2]
    ],
    [
-    481,
-    [0]
+    513,
+    [1]
    ]
   ]
  },
@@ -1639,11 +1719,11 @@
   "byline": [
    [
     0,
-    [6, 10]
+    [7, 12]
    ],
    [
-    144,
-    [10, 19]
+    150,
+    [12, 15]
    ]
   ]
  },
@@ -1654,7 +1734,7 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1665,7 +1745,7 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1676,7 +1756,7 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1687,11 +1767,11 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ],
    [
-    454,
-    [6]
+    487,
+    [7]
    ]
   ]
  },
@@ -1702,7 +1782,7 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -1713,22 +1793,22 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
  "lean4-netsci-community-detection/newman2016-annotated": {
   "authors": ["M. E. J. Newman", "Aaron Clauset"],
   "venue": "Nature Communications",
-  "where": "7(1)",
+  "where": "7(1):11863",
   "byline": [
    [
     0,
-    [6, 10]
+    [7, 12]
    ],
    [
     3,
-    [10, 48]
+    [12, 42]
    ]
   ]
  },
@@ -1739,11 +1819,11 @@
   "byline": [
    [
     0,
-    [6, 50]
+    [7, 43]
    ],
    [
-    199,
-    [50]
+    209,
+    [43]
    ]
   ]
  },
@@ -1754,34 +1834,49 @@
   "byline": [
    [
     0,
-    [6]
+    [7]
    ],
    [
-    117,
-    [6]
+    121,
+    [7]
    ],
    [
-    667,
-    [6]
+    711,
+    [7]
    ]
   ]
  },
  "lean4-netsci-community-detection/ng2001": {
-  "authors": ["Andrew Ng", "Michael Jordan", "Yair Weiss"],
+  "authors": ["Andrew Y. Ng", "Michael I. Jordan", "Yair Weiss"],
   "venue": "Advances in Neural Information Processing Systems",
   "where": "14:849–856",
   "byline": [
    [
-    509,
-    [0]
+    547,
+    [1]
    ],
    [
-    411,
-    [0]
+    439,
+    [1]
    ],
    [
-    649,
-    [45]
+    692,
+    [53]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/nowicki2001": {
+  "authors": ["Krzysztof Nowicki", "Tom A. B. Snijders"],
+  "venue": "Journal of the American Statistical Association",
+  "where": "96(455):1077–1087",
+  "byline": [
+   [
+    189,
+    [127]
+   ],
+   [
+    218,
+    [197, 266]
    ]
   ]
  },
@@ -1792,19 +1887,19 @@
   "byline": [
    [
     16,
-    [35, 227]
+    [37, 230]
    ],
    [
-    45,
-    [188, 26]
+    46,
+    [189, 29]
    ],
    [
-    546,
-    [35, 234, 271]
+    587,
+    [37, 243, 284]
    ],
    [
     2,
-    [35]
+    [37]
    ]
   ]
  },
@@ -1814,39 +1909,39 @@
   "where": "435(7043):814–818",
   "byline": [
    [
-    183,
-    [54, 20]
+    192,
+    [55, 21]
    ],
    [
-    314,
-    [20]
+    337,
+    [21]
    ],
    [
-    336,
-    [54]
+    361,
+    [55]
    ],
    [
-    637,
-    [54, 20]
+    681,
+    [55, 21]
    ]
   ]
  },
  "lean4-netsci-community-detection/peel2017": {
   "authors": ["Leto Peel", "Daniel B. Larremore", "Aaron Clauset"],
   "venue": "Science Advances",
-  "where": "3(5)",
+  "where": "3(5):e1602548",
   "byline": [
    [
-    187,
-    [13, 147]
+    196,
+    [14, 149]
    ],
    [
-    69,
-    [10]
+    73,
+    [12]
    ],
    [
     3,
-    [10, 48]
+    [12, 42]
    ]
   ]
  },
@@ -1857,7 +1952,7 @@
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
@@ -1868,7 +1963,7 @@
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
@@ -1879,29 +1974,29 @@
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2014-hierarchical": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review X",
-  "where": "4(1)",
+  "where": "4(1):011047",
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2015": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review X",
-  "where": "5(1)",
+  "where": "5(1):011033",
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
@@ -1912,7 +2007,7 @@
   "byline": [
    [
     1,
-    [66]
+    [67]
    ]
   ]
  },
@@ -1923,7 +2018,7 @@
   "byline": [
    [
     1,
-    [137, 35]
+    [141, 37]
    ]
   ]
  },
@@ -1934,18 +2029,18 @@
   "byline": [
    [
     1,
-    [137, 35]
+    [141, 37]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2018-errors": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review X",
-  "where": "8(4)",
+  "where": "8(4):041011",
   "byline": [
    [
     1,
-    [137, 35]
+    [141, 37]
    ]
   ]
  },
@@ -1956,76 +2051,76 @@
   "byline": [
    [
     1,
-    [137, 35]
+    [141, 37]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2020-latent-poisson": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review E",
-  "where": "102(1)",
+  "where": "102(1):012309",
   "byline": [
    [
     1,
-    [107, 35, 137]
+    [113, 37, 141]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2020-merge-split": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review E",
-  "where": "102(1)",
+  "where": "102(1):012305",
   "byline": [
    [
     1,
-    [107, 35, 137]
+    [113, 37, 141]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2021": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review X",
-  "where": "11(2)",
+  "where": "11(2):021003",
   "byline": [
    [
     1,
-    [107, 35, 137]
+    [113, 37, 141]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2022": {
   "authors": ["Tiago P. Peixoto"],
   "venue": "Physical Review X",
-  "where": "12(1)",
+  "where": "12(1):011004",
   "byline": [
    [
     1,
-    [107, 137]
+    [113, 141]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2023": {
   "authors": ["Tiago P. Peixoto", "Alec Kirkley"],
   "venue": "Physical Review E",
-  "where": "108(2)",
+  "where": "108(2):024309",
   "byline": [
    [
     1,
-    [107]
+    [113]
    ],
    [
-    154,
-    [142]
+    161,
+    [144]
    ]
   ]
  },
  "lean4-netsci-community-detection/peixoto2023-descriptive": {
   "authors": ["Tiago P. Peixoto"],
-  "where": "abs/2112.00183",
+  "venue": "Elements in the Structure and Dynamics of Complex Networks",
   "byline": [
    [
     1,
-    [107]
+    [113]
    ]
   ]
  },
@@ -2035,16 +2130,16 @@
   "where": "11(3):430–452",
   "byline": [
    [
-    533,
-    [27]
+    573,
+    [25]
    ],
    [
-    580,
-    [161]
+    617,
+    [162]
    ],
    [
-    465,
-    [27]
+    496,
+    [25]
    ]
   ]
  },
@@ -2054,24 +2149,24 @@
   "where": "101(9):2658–2663",
   "byline": [
    [
-    45,
-    [265]
+    46,
+    [278]
    ],
    [
-    283,
-    [88, 119]
+    306,
+    [94, 124]
    ],
    [
-    284,
-    [115]
+    307,
+    [120]
    ],
    [
-    470,
-    [88, 119]
+    501,
+    [94, 124]
    ],
    [
-    520,
-    [115]
+    559,
+    [120]
    ]
   ]
  },
@@ -2081,8 +2176,8 @@
   "where": "66(336):846–850",
   "byline": [
    [
-    547,
-    [7]
+    588,
+    [3]
    ]
   ]
  },
@@ -2092,12 +2187,12 @@
   "where": "93(21):218701",
   "byline": [
    [
-    77,
-    [81, 66]
+    82,
+    [85, 67]
    ],
    [
-    115,
-    [81, 66]
+    119,
+    [85, 67]
    ]
   ]
  },
@@ -2107,12 +2202,12 @@
   "where": "74(1):016110",
   "byline": [
    [
-    77,
-    [66]
+    82,
+    [67]
    ],
    [
-    115,
-    [66]
+    119,
+    [67]
    ]
   ]
  },
@@ -2122,20 +2217,20 @@
   "where": "96(3):032310",
   "byline": [
    [
-    201,
-    [6]
+    211,
+    [7]
    ],
    [
-    117,
-    [6]
+    121,
+    [7]
    ],
    [
-    199,
-    [50]
+    209,
+    [43]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -2145,12 +2240,12 @@
   "where": "101(5):052306",
   "byline": [
    [
-    201,
-    [10, 6]
+    211,
+    [12, 7]
    ],
    [
     0,
-    [10, 6]
+    [12, 7]
    ]
   ]
  },
@@ -2160,20 +2255,20 @@
   "where": "74(1):167–190",
   "byline": [
    [
-    557,
-    [50]
+    598,
+    [43, 70]
    ],
    [
-    191,
-    [50]
+    200,
+    [43]
    ],
    [
-    346,
+    370,
     [8]
    ],
    [
-    178,
-    [97]
+    188,
+    [71]
    ]
   ]
  },
@@ -2183,12 +2278,12 @@
   "where": "80(1):016109",
   "byline": [
    [
-    558,
-    [101]
+    599,
+    [108]
    ],
    [
-    514,
-    [101]
+    552,
+    [108]
    ]
   ]
  },
@@ -2198,11 +2293,11 @@
   "where": "104(18):7327–7331",
   "byline": [
    [
-    24,
+    25,
     [11]
    ],
    [
-    37,
+    38,
     [11]
    ]
   ]
@@ -2213,12 +2308,12 @@
   "where": "105(4):1118–1123",
   "byline": [
    [
-    24,
+    25,
     [11]
    ],
    [
-    37,
-    [11, 10]
+    38,
+    [11, 12]
    ]
   ]
  },
@@ -2228,15 +2323,15 @@
   "where": "178(1):13–23",
   "byline": [
    [
-    24,
-    [93]
+    25,
+    [99]
    ],
    [
-    243,
-    [93]
+    259,
+    [99]
    ],
    [
-    37,
+    38,
     [11]
    ]
   ]
@@ -2247,12 +2342,12 @@
   "where": "6(4):e18209",
   "byline": [
    [
-    24,
-    [93]
+    25,
+    [99]
    ],
    [
-    37,
-    [11, 10]
+    38,
+    [11, 12]
    ]
   ]
  },
@@ -2262,16 +2357,16 @@
   "where": "27:406–414",
   "byline": [
    [
-    562,
-    [5, 37, 43]
+    602,
+    [5, 30, 75]
    ],
    [
     15,
-    [5, 37, 43, 111]
+    [5, 30, 75, 117]
    ],
    [
-    18,
-    [108, 5]
+    19,
+    [114, 5]
    ]
   ]
  },
@@ -2281,20 +2376,20 @@
   "where": "104(39):15224–15229",
   "byline": [
    [
-    81,
-    [26]
+    86,
+    [29]
    ],
    [
-    62,
-    [26]
+    66,
+    [29]
    ],
    [
-    503,
-    [26]
+    537,
+    [29]
    ],
    [
-    99,
-    [26]
+    104,
+    [29]
    ]
   ]
  },
@@ -2304,31 +2399,31 @@
   "where": "86(2):026112",
   "byline": [
    [
-    571,
-    [34]
+    610,
+    [36]
    ],
    [
-    42,
-    [147]
+    43,
+    [149]
    ],
    [
-    54,
-    [34]
+    56,
+    [36]
    ]
   ]
  },
  "lean4-netsci-community-detection/snijders1997": {
-  "authors": ["Tom A.B. Snijders", "Krzysztof Nowicki"],
+  "authors": ["Tom A. B. Snijders", "Krzysztof Nowicki"],
   "venue": "Journal of Classification",
   "where": "14(1):75–100",
   "byline": [
    [
-    587,
-    [254]
+    218,
+    [266]
    ],
    [
-    513,
-    [122]
+    189,
+    [127]
    ]
   ]
  },
@@ -2338,25 +2433,27 @@
   "where": "42(1):1–26",
   "byline": [
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    88,
-    [31]
+    93,
+    [154]
    ]
   ]
  },
  "lean4-netsci-community-detection/strehl2002": {
   "authors": ["Alexander Strehl", "Joydeep Ghosh"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "3:583–617",
   "byline": [
    [
-    599,
-    [28]
+    640,
+    [31]
    ],
    [
-    360,
-    [28]
+    386,
+    [31]
    ]
   ]
  },
@@ -2366,24 +2463,43 @@
   "where": "99(4):042301",
   "byline": [
    [
-    603,
+    645,
     [17]
    ],
    [
-    230,
-    [80]
+    246,
+    [84]
    ],
    [
-    610,
-    [80]
+    652,
+    [84]
    ],
    [
-    234,
-    [80]
+    250,
+    [84]
    ],
    [
     2,
     [17]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/topchy2005": {
+  "authors": ["Alexander Topchy", "Anil K. Jain", "William Punch"],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "where": "27(12):1866–1881",
+  "byline": [
+   [
+    660,
+    [222]
+   ],
+   [
+    434,
+    [128]
+   ],
+   [
+    576,
+    [128]
    ]
   ]
  },
@@ -2393,50 +2509,50 @@
   "where": "84(1):016114",
   "byline": [
    [
-    48,
-    [13]
+    49,
+    [14]
    ],
    [
-    127,
-    [13]
+    132,
+    [14]
    ],
    [
-    507,
-    [13]
+    544,
+    [14]
    ]
   ]
  },
  "lean4-netsci-community-detection/traag2013": {
   "authors": ["V. A. Traag", "G. Krings", "P. Van Dooren"],
   "venue": "Scientific Reports",
-  "where": "3(1)",
+  "where": "3(1):2930",
   "byline": [
    [
-    48,
-    [13, 231]
+    49,
+    [14, 237]
    ],
    [
-    440,
-    [229]
+    471,
+    [234]
    ],
    [
-    127,
-    [13]
+    132,
+    [14]
    ]
   ]
  },
  "lean4-netsci-community-detection/traag2023": {
   "authors": ["Vincent A. Traag", "Lovro Šubelj"],
   "venue": "Scientific Reports",
-  "where": "13(1)",
+  "where": "13(1):2701",
   "byline": [
    [
-    48,
+    49,
     [18]
    ],
    [
-    682,
-    [96]
+    726,
+    [102]
    ]
   ]
  },
@@ -2446,38 +2562,38 @@
   "where": "105(5):054311",
   "byline": [
    [
-    628,
-    [107]
+    672,
+    [113]
    ],
    [
     1,
-    [107]
+    [113]
    ]
   ]
  },
  "lean4-netsci-community-detection/van-dongen2008": {
-  "authors": ["Stijn Van Dongen"],
+  "authors": ["Stijn van Dongen"],
   "venue": "SIAM Journal on Matrix Analysis and Applications",
   "where": "30(1):121–141",
   "byline": [
    [
-    323,
-    [277]
+    348,
+    [292]
    ]
   ]
  },
  "lean4-netsci-community-detection/viamontes-esquivel2011": {
   "authors": ["Alcides Viamontes Esquivel", "Martin Rosvall"],
   "venue": "Physical Review X",
-  "where": "1(2)",
+  "where": "1(2):021025",
   "byline": [
    [
-    330,
-    [93]
+    355,
+    [99]
    ],
    [
-    24,
-    [93]
+    25,
+    [99]
    ]
   ]
  },
@@ -2487,33 +2603,35 @@
   "where": "1073–1080",
   "byline": [
    [
-    219,
-    [92, 75]
+    232,
+    [98, 79]
    ],
    [
-    130,
-    [92, 75]
+    135,
+    [98, 79]
    ],
    [
-    106,
-    [132, 75]
+    110,
+    [97, 79]
    ]
   ]
  },
  "lean4-netsci-community-detection/vinh2010": {
   "authors": ["Nguyen Xuan Vinh", "Julien Epps", "James Bailey"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "11:2837–2854",
   "byline": [
    [
-    219,
-    [92]
+    232,
+    [98]
    ],
    [
-    130,
-    [92]
+    135,
+    [98]
    ],
    [
-    106,
-    [132]
+    110,
+    [97]
    ]
   ]
  },
@@ -2523,70 +2641,70 @@
   "where": "17(4):395–416",
   "byline": [
    [
-    72,
-    [203]
+    76,
+    [206]
    ]
   ]
  },
  "lean4-netsci-community-detection/vu-le2026-dense": {
   "authors": ["The-Anh Vu-Le", "João Alfredo Cardoso Lamy", "Tomás Alessi", "Ian Chen", "Minhyuk Park", "Elfarouk Harb", "George Chacko", "Tandy Warnow"],
-  "venue": "Studies in Computational Intelligence",
-  "where": "29–40",
+  "venue": "Complex Networks & Their Applications XIV (Studies in Computational Intelligence)",
+  "where": "1266:29–40",
   "byline": [
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
-    68,
-    [78]
+    72,
+    [83]
    ],
    [
-    97,
-    [78]
+    102,
+    [83]
    ],
    [
-    58,
-    [1]
+    61,
+    [0]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
-    65,
-    [1]
+    69,
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
  "lean4-netsci-community-detection/vu-le2026-sbm": {
   "authors": ["The-Anh Vu-Le", "Minhyuk Park", "Ian Chen", "Tandy Warnow"],
   "venue": "Applied Network Science",
-  "where": "11(1)",
+  "where": "11(1):2",
   "byline": [
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
-    58,
-    [1]
+    61,
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
@@ -2596,12 +2714,12 @@
   "where": "10(2):191–218",
   "byline": [
    [
-    532,
-    [5, 154]
+    572,
+    [5, 106]
    ],
    [
-    161,
-    [5, 154]
+    168,
+    [5, 106]
    ]
   ]
  },
@@ -2611,43 +2729,43 @@
   "where": "82(397):8–19",
   "byline": [
    [
-    647,
-    [60]
+    690,
+    [26]
    ],
    [
-    658,
-    [206]
+    702,
+    [209]
    ]
   ]
  },
  "lean4-netsci-community-detection/wcc": {
   "authors": ["Minhyuk Park", "Daniel Wang Feng", "Siya Digra", "The-Anh Vu-Le", "George Chacko", "Tandy Warnow"],
-  "venue": "Studies in Computational Intelligence",
-  "where": "103–114",
+  "venue": "Complex Networks & Their Applications XIII (Studies in Computational Intelligence)",
+  "where": "1189:103–114",
   "byline": [
    [
     9,
-    [1]
+    [0]
    ],
    [
-    339,
-    [1]
+    363,
+    [0]
    ],
    [
-    319,
-    [1]
+    342,
+    [0]
    ],
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
@@ -2657,24 +2775,43 @@
   "where": "3(1):289–314",
   "byline": [
    [
-    648,
-    [1]
+    691,
+    [0]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
-    157,
-    [211]
+    164,
+    [213]
    ],
    [
     6,
-    [1]
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
+   ]
+  ]
+ },
+ "lean4-netsci-community-detection/white1976": {
+  "authors": ["Harrison C. White", "Scott A. Boorman", "Ronald L. Breiger"],
+  "venue": "American Journal of Sociology",
+  "where": "81(4):730–780",
+  "byline": [
+   [
+    237,
+    [10]
+   ],
+   [
+    291,
+    [32]
+   ],
+   [
+    296,
+    [10]
    ]
   ]
  },
@@ -2684,12 +2821,12 @@
   "where": "1170–1175",
   "byline": [
    [
-    93,
-    [3]
+    98,
+    [4]
    ],
    [
     31,
-    [3]
+    [4]
    ]
   ]
  },
@@ -2699,31 +2836,31 @@
   "where": "42(1):181–213",
   "byline": [
    [
-    93,
-    [3]
+    98,
+    [4]
    ],
    [
     31,
-    [3]
+    [4]
    ]
   ]
  },
  "lean4-netsci-community-detection/yang2016": {
   "authors": ["Zhao Yang", "René Algesheimer", "Claudio J. Tessone"],
   "venue": "Scientific Reports",
-  "where": "6(1)",
+  "where": "6(1):30750",
   "byline": [
    [
-    666,
-    [99]
+    710,
+    [105]
    ],
    [
-    233,
-    [99]
+    249,
+    [105]
    ],
    [
-    608,
-    [99]
+    650,
+    [105]
    ]
   ]
  },
@@ -2733,12 +2870,12 @@
   "where": "111(51):18144–18149",
   "byline": [
    [
-    51,
-    [10]
+    52,
+    [12]
    ],
    [
     5,
-    [10]
+    [12]
    ]
   ]
  },
@@ -2748,31 +2885,57 @@
   "where": "91(3):032803",
   "byline": [
    [
-    674,
-    [6]
+    719,
+    [7]
    ],
    [
-    485,
-    [6]
+    518,
+    [7]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
  "lean4-netsci-community-detection/zhang2020": {
   "authors": ["Lizhi Zhang", "Tiago P. Peixoto"],
   "venue": "Physical Review Research",
-  "where": "2(4)",
+  "where": "2(4):043271",
   "byline": [
    [
-    673,
-    [137, 91]
+    718,
+    [141, 136]
    ],
    [
     1,
-    [107, 35, 137]
+    [113, 37, 141]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/alba1973": {
+  "authors": ["Richard D. Alba"],
+  "venue": "The Journal of Mathematical Sociology",
+  "where": "3(1):113–126",
+  "byline": [
+   [
+    245,
+    [20]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/andersen2009-dense": {
+  "authors": ["Reid Andersen", "Kumar Chellapilla"],
+  "venue": "Algorithms and Models for the Web-Graph (Lecture Notes in Computer Science)",
+  "where": "5427:25–37",
+  "byline": [
+   [
+    54,
+    [9]
+   ],
+   [
+    318,
+    [9]
    ]
   ]
  },
@@ -2782,64 +2945,63 @@
   "where": "5(5):454–465",
   "byline": [
    [
-    246,
-    [3]
+    262,
+    [4]
    ],
    [
-    159,
-    [42]
+    166,
+    [45]
    ],
    [
-    631,
-    [42]
+    675,
+    [45]
    ]
   ]
  },
  "lean4-netsci-graph-theory/batagelj2003": {
   "authors": ["Vladimir Batagelj", "Matjaž Zaveršnik"],
-  "where": "cs.DS/0310049",
   "byline": [
    [
-    111,
-    [96, 116]
+    115,
+    [102, 121]
    ],
    [
-    670,
-    [96, 116]
+    715,
+    [102, 121]
    ]
   ]
  },
  "lean4-netsci-graph-theory/boob2020": {
-  "authors": ["Digvijay Boob", "Yu Gao", "Richard Peng", "Saurabh Sawlani", "Charalampos Tsourakakis", "Di Wang", "Junxing Wang"],
+  "authors": ["Digvijay Boob", "Yu Gao", "Richard Peng", "Saurabh Sawlani", "Charalampos E. Tsourakakis", "Di Wang", "Junxing Wang"],
   "venue": "Proceedings of The Web Conference 2020",
   "where": "573–583",
   "byline": [
    [
-    272,
-    [15]
+    290,
+    [16]
    ],
    [
-    355,
-    [15]
+    381,
+    [16]
    ],
    [
-    188,
-    [15]
+    197,
+    [16]
    ],
    [
-    570,
-    [15]
+    609,
+    [16]
    ],
    [
-    622,
-    [31]
+    666,
+    [47]
    ],
    [
-    221,
-    [113]
+    234,
+    [82]
    ],
    [
-    642,
+    686,
     [2]
    ]
   ]
@@ -2850,19 +3012,19 @@
   "where": "3(3):319–329",
   "byline": [
    [
-    286,
-    [243]
+    309,
+    [252]
    ]
   ]
  },
  "lean4-netsci-graph-theory/charikar2000": {
   "authors": ["Moses Charikar"],
-  "venue": "Lecture Notes in Computer Science",
-  "where": "84–95",
+  "venue": "Approximation Algorithms for Combinatorial Optimization (Lecture Notes in Computer Science)",
+  "where": "1913:84–95",
   "byline": [
    [
-    119,
-    [3]
+    58,
+    [4]
    ]
   ]
  },
@@ -2872,16 +3034,16 @@
   "where": "1531–1555",
   "byline": [
    [
-    120,
-    [1]
+    123,
+    [0]
    ],
    [
-    194,
-    [86]
+    204,
+    [92]
    ],
    [
-    617,
-    [1]
+    661,
+    [0]
    ]
   ]
  },
@@ -2891,73 +3053,84 @@
   "where": "233–242",
   "byline": [
    [
-    305,
-    [134, 40]
+    329,
+    [138, 44]
    ],
    [
-    288,
-    [142]
+    311,
+    [144]
    ],
    [
-    591,
-    [134, 40]
+    630,
+    [138, 44]
    ]
   ]
  },
  "lean4-netsci-graph-theory/erdos2013": {
-  "authors": ["PÉTER L. ERDŐS", "ZOLTÁN KIRÁLY", "ISTVÁN MIKLÓS"],
+  "authors": ["Péter L. Erdős", "Zoltán Király", "István Miklós"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "22(3):366–383",
   "byline": [
    [
     30,
-    [16]
+    [22]
    ],
    [
-    429,
-    [20, 54]
+    461,
+    [21, 55]
    ],
    [
     32,
-    [16]
+    [22]
    ]
   ]
  },
  "lean4-netsci-graph-theory/erdos2017": {
-  "authors": ["Péter L. Erdős", "Stephen G. Hartke", "Leo Van Iersel", "István Miklós"],
+  "authors": ["Péter L. Erdős", "Stephen G. Hartke", "Leo van Iersel", "István Miklós"],
   "venue": "The Electronic Journal of Combinatorics",
-  "where": "24(2):2",
+  "where": "24(2):P2.47",
   "byline": [
    [
     30,
-    [16]
+    [22]
    ],
    [
-    385,
-    [251]
+    411,
+    [261]
    ],
    [
-    404,
+    431,
     [177]
    ],
    [
     32,
-    [16]
+    [22]
    ]
   ]
  },
  "lean4-netsci-graph-theory/ford1956": {
-  "authors": ["L. R. Ford", "D. R. Fulkerson"],
+  "authors": ["L. R. Ford Jr.", "D. R. Fulkerson"],
   "venue": "Canadian Journal of Mathematics",
   "where": "8:399–404",
   "byline": [
    [
-    344,
-    [87]
+    441,
+    [93]
    ],
    [
-    348,
-    [87]
+    374,
+    [93]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/gabow1995": {
+  "authors": ["Harold N. Gabow"],
+  "venue": "Journal of Computer and System Sciences",
+  "where": "50(2):259–273",
+  "byline": [
+   [
+    377,
+    [42]
    ]
   ]
  },
@@ -2967,8 +3140,8 @@
   "where": "7(2):1073–1082",
   "byline": [
    [
-    353,
-    [87, 106]
+    379,
+    [93, 112]
    ]
   ]
  },
@@ -2978,25 +3151,26 @@
   "where": "18(1):30–55",
   "byline": [
    [
-    354,
-    [263]
+    380,
+    [276]
    ],
    [
-    369,
-    [60]
+    395,
+    [26]
    ],
    [
-    47,
-    [4, 102]
+    48,
+    [6, 46]
    ]
   ]
  },
  "lean4-netsci-graph-theory/goldberg1984": {
   "authors": ["A. V. Goldberg"],
+  "venue": "Technical Report UCB/CSD 84/171",
   "byline": [
    [
-    145,
-    [0]
+    151,
+    [1]
    ]
   ]
  },
@@ -3006,12 +3180,12 @@
   "where": "35(4):921–940",
   "byline": [
    [
-    145,
-    [7, 3]
+    151,
+    [3, 4]
    ],
    [
-    47,
-    [4, 102]
+    48,
+    [6, 46]
    ]
   ]
  },
@@ -3021,12 +3195,23 @@
   "where": "9(4):551–570",
   "byline": [
    [
-    364,
-    [77]
+    390,
+    [35]
    ],
    [
-    398,
-    [77]
+    426,
+    [35]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/gusfield1990": {
+  "authors": ["Dan Gusfield"],
+  "venue": "SIAM Journal on Computing",
+  "where": "19(1):143–155",
+  "byline": [
+   [
+    401,
+    [28]
    ]
   ]
  },
@@ -3036,35 +3221,37 @@
   "where": "10(3):496–506",
   "byline": [
    [
-    381,
-    [26, 1]
+    408,
+    [29, 0]
    ]
   ]
  },
  "lean4-netsci-graph-theory/harb2022": {
   "authors": ["Elfarouk Harb", "Kent Quanrud", "Chandra Chekuri"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:26966–26979",
   "byline": [
    [
-    65,
-    [1]
+    69,
+    [0]
    ],
    [
-    194,
-    [86]
+    204,
+    [92]
    ],
    [
-    120,
-    [1]
+    123,
+    [0]
    ]
   ]
  },
  "lean4-netsci-graph-theory/havel1955": {
   "authors": ["Václav Havel"],
   "venue": "Časopis pro pěstování matematiky",
-  "where": "080(4):477–480",
+  "where": "80(4):477–480",
   "byline": [
    [
-    388,
+    415,
     []
    ]
   ]
@@ -3072,22 +3259,22 @@
  "lean4-netsci-graph-theory/henzinger2018": {
   "authors": ["Monika Henzinger", "Alexander Noe", "Christian Schulz", "Darren Strash"],
   "venue": "ACM Journal of Experimental Algorithmics",
-  "where": "23:1–22",
+  "where": "23(1):1.8:1–1.8:22",
   "byline": [
    [
     41,
-    [98]
+    [104]
    ],
    [
-    73,
-    [98]
+    78,
+    [104]
    ],
    [
     33,
-    [98]
+    [104]
    ],
    [
-    86,
+    91,
     [187]
    ]
   ]
@@ -3099,35 +3286,37 @@
   "byline": [
    [
     41,
-    [98]
+    [104]
    ],
    [
-    73,
-    [98]
+    78,
+    [104]
    ],
    [
     33,
-    [98]
+    [104]
    ]
   ]
  },
  "lean4-netsci-graph-theory/henzinger2020": {
-  "authors": ["Monika Rauch Henzinger", "Alexander Noe", "Christian Schulz", "Darren Strash"],
+  "authors": ["Monika Henzinger", "Alexander Noe", "Christian Schulz", "Darren Strash"],
+  "venue": "28th Annual European Symposium on Algorithms (Leibniz International Proceedings in Informatics)",
+  "where": "173:59:1–59:20",
   "byline": [
    [
     41,
-    [98]
+    [104]
    ],
    [
-    73,
-    [98]
+    78,
+    [104]
    ],
    [
     33,
-    [98]
+    [104]
    ],
    [
-    86,
+    91,
     [187]
    ]
   ]
@@ -3139,15 +3328,15 @@
   "byline": [
    [
     41,
-    [98]
+    [104]
    ],
    [
-    76,
-    [0]
+    81,
+    [1]
    ],
    [
-    221,
-    [0]
+    234,
+    [16]
    ]
   ]
  },
@@ -3157,11 +3346,11 @@
   "where": "43(4):601–640",
   "byline": [
    [
-    67,
-    [7]
+    71,
+    [3]
    ],
    [
-    596,
+    636,
     [176]
    ]
   ]
@@ -3172,38 +3361,53 @@
   "where": "47(1):46–76",
   "byline": [
    [
-    67,
-    [7]
+    71,
+    [3]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/karzanov1986": {
+  "authors": ["A. V. Karzanov", "E. A. Timofeev"],
+  "venue": "Cybernetics",
+  "where": "22(2):156–162",
+  "byline": [
+   [
+    450,
+    []
+   ],
+   [
+    656,
+    []
    ]
   ]
  },
  "lean4-netsci-graph-theory/kawarabayashi2019": {
   "authors": ["Ken-Ichi Kawarabayashi", "Mikkel Thorup"],
   "venue": "Journal of the ACM",
-  "where": "66(1):1–50",
+  "where": "66(1):4:1–4:50",
   "byline": [
    [
-    421,
-    [214]
+    452,
+    [216]
    ],
    [
-    612,
-    [139]
+    654,
+    [262]
    ]
   ]
  },
  "lean4-netsci-graph-theory/khuller2009": {
   "authors": ["Samir Khuller", "Barna Saha"],
-  "venue": "Lecture Notes in Computer Science",
-  "where": "597–608",
+  "venue": "Automata, Languages and Programming (Lecture Notes in Computer Science)",
+  "where": "5555:597–608",
   "byline": [
    [
-    426,
-    [145]
+    457,
+    [147]
    ],
    [
-    564,
-    [145]
+    604,
+    [147]
    ]
   ]
  },
@@ -3213,7 +3417,7 @@
   "where": "148(12):497–508",
   "byline": [
    [
-    428,
+    460,
     []
    ]
   ]
@@ -3221,23 +3425,64 @@
  "lean4-netsci-graph-theory/lanciano2024": {
   "authors": ["Tommaso Lanciano", "Atsushi Miyauchi", "Adriano Fazzone", "Francesco Bonchi"],
   "venue": "ACM Computing Surveys",
-  "where": "56(8):1–40",
+  "where": "56(8):208:1–208:40",
   "byline": [
    [
-    446,
-    [55, 88]
+    478,
+    [57, 94]
    ],
    [
-    499,
-    [44]
+    533,
+    [48]
    ],
    [
-    337,
-    [44]
+    362,
+    [48]
    ],
    [
-    270,
-    [44]
+    288,
+    [48]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/luce1949": {
+  "authors": ["R. Duncan Luce", "Albert D. Perry"],
+  "venue": "Psychometrika",
+  "where": "14(1):95–116",
+  "byline": [
+   [
+    177,
+    [3]
+   ],
+   [
+    565,
+    [3]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/luce1950": {
+  "authors": ["R. Duncan Luce"],
+  "venue": "Psychometrika",
+  "where": "15(2):169–190",
+  "byline": [
+   [
+    177,
+    [3]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/matula1983": {
+  "authors": ["David W. Matula", "Leland L. Beck"],
+  "venue": "Journal of the ACM",
+  "where": "30(3):417–427",
+  "byline": [
+   [
+    521,
+    [242]
+   ],
+   [
+    272,
+    [239]
    ]
   ]
  },
@@ -3247,7 +3492,7 @@
   "where": "10:96–115",
   "byline": [
    [
-    491,
+    525,
     []
    ]
   ]
@@ -3258,12 +3503,27 @@
   "where": "5(1):54–66",
   "byline": [
    [
-    180,
-    [120]
+    77,
+    [125]
    ],
    [
-    403,
-    [120]
+    155,
+    [125]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/nagamochi1992-sparse": {
+  "authors": ["Hiroshi Nagamochi", "Toshihide Ibaraki"],
+  "venue": "Algorithmica",
+  "where": "7(1-6):583–596",
+  "byline": [
+   [
+    77,
+    [125]
+   ],
+   [
+    155,
+    [125]
    ]
   ]
  },
@@ -3273,12 +3533,64 @@
   "where": "39(2):135–158",
   "byline": [
    [
-    180,
-    [120]
+    77,
+    [125]
    ],
    [
-    416,
-    [128]
+    446,
+    [241]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/nash-williams1961": {
+  "authors": ["C. St. J. A. Nash-Williams"],
+  "venue": "Journal of the London Mathematical Society",
+  "where": "36(1):445–450",
+  "byline": [
+   [
+    543,
+    [253]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/padberg1990": {
+  "authors": ["M. Padberg", "G. Rinaldi"],
+  "venue": "Mathematical Programming",
+  "where": "47(1-3):19–36",
+  "byline": [
+   [
+    557,
+    [38]
+   ],
+   [
+    594,
+    [198]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/ryser1957": {
+  "authors": ["H. J. Ryser"],
+  "venue": "Canadian Journal of Mathematics",
+  "where": "9:371–377",
+  "byline": [
+   [
+    601,
+    [96]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/seidman1978": {
+  "authors": ["Stephen B. Seidman", "Brian L. Foster"],
+  "venue": "The Journal of Mathematical Sociology",
+  "where": "6(1):139–154",
+  "byline": [
+   [
+    215,
+    [118]
+   ],
+   [
+    369,
+    [165]
    ]
   ]
  },
@@ -3288,8 +3600,8 @@
   "where": "5(3):269–287",
   "byline": [
    [
-    575,
-    [112]
+    215,
+    [118]
    ]
   ]
  },
@@ -3299,11 +3611,11 @@
   "where": "44(4):585–591",
   "byline": [
    [
-    598,
-    [238]
+    638,
+    [247]
    ],
    [
-    640,
+    684,
     [183]
    ]
   ]
@@ -3314,19 +3626,30 @@
   "where": "1(2):146–160",
   "byline": [
    [
-    47,
-    [19]
+    48,
+    [15]
    ]
   ]
  },
  "lean4-netsci-graph-theory/tatti2019": {
   "authors": ["Nikolaj Tatti"],
   "venue": "ACM Transactions on Knowledge Discovery from Data",
-  "where": "13(5):1–29",
+  "where": "13(5):54:1–54:29",
   "byline": [
    [
-    605,
-    [53, 49, 52]
+    647,
+    [54, 51, 52]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/taylor1981": {
+  "authors": ["R. Taylor"],
+  "venue": "Combinatorial Mathematics VIII (Lecture Notes in Mathematics)",
+  "where": "884:314–336",
+  "byline": [
+   [
+    648,
+    [97]
    ]
   ]
  },
@@ -3336,16 +3659,49 @@
   "where": "310(4):843–844",
   "byline": [
    [
-    618,
-    [193]
+    662,
+    [194]
    ],
    [
-    634,
-    [60]
+    678,
+    [26]
    ],
    [
-    650,
-    [1]
+    693,
+    [0]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/tutte1948": {
+  "authors": ["W. T. Tutte"],
+  "venue": "Mathematical Proceedings of the Cambridge Philosophical Society",
+  "where": "44(4):463–482",
+  "byline": [
+   [
+    227,
+    [41]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/tutte1961": {
+  "authors": ["W. T. Tutte"],
+  "venue": "Journal of the London Mathematical Society",
+  "where": "36(1):221–230",
+  "byline": [
+   [
+    227,
+    [103]
+   ]
+  ]
+ },
+ "lean4-netsci-graph-theory/whitney1932": {
+  "authors": ["Hassler Whitney"],
+  "venue": "American Journal of Mathematics",
+  "where": "54(1):150–168",
+  "byline": [
+   [
+    694,
+    [10]
    ]
   ]
  },
@@ -3355,8 +3711,8 @@
   "where": "296–303",
   "byline": [
    [
-    656,
-    [7]
+    700,
+    [3]
    ]
   ]
  },
@@ -3370,62 +3726,62 @@
     [61]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
  "lean4-netsci-network-generation/abcd-o": {
   "authors": ["Bogumił Kamiński", "Paweł Prałat", "François Théberge"],
   "venue": "Applied Network Science",
-  "where": "8(1):1–22",
+  "where": "8(1):25",
   "byline": [
    [
     14,
     [61]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
  "lean4-netsci-network-generation/abcd-o2": {
   "authors": ["Jordan Barrett", "Ryan DeWolfe", "Bogumił Kamiński", "Paweł Prałat", "Aaron Smith", "François Théberge"],
   "venue": "Journal of Complex Networks",
-  "where": "14(4)",
+  "where": "14(4):cnag023",
   "byline": [
    [
-    109,
-    [74]
+    113,
+    [78]
    ],
    [
-    317,
-    [46]
+    340,
+    [50]
    ],
    [
     14,
     [61]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
-    584,
-    [262]
+    622,
+    [275]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
@@ -3439,20 +3795,20 @@
     [61]
    ],
    [
-    516,
+    554,
     [61]
    ],
    [
-    184,
+    193,
     [61]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
@@ -3462,16 +3818,16 @@
   "where": "17(1):101–123",
   "byline": [
    [
-    235,
-    [29]
+    251,
+    [28]
    ],
    [
-    467,
-    [29]
+    498,
+    [28]
    ],
    [
-    75,
-    [192]
+    80,
+    [193]
    ]
   ]
  },
@@ -3481,43 +3837,43 @@
   "where": "59(3):291–314",
   "byline": [
    [
-    241,
-    [83]
+    257,
+    [88]
    ],
    [
-    139,
-    [268]
+    144,
+    [281]
    ],
    [
-    27,
-    [83]
+    18,
+    [88]
    ]
   ]
  },
  "lean4-netsci-network-generation/bassler2015": {
-  "authors": ["Kevin E Bassler", "Charo I Del Genio", "Péter L Erdős", "István Miklós", "Zoltán Toroczkai"],
+  "authors": ["Kevin E. Bassler", "Charo I. Del Genio", "Péter L. Erdős", "István Miklós", "Zoltán Toroczkai"],
   "venue": "New Journal of Physics",
   "where": "17(8):083052",
   "byline": [
    [
-    110,
-    [143, 82]
+    114,
+    [145, 87]
    ],
    [
-    141,
-    [267, 82]
+    146,
+    [280, 87]
    ],
    [
     30,
-    [16]
+    [22]
    ],
    [
     32,
-    [16, 185]
+    [22, 185]
    ],
    [
-    213,
-    [68, 82]
+    225,
+    [72, 87]
    ]
   ]
  },
@@ -3527,12 +3883,12 @@
   "where": "71(3):036113",
   "byline": [
    [
-    111,
-    [96]
+    115,
+    [102]
    ],
    [
-    116,
-    [256]
+    120,
+    [268]
    ]
   ]
  },
@@ -3542,16 +3898,16 @@
   "where": "58(4):860–910",
   "byline": [
    [
-    253,
-    [3]
+    270,
+    [4]
    ],
    [
-    153,
-    [279]
+    160,
+    [294]
    ],
    [
-    563,
-    [3]
+    603,
+    [4]
    ]
   ]
  },
@@ -3561,12 +3917,12 @@
   "where": "6(4):489–522",
   "byline": [
    [
-    265,
-    [14]
+    283,
+    [10]
    ],
    [
     39,
-    [3]
+    [4]
    ]
   ]
  },
@@ -3576,15 +3932,15 @@
   "where": "1(1):62",
   "byline": [
    [
-    19,
-    [64]
+    20,
+    [65]
    ],
    [
-    74,
-    [252]
+    79,
+    [263]
    ],
    [
-    21,
+    22,
     [8]
    ]
   ]
@@ -3595,16 +3951,16 @@
   "where": "760:35–54",
   "byline": [
    [
-    277,
-    [204]
+    298,
+    [207]
    ],
    [
-    425,
-    [33]
+    456,
+    [49]
    ],
    [
-    457,
-    [33]
+    488,
+    [49]
    ]
   ]
  },
@@ -3614,39 +3970,39 @@
   "where": "36(5):C424–C452",
   "byline": [
    [
-    435,
+    467,
     [62]
    ],
    [
-    190,
+    199,
     [62]
    ],
    [
-    531,
+    571,
     [62]
    ],
    [
-    577,
+    614,
     [62]
    ]
   ]
  },
  "lean4-netsci-network-generation/cooper2007": {
-  "authors": ["COLIN COOPER", "MARTIN DYER", "CATHERINE GREENHILL"],
+  "authors": ["Colin Cooper", "Martin Dyer", "Catherine Greenhill"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "16(4):557–593",
   "byline": [
    [
-    123,
-    [197]
+    127,
+    [201]
    ],
    [
-    129,
-    [257]
+    134,
+    [269]
    ],
    [
-    61,
-    [92]
+    65,
+    [98]
    ]
   ]
  },
@@ -3656,20 +4012,20 @@
   "where": "181:283–288",
   "byline": [
    [
-    303,
-    [151]
+    327,
+    [153]
    ],
    [
-    326,
-    [151]
+    351,
+    [153]
    ],
    [
     30,
-    [16]
+    [22]
    ],
    [
     32,
-    [16]
+    [22]
    ]
   ]
  },
@@ -3679,43 +4035,43 @@
   "where": "5(4):e10012",
   "byline": [
    [
-    141,
-    [143]
+    146,
+    [145]
    ],
    [
-    427,
-    [68]
+    459,
+    [72]
    ],
    [
-    213,
-    [68]
+    225,
+    [72]
    ],
    [
-    110,
-    [143]
+    114,
+    [145]
    ]
   ]
  },
  "lean4-netsci-network-generation/ec-sbm": {
   "authors": ["The-Anh Vu-Le", "Lahari Anne", "George Chacko", "Tandy Warnow"],
   "venue": "Applied Network Science",
-  "where": "10(1)",
+  "where": "10(1):15",
   "byline": [
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
-    102,
-    [1]
+    106,
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ]
   ]
  },
@@ -3726,27 +4082,27 @@
   "byline": [
    [
     30,
-    [16]
+    [22]
    ],
    [
-    61,
-    [92]
+    65,
+    [98]
    ],
    [
-    494,
-    [16]
+    527,
+    [22]
    ],
    [
     32,
-    [16]
+    [22]
    ],
    [
-    588,
-    [16]
+    626,
+    [22]
    ],
    [
-    590,
-    [16]
+    629,
+    [22]
    ]
   ]
  },
@@ -3756,20 +4112,20 @@
   "where": "60(2):315–355",
   "byline": [
    [
-    345,
-    [173]
+    368,
+    [174]
    ],
    [
-    69,
-    [10]
+    73,
+    [12]
    ],
    [
-    511,
-    [103]
+    550,
+    [109]
    ],
    [
-    625,
-    [3]
+    669,
+    [4]
    ]
   ]
  },
@@ -3779,36 +4135,36 @@
   "where": "131:200–217",
   "byline": [
    [
-    349,
-    [22]
+    375,
+    [24]
    ],
    [
-    445,
-    [22]
+    477,
+    [24]
    ],
    [
-    493,
-    [76]
+    526,
+    [81]
    ],
    [
-    524,
-    [76]
+    563,
+    [81]
    ],
    [
-    203,
-    [22]
+    213,
+    [24]
    ],
    [
     33,
-    [98]
+    [104]
    ],
    [
-    86,
+    91,
     [187]
    ],
    [
-    469,
-    [189]
+    500,
+    [190]
    ]
   ]
  },
@@ -3818,42 +4174,42 @@
   "where": "46(4):1395–1427",
   "byline": [
    [
-    139,
-    [83]
+    144,
+    [88]
    ],
    [
-    27,
-    [83]
+    18,
+    [88]
    ]
   ]
  },
  "lean4-netsci-network-generation/greenhill2015": {
   "authors": ["Catherine Greenhill"],
   "venue": "Proceedings of the Twenty-Sixth Annual ACM-SIAM Symposium on Discrete Algorithms",
-  "where": "abs/1412.5249:1564–1572",
+  "where": "1564–1572",
   "byline": [
    [
-    61,
-    [92]
+    65,
+    [98]
    ]
   ]
  },
  "lean4-netsci-network-generation/h-abcd": {
   "authors": ["Bogumił Kamiński", "Paweł Prałat", "François Théberge"],
   "venue": "Journal of Complex Networks",
-  "where": "11(4)",
+  "where": "11(4):cnad028",
   "byline": [
    [
     14,
     [61]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
@@ -3863,12 +4219,12 @@
   "where": "73(1):91–100",
   "byline": [
    [
-    149,
-    [140]
+    70,
+    [101]
    ],
    [
-    206,
-    [140]
+    217,
+    [101]
    ]
   ]
  },
@@ -3878,15 +4234,15 @@
   "where": "14(4):293–308",
   "byline": [
    [
-    66,
+    42,
     [2]
    ],
    [
-    212,
-    [15]
+    224,
+    [16]
    ],
    [
-    89,
+    94,
     [2]
    ]
   ]
@@ -3897,11 +4253,11 @@
   "where": "26(6):683–708",
   "byline": [
    [
-    153,
-    [9, 279]
+    160,
+    [9, 294]
    ],
    [
-    90,
+    95,
     [8]
    ]
   ]
@@ -3913,11 +4269,11 @@
   "byline": [
    [
     16,
-    [35]
+    [37]
    ],
    [
     2,
-    [35]
+    [37]
    ]
   ]
  },
@@ -3928,23 +4284,23 @@
   "byline": [
    [
     31,
-    [3]
+    [4]
    ],
    [
-    118,
-    [42]
+    122,
+    [45]
    ],
    [
-    156,
-    [19]
+    163,
+    [15]
    ],
    [
-    132,
+    137,
     [2]
    ],
    [
-    358,
-    [30]
+    384,
+    [41]
    ]
   ]
  },
@@ -3955,15 +4311,15 @@
   "byline": [
    [
     16,
-    [35]
+    [37]
    ],
    [
     2,
-    [35]
+    [37]
    ],
    [
-    45,
-    [35]
+    46,
+    [37]
    ]
   ]
  },
@@ -3973,19 +4329,19 @@
   "where": "36(4):135–146",
   "byline": [
    [
-    479,
+    511,
     [8]
    ],
    [
-    21,
+    22,
     [8]
    ],
    [
-    334,
-    [195]
+    359,
+    [196]
    ],
    [
-    215,
+    228,
     [8]
    ]
   ]
@@ -3996,42 +4352,42 @@
   "where": "296(5569):910–913",
   "byline": [
    [
-    487,
-    [165]
+    520,
+    [167]
    ],
    [
-    586,
-    [222]
+    624,
+    [225]
    ]
   ]
  },
  "lean4-netsci-network-generation/mckay1990": {
-  "authors": ["Brendan D McKay", "Nicholas C Wormald"],
+  "authors": ["Brendan D. McKay", "Nicholas C. Wormald"],
   "venue": "Journal of Algorithms",
   "where": "11(1):52–67",
   "byline": [
    [
-    174,
-    [104]
+    184,
+    [110]
    ],
    [
-    27,
-    [246]
+    18,
+    [256]
    ]
   ]
  },
  "lean4-netsci-network-generation/miller2011": {
   "authors": ["Joel C. Miller", "Aric Hagberg"],
-  "venue": "Lecture Notes in Computer Science",
-  "where": "115–126",
+  "venue": "Algorithms and Models for the Web Graph (Lecture Notes in Computer Science)",
+  "where": "6732:115–126",
   "byline": [
    [
-    495,
-    [14, 215]
+    528,
+    [10, 217]
    ],
    [
-    379,
-    [25]
+    406,
+    [86]
    ]
   ]
  },
@@ -4039,24 +4395,24 @@
   "authors": ["R. Milo", "N. Kashtan", "S. Itzkovitz", "M. E. J. Newman", "U. Alon"],
   "byline": [
    [
-    497,
-    [41]
+    530,
+    [33]
    ],
    [
-    420,
-    [41]
+    451,
+    [33]
    ],
    [
-    406,
-    [41]
+    433,
+    [33]
    ],
    [
     0,
-    [6]
+    [7]
    ],
    [
-    236,
-    [41]
+    252,
+    [33]
    ]
   ]
  },
@@ -4067,7 +4423,7 @@
   "byline": [
    [
     0,
-    [6, 10]
+    [7, 12]
    ]
   ]
  },
@@ -4078,7 +4434,7 @@
   "byline": [
    [
     0,
-    [6, 10]
+    [7, 12]
    ]
   ]
  },
@@ -4088,12 +4444,12 @@
   "where": "20(5):052002",
   "byline": [
    [
-    505,
-    [130]
+    540,
+    [135]
    ],
    [
-    282,
-    [130, 170]
+    305,
+    [135, 171]
    ]
   ]
  },
@@ -4103,23 +4459,23 @@
   "where": "489(7417):537–540",
   "byline": [
    [
-    74,
-    [174]
+    79,
+    [175]
    ],
    [
-    155,
+    162,
     [8]
    ],
    [
-    205,
-    [64]
+    216,
+    [65]
    ],
    [
-    19,
-    [64]
+    20,
+    [65]
    ],
    [
-    21,
+    22,
     [8]
    ]
   ]
@@ -4130,20 +4486,20 @@
   "where": "30–39",
   "byline": [
    [
-    534,
-    [44]
+    574,
+    [48]
    ],
    [
-    553,
-    [162]
+    595,
+    [163]
    ],
    [
-    143,
-    [55]
+    149,
+    [57]
    ],
    [
-    502,
-    [44]
+    536,
+    [48]
    ]
   ]
  },
@@ -4153,43 +4509,43 @@
   "where": "442–446",
   "byline": [
    [
-    118,
+    122,
     [2]
    ],
    [
-    671,
+    716,
     [2]
    ],
    [
-    132,
+    137,
     [2]
    ]
   ]
  },
  "lean4-netsci-network-generation/reccs": {
-  "authors": ["LAHARI ANNE", "THE-ANH VU-LE", "MINHYUK PARK", "TANDY WARNOW", "GEORGE CHACKO"],
+  "authors": ["Lahari Anne", "The-Anh Vu-Le", "Minhyuk Park", "Tandy Warnow", "George Chacko"],
   "venue": "Advances in Complex Systems",
-  "where": "28(05)",
+  "where": "28(5):2540004",
   "byline": [
    [
-    102,
-    [1]
+    106,
+    [0]
    ],
    [
-    26,
-    [1]
+    27,
+    [0]
    ],
    [
     9,
-    [1]
+    [0]
    ],
    [
     6,
-    [1]
+    [0]
    ],
    [
     7,
-    [1]
+    [0]
    ]
   ]
  },
@@ -4199,12 +4555,12 @@
   "where": "116(7):489–491",
   "byline": [
    [
-    203,
-    [22]
+    213,
+    [24]
    ],
    [
     33,
-    [22]
+    [24]
    ]
   ]
  },
@@ -4214,46 +4570,46 @@
   "where": "100(7):078701",
   "byline": [
    [
-    205,
-    [38]
+    216,
+    [40]
    ],
    [
-    21,
+    22,
     [8]
    ],
    [
-    19,
-    [64]
+    20,
+    [65]
    ]
   ]
  },
  "lean4-netsci-network-generation/stanton2012": {
   "authors": ["Isabelle Stanton", "Ali Pinar"],
   "venue": "ACM Journal of Experimental Algorithmics",
-  "where": "17",
+  "where": "17(3):3.5:1–3.5:25",
   "byline": [
    [
-    594,
-    [0]
+    633,
+    [1]
    ],
    [
-    190,
+    199,
     [62]
    ]
   ]
  },
  "lean4-netsci-network-generation/steger1999": {
-  "authors": ["A. STEGER", "N. C. WORMALD"],
+  "authors": ["A. Steger", "N. C. Wormald"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "8(4):377–396",
   "byline": [
    [
-    595,
-    [237]
+    635,
+    [246]
    ],
    [
-    27,
-    [132]
+    18,
+    [97]
    ]
   ]
  },
@@ -4263,35 +4619,46 @@
   "where": "4(1):15–37",
   "byline": [
    [
-    638,
-    [37]
+    682,
+    [30, 5]
    ],
    [
-    161,
-    [154]
+    168,
+    [30, 5]
+   ]
+  ]
+ },
+ "lean4-netsci-network-generation/wormald1984": {
+  "authors": ["Nicholas C. Wormald"],
+  "venue": "Journal of Algorithms",
+  "where": "5(2):247–280",
+  "byline": [
+   [
+    18,
+    [126, 274]
    ]
   ]
  },
  "lean4-netsci-network-generation/zuev2015": {
   "authors": ["Konstantin Zuev", "Marián Boguñá", "Ginestra Bianconi", "Dmitri Krioukov"],
   "venue": "Scientific Reports",
-  "where": "5(1)",
+  "where": "5(1):9421",
   "byline": [
    [
-    680,
-    [36]
+    725,
+    [39]
    ],
    [
-    19,
-    [64]
+    20,
+    [65]
    ],
    [
-    112,
-    [127]
+    116,
+    [133]
    ],
    [
-    21,
-    [36]
+    22,
+    [39]
    ]
   ]
  },
@@ -4301,24 +4668,24 @@
   "where": "5(1-2):175–196",
   "byline": [
    [
-    229,
-    [67]
+    243,
+    [69]
    ],
    [
-    269,
-    [46]
+    287,
+    [50]
    ],
    [
-    123,
-    [197]
+    127,
+    [201]
    ],
    [
-    407,
-    [74]
+    435,
+    [78]
    ],
    [
-    11,
-    [74]
+    10,
+    [78]
    ]
   ]
  },
@@ -4328,12 +4695,12 @@
   "where": "74(1):47–97",
   "byline": [
    [
-    52,
-    [261, 68]
+    53,
+    [72, 273]
    ],
    [
-    107,
-    [68]
+    111,
+    [72]
    ]
   ]
  },
@@ -4343,27 +4710,27 @@
   "where": "25(2):812–854",
   "byline": [
    [
-    231,
-    [0]
+    247,
+    [1]
    ]
   ]
  },
  "lean4-netsci-random-graphs/balogh2023": {
   "authors": ["Sámuel G. Balogh", "Bianka Kovács", "Gergely Palla"],
   "venue": "Communications Physics",
-  "where": "6(1):1–12",
+  "where": "6(1):76",
   "byline": [
    [
-    248,
-    [20]
+    264,
+    [21]
    ],
    [
-    438,
-    [20]
+    469,
+    [21]
    ],
    [
-    183,
-    [20, 216, 233]
+    192,
+    [21, 218, 240]
    ]
   ]
  },
@@ -4373,12 +4740,12 @@
   "where": "286(5439):509–512",
   "byline": [
    [
-    107,
-    [68]
+    111,
+    [72]
    ],
    [
-    52,
-    [68]
+    53,
+    [72]
    ]
   ]
  },
@@ -4388,54 +4755,69 @@
   "where": "1026:115012",
   "byline": [
    [
-    109,
-    [46]
+    113,
+    [50]
    ],
    [
     14,
     [61]
    ],
    [
-    11,
+    10,
     [61]
    ],
    [
     17,
-    [242]
+    [251]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/bender1978": {
+  "authors": ["Edward A. Bender", "E. Rodney Canfield"],
+  "venue": "Journal of Combinatorial Theory, Series A",
+  "where": "24(3):296–307",
+  "byline": [
+   [
+    276,
+    [8]
+   ],
+   [
+    304,
+    [264]
    ]
   ]
  },
  "lean4-netsci-random-graphs/benjamini2001": {
   "authors": ["Itai Benjamini", "Oded Schramm"],
   "venue": "Electronic Journal of Probability",
-  "where": "6(none):1–13",
+  "where": "6:1–13",
   "byline": [
    [
-    259,
-    []
+    277,
+    [33, 9]
    ],
    [
-    572,
-    []
+    611,
+    [9]
    ]
   ]
  },
  "lean4-netsci-random-graphs/bode2015": {
   "authors": ["Michel Bode", "Nikolaos Fountoulakis", "Tobias Müller"],
   "venue": "The Electronic Journal of Combinatorics",
-  "where": "22(3):3",
+  "where": "22(3):P3.24",
   "byline": [
    [
-    268,
-    [65]
+    286,
+    [66]
    ],
    [
-    136,
-    [65]
+    142,
+    [66]
    ],
    [
-    506,
-    [273]
+    541,
+    [286]
    ]
   ]
  },
@@ -4445,16 +4827,27 @@
   "where": "38(2):205–209",
   "byline": [
    [
-    19,
-    [64]
+    20,
+    [65]
    ],
    [
-    523,
-    [226]
+    562,
+    [229]
    ],
    [
-    635,
-    [40, 5]
+    679,
+    [44, 5]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/bollobas1980": {
+  "authors": ["Béla Bollobás"],
+  "venue": "European Journal of Combinatorics",
+  "where": "1(4):311–316",
+  "byline": [
+   [
+    28,
+    [41]
    ]
   ]
  },
@@ -4464,8 +4857,8 @@
   "where": "286(1):257–274",
   "byline": [
    [
-    38,
-    [201]
+    28,
+    [126]
    ]
   ]
  },
@@ -4475,20 +4868,20 @@
   "where": "18(3):279–290",
   "byline": [
    [
-    38,
-    [260, 30]
+    28,
+    [272, 41]
    ],
    [
-    79,
-    [30]
+    84,
+    [41]
    ],
    [
-    592,
-    [59]
+    631,
+    [38]
    ],
    [
-    624,
-    [16]
+    668,
+    [22]
    ]
   ]
  },
@@ -4498,12 +4891,12 @@
   "where": "24(1):5–34",
   "byline": [
    [
-    38,
-    [260, 30]
+    28,
+    [272, 41]
    ],
    [
-    79,
-    [30]
+    84,
+    [41]
    ]
   ]
  },
@@ -4513,16 +4906,16 @@
   "where": "31(1):3–122",
   "byline": [
    [
-    38,
-    [260, 30]
+    28,
+    [41, 272]
    ],
    [
     13,
-    [155, 30]
+    [156, 41]
    ],
    [
-    79,
-    [30]
+    84,
+    [41]
    ]
   ]
  },
@@ -4532,74 +4925,74 @@
   "where": "219(6):1801–1851",
   "byline": [
    [
-    55,
+    57,
     [9]
    ],
    [
-    56,
+    59,
     [9]
    ],
    [
-    43,
-    [9, 20]
+    44,
+    [9, 21]
    ],
    [
-    211,
-    [16]
+    223,
+    [22]
    ],
    [
-    218,
-    [20]
+    231,
+    [21]
    ]
   ]
  },
  "lean4-netsci-random-graphs/borgs2012": {
-  "authors": ["Christian Borgs", "Jennifer Chayes", "László Lovász", "Vera Sós", "Katalin Vesztergombi"],
+  "authors": ["Christian Borgs", "Jennifer T. Chayes", "László Lovász", "Vera T. Sós", "Katalin Vesztergombi"],
   "venue": "Annals of Mathematics",
   "where": "176(1):151–219",
   "byline": [
    [
-    55,
-    [56]
+    57,
+    [58]
    ],
    [
-    56,
-    [56]
+    59,
+    [58]
    ],
    [
-    43,
-    [20]
+    44,
+    [21]
    ],
    [
-    211,
-    [16]
+    223,
+    [22]
    ],
    [
-    218,
-    [20]
+    231,
+    [21]
    ]
   ]
  },
  "lean4-netsci-random-graphs/borgs2019": {
-  "authors": ["Christian Borgs", "Jennifer Chayes", "Henry Cohn", "Yufei Zhao"],
+  "authors": ["Christian Borgs", "Jennifer T. Chayes", "Henry Cohn", "Yufei Zhao"],
   "venue": "Transactions of the American Mathematical Society",
   "where": "372(5):3019–3062",
   "byline": [
    [
-    55,
-    [56]
+    57,
+    [58]
    ],
    [
-    56,
-    [56]
+    59,
+    [58]
    ],
    [
-    299,
-    [56]
+    324,
+    [58]
    ],
    [
-    675,
-    [7]
+    720,
+    [3]
    ]
   ]
  },
@@ -4609,16 +5002,16 @@
   "where": "124(6):1377–1397",
   "byline": [
    [
-    278,
-    [89]
+    299,
+    [63]
    ],
    [
-    311,
-    [89]
+    334,
+    [63]
    ],
    [
-    486,
-    [89]
+    519,
+    [63]
    ]
   ]
  },
@@ -4629,30 +5022,30 @@
   "byline": [
    [
     29,
-    [59]
+    [38]
    ],
    [
-    630,
-    [59]
+    674,
+    [38]
    ]
   ]
  },
  "lean4-netsci-random-graphs/chellig2022": {
   "authors": ["Jordan Chellig", "Nikolaos Fountoulakis", "Fiona Skerman"],
   "venue": "Journal of Complex Networks",
-  "where": "10(1)",
+  "where": "10(1):cnab051",
   "byline": [
    [
-    294,
-    [65]
+    319,
+    [66]
    ],
    [
-    136,
-    [65]
+    142,
+    [66]
    ],
    [
-    84,
-    [155]
+    89,
+    [156]
    ]
   ]
  },
@@ -4662,11 +5055,11 @@
   "where": "99(25):15879–15882",
   "byline": [
    [
-    20,
+    21,
     [8]
    ],
    [
-    71,
+    75,
     [8]
    ]
   ]
@@ -4677,11 +5070,11 @@
   "where": "6(2):125–145",
   "byline": [
    [
-    20,
+    21,
     [8]
    ],
    [
-    71,
+    75,
     [8]
    ]
   ]
@@ -4693,11 +5086,11 @@
   "byline": [
    [
     39,
-    [3, 272]
+    [4, 285]
    ],
    [
     13,
-    [155]
+    [156]
    ]
   ]
  },
@@ -4707,16 +5100,16 @@
   "where": "85(21):4633–4636",
   "byline": [
    [
-    324,
-    [149, 118]
+    349,
+    [151, 123]
    ],
    [
-    490,
-    [149]
+    524,
+    [151]
    ],
    [
-    566,
-    [118]
+    606,
+    [123]
    ]
   ]
  },
@@ -4726,24 +5119,26 @@
   "where": "6(3-4):290–297",
   "byline": [
    [
-    131,
+    136,
     []
    ],
    [
-    202,
+    212,
     []
    ]
   ]
  },
  "lean4-netsci-random-graphs/erdos1960": {
   "authors": ["P. Erdős", "A. Rényi"],
+  "venue": "A Matematikai Kutató Intézet Közleményei",
+  "where": "5(1-2):17–61",
   "byline": [
    [
-    131,
+    136,
     []
    ],
    [
-    202,
+    212,
     []
    ]
   ]
@@ -4754,31 +5149,53 @@
   "where": "19(2):175–220",
   "byline": [
    [
-    138,
+    143,
     [2]
    ],
    [
-    66,
-    [12]
+    42,
+    [13]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/gilbert1959": {
+  "authors": ["E. N. Gilbert"],
+  "venue": "The Annals of Mathematical Statistics",
+  "where": "30(4):1141–1144",
+  "byline": [
+   [
+    148,
+    [46]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/gilbert1961": {
+  "authors": ["E. N. Gilbert"],
+  "venue": "Journal of the Society for Industrial and Applied Mathematics",
+  "where": "9(4):533–543",
+  "byline": [
+   [
+    148,
+    [46]
    ]
   ]
  },
  "lean4-netsci-random-graphs/gugelmann2012": {
   "authors": ["Luca Gugelmann", "Konstantinos Panagiotou", "Ueli Peter"],
-  "venue": "Lecture Notes in Computer Science",
-  "where": "573–585",
+  "venue": "Automata, Languages, and Programming (Lecture Notes in Computer Science)",
+  "where": "7392:573–585",
   "byline": [
    [
-    372,
-    [33]
+    398,
+    [49]
    ],
    [
-    519,
-    [202]
+    558,
+    [205]
    ],
    [
-    526,
-    [33]
+    566,
+    [49]
    ]
   ]
  },
@@ -4789,30 +5206,30 @@
   "byline": [
    [
     13,
-    [155]
+    [156]
    ],
    [
-    433,
-    [3]
+    465,
+    [4]
    ],
    [
-    681,
-    [158]
+    240,
+    [159]
    ],
    [
-    530,
-    [131]
+    570,
+    [96]
    ]
   ]
  },
  "lean4-netsci-random-graphs/janson2009": {
-  "authors": ["SVANTE JANSON"],
+  "authors": ["Svante Janson"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "18(1-2):205–225",
   "byline": [
    [
     13,
-    [155]
+    [156]
    ]
   ]
  },
@@ -4823,22 +5240,22 @@
   "byline": [
    [
     13,
-    [155]
+    [156]
    ],
    [
-    475,
-    [200]
+    507,
+    [204]
    ]
   ]
  },
  "lean4-netsci-random-graphs/janson2014": {
   "authors": ["Svante Janson"],
   "venue": "Journal of Applied Probability",
-  "where": "51(A):123–137",
+  "where": "51A:123–137",
   "byline": [
    [
     13,
-    [155]
+    [156]
    ]
   ]
  },
@@ -4849,30 +5266,30 @@
   "byline": [
    [
     13,
-    [155]
+    [156]
    ]
   ]
  },
  "lean4-netsci-random-graphs/kaminski2022": {
   "authors": ["Bogumił Kamiński", "Bartosz Pankratz", "Paweł Prałat", "François Théberge"],
   "venue": "Journal of Complex Networks",
-  "where": "10(6)",
+  "where": "10(6):cnac050",
   "byline": [
    [
     14,
     [61]
    ],
    [
-    184,
-    [46]
+    193,
+    [50]
    ],
    [
-    11,
-    [46]
+    10,
+    [50]
    ],
    [
     17,
-    [242]
+    [251]
    ]
   ]
  },
@@ -4882,8 +5299,8 @@
   "where": "163–170",
   "byline": [
    [
-    156,
-    [19]
+    163,
+    [15]
    ]
   ]
  },
@@ -4893,16 +5310,16 @@
   "where": "85(21):4629–4632",
   "byline": [
    [
-    439,
-    [31, 5, 153]
+    470,
+    [47, 5, 155]
    ],
    [
-    550,
-    [31]
+    591,
+    [47]
    ],
    [
-    460,
-    [169]
+    491,
+    [170]
    ]
   ]
  },
@@ -4912,55 +5329,55 @@
   "where": "82(3):036106",
   "byline": [
    [
-    21,
+    22,
     [8]
    ],
    [
-    74,
-    [252]
+    79,
+    [263]
    ],
    [
-    155,
+    162,
     [8]
    ],
    [
-    215,
+    228,
     [8]
    ],
    [
-    19,
-    [64]
+    20,
+    [65]
    ]
   ]
  },
  "lean4-netsci-random-graphs/kumar2000": {
-  "authors": ["R. Kumar", "P. Raghavan", "S. Rajagopalan", "D. Sivakumar", "A. Tomkins", "E. Upfal"],
+  "authors": ["Ravi Kumar", "Prabhakar Raghavan", "Sridhar Rajagopalan", "D. Sivakumar", "Andrew Tomkins", "Eli Upfal"],
   "venue": "Proceedings 41st Annual Symposium on Foundations of Computer Science",
   "where": "57–65",
   "byline": [
    [
-    159,
-    [24]
+    166,
+    [34]
    ],
    [
-    196,
-    [275]
+    206,
+    [288]
    ],
    [
-    544,
-    [24]
+    585,
+    [34]
    ],
    [
-    582,
-    [24]
+    620,
+    [34]
    ],
    [
-    616,
-    [24]
+    659,
+    [34]
    ],
    [
-    626,
-    [106]
+    670,
+    [112]
    ]
   ]
  },
@@ -4970,11 +5387,11 @@
   "where": "96(6):933–957",
   "byline": [
    [
-    43,
+    44,
     [9]
    ],
    [
-    210,
+    222,
     [9]
    ]
   ]
@@ -4985,12 +5402,23 @@
   "where": "17(1):252–270",
   "byline": [
    [
-    43,
+    44,
     [9]
    ],
    [
-    210,
+    222,
     [9]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/luczak1990": {
+  "authors": ["Tomasz Łuczak"],
+  "venue": "Random Structures & Algorithms",
+  "where": "1(3):287–310",
+  "byline": [
+   [
+    240,
+    [159]
    ]
   ]
  },
@@ -5000,11 +5428,11 @@
   "where": "6(4):596–619",
   "byline": [
    [
-    173,
+    183,
     []
    ],
    [
-    84,
+    89,
     []
    ]
   ]
@@ -5015,12 +5443,12 @@
   "where": "57(1):211–243",
   "byline": [
    [
-    173,
-    []
+    183,
+    [43]
    ],
    [
-    84,
-    []
+    89,
+    [156, 188, 68]
    ]
   ]
  },
@@ -5030,12 +5458,12 @@
   "where": "11(4):369–382",
   "byline": [
    [
-    174,
-    [104]
+    184,
+    [110]
    ],
    [
-    27,
-    [132]
+    18,
+    [97]
    ]
   ]
  },
@@ -5045,27 +5473,27 @@
   "where": "6(2-3):161–180",
   "byline": [
    [
-    176,
+    186,
     [2]
    ],
    [
-    198,
-    [5, 37]
+    208,
+    [5, 30]
    ]
   ]
  },
  "lean4-netsci-random-graphs/molloy1998": {
-  "authors": ["MICHAEL MOLLOY", "BRUCE REED"],
+  "authors": ["Michael Molloy", "Bruce Reed"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "7(3):295–305",
   "byline": [
    [
-    176,
-    [69]
+    186,
+    [103]
    ],
    [
-    198,
-    [5, 37]
+    208,
+    [5, 30]
    ]
   ]
  },
@@ -5076,15 +5504,15 @@
   "byline": [
    [
     0,
-    [10, 19]
+    [12, 15]
    ],
    [
-    207,
-    [19]
+    219,
+    [15]
    ],
    [
-    223,
-    [10, 32]
+    236,
+    [12, 20]
    ]
   ]
  },
@@ -5095,7 +5523,26 @@
   "byline": [
    [
     0,
-    [6, 10]
+    [7]
+   ]
+  ]
+ },
+ "lean4-netsci-random-graphs/ostroumova-prokhorenkova2017": {
+  "authors": ["Liudmila Ostroumova Prokhorenkova", "Paweł Prałat", "Andrei Raigorodskii"],
+  "venue": "Electronic Notes in Discrete Mathematics",
+  "where": "61:947–953",
+  "byline": [
+   [
+    202,
+    [129]
+   ],
+   [
+    10,
+    [50]
+   ],
+   [
+    583,
+    [129]
    ]
   ]
  },
@@ -5105,19 +5552,19 @@
   "where": "149(3683):510–515",
   "byline": [
    [
-    192,
-    [12]
+    201,
+    [13]
    ]
   ]
  },
  "lean4-netsci-random-graphs/price1976": {
-  "authors": ["Derek De Solla Price"],
+  "authors": ["Derek de Solla Price"],
   "venue": "Journal of the American Society for Information Science",
   "where": "27(5):292–306",
   "byline": [
    [
-    192,
-    [12]
+    201,
+    [13]
    ]
   ]
  },
@@ -5127,8 +5574,8 @@
   "where": "66(6):066121",
   "byline": [
    [
-    601,
-    [122]
+    643,
+    [127]
    ]
   ]
  },
@@ -5138,19 +5585,19 @@
   "where": "115(26):268701",
   "byline": [
    [
-    593,
-    [18, 191]
+    632,
+    [18, 192]
    ],
    [
-    500,
+    534,
     [18]
    ],
    [
-    395,
+    422,
     [18]
    ],
    [
-    140,
+    145,
     [18]
    ]
   ]
@@ -5161,12 +5608,12 @@
   "where": "393(6684):440–442",
   "byline": [
    [
-    223,
-    [19, 32]
+    236,
+    [15, 20]
    ],
    [
-    207,
-    [19]
+    219,
+    [15]
    ]
   ]
  },
@@ -5176,23 +5623,23 @@
   "where": "239–298",
   "byline": [
    [
-    27,
-    [132]
+    18,
+    [97]
    ]
   ]
  },
  "lean4-netsci-spectral/alon1985": {
-  "authors": ["N Alon", "V.D Milman"],
+  "authors": ["N. Alon", "V. D. Milman"],
   "venue": "Journal of Combinatorial Theory, Series B",
   "where": "38(1):73–88",
   "byline": [
    [
     36,
-    [7]
+    [3]
    ],
    [
-    496,
-    [39]
+    529,
+    [19]
    ]
   ]
  },
@@ -5203,7 +5650,7 @@
   "byline": [
    [
     36,
-    [7, 39]
+    [3, 19]
    ]
   ]
  },
@@ -5214,11 +5661,11 @@
   "byline": [
    [
     36,
-    [79, 39]
+    [56, 19]
    ],
    [
-    414,
-    [102]
+    443,
+    [46]
    ]
   ]
  },
@@ -5228,50 +5675,46 @@
   "where": "367(6):4287–4318",
   "byline": [
    [
-    238,
+    254,
     [69]
    ],
    [
-    137,
-    [67]
+    64,
+    [69]
    ],
    [
-    146,
-    [190]
+    153,
+    [191, 231]
    ]
   ]
  },
  "lean4-netsci-spectral/arora2009": {
   "authors": ["Sanjeev Arora", "Satish Rao", "Umesh Vazirani"],
   "venue": "Journal of the ACM",
-  "where": "56(2):1–37",
+  "where": "56(2):5:1–5:37",
   "byline": [
    [
-    242,
-    [4]
+    258,
+    [6]
    ],
    [
-    76,
-    [0]
+    81,
+    [1]
    ],
    [
-    632,
-    [0]
+    676,
+    [1]
    ]
   ]
  },
- "lean4-netsci-spectral/bandeira2016": {
-  "authors": ["Afonso S. Bandeira", "Ramon van Handel"],
-  "venue": "The Annals of Probability",
-  "where": "44(4):2479–2506",
+ "lean4-netsci-spectral/bass1992": {
+  "authors": ["Hyman Bass"],
+  "venue": "International Journal of Mathematics",
+  "where": "3(6):717–797",
   "byline": [
    [
-    28,
-    [4]
-   ],
-   [
-    384,
-    [4]
+    268,
+    [20]
    ]
   ]
  },
@@ -5281,31 +5724,16 @@
   "where": "41(6):1704–1721",
   "byline": [
    [
-    252,
-    [7]
+    269,
+    [3]
    ],
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    85,
-    [12]
-   ]
-  ]
- },
- "lean4-netsci-spectral/benaych-georges2011": {
-  "authors": ["Florent Benaych-Georges", "Raj Rao Nadakuditi"],
-  "venue": "Advances in Mathematics",
-  "where": "227(1):494–521",
-  "byline": [
-   [
-    257,
-    [37, 281]
-   ],
-   [
-    179,
-    [6]
+    90,
+    [13]
    ]
   ]
  },
@@ -5315,12 +5743,12 @@
   "where": "47–55",
   "byline": [
    [
-    258,
-    [7]
+    275,
+    [3]
    ],
    [
-    67,
-    [7]
+    71,
+    [3]
    ]
   ]
  },
@@ -5330,27 +5758,27 @@
   "where": "46(1):1–71",
   "byline": [
    [
-    114,
-    [5, 153]
+    118,
+    [5, 155]
    ],
    [
-    165,
-    [84, 43]
+    174,
+    [90, 75]
    ],
    [
-    170,
-    [207, 84]
+    180,
+    [210, 90]
    ]
   ]
  },
  "lean4-netsci-spectral/bordenave2020": {
-  "authors": ["Charles BORDENAVE"],
+  "authors": ["Charles Bordenave"],
   "venue": "Annales scientifiques de l'École normale supérieure",
   "where": "53(6):1393–1439",
   "byline": [
    [
-    114,
-    [5, 159]
+    118,
+    [5, 160]
    ]
   ]
  },
@@ -5360,24 +5788,24 @@
   "where": "6(4):312–340",
   "byline": [
    [
-    289,
-    [24]
+    312,
+    [34]
    ],
    [
-    196,
-    [24]
+    206,
+    [34]
    ],
    [
-    561,
+    600,
     [11]
    ],
    [
-    585,
+    623,
     []
    ],
    [
-    614,
-    [77]
+    657,
+    [35]
    ]
   ]
  },
@@ -5387,15 +5815,15 @@
   "where": "100(11):6313–6318",
   "byline": [
    [
-    20,
+    21,
     [8]
    ],
    [
-    71,
+    75,
     [8]
    ],
    [
-    90,
+    95,
     [8]
    ]
   ]
@@ -5403,15 +5831,41 @@
  "lean4-netsci-spectral/chung2011": {
   "authors": ["Fan Chung", "Mary Radcliffe"],
   "venue": "The Electronic Journal of Combinatorics",
-  "where": "18(1)",
+  "where": "18(1):P215",
   "byline": [
    [
-    20,
+    21,
     [8]
    ],
    [
-    539,
+    579,
     [8]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/dodziuk1984": {
+  "authors": ["Jozef Dodziuk"],
+  "venue": "Transactions of the American Mathematical Society",
+  "where": "284(2):787–794",
+  "byline": [
+   [
+    345,
+    [232]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/donath1973": {
+  "authors": ["W. E. Donath", "A. J. Hoffman"],
+  "venue": "IBM Journal of Research and Development",
+  "where": "17(5):420–425",
+  "byline": [
+   [
+    346,
+    [35]
+   ],
+   [
+    420,
+    [35]
    ]
   ]
  },
@@ -5421,12 +5875,12 @@
   "where": "27(2):251–275",
   "byline": [
    [
-    338,
-    [41]
+    139,
+    [33]
    ],
    [
-    515,
-    [41]
+    553,
+    [33]
    ]
   ]
  },
@@ -5436,8 +5890,8 @@
   "where": "23(2):298–305",
   "byline": [
    [
-    134,
-    [175]
+    140,
+    [115]
    ]
   ]
  },
@@ -5447,8 +5901,27 @@
   "where": "25(4):619–633",
   "byline": [
    [
-    134,
-    [175]
+    140,
+    [115]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/friedman1989": {
+  "authors": ["Joel Friedman", "Jeff Kahn", "Endre Szemerédi"],
+  "venue": "Proceedings of the twenty-first annual ACM symposium on Theory of computing - STOC '89",
+  "where": "587–598",
+  "byline": [
+   [
+    64,
+    [6]
+   ],
+   [
+    444,
+    [26]
+   ],
+   [
+    642,
+    [26, 22]
    ]
   ]
  },
@@ -5458,23 +5931,19 @@
   "where": "195(910)",
   "byline": [
    [
-    137,
-    [67]
+    64,
+    [69]
    ]
   ]
  },
- "lean4-netsci-spectral/furedi1981": {
-  "authors": ["Z. Füredi", "J. Komlós"],
-  "venue": "Combinatorica",
-  "where": "1(3):233–241",
+ "lean4-netsci-spectral/hashimoto1989": {
+  "authors": ["Ki-ichiro Hashimoto"],
+  "venue": "Automorphic Forms and Geometry of Arithmetic Varieties (Advanced Studies in Pure Mathematics)",
+  "where": "15:211–280",
   "byline": [
    [
-    351,
-    [16]
-   ],
-   [
-    437,
-    [16]
+    413,
+    [291]
    ]
   ]
  },
@@ -5484,16 +5953,16 @@
   "where": "43(4):439–561",
   "byline": [
    [
-    146,
-    [190]
+    153,
+    [191]
    ],
    [
-    464,
-    [45]
+    495,
+    [53]
    ],
    [
-    651,
-    [79]
+    695,
+    [56]
    ]
   ]
  },
@@ -5503,27 +5972,27 @@
   "where": "12(1):81–95",
   "byline": [
    [
-    430,
-    [240]
+    462,
+    [249]
    ],
    [
-    548,
+    589,
     [178]
    ]
   ]
  },
  "lean4-netsci-spectral/krivelevich2003": {
-  "authors": ["MICHAEL KRIVELEVICH", "BENNY SUDAKOV"],
+  "authors": ["Michael Krivelevich", "Benny Sudakov"],
   "venue": "Combinatorics, Probability and Computing",
   "where": "12(1):61–72",
   "byline": [
    [
-    158,
-    [39]
+    165,
+    [19]
    ],
    [
-    209,
-    [4, 79]
+    221,
+    [6, 56]
    ]
   ]
  },
@@ -5533,24 +6002,39 @@
   "where": "11–20",
   "byline": [
    [
-    444,
-    [73]
+    475,
+    [77]
    ],
    [
-    448,
-    [73]
+    480,
+    [77]
    ],
    [
-    451,
-    [73, 7]
+    484,
+    [77, 3]
    ],
    [
-    142,
-    [3]
+    147,
+    [4]
    ],
    [
-    214,
-    [3]
+    226,
+    [4]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/lawler1988": {
+  "authors": ["Gregory F. Lawler", "Alan D. Sokal"],
+  "venue": "Transactions of the American Mathematical Society",
+  "where": "309(2):557–580",
+  "byline": [
+   [
+    481,
+    [80]
+   ],
+   [
+    625,
+    [38]
    ]
   ]
  },
@@ -5560,35 +6044,35 @@
   "where": "51(3):538–561",
   "byline": [
    [
-    163,
-    [29]
+    170,
+    [28]
    ],
    [
     8,
-    [6]
+    [7]
    ],
    [
-    216,
-    [6]
+    229,
+    [7]
    ]
   ]
  },
  "lean4-netsci-spectral/lee2014": {
   "authors": ["James R. Lee", "Shayan Oveis Gharan", "Luca Trevisan"],
   "venue": "Journal of the ACM",
-  "where": "61(6):1–30",
+  "where": "61(6):37:1–37:30",
   "byline": [
    [
-    450,
+    483,
     [11]
    ],
    [
-    142,
-    [3, 0]
+    147,
+    [4, 1]
    ],
    [
-    214,
-    [3, 0]
+    226,
+    [4, 1]
    ]
   ]
  },
@@ -5598,12 +6082,12 @@
   "where": "46(6):787–832",
   "byline": [
    [
-    455,
-    [7]
+    172,
+    [3]
    ],
    [
-    76,
-    [123, 0]
+    81,
+    [89, 1]
    ]
   ]
  },
@@ -5613,20 +6097,20 @@
   "where": "1131–1140",
   "byline": [
    [
-    472,
-    [15]
+    504,
+    [16]
    ],
    [
-    542,
-    [15]
+    582,
+    [16]
    ],
    [
-    212,
-    [15]
+    224,
+    [16]
    ],
    [
-    89,
-    [15]
+    94,
+    [16]
    ]
   ]
  },
@@ -5636,35 +6120,46 @@
   "where": "8(3):261–277",
   "byline": [
    [
-    474,
-    [45]
+    506,
+    [53]
    ],
    [
-    527,
-    [3]
+    567,
+    [4]
    ],
    [
-    569,
-    [3]
+    608,
+    [4]
    ]
   ]
  },
  "lean4-netsci-spectral/marcus2015": {
-  "authors": ["Adam Marcus", "Daniel Spielman", "Nikhil Srivastava"],
+  "authors": ["Adam W. Marcus", "Daniel A. Spielman", "Nikhil Srivastava"],
   "venue": "Annals of Mathematics",
-  "where": "307–325",
+  "where": "182(1):307–325",
   "byline": [
    [
-    484,
-    [12]
+    517,
+    [13]
    ],
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    85,
-    [208]
+    90,
+    [211]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/nilli1991": {
+  "authors": ["A. Nilli"],
+  "venue": "Discrete Mathematics",
+  "where": "91(2):207–210",
+  "byline": [
+   [
+    549,
+    [19]
    ]
   ]
  },
@@ -5672,8 +6167,8 @@
   "authors": ["Roberto Imbuzeiro Oliveira"],
   "byline": [
    [
-    517,
-    [212]
+    555,
+    [214]
    ]
   ]
  },
@@ -5683,16 +6178,16 @@
   "where": "46(2):710–743",
   "byline": [
    [
-    188,
-    [15]
+    197,
+    [16]
    ],
    [
-    600,
-    [94]
+    641,
+    [68]
    ],
    [
-    669,
-    [94]
+    714,
+    [68]
    ]
   ]
  },
@@ -5702,12 +6197,12 @@
   "where": "82(1):93–133",
   "byline": [
    [
-    206,
-    [140]
+    217,
+    [101]
    ],
    [
-    149,
-    [140]
+    70,
+    [101]
    ]
   ]
  },
@@ -5717,12 +6212,12 @@
   "where": "40(6):1913–1926",
   "byline": [
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    85,
-    [12]
+    90,
+    [13]
    ]
   ]
  },
@@ -5732,12 +6227,12 @@
   "where": "40(4):981–1025",
   "byline": [
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    88,
-    [152]
+    93,
+    [154]
    ]
   ]
  },
@@ -5747,12 +6242,27 @@
   "where": "35(3):835–885",
   "byline": [
    [
-    25,
-    [12]
+    26,
+    [13]
    ],
    [
-    88,
-    [152]
+    93,
+    [154]
+   ]
+  ]
+ },
+ "lean4-netsci-spectral/stark1996": {
+  "authors": ["H. M. Stark", "A. A. Terras"],
+  "venue": "Advances in Mathematics",
+  "where": "121(1):124–165",
+  "byline": [
+   [
+    634,
+    [8]
+   ],
+   [
+    649,
+    [8]
    ]
   ]
  },
@@ -5762,35 +6272,16 @@
   "where": "15:1751–1798",
   "byline": [
    [
-    72,
-    [255]
+    76,
+    [267]
    ],
    [
-    540,
-    [81]
+    580,
+    [85]
    ],
    [
-    389,
-    [232]
-   ]
-  ]
- },
- "lean4-netsci-spectral/yu2015": {
-  "authors": ["Y. Yu", "T. Wang", "R. J. Samworth"],
-  "venue": "Biometrika",
-  "where": "102(2):315–323",
-  "byline": [
-   [
-    225,
-    [30]
-   ],
-   [
-    644,
-    [30]
-   ],
-   [
-    567,
-    [30]
+    416,
+    [238]
    ]
   ]
  },
@@ -5801,19 +6292,19 @@
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    28,
-    [4]
+    37,
+    [6]
    ],
    [
-    275,
-    [33]
+    295,
+    [49]
    ],
    [
-    581,
-    [4]
+    618,
+    [6]
    ]
   ]
  },
@@ -5824,26 +6315,26 @@
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    82,
-    [4]
+    87,
+    [6]
    ]
   ]
  },
  "lean4-netsci-statistics/abbe2015-parameters": {
   "authors": ["Emmanuel Abbe", "Colin Sandon"],
   "venue": "Advances in Neural Information Processing Systems",
-  "where": "28",
+  "where": "28:676–684",
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    82,
-    [4]
+    87,
+    [6]
    ]
   ]
  },
@@ -5854,15 +6345,15 @@
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    28,
-    [4, 7]
+    37,
+    [6, 3]
    ],
    [
-    383,
-    [4]
+    410,
+    [6]
    ]
   ]
  },
@@ -5873,21 +6364,22 @@
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    82,
-    [4]
+    87,
+    [6]
    ]
   ]
  },
  "lean4-netsci-statistics/abbe2018-survey": {
   "authors": ["Emmanuel Abbe"],
-  "where": "18:177:1–177:86",
+  "venue": "Journal of Machine Learning Research",
+  "where": "18(177):1–86",
   "byline": [
    [
     4,
-    [4]
+    [6]
    ]
   ]
  },
@@ -5898,19 +6390,19 @@
   "byline": [
    [
     4,
-    [4]
+    [6]
    ],
    [
-    133,
-    [4]
+    138,
+    [6]
    ],
    [
-    222,
-    [4]
+    235,
+    [6]
    ],
    [
-    677,
-    [4]
+    722,
+    [6]
    ]
   ]
  },
@@ -5921,15 +6413,15 @@
   "byline": [
    [
     4,
-    [38]
+    [40]
    ],
    [
-    133,
-    [4]
+    138,
+    [6]
    ],
    [
-    222,
-    [32]
+    235,
+    [20]
    ]
   ]
  },
@@ -5940,57 +6432,57 @@
   "byline": [
    [
     4,
-    [38]
+    [40]
    ],
    [
-    461,
-    [4]
+    492,
+    [6]
    ],
    [
-    10,
-    [4]
+    11,
+    [6]
    ]
   ]
  },
  "lean4-netsci-statistics/agarwal2017": {
   "authors": ["Naman Agarwal", "Afonso S. Bandeira", "Konstantinos Koiliaris", "Alexandra Kolla"],
-  "venue": "Applied and Numerical Harmonic Analysis",
+  "venue": "Compressed Sensing and its Applications (Applied and Numerical Harmonic Analysis)",
   "where": "125–162",
   "byline": [
    [
-    227,
-    [4]
+    241,
+    [6]
    ],
    [
-    28,
-    [7]
+    37,
+    [38]
    ],
    [
-    434,
-    [1]
+    466,
+    [0]
    ],
    [
-    436,
-    [1]
+    468,
+    [0]
    ]
   ]
  },
  "lean4-netsci-statistics/airoldi2013": {
-  "authors": ["Edoardo M Airoldi", "Thiago B Costa", "Stanley H Chan"],
+  "authors": ["Edoardo M. Airoldi", "Thiago B. Costa", "Stanley H. Chan"],
   "venue": "Advances in Neural Information Processing Systems",
   "where": "26:692–700",
   "byline": [
    [
     35,
-    [14]
+    [10]
    ],
    [
-    302,
-    [14]
+    326,
+    [10]
    ],
    [
-    287,
-    [14]
+    310,
+    [10]
    ]
   ]
  },
@@ -6000,16 +6492,16 @@
   "where": "37(6A):3099–3132",
   "byline": [
    [
-    98,
-    [136]
+    103,
+    [140]
    ],
    [
-    172,
-    [71, 5]
+    182,
+    [74, 5]
    ],
    [
-    200,
-    [136]
+    210,
+    [140]
    ]
   ]
  },
@@ -6019,16 +6511,16 @@
   "where": "141(5):1719–1736",
   "byline": [
    [
-    98,
-    [136]
+    103,
+    [140]
    ],
    [
-    172,
+    182,
     [5]
    ],
    [
-    200,
-    [136]
+    210,
+    [140]
    ]
   ]
  },
@@ -6039,15 +6531,15 @@
   "byline": [
    [
     36,
-    [39]
+    [19]
    ],
    [
-    158,
-    [39]
+    165,
+    [19]
    ],
    [
-    209,
-    [39]
+    221,
+    [19]
    ]
   ]
  },
@@ -6057,20 +6549,20 @@
   "where": "41(4):2097–2122",
   "byline": [
    [
-    100,
-    [6]
+    105,
+    [7]
    ],
    [
-    57,
-    [113]
+    60,
+    [82]
    ],
    [
     12,
-    [0]
+    [1]
    ],
    [
     8,
-    [6]
+    [7]
    ]
   ]
  },
@@ -6080,12 +6572,12 @@
   "where": "46(1):149–179",
   "byline": [
    [
-    100,
-    [95]
+    105,
+    [70]
    ],
    [
     8,
-    [6]
+    [7]
    ]
   ]
  },
@@ -6095,59 +6587,59 @@
   "where": "42(3):940–969",
   "byline": [
    [
-    240,
+    256,
     [8]
    ],
    [
-    217,
-    [57]
+    230,
+    [59]
    ]
   ]
  },
  "lean4-netsci-statistics/athreya2018": {
-  "authors": ["Avanti Athreya", "Donniell E. Fishkind", "Minh Tang", "Carey E. Priebe", "Youngser Park", "Joshua T. Vogelstein", "Keith Levin", "Vince Lyzinski", "Yichen Qin", "Daniel L Sussman"],
+  "authors": ["Avanti Athreya", "Donniell E. Fishkind", "Minh Tang", "Carey E. Priebe", "Youngser Park", "Joshua T. Vogelstein", "Keith Levin", "Vince Lyzinski", "Yichen Qin", "Daniel L. Sussman"],
   "venue": "Journal of Machine Learning Research",
-  "where": "18:1–92",
+  "where": "18(226):1–92",
   "byline": [
    [
-    103,
-    [21]
+    107,
+    [23]
    ],
    [
-    60,
-    [21]
+    63,
+    [23]
    ],
    [
-    46,
-    [21]
+    47,
+    [23]
    ],
    [
-    44,
-    [21]
+    45,
+    [23]
    ],
    [
-    185,
-    [21]
+    194,
+    [23]
    ],
    [
-    220,
-    [21]
+    233,
+    [23]
    ],
    [
-    459,
-    [6]
+    490,
+    [7]
    ],
    [
-    168,
-    [259]
+    178,
+    [271]
    ],
    [
-    538,
-    [250]
+    578,
+    [260]
    ],
    [
-    87,
-    [31]
+    92,
+    [47]
    ]
   ]
  },
@@ -6157,8 +6649,8 @@
   "where": "18(2):345–379",
   "byline": [
    [
-    28,
-    [59]
+    37,
+    [38]
    ]
   ]
  },
@@ -6168,20 +6660,20 @@
   "where": "49:383–416",
   "byline": [
    [
-    249,
-    [10]
+    265,
+    [12]
    ],
    [
     5,
-    [10]
+    [12]
    ],
    [
-    23,
-    [248, 28]
+    24,
+    [258, 31]
    ],
    [
-    508,
-    [56]
+    545,
+    [58]
    ]
   ]
  },
@@ -6191,16 +6683,16 @@
   "where": "21(6):2146–2170",
   "byline": [
    [
-    261,
-    [67]
+    279,
+    [71]
    ],
    [
-    276,
-    [0]
+    297,
+    [1]
    ],
    [
-    10,
-    [0]
+    11,
+    [9]
    ]
   ]
  },
@@ -6211,11 +6703,11 @@
   "byline": [
    [
     12,
-    [0]
+    [1]
    ],
    [
-    57,
-    [160]
+    60,
+    [161]
    ]
   ]
  },
@@ -6226,15 +6718,15 @@
   "byline": [
    [
     12,
-    [0]
+    [1]
    ],
    [
-    57,
-    [113]
+    60,
+    [82]
    ],
    [
     8,
-    [6]
+    [7]
    ]
   ]
  },
@@ -6245,19 +6737,19 @@
   "byline": [
    [
     12,
-    [0]
+    [1]
    ],
    [
-    122,
+    125,
     [2]
    ],
    [
-    290,
-    [278]
+    313,
+    [293]
    ],
    [
-    672,
-    [221]
+    717,
+    [224]
    ]
   ]
  },
@@ -6267,27 +6759,61 @@
   "where": "78(1):253–273",
   "byline": [
    [
-    204,
-    [0]
+    12,
+    [1]
    ],
    [
-    12,
-    [0]
+    214,
+    [31]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/boppana1987": {
+  "authors": ["Ravi B. Boppana"],
+  "venue": "28th Annual Symposium on Foundations of Computer Science (sfcs 1987)",
+  "where": "280–285",
+  "byline": [
+   [
+    292,
+    [26]
    ]
   ]
  },
  "lean4-netsci-statistics/broido2019": {
   "authors": ["Anna D. Broido", "Aaron Clauset"],
   "venue": "Nature Communications",
-  "where": "10(1)",
+  "where": "10(1):1017",
   "byline": [
    [
-    279,
-    [48]
+    300,
+    [42]
    ],
    [
     3,
-    [48, 10]
+    [42, 12]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/bui1987": {
+  "authors": ["T. N. Bui", "S. Chaudhuri", "F. T. Leighton", "M. Sipser"],
+  "venue": "Combinatorica",
+  "where": "7(2):171–191",
+  "byline": [
+   [
+    302,
+    [3, 25]
+   ],
+   [
+    316,
+    [3, 11]
+   ],
+   [
+    172,
+    [3]
+   ],
+   [
+    619,
+    [3]
    ]
   ]
  },
@@ -6297,31 +6823,31 @@
   "where": "43(3):1027–1059",
   "byline": [
    [
-    281,
-    [51]
+    303,
+    [32]
    ],
    [
-    167,
-    [51]
+    176,
+    [32]
    ]
   ]
  },
  "lean4-netsci-statistics/celisse2012": {
   "authors": ["Alain Celisse", "Jean-Jacques Daudin", "Laurent Pierre"],
   "venue": "Electronic Journal of Statistics",
-  "where": "6(none):1847–1899",
+  "where": "6:1847–1899",
   "byline": [
    [
-    285,
-    [5, 258]
+    308,
+    [5, 270]
    ],
    [
-    124,
-    [85, 57]
+    129,
+    [91, 59]
    ],
    [
-    529,
-    [125]
+    569,
+    [131]
    ]
   ]
  },
@@ -6332,14 +6858,14 @@
   "byline": [
    [
     29,
-    [59]
+    [38]
    ],
    [
     39,
-    [3]
+    [4]
    ],
    [
-    10,
+    11,
     [9]
    ]
   ]
@@ -6351,11 +6877,11 @@
   "byline": [
    [
     29,
-    [3]
+    [4]
    ],
    [
     39,
-    [3]
+    [4]
    ]
   ]
  },
@@ -6366,7 +6892,7 @@
   "byline": [
    [
     29,
-    [3]
+    [4]
    ]
   ]
  },
@@ -6376,15 +6902,15 @@
   "where": "23:35.1–35.23",
   "byline": [
    [
-    292,
+    315,
     [8]
    ],
    [
-    20,
+    21,
     [8]
    ],
    [
-    620,
+    664,
     [8]
    ]
   ]
@@ -6395,31 +6921,31 @@
   "where": "60(10):6440–6455",
   "byline": [
    [
-    121,
-    [0]
+    124,
+    [1]
    ],
    [
-    568,
-    [28]
+    607,
+    [31]
    ],
    [
-    661,
-    [218]
+    705,
+    [220]
    ]
   ]
  },
  "lean4-netsci-statistics/chen2016": {
   "authors": ["Yudong Chen", "Jiaming Xu"],
   "venue": "Journal of Machine Learning Research",
-  "where": "17:1–57",
+  "where": "17(27):1–57",
   "byline": [
    [
-    121,
-    [19]
+    124,
+    [15]
    ],
    [
-    49,
-    [51]
+    50,
+    [32]
    ]
   ]
  },
@@ -6429,11 +6955,11 @@
   "where": "113(521):241–251",
   "byline": [
    [
-    295,
-    [264]
+    320,
+    [277]
    ],
    [
-    70,
+    74,
     [2]
    ]
   ]
@@ -6444,16 +6970,16 @@
   "where": "40:391–423",
   "byline": [
    [
-    296,
-    [31]
+    321,
+    [47]
    ],
    [
-    549,
-    [12]
+    590,
+    [13]
    ],
    [
-    90,
-    [12]
+    95,
+    [13]
    ]
   ]
  },
@@ -6463,16 +6989,16 @@
   "where": "99(2):273–284",
   "byline": [
    [
-    122,
-    [14]
+    125,
+    [10]
    ],
    [
-    91,
-    [135]
+    96,
+    [139]
    ],
    [
     35,
-    [14]
+    [10]
    ]
   ]
  },
@@ -6483,38 +7009,49 @@
   "byline": [
    [
     3,
-    [10, 148]
+    [12, 150]
    ],
    [
-    83,
+    88,
     [2]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
  "lean4-netsci-statistics/cohen-addad2019": {
   "authors": ["Vincent Cohen-Addad", "Varun Kanade", "Frederik Mallmann-Trenn", "Claire Mathieu"],
   "venue": "Journal of the ACM",
-  "where": "66(4):1–42",
+  "where": "66(4):26:1–26:42",
   "byline": [
    [
-    298,
-    [139]
+    323,
+    [30, 5]
    ],
    [
-    417,
-    [50, 91]
+    447,
+    [43]
    ],
    [
-    482,
-    [43, 5, 100, 128]
+    514,
+    [3]
    ],
    [
-    171,
-    [43, 5, 100]
+    181,
+    [106, 5]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/coja-oghlan2010": {
+  "authors": ["Amin Coja-Oghlan"],
+  "venue": "Combinatorics, Probability and Computing",
+  "where": "19(2):227–284",
+  "byline": [
+   [
+    126,
+    [101]
    ]
   ]
  },
@@ -6524,20 +7061,20 @@
   "where": "333:694–795",
   "byline": [
    [
-    300,
-    [76]
+    126,
+    [81]
    ],
    [
     15,
-    [5, 100, 43, 37]
+    [5, 107, 75, 30]
    ],
    [
-    525,
-    [65]
+    564,
+    [66]
    ],
    [
-    18,
-    [5, 108, 40]
+    19,
+    [5, 114, 44]
    ]
   ]
  },
@@ -6547,12 +7084,35 @@
   "where": "18(2):116–140",
   "byline": [
    [
-    301,
-    [70, 67]
+    325,
+    [73, 69]
    ],
    [
-    418,
-    [11, 0]
+    448,
+    [11, 1]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/dasgupta2006": {
+  "authors": ["Anirban Dasgupta", "John Hopcroft", "Ravi Kannan", "Pradipta Mitra"],
+  "venue": "Algorithms – ESA 2006 (Lecture Notes in Computer Science)",
+  "where": "4168:256–267",
+  "byline": [
+   [
+    128,
+    [45]
+   ],
+   [
+    423,
+    [15]
+   ],
+   [
+    42,
+    [13]
+   ],
+   [
+    532,
+    [13]
    ]
   ]
  },
@@ -6562,27 +7122,27 @@
   "where": "118–127",
   "byline": [
    [
-    310,
-    []
+    333,
+    [8]
    ]
   ]
  },
  "lean4-netsci-statistics/deshpande2017": {
   "authors": ["Yash Deshpande", "Emmanuel Abbe", "Andrea Montanari"],
   "venue": "Information and Inference",
-  "where": "6:iaw017",
+  "where": "6(2):125–170",
   "byline": [
    [
-    316,
-    [3]
-   ],
-   [
-    4,
+    339,
     [4]
    ],
    [
-    177,
-    [3]
+    4,
+    [6]
+   ],
+   [
+    187,
+    [4]
    ]
   ]
  },
@@ -6592,35 +7152,35 @@
   "where": "121(554):1284–1295",
   "byline": [
    [
-    325,
-    [38]
+    350,
+    [40]
    ],
    [
-    443,
-    [38]
+    474,
+    [40]
    ],
    [
-    370,
-    [38]
+    396,
+    [40]
    ],
    [
-    611,
-    [38]
+    653,
+    [40]
    ]
   ]
  },
  "lean4-netsci-statistics/dyer1989": {
-  "authors": ["M.E Dyer", "A.M Frieze"],
+  "authors": ["M. E. Dyer", "A. M. Frieze"],
   "venue": "Journal of Algorithms",
   "where": "10(4):451–489",
   "byline": [
    [
-    129,
-    [257]
+    134,
+    [269]
    ],
    [
-    138,
-    [2, 127]
+    143,
+    [2, 133]
    ]
   ]
  },
@@ -6630,20 +7190,35 @@
   "where": "10(2):410–433",
   "byline": [
    [
-    332,
-    [245]
+    357,
+    [255]
    ],
    [
-    171,
-    [40]
+    181,
+    [44]
    ],
    [
-    189,
-    [45, 0]
+    198,
+    [53, 1]
    ],
    [
-    573,
-    [15]
+    612,
+    [16]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/feige2001": {
+  "authors": ["Uriel Feige", "Joe Kilian"],
+  "venue": "Journal of Computer and System Sciences",
+  "where": "63(4):639–671",
+  "byline": [
+   [
+    139,
+    [33]
+   ],
+   [
+    458,
+    [89]
    ]
   ]
  },
@@ -6653,24 +7228,39 @@
   "where": "34(1):23–39",
   "byline": [
    [
-    60,
-    [21]
+    63,
+    [23]
    ],
    [
-    87,
-    [21]
+    92,
+    [23]
    ],
    [
-    46,
-    [21]
+    47,
+    [23]
    ],
    [
-    220,
-    [21]
+    233,
+    [23]
    ],
    [
-    44,
-    [21]
+    45,
+    [23]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/frank1986": {
+  "authors": ["Ove Frank", "David Strauss"],
+  "venue": "Journal of the American Statistical Association",
+  "where": "81(395):832–842",
+  "byline": [
+   [
+    372,
+    [63]
+   ],
+   [
+    639,
+    [100]
    ]
   ]
  },
@@ -6681,37 +7271,38 @@
   "byline": [
    [
     40,
-    [12]
+    [13]
    ],
    [
-    473,
-    [12]
+    505,
+    [13]
    ],
    [
     34,
-    [12]
+    [13]
    ]
   ]
  },
  "lean4-netsci-statistics/gao2017": {
   "authors": ["Chao Gao", "Zongming Ma", "Anderson Y. Zhang", "Harrison H. Zhou"],
-  "where": "18:60:1–60:45",
+  "venue": "Journal of Machine Learning Research",
+  "where": "18(60):1–45",
   "byline": [
    [
     40,
-    [47]
+    [142]
    ],
    [
-    169,
-    [51]
+    179,
+    [32]
    ],
    [
-    50,
-    [12]
+    51,
+    [13]
    ],
    [
     34,
-    [12]
+    [13]
    ]
   ]
  },
@@ -6722,19 +7313,19 @@
   "byline": [
    [
     40,
-    [47]
+    [142]
    ],
    [
-    169,
-    [51]
+    179,
+    [32]
    ],
    [
-    50,
-    [12]
+    51,
+    [13]
    ],
    [
     34,
-    [12]
+    [13]
    ]
   ]
  },
@@ -6744,12 +7335,12 @@
   "where": "78(1):015101",
   "byline": [
    [
-    140,
-    [150]
+    145,
+    [152]
    ],
    [
-    468,
-    [150]
+    499,
+    [152]
    ]
   ]
  },
@@ -6759,43 +7350,43 @@
   "where": "114(526):893–905",
   "byline": [
    [
-    357,
+    383,
     [182]
    ],
    [
-    262,
-    [90]
+    280,
+    [95]
    ],
    [
-    186,
-    [90]
+    195,
+    [95]
    ]
   ]
  },
  "lean4-netsci-statistics/ghasemian2016": {
   "authors": ["Amir Ghasemian", "Pan Zhang", "Aaron Clauset", "Cristopher Moore", "Leto Peel"],
   "venue": "Physical Review X",
-  "where": "6(3)",
+  "where": "6(3):031005",
   "byline": [
    [
-    359,
-    [48]
+    385,
+    [42]
    ],
    [
-    51,
-    [194]
+    52,
+    [195]
    ],
    [
     3,
-    [48, 10]
+    [42, 12]
    ],
    [
     5,
-    [10]
+    [12]
    ],
    [
-    187,
-    [13, 147]
+    196,
+    [14, 149]
    ]
   ]
  },
@@ -6805,20 +7396,20 @@
   "where": "2(2):129–233",
   "byline": [
    [
-    363,
-    [69]
+    389,
+    [103]
    ],
    [
-    676,
+    721,
     [9]
    ],
    [
-    59,
+    62,
     [2]
    ],
    [
     35,
-    [14]
+    [10]
    ]
   ]
  },
@@ -6828,12 +7419,12 @@
   "where": "165(3-4):1025–1049",
   "byline": [
    [
-    375,
-    [126, 114]
+    402,
+    [132, 119]
    ],
    [
-    216,
-    [6]
+    229,
+    [7]
    ]
   ]
  },
@@ -6843,16 +7434,16 @@
   "where": "40:899–928",
   "byline": [
    [
-    63,
-    [1]
+    67,
+    [0]
    ],
    [
-    92,
-    [1]
+    97,
+    [0]
    ],
    [
-    49,
-    [51]
+    50,
+    [32]
    ]
   ]
  },
@@ -6862,16 +7453,16 @@
   "where": "62(5):2788–2797",
   "byline": [
    [
-    63,
-    [1]
+    67,
+    [0]
    ],
    [
-    92,
-    [1]
+    97,
+    [0]
    ],
    [
-    49,
-    [51]
+    50,
+    [32]
    ]
   ]
  },
@@ -6881,16 +7472,16 @@
   "where": "62(10):5918–5937",
   "byline": [
    [
-    63,
-    [1]
-   ],
-   [
-    92,
-    [1]
-   ],
-   [
-    49,
+    67,
     [0]
+   ],
+   [
+    97,
+    [0]
+   ],
+   [
+    50,
+    [1]
    ]
   ]
  },
@@ -6900,46 +7491,50 @@
   "where": "170(2):301–354",
   "byline": [
    [
-    64,
+    68,
     [11]
    ],
    [
-    195,
+    205,
     [11]
    ],
    [
-    604,
+    646,
     [9]
    ]
   ]
  },
- "lean4-netsci-statistics/hastings1970": {
-  "authors": ["W. K. Hastings"],
-  "venue": "Biometrika",
-  "where": "57(1):97–109",
-  "byline": [
-   [
-    387,
-    [69]
-   ]
-  ]
- },
  "lean4-netsci-statistics/hoff2002": {
-  "authors": ["Peter D Hoff", "Adrian E Raftery", "Mark S Handcock"],
+  "authors": ["Peter D. Hoff", "Adrian E. Raftery", "Mark S. Handcock"],
   "venue": "Journal of the American Statistical Association",
   "where": "97(460):1090–1098",
   "byline": [
    [
-    392,
+    419,
     [11]
    ],
    [
-    195,
+    205,
     [11]
    ],
    [
-    64,
+    68,
     [11]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/holland1981": {
+  "authors": ["Paul W. Holland", "Samuel Leinhardt"],
+  "venue": "Journal of the American Statistical Association",
+  "where": "76(373):33–50",
+  "byline": [
+   [
+    152,
+    [180]
+   ],
+   [
+    173,
+    [2]
    ]
   ]
  },
@@ -6949,12 +7544,12 @@
   "where": "379–390",
   "byline": [
    [
-    396,
-    [19]
+    424,
+    [15]
    ],
    [
-    597,
-    [33]
+    637,
+    [15, 56]
    ]
   ]
  },
@@ -6964,39 +7559,54 @@
   "where": "115(532):1771–1783",
   "byline": [
    [
-    397,
-    [72]
+    425,
+    [76]
    ],
    [
-    537,
-    [72, 280]
+    577,
+    [76, 295]
    ],
    [
-    664,
-    [72]
+    708,
+    [76]
    ],
    [
-    94,
-    [103]
+    99,
+    [109]
    ]
   ]
  },
  "lean4-netsci-statistics/hunter2008": {
-  "authors": ["David R Hunter", "Steven M Goodreau", "Mark S Handcock"],
+  "authors": ["David R. Hunter", "Steven M. Goodreau", "Mark S. Handcock"],
   "venue": "Journal of the American Statistical Association",
   "where": "103(481):248–258",
   "byline": [
    [
-    400,
-    [27]
+    428,
+    [25]
    ],
    [
-    366,
+    392,
     [11]
    ],
    [
-    64,
+    68,
     [11]
+   ]
+  ]
+ },
+ "lean4-netsci-statistics/jerrum1998": {
+  "authors": ["Mark Jerrum", "Gregory B. Sorkin"],
+  "venue": "Discrete Applied Mathematics",
+  "where": "82(1-3):155–175",
+  "byline": [
+   [
+    70,
+    [101]
+   ],
+   [
+    628,
+    [35]
    ]
   ]
  },
@@ -7004,12 +7614,12 @@
   "authors": ["Sheng Jiang", "Surya T. Tokdar"],
   "byline": [
    [
-    409,
-    [110]
+    437,
+    [80]
    ],
    [
-    615,
-    [110]
+    658,
+    [80]
    ]
   ]
  },
@@ -7019,20 +7629,20 @@
   "where": "118(543):2101–2116",
   "byline": [
    [
-    150,
+    157,
     [2]
    ],
    [
-    422,
-    [14]
+    453,
+    [10]
    ],
    [
-    476,
+    508,
     [2]
    ],
    [
-    643,
-    [47]
+    687,
+    [200]
    ]
   ]
  },
@@ -7042,12 +7652,12 @@
   "where": "44(4):1765–1791",
   "byline": [
    [
-    412,
-    [121, 0]
+    440,
+    [290]
    ],
    [
-    224,
-    [0]
+    238,
+    [1]
    ]
   ]
  },
@@ -7057,16 +7667,16 @@
   "where": "45(1):316–354",
   "byline": [
    [
-    431,
-    [168, 125]
+    463,
+    [131]
    ],
    [
-    623,
+    667,
     [179, 5]
    ],
    [
-    217,
-    [57]
+    230,
+    [59]
    ]
   ]
  },
@@ -7076,11 +7686,11 @@
   "where": "43(1):215–237",
   "byline": [
    [
-    70,
+    74,
     [2]
    ],
    [
-    78,
+    83,
     [2]
    ]
   ]
@@ -7091,7 +7701,7 @@
   "where": "44(1):401–424",
   "byline": [
    [
-    70,
+    74,
     [2]
    ]
   ]
@@ -7100,16 +7710,16 @@
   "authors": ["Lihua Lei", "Xiaodong Li", "Xingmei Lou"],
   "byline": [
    [
-    164,
-    [3]
+    171,
+    [4]
    ],
    [
-    167,
-    [29]
+    176,
+    [28]
    ],
    [
-    471,
-    [29]
+    503,
+    [28]
    ]
   ]
  },
@@ -7119,12 +7729,12 @@
   "where": "173(3-4):859–929",
   "byline": [
    [
-    165,
-    [84, 43]
+    174,
+    [75, 5, 107, 90]
    ],
    [
-    498,
-    [84, 43]
+    531,
+    [75, 5, 107, 90]
    ]
   ]
  },
@@ -7134,16 +7744,16 @@
   "where": "107(2):257–276",
   "byline": [
    [
-    166,
-    [266]
+    175,
+    [279]
    ],
    [
     8,
-    [6]
+    [7]
    ],
    [
-    95,
-    [6]
+    100,
+    [7]
    ]
   ]
  },
@@ -7153,32 +7763,32 @@
   "where": "117(538):951–968",
   "byline": [
    [
-    166,
-    [266]
+    175,
+    [279]
    ],
    [
-    164,
-    [3]
+    171,
+    [4]
    ],
    [
-    263,
-    [223]
+    281,
+    [226]
    ],
    [
-    260,
-    [0, 184]
+    278,
+    [1, 184]
    ],
    [
-    204,
-    [28]
+    214,
+    [31]
    ],
    [
     12,
-    [0]
+    [1]
    ],
    [
     8,
-    [6]
+    [7]
    ]
   ]
  },
@@ -7188,42 +7798,43 @@
   "where": "4(1):13–26",
   "byline": [
    [
-    168,
-    [21]
+    178,
+    [23]
    ],
    [
-    46,
-    [21]
+    47,
+    [23]
    ],
    [
-    103,
-    [21]
+    107,
+    [23]
    ],
    [
-    185,
-    [21]
+    194,
+    [23]
    ],
    [
-    44,
-    [21]
+    45,
+    [23]
    ]
   ]
  },
  "lean4-netsci-statistics/ma2021": {
   "authors": ["Shujie Ma", "Liangjun Su", "Yichong Zhang"],
-  "where": "22:69:1–69:63",
+  "venue": "Journal of Machine Learning Research",
+  "where": "22(69):1–63",
   "byline": [
    [
-    477,
-    [138]
+    509,
+    [100]
    ],
    [
-    208,
-    [133]
+    220,
+    [137]
    ],
    [
-    226,
-    [129]
+    239,
+    [134]
    ]
   ]
  },
@@ -7233,46 +7844,19 @@
   "where": "694–703",
   "byline": [
    [
-    170,
-    [207, 84]
+    180,
+    [210, 90]
    ]
   ]
  },
  "lean4-netsci-statistics/mcsherry2001": {
-  "authors": ["F. McSherry"],
+  "authors": ["Frank McSherry"],
   "venue": "Proceedings 42nd IEEE Symposium on Foundations of Computer Science",
   "where": "529–537",
   "byline": [
    [
-    489,
+    523,
     [11]
-   ]
-  ]
- },
- "lean4-netsci-statistics/metropolis1953": {
-  "authors": ["Nicholas Metropolis", "Arianna W. Rosenbluth", "Marshall N. Rosenbluth", "Augusta H. Teller", "Edward Teller"],
-  "venue": "The Journal of Chemical Physics",
-  "where": "21(6):1087–1092",
-  "byline": [
-   [
-    492,
-    [25]
-   ],
-   [
-    559,
-    [25]
-   ],
-   [
-    560,
-    [25]
-   ],
-   [
-    606,
-    [47, 25]
-   ],
-   [
-    607,
-    [47, 199]
    ]
   ]
  },
@@ -7282,12 +7866,12 @@
   "where": "814–827",
   "byline": [
    [
-    177,
-    [3]
+    187,
+    [4]
    ],
    [
-    576,
-    [3]
+    613,
+    [4]
    ]
   ]
  },
@@ -7298,18 +7882,18 @@
   "byline": [
    [
     5,
-    [10]
+    [12]
    ]
   ]
  },
  "lean4-netsci-statistics/mossel2004": {
   "authors": ["Elchanan Mossel"],
-  "venue": "DIMACS Series in Discrete Mathematics and Theoretical Computer Science",
+  "venue": "Graphs, Morphisms and Statistical Physics (DIMACS Series in Discrete Mathematics and Theoretical Computer Science)",
   "where": "63:155–170",
   "byline": [
    [
-    22,
-    [0]
+    23,
+    [1]
    ]
   ]
  },
@@ -7319,35 +7903,35 @@
   "where": "162(3-4):431–461",
   "byline": [
    [
-    22,
-    [0]
-   ],
-   [
     23,
-    [0]
+    [1]
    ],
    [
-    10,
-    [104]
+    24,
+    [1]
+   ],
+   [
+    11,
+    [110]
    ]
   ]
  },
  "lean4-netsci-statistics/mossel2016": {
   "authors": ["Elchanan Mossel", "Joe Neeman", "Allan Sly"],
   "venue": "Electronic Journal of Probability",
-  "where": "21(none):1–24",
+  "where": "21:1–24",
   "byline": [
    [
-    22,
-    [0, 51]
-   ],
-   [
     23,
-    [28, 248]
+    [1, 32]
    ],
    [
-    10,
-    [0, 104]
+    24,
+    [31, 258]
+   ],
+   [
+    11,
+    [1, 110]
    ]
   ]
  },
@@ -7357,16 +7941,16 @@
   "where": "26(4):2211–2256",
   "byline": [
    [
-    22,
-    [51, 0]
-   ],
-   [
     23,
-    [248, 28]
+    [32, 1]
    ],
    [
-    10,
-    [0, 104]
+    24,
+    [258, 31]
+   ],
+   [
+    11,
+    [1, 110]
    ]
   ]
  },
@@ -7376,16 +7960,16 @@
   "where": "38(3):665–708",
   "byline": [
    [
-    22,
-    [7]
-   ],
-   [
     23,
-    [28, 248]
+    [3]
    ],
    [
-    10,
-    [4]
+    24,
+    [31, 258]
+   ],
+   [
+    11,
+    [6]
    ]
   ]
  },
@@ -7395,12 +7979,12 @@
   "where": "108(18):188701",
   "byline": [
    [
-    179,
-    [6]
+    542,
+    [7]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
@@ -7410,15 +7994,15 @@
   "where": "54(1):202–226",
   "byline": [
    [
-    512,
-    [49]
-   ],
-   [
     551,
-    [274]
+    [51]
    ],
    [
-    254,
+    592,
+    [287]
+   ],
+   [
+    271,
     [186]
    ]
   ]
@@ -7429,12 +8013,12 @@
   "where": "111(41):14722–14727",
   "byline": [
    [
-    181,
-    []
+    190,
+    [139]
    ],
    [
-    91,
-    []
+    96,
+    [139]
    ]
   ]
  },
@@ -7444,27 +8028,27 @@
   "where": "70(6):066117",
   "byline": [
    [
-    521,
-    [6]
+    560,
+    [7]
    ],
    [
     0,
-    [6]
+    [7]
    ]
   ]
  },
  "lean4-netsci-statistics/qin2013": {
   "authors": ["Tai Qin", "Karl Rohe"],
   "venue": "Advances in Neural Information Processing Systems",
-  "where": "26",
+  "where": "26:3120–3128",
   "byline": [
    [
-    193,
-    [70]
+    203,
+    [73]
    ],
    [
-    80,
-    [70]
+    85,
+    [73]
    ]
   ]
  },
@@ -7474,12 +8058,12 @@
   "where": "101(7):078701",
   "byline": [
    [
-    77,
-    [269]
+    82,
+    [282]
    ],
    [
-    458,
-    [35]
+    489,
+    [37]
    ]
   ]
  },
@@ -7489,27 +8073,16 @@
   "where": "41(3):1085–1110",
   "byline": [
    [
-    78,
+    83,
     [2]
    ],
    [
-    75,
-    [27]
+    80,
+    [25]
    ],
    [
-    59,
+    62,
     [2]
-   ]
-  ]
- },
- "lean4-netsci-statistics/rissanen1978": {
-  "authors": ["J. Rissanen"],
-  "venue": "Automatica",
-  "where": "14(5):465–471",
-  "byline": [
-   [
-    554,
-    [24]
    ]
   ]
  },
@@ -7519,34 +8092,35 @@
   "where": "39(4):1878–1915",
   "byline": [
    [
-    80,
-    [0]
+    85,
+    [1]
    ],
    [
     29,
-    [0]
+    [1]
    ],
    [
-    224,
-    [0]
+    238,
+    [1]
    ]
   ]
  },
  "lean4-netsci-statistics/rohe2014": {
   "authors": ["Karl Rohe", "Tai Qin", "Haoyang Fan"],
-  "venue": "statistica Sinica",
+  "venue": "Statistica Sinica",
+  "where": "24(4):1771–1786",
   "byline": [
    [
-    80,
-    [70]
+    85,
+    [73]
    ],
    [
-    193,
-    [70]
+    203,
+    [73]
    ],
    [
-    335,
-    [70]
+    360,
+    [73]
    ]
   ]
  },
@@ -7556,27 +8130,16 @@
   "where": "26(1):171–181",
   "byline": [
    [
-    565,
-    [32]
+    605,
+    [20]
    ],
    [
-    225,
-    [30]
+    712,
+    [41]
    ],
    [
-    340,
-    [32]
-   ]
-  ]
- },
- "lean4-netsci-statistics/schwarz1978": {
-  "authors": ["Gideon Schwarz"],
-  "venue": "The Annals of Statistics",
-  "where": "6(2):461–464",
-  "byline": [
-   [
-    574,
-    [45]
+    364,
+    [20]
    ]
   ]
  },
@@ -7586,7 +8149,7 @@
   "where": "43(1):57–89",
   "byline": [
    [
-    150,
+    157,
     [2]
    ]
   ]
@@ -7597,23 +8160,12 @@
   "where": "41(2):508–535",
   "byline": [
    [
-    83,
+    88,
     [2]
    ],
    [
-    78,
+    83,
     [2]
-   ]
-  ]
- },
- "lean4-netsci-statistics/shannon1948": {
-  "authors": ["C. E. Shannon"],
-  "venue": "Bell System Technical Journal",
-  "where": "27(3, 4):379–423, 623–656",
-  "byline": [
-   [
-    578,
-    []
    ]
   ]
  },
@@ -7623,8 +8175,8 @@
   "where": "39(4):1365–1406",
   "byline": [
    [
-    10,
-    [0]
+    11,
+    [9]
    ]
   ]
  },
@@ -7634,16 +8186,16 @@
   "where": "66(1):324–338",
   "byline": [
    [
-    208,
-    [129]
+    220,
+    [134]
    ],
    [
-    645,
-    [196]
+    688,
+    [199]
    ],
    [
-    226,
-    [129]
+    239,
+    [134]
    ]
   ]
  },
@@ -7653,20 +8205,20 @@
   "where": "107(499):1119–1128",
   "byline": [
    [
-    87,
-    [21]
+    92,
+    [23]
    ],
    [
-    46,
-    [21]
+    47,
+    [23]
    ],
    [
-    60,
-    [21]
+    63,
+    [23]
    ],
    [
-    44,
-    [21]
+    45,
+    [23]
    ]
   ]
  },
@@ -7676,20 +8228,20 @@
   "where": "97(6):062316",
   "byline": [
    [
-    629,
-    [23]
+    673,
+    [27]
    ],
    [
     1,
-    [137, 35]
+    [141, 37]
    ],
    [
-    81,
-    [23]
+    86,
+    [27]
    ],
    [
-    62,
-    [23, 167]
+    66,
+    [27, 169]
    ]
   ]
  },
@@ -7699,11 +8251,11 @@
   "where": "13(3):767–796",
   "byline": [
    [
-    522,
+    561,
     [18]
    ],
    [
-    627,
+    671,
     [18]
    ]
   ]
@@ -7714,16 +8266,16 @@
   "where": "36(2):555–586",
   "byline": [
    [
-    72,
-    [203]
-   ],
-   [
-    256,
-    [131]
+    76,
+    [206]
    ],
    [
     274,
-    [225]
+    [96]
+   ],
+   [
+    294,
+    [228]
    ]
   ]
  },
@@ -7733,12 +8285,12 @@
   "where": "45(2):500–528",
   "byline": [
    [
-    646,
-    [3]
+    689,
+    [4]
    ],
    [
     12,
-    [0]
+    [1]
    ]
   ]
  },
@@ -7746,50 +8298,50 @@
   "authors": ["Patrick J. Wolfe", "Sofia C. Olhede"],
   "byline": [
    [
-    91,
-    [135]
+    96,
+    [139]
    ],
    [
-    181,
-    [135]
+    190,
+    [139]
    ]
   ]
  },
  "lean4-netsci-statistics/yan2014": {
-  "authors": ["Xiaoran Yan", "Cosma Shalizi", "Jacob E Jensen", "Florent Krzakala", "Cristopher Moore", "Lenka Zdeborová", "Pan Zhang", "Yaojia Zhu"],
+  "authors": ["Xiaoran Yan", "Cosma Shalizi", "Jacob E. Jensen", "Florent Krzakala", "Cristopher Moore", "Lenka Zdeborová", "Pan Zhang", "Yaojia Zhu"],
   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
   "where": "2014(5):P05007",
   "byline": [
    [
-    665,
-    [152]
+    709,
+    [154]
    ],
    [
-    83,
+    88,
     [2]
    ],
    [
-    408,
-    [3]
+    436,
+    [4]
    ],
    [
     15,
-    [43]
+    [75]
    ],
    [
     5,
-    [10]
+    [12]
    ],
    [
-    18,
-    [108, 5]
+    19,
+    [114, 5]
    ],
    [
-    51,
-    [10]
+    52,
+    [12]
    ],
    [
-    678,
+    723,
     [9]
    ]
   ]
@@ -7800,12 +8352,12 @@
   "where": "29:965–973",
   "byline": [
    [
-    668,
-    [25]
+    713,
+    [86]
    ],
    [
-    536,
-    [55]
+    575,
+    [57]
    ]
   ]
  },
@@ -7815,12 +8367,12 @@
   "where": "65(5):453–552",
   "byline": [
    [
-    18,
-    [5, 108, 40]
+    19,
+    [5, 114, 44]
    ],
    [
     15,
-    [5, 100, 43, 37]
+    [30, 75]
    ]
   ]
  },
@@ -7830,12 +8382,12 @@
   "where": "44(5):2252–2280",
   "byline": [
    [
-    50,
-    [12]
+    51,
+    [13]
    ],
    [
     34,
-    [12]
+    [13]
    ]
   ]
  },
@@ -7845,12 +8397,12 @@
   "where": "48(5):2575–2598",
   "byline": [
    [
-    50,
-    [12]
+    51,
+    [32]
    ],
    [
     34,
-    [12]
+    [13]
    ]
   ]
  },
@@ -7860,16 +8412,16 @@
   "where": "108(18):7321–7326",
   "byline": [
    [
-    94,
-    [6]
+    99,
+    [7]
    ],
    [
     8,
-    [6]
+    [7]
    ],
    [
-    95,
-    [6]
+    100,
+    [7]
    ]
   ]
  },
@@ -7879,30 +8431,31 @@
   "where": "40(4):2266–2292",
   "byline": [
    [
-    94,
-    [112]
+    99,
+    [118]
    ],
    [
     8,
-    [6]
+    [7]
    ],
    [
-    95,
-    [6]
+    100,
+    [7]
    ]
   ]
  },
  "lean4-netsci-statistics/zhuo2021": {
   "authors": ["Bumeng Zhuo", "Chao Gao"],
-  "where": "22:10:1–10:89",
+  "venue": "Journal of Machine Learning Research",
+  "where": "22(10):1–89",
   "byline": [
    [
-    679,
-    [47]
+    724,
+    [142]
    ],
    [
     40,
-    [47]
+    [142]
    ]
   ]
  }

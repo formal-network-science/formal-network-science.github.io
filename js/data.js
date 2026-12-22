@@ -195,12 +195,10 @@ export function model(data) {
       const f = byId.get(p.family);
       if (!f) continue;
       const status = STATUS[p.status] ? p.status : "todo";
-      const name = p.repo || `lean4-${p.id}`; // the default of the collection's tools
-      // a repository outside the collection is named with its owner
-      const repo = name.includes("/") ? name : `${ORG}/${name}`;
+      const repo = p.repo || `lean4-${p.id}`; // the default of the collection's tools
       const repoUrl =
         (status === "formalized" || status === "in-progress") && p.commit
-          ? `https://github.com/${repo}`
+          ? `https://github.com/${ORG}/${repo}`
           : null;
       const e = {
         key: `${h.name}/${p.id}`,
