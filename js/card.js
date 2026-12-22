@@ -46,7 +46,7 @@ export function cardHtml(e, work, waiting) {
     : waiting
       ? `<p class="t-wait">Reading the abstract…</p>`
       : work
-        ? `<p class="t-wait">No abstract is available.</p>`
+        ? `<p class="t-wait">${work.abstract === "" ? "The paper prints no abstract." : "No abstract is available."}</p>`
         : "";
   const cited = e.cited ? ` · cited by ${e.cited} in the catalogs` : "";
   return `<div class="t-head"><span class="t-name k-${e.kind}">${esc(e.name)}</span><span class="t-kind">${e.starred ? "★ starred · " : ""}${e.kind}</span></div>

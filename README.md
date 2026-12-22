@@ -23,8 +23,8 @@ venues (a conference is a venue under Conference, a preprint server one under Pr
 countries, which open to their institutions and these to their authors. Last come the questions
 the papers pose, a page at a time, under their hubs and families, each under the paper that poses
 it, with where the paper poses it: a paper's open problems, then the further work it proposes; a
-page never splits a paper's questions. A question settled or advanced since gives its status
-(partial, claimed, solved), what is known now, and the answers that settle or advance it, a list
+page never splits a paper's questions. A question with a note on what is known gives its status
+(open, partial, claimed, solved), what is known now, and the answers that settle or advance it, a list
 closed until its label is clicked. Each answer, numbered and led by how it bears on the question,
 gives the works it rests on (a draft among them named as one), who made it, and two lines of the stages
 through which it is checked: "Paper" (math reviewed, answers the question) and "Lean", linked to its
@@ -88,7 +88,7 @@ what [OpenAlex](https://openalex.org), Crossref and [Semantic Scholar](https://w
 claim. The authors and venue of each entry come from Crossref, OpenAlex and Semantic Scholar. Its abstract is
 the one the paper prints: its words are checked against the paper's first pages, and its mathematics,
 written in TeX as the questions' is, comes from arXiv's record of the paper where there is one. An
-entry whose paper prints no abstract has none.
+entry whose paper prints no abstract says so.
 The questions come from [network-science-open-questions](https://github.com/vltanh/network-science-open-questions),
 which records each where its paper poses it and what has become of it since. The page reads that
 repository's `site/questions/` from GitHub when the questions come into view or a paper is pinned,
@@ -108,7 +108,7 @@ few seconds.
 - `data/`: the data, written from the library: `catalogue.json`, the catalogs the page falls back on
   when GitHub cannot be reached in time; `citations.json`, the citations between the entries; `works.json`,
   the authors, venue, volume and pages and byline of each entry; `abstracts/<hub>.json`, the
-  abstracts of each hub's entries, read when one of them is shown; `people.json`, the authors, the venues with their
+  abstracts of each hub's entries, read when one of them is shown, empty for a paper that prints none; `people.json`, the authors, the venues with their
   publishers, the institutions with the authors and the papers their bylines place there, and the
   co-authorship with its layout; `profiles.json`, read when a panel shows one,
   the profiles of the authors and the venues; `questions/`, the copy of `site/questions/` of

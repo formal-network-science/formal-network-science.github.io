@@ -291,13 +291,14 @@ const readAbstracts = (hub) => {
   return abstractFiles.get(hub);
 };
 
-// an entry's work, with its abstract (one the works still hold stands)
+// an entry's work, with its abstract (one the works still hold stands): empty when the paper prints
+// none, absent when none is known
 export const readWork = (e) =>
   Promise.all([readWorks(), readAbstracts(e.key.split("/")[0])]).then(
     ([all, abstracts]) => {
       const w = all[e.key] || {};
       const abstract = w.abstract || abstracts[e.key];
-      return abstract ? { ...w, abstract } : w;
+      return abstract === undefined ? w : { ...w, abstract };
     },
   );
 

@@ -376,8 +376,8 @@ problems" and then "Further work". Each question is at most 27rem beside its ans
 page is wide (33rem otherwise) and hung on its number in the
 paper, in Ink Muted, which links to it and names its id on hover; under it, where the paper poses
 it, linked, with "experimental", the parts separated by a faint "·" that ends the line where it
-wraps. Beside a question settled or advanced since, in a column of at most 36rem where the page
-is wide and under it elsewhere: its status in semibold, what is known now in Body Small, Ink
+wraps. Beside a question with a note on what is known, in a column of at most 36rem where the page
+is wide and under it elsewhere: its status (open, partial, claimed or solved) in semibold, what is known now in Body Small, Ink
 Secondary, and the answers that settle or advance it under their Label "Answers" and count, a
 chevron after it: the list is closed until the label is clicked, the label lit on hover. Each
 answer, a step (24px) from the next, is hung on its number in Ink Muted and led in semibold by how

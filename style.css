@@ -949,6 +949,9 @@ a:hover {
 .p-abs {
   margin-top: var(--s3);
 }
+.p-noabs {
+  margin-top: var(--s3);
+}
 .p-abs > summary {
   width: fit-content;
   font:
@@ -2847,7 +2850,7 @@ a.q-title:hover {
 .q-chk + .q-chk {
   margin-top: var(--s1);
 }
-/* a status other than open: partial or claimed a step lighter; solved lighter again, its question
+/* the status: open in ink; partial or claimed a step lighter; solved lighter again, its question
    with it */
 .q-item.s-partial .q-state,
 .q-item.s-claimed .q-state {

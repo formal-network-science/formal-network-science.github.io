@@ -285,13 +285,13 @@ function answerHtml(a, n) {
   return `<li class="q-ans"><span class="q-an">${n}</span><div class="q-ab">${BEARS[a.relation] ? `<p class="q-rel">${BEARS[a.relation]}</p>` : ""}${scope}${made}<div class="q-lines">${paper}${formal}</div></div></li>`;
 }
 
-// what has happened to a question since: its status when it is not open, what is known now, and
-// the answers that settle or advance it
+// what has happened to a question since: its status, what is known now, and the answers that settle
+// or advance it; nothing for an open question of which nothing more is known
 function sinceHtml(q) {
-  const state = q.state && q.state !== "open" ? STATE[q.state] : "";
+  const state = q.state || "open";
   const answers = (q.by || []).filter((a) => a && a.works && a.works.length);
-  if (!state && !q.answer && !answers.length) return "";
-  return `<div class="q-since">${state ? `<p class="q-state">${esc(state)}</p>` : ""}${q.answer ? `<p class="q-answer">${rich(q.answer)}</p>` : ""}${answers.length ? `<button type="button" class="q-part q-answers" aria-expanded="false">Answers<span class="q-n">${answers.length}</span>${CHEVRON}</button><ol class="q-works" hidden>${answers.map((a, i) => answerHtml(a, i + 1)).join("")}</ol>` : ""}</div>`;
+  if (state === "open" && !q.answer && !answers.length) return "";
+  return `<div class="q-since"><p class="q-state">${esc(STATE[state] || state)}</p>${q.answer ? `<p class="q-answer">${rich(q.answer)}</p>` : ""}${answers.length ? `<button type="button" class="q-part q-answers" aria-expanded="false">Answers<span class="q-n">${answers.length}</span>${CHEVRON}</button><ol class="q-works" hidden>${answers.map((a, i) => answerHtml(a, i + 1)).join("")}</ol>` : ""}</div>`;
 }
 
 // a question's own Lean formalization: its line of stages

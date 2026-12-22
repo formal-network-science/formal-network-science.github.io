@@ -287,7 +287,8 @@ export function renderPanel(ui) {
     ${rel("Cites", ready ? ui.cites.get(e) || [] : null, "out")}
     ${rel("Cited by", ready ? ui.citedBy.get(e) || [] : null, "in")}
     <div class="p-sec p-answers" id="p-answers" hidden></div>
-    <details class="p-abs" id="p-abs" hidden><summary>Abstract</summary><p class="p-abstract" id="p-abstract"></p></details>`;
+    <details class="p-abs" id="p-abs" hidden><summary>Abstract</summary><p class="p-abstract" id="p-abstract"></p></details>
+    <p class="p-none p-noabs" id="p-noabs" hidden>The paper prints no abstract.</p>`;
   p.querySelector(".p-close").addEventListener("click", () => ui.select(null));
   // the questions the paper poses, shown in the section of the open questions
   const qs = p.querySelector(".p-qs");
@@ -403,4 +404,6 @@ function showAbstract(p, w) {
     setMath(ab);
     p.querySelector("#p-abs").hidden = false;
   }
+  const none = p.querySelector("#p-noabs");
+  if (none) none.hidden = w.abstract !== "";
 }
