@@ -2948,7 +2948,7 @@
      "year": "1959",
      "title": "On random graphs. I",
      "url": "https://doi.org/10.5486/pmd.1959.6.3-4.12",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -2960,7 +2960,8 @@
      "year": "1960",
      "title": "On the evolution of random graphs",
      "url": "https://static.renyi.hu/~p_erdos/1960-10.pdf",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9",
      "starred": true
     },
     {
@@ -3555,7 +3556,8 @@
      "year": "1973",
      "title": "Algebraic connectivity of graphs",
      "url": "https://doi.org/10.21136/CMJ.1973.101168",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "ba4c023817ef9b9a8e6021ead89b577588b3189e",
      "starred": true
     },
     {
@@ -4506,7 +4508,7 @@
      "url": "https://doi.org/10.1093/biomet/57.1.97",
      "status": "formalized",
      "repo": "vltanh/lean4-hastings1970",
-     "commit": "fe24872c2583cf8f3f37b91ee2e68152e197e84d",
+     "commit": "ab9a491bfafe5bda231e77f7f951b37d1d6deaca",
      "starred": true
     },
     {
