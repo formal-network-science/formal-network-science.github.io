@@ -85,8 +85,10 @@ written from the collection's library of papers, which is private. The citations
 the library holds (the list the publisher deposited with [Crossref](https://www.crossref.org), the
 PDF, the arXiv source), checked one by one where they differ from
 what [OpenAlex](https://openalex.org), Crossref and [Semantic Scholar](https://www.semanticscholar.org)
-claim. The authors, venue and abstract of each entry come from Crossref, OpenAlex and Semantic Scholar,
-or, where none gives the abstract, from the paper itself.
+claim. The authors and venue of each entry come from Crossref, OpenAlex and Semantic Scholar. Its abstract is
+the one the paper prints: its words are checked against the paper's first pages, and its mathematics,
+written in TeX as the questions' is, comes from arXiv's record of the paper where there is one. An
+entry whose paper prints no abstract has none.
 The questions come from [network-science-open-questions](https://github.com/vltanh/network-science-open-questions),
 which records each where its paper poses it and what has become of it since. The page reads that
 repository's `site/questions/` from GitHub when the questions come into view or a paper is pinned,

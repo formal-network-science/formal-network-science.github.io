@@ -399,7 +399,8 @@ export function renderPanel(ui) {
 function showAbstract(p, w) {
   const ab = p.querySelector("#p-abstract");
   if (ab && w.abstract) {
-    ab.textContent = w.abstract;
+    ab.innerHTML = rich(w.abstract);
+    setMath(ab);
     p.querySelector("#p-abs").hidden = false;
   }
 }

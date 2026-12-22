@@ -1,5 +1,6 @@
 import { STATUS, esc, hubStyle, short } from "./base.js";
 import { readWork } from "./data.js";
+import { rich, setMath } from "./questions.js";
 
 export const card = {
   el: null,
@@ -33,10 +34,15 @@ export function cardHtml(e, work, waiting) {
     : e.authors;
   const venue = work && work.venue ? ` · ${work.venue}` : "";
   let text = (work && work.abstract) || "";
-  if (text.length > 900)
-    text = `${text.slice(0, text.lastIndexOf(" ", 880))} …`;
+  if (text.length > 900) {
+    // cut between words, and never inside a formula
+    let cut = text.lastIndexOf(" ", 880);
+    if (text.slice(0, cut).split("$").length % 2 === 0)
+      cut = text.lastIndexOf("$", cut - 1);
+    text = `${text.slice(0, cut).trimEnd()} …`;
+  }
   const body = text
-    ? `<p class="t-abstract">${esc(text)}</p>`
+    ? `<p class="t-abstract">${rich(text)}</p>`
     : waiting
       ? `<p class="t-wait">Reading the abstract…</p>`
       : work
@@ -51,6 +57,14 @@ export function cardHtml(e, work, waiting) {
     <div class="t-hint">${card.pinned === e ? "Click to unpin" : "Click to pin"}</div>`;
 }
 
+// the mathematics of the abstract, set, and the card placed again at the size it then has
+const setCardMath = (e) =>
+  setMath(card.el).then((set) => {
+    if (!set || card.entry !== e) return;
+    measureCard();
+    card.place();
+  });
+
 export function showCard(e, place) {
   const tip = card.el;
   card.place = place;
@@ -59,6 +73,7 @@ export function showCard(e, place) {
     clearTimeout(card.timer);
     tip.style.cssText = hubStyle(e.hub);
     tip.innerHTML = cardHtml(e, e.work, !e.work);
+    setCardMath(e);
     if (!e.work) {
       card.timer = setTimeout(async () => {
         e.work = await readWork(e);
@@ -66,6 +81,7 @@ export function showCard(e, place) {
           tip.innerHTML = cardHtml(e, e.work, false);
           measureCard();
           card.place();
+          setCardMath(e);
         }
       }, 160);
     }

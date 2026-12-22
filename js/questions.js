@@ -94,11 +94,11 @@ export const rich = (text) =>
     .join("");
 
 // the mathematics under an element, set once KaTeX has come; the TeX stays as written when it
-// cannot be read
+// cannot be read. It gives whether it set any
 let katex = null;
 export function setMath(root) {
   const spans = [...root.querySelectorAll(".tex:not(.set)")];
-  if (!spans.length) return;
+  if (!spans.length) return Promise.resolve(false);
   if (!katex) {
     const sheet = document.createElement("link");
     sheet.rel = "stylesheet";
@@ -106,15 +106,16 @@ export function setMath(root) {
     document.head.append(sheet);
     katex = import(`${KATEX}/+esm`).then((m) => m.default);
   }
-  katex.then(
+  return katex.then(
     (k) => {
       for (const el of spans) {
         if (el.classList.contains("set")) continue;
         k.render(el.textContent, el, { throwOnError: false });
         el.classList.add("set");
       }
+      return true;
     },
-    () => {},
+    () => false,
   );
 }
 

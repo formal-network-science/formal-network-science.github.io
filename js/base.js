@@ -10,7 +10,7 @@ export const CATALOGUE = "https://github.com/vltanh/network-science-open-questio
 export const QUESTIONS = (file) =>
   `https://raw.githubusercontent.com/vltanh/network-science-open-questions/main/site/questions/${file}`;
 
-// KaTeX, which sets the mathematics of the questions; read only when a text holds some
+// KaTeX, which sets the mathematics of the questions and the abstracts; read only when a text holds some
 export const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1";
 
 // the reader of TOML; index.html preloads the same address

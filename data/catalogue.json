@@ -55,7 +55,17 @@
    "url": "https://github.com/formal-network-science/lean4-netsci-statistics"
   }
  ],
- "libraries": [],
+ "libraries": [
+  {
+   "name": "lean4-netsci-sbm",
+   "role": "library",
+   "parents": ["lean4-netsci-community-detection"],
+   "families": ["lean4-netsci-community-detection: 9, 12, 13"],
+   "title": "The stochastic block model",
+   "package": "NetSciSbm",
+   "url": "https://github.com/formal-network-science/lean4-netsci-sbm"
+  }
+ ],
  "catalogs": {
   "lean4-netsci-community-detection": {
    "family": [
@@ -201,8 +211,7 @@
      "year": "2023",
      "title": "Implicit models, latent compression, intrinsic biases, and cheap lunches in community detection",
      "url": "https://doi.org/10.1103/PhysRevE.108.024309",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "girvan2002",
@@ -498,8 +507,7 @@
      "year": "2022",
      "title": "Systematic assessment of the quality of fit of the stochastic block model for empirical networks",
      "url": "https://doi.org/10.1103/PhysRevE.105.054311",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "karwa2024",
@@ -510,8 +518,7 @@
      "year": "2024",
      "title": "Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels",
      "url": "https://doi.org/10.1093/jrsssb/qkad084",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "cm",
@@ -524,7 +531,6 @@
      "title": "Well-connectedness and community detection",
      "url": "https://doi.org/10.1371/journal.pcsy.0000009",
      "status": "todo",
-     "repo": "lean4-sbm",
      "starred": true
     },
     {
@@ -537,8 +543,7 @@
      "year": "2024",
      "title": "CM++ - A Meta-method for Well-Connected Community Detection",
      "url": "https://doi.org/10.21105/joss.06073",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "wcc",
@@ -550,8 +555,7 @@
      "year": "2025",
      "title": "Improved Community Detection Using Stochastic Block Models",
      "url": "https://doi.org/10.1007/978-3-031-82435-7_9",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "vu-le2026-sbm",
@@ -562,8 +566,7 @@
      "year": "2026",
      "title": "Using stochastic block models for community detection",
      "url": "https://doi.org/10.1007/s41109-025-00747-2",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "clauset2005",
@@ -667,7 +670,6 @@
      "title": "Stochastic blockmodels: First steps",
      "url": "https://doi.org/10.1016/0378-8733(83)90021-7",
      "status": "todo",
-     "repo": "lean4-sbm",
      "starred": true
     },
     {
@@ -680,7 +682,7 @@
      "title": "Stochastic blockmodels and community structure in networks",
      "url": "https://doi.org/10.1103/PhysRevE.83.016107",
      "status": "formalized",
-     "commit": "12a048beeec097d07d2d4c0ccf66a71f2683ebea",
+     "commit": "38f800130377a6dbd4a5bca9bdab9e0c257d70be",
      "starred": true
     },
     {
@@ -692,8 +694,8 @@
      "year": "2012",
      "title": "Entropy of stochastic blockmodel ensembles",
      "url": "https://doi.org/10.1103/PhysRevE.85.056122",
-     "status": "in-progress",
-     "repo": "lean4-sbm"
+     "status": "formalized",
+     "commit": "3cc24a9f07591f6a3145a044a63b229dfe99e604"
     },
     {
      "id": "peixoto2019",
@@ -704,8 +706,7 @@
      "year": "2019",
      "title": "Bayesian Stochastic Blockmodeling",
      "url": "https://doi.org/10.1002/9781119483298.ch11",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "peixoto2020-latent-poisson",
@@ -716,8 +717,7 @@
      "year": "2020",
      "title": "Latent Poisson models for networks with heterogeneous density",
      "url": "https://doi.org/10.1103/PhysRevE.102.012309",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "strehl2002",
@@ -794,8 +794,7 @@
      "year": "2021",
      "title": "Revealing Consensus and Dissensus between Network Partitions",
      "url": "https://doi.org/10.1103/PhysRevX.11.021003",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "hussain2025",
@@ -851,8 +850,7 @@
      "year": "2013",
      "title": "Parsimonious Module Inference in Large Networks",
      "url": "https://doi.org/10.1103/PhysRevLett.110.148701",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "peixoto2014-hierarchical",
@@ -863,8 +861,8 @@
      "year": "2014",
      "title": "Hierarchical Block Structures and High-Resolution Model Selection in Large Networks",
      "url": "https://doi.org/10.1103/PhysRevX.4.011047",
-     "status": "in-progress",
-     "repo": "lean4-sbm",
+     "status": "formalized",
+     "commit": "07664fdbc4c9a03dac8d5cb7708e8127c15d6eb4",
      "starred": true
     },
     {
@@ -876,8 +874,8 @@
      "year": "2017",
      "title": "Nonparametric Bayesian inference of the microcanonical stochastic block model",
      "url": "https://doi.org/10.1103/PhysRevE.95.012317",
-     "status": "in-progress",
-     "repo": "lean4-sbm",
+     "status": "formalized",
+     "commit": "6c9929c622af1fd0657b142a5c46c6b49962a249",
      "starred": true
     },
     {
@@ -889,8 +887,8 @@
      "year": "2020",
      "title": "Statistical inference of assortative community structures",
      "url": "https://doi.org/10.1103/PhysRevResearch.2.043271",
-     "status": "in-progress",
-     "repo": "lean4-sbm"
+     "status": "formalized",
+     "commit": "f749d84c63e411e7b3e24c82d7afe84363fb1093"
     },
     {
      "id": "decelle2011",
@@ -913,8 +911,7 @@
      "year": "2014",
      "title": "Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models",
      "url": "https://doi.org/10.1103/PhysRevE.89.012804",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     },
     {
      "id": "peixoto2020-merge-split",
@@ -925,8 +922,7 @@
      "year": "2020",
      "title": "Merge-split Markov chain Monte Carlo for community detection",
      "url": "https://doi.org/10.1103/PhysRevE.102.012305",
-     "status": "todo",
-     "repo": "lean4-sbm"
+     "status": "todo"
     }
    ]
   },
@@ -1201,7 +1197,8 @@
      "year": "1927",
      "title": "Zur allgemeinen Kurventheorie",
      "url": "https://doi.org/10.4064/fm-10-1-96-115",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "1af941fccf821bcb921aebd7c55a69c751f7de96",
      "starred": true
     },
     {
@@ -1811,7 +1808,7 @@
      "year": "1970",
      "title": "Monte Carlo sampling methods using Markov chains and their applications",
      "url": "https://doi.org/10.1093/biomet/57.1.97",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "rissanen1978",
@@ -1834,7 +1831,7 @@
      "year": "2009",
      "title": "A nonparametric view of network models and Newman–Girvan and other modularities",
      "url": "https://doi.org/10.1073/pnas.0907096106",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -1978,7 +1975,8 @@
      "year": "2016",
      "title": "Exact Recovery in the Stochastic Block Model",
      "url": "https://doi.org/10.1109/TIT.2015.2490670",
-     "status": "todo",
+     "status": "formalized",
+     "commit": "399d98b0d28d414795c5d9cc1435e7f1aac1b6a3",
      "starred": true
     },
     {
@@ -2002,7 +2000,7 @@
      "year": "2016",
      "title": "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming",
      "url": "https://doi.org/10.1109/TIT.2016.2546280",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "mossel2016",
@@ -2013,7 +2011,7 @@
      "year": "2016",
      "title": "Consistency thresholds for the planted bisection model",
      "url": "https://doi.org/10.1214/16-EJP4185",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "gao2017",
@@ -2046,7 +2044,7 @@
      "year": "2018",
      "title": "Random Laplacian Matrices and Convex Relaxations",
      "url": "https://doi.org/10.1007/s10208-016-9341-9",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "abbe2020",
