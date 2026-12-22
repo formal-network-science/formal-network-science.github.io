@@ -1798,7 +1798,9 @@
      "year": "1948",
      "title": "A mathematical theory of communication",
      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
-     "status": "todo"
+     "status": "formalized",
+     "repo": "vltanh/lean4-shannon1948",
+     "commit": "a6cf548ed232f488d0420109eb399043f80890fe"
     },
     {
      "id": "hastings1970",
