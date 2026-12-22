@@ -1,6 +1,28 @@
 {
  "authors": [
   {
+   "orcid": ["0000-0002-0907-1660"],
+   "scholar": "rQ68pVwAAAAJ",
+   "dblp": "n/MEJNewman",
+   "openalex": "A5067142016",
+   "institutions": [
+    {
+     "name": "University of Michigan",
+     "at": 19,
+     "country": "US",
+     "from": 2002,
+     "to": 2016
+    },
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2002,
+     "to": 2004
+    }
+   ]
+  },
+  {
    "orcid": ["0000-0002-4505-0517"],
    "openalex": "A5022414084",
    "institutions": [
@@ -13,7 +35,7 @@
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 14,
      "country": "IT",
      "from": 2017,
      "to": 2021
@@ -31,6 +53,109 @@
      "country": "DE",
      "from": 2012,
      "to": 2014
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9039-4730"],
+   "openalex": "A5053938061",
+   "institutions": [
+    {
+     "name": "Indiana University Bloomington",
+     "at": 6,
+     "country": "US",
+     "from": 2007,
+     "to": 2025
+    },
+    {
+     "name": "Aalto University",
+     "at": 41,
+     "country": "FI",
+     "from": 2012,
+     "to": 2016
+    },
+    {
+     "name": "Institute for Scientific Interchange",
+     "at": 14,
+     "country": "IT",
+     "from": 2007,
+     "to": 2012
+    },
+    {
+     "name": "Bielefeld University",
+     "at": 83,
+     "country": "DE",
+     "from": 2007,
+     "to": 2007
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-3529-8746"],
+   "scholar": "e7VI_HcAAAAJ",
+   "dblp": "97/4275",
+   "openalex": "A5014647140",
+   "institutions": [
+    {
+     "name": "University of Colorado Boulder",
+     "at": 128,
+     "country": "US",
+     "from": 2017,
+     "to": 2017
+    },
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2009,
+     "to": 2017
+    },
+    {
+     "name": "University of New Mexico",
+     "at": 76,
+     "country": "US",
+     "from": 2004,
+     "to": 2009
+    }
+   ]
+  },
+  {
+   "openalex": "A5055776312",
+   "institutions": [
+    {
+     "name": "Swiss Federal Institute of Technology in Lausanne",
+     "at": 17,
+     "country": "CH",
+     "from": 2022,
+     "to": 2023
+    },
+    {
+     "name": "Princeton University",
+     "at": 2,
+     "country": "US",
+     "from": 2015,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-2062-1942"],
+   "dblp": "m/CristopherMoore",
+   "openalex": "A5008033989",
+   "institutions": [
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2011,
+     "to": 2014
+    },
+    {
+     "name": "University of New Mexico",
+     "at": 76,
+     "country": "US",
+     "from": 2004,
+     "to": 2011
     }
    ]
   },
@@ -64,6 +189,20 @@
    ]
   },
   {
+   "orcid": ["0000-0002-0713-3450"],
+   "dblp": "49/4503",
+   "openalex": "A5033332525",
+   "institutions": [
+    {
+     "name": "University of Michigan",
+     "at": 19,
+     "country": "US",
+     "from": 2011,
+     "to": 2022
+    }
+   ]
+  },
+  {
    "orcid": ["0000-0002-8676-7565"],
    "dblp": "175/0967",
    "openalex": "A5069222630",
@@ -74,131 +213,6 @@
      "country": "US",
      "from": 2022,
      "to": 2026
-    }
-   ]
-  },
-  {
-   "openalex": "A5055776312",
-   "institutions": [
-    {
-     "name": "Swiss Federal Institute of Technology in Lausanne",
-     "at": 17,
-     "country": "CH",
-     "from": 2022,
-     "to": 2023
-    },
-    {
-     "name": "Princeton University",
-     "at": 2,
-     "country": "US",
-     "from": 2015,
-     "to": 2020
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-9039-4730"],
-   "openalex": "A5053938061",
-   "institutions": [
-    {
-     "name": "Indiana University Bloomington",
-     "at": 6,
-     "country": "US",
-     "from": 2007,
-     "to": 2025
-    },
-    {
-     "name": "Aalto University",
-     "at": 41,
-     "country": "FI",
-     "from": 2012,
-     "to": 2016
-    },
-    {
-     "name": "Institute for Scientific Interchange",
-     "at": 13,
-     "country": "IT",
-     "from": 2007,
-     "to": 2012
-    },
-    {
-     "name": "Bielefeld University",
-     "at": 83,
-     "country": "DE",
-     "from": 2007,
-     "to": 2007
-    }
-   ]
-  },
-  {
-   "scholar": "rQ68pVwAAAAJ",
-   "dblp": "n/MEJNewman",
-   "openalex": "A5067142016",
-   "institutions": [
-    {
-     "name": "University of Michigan",
-     "at": 18,
-     "country": "US",
-     "from": 2002,
-     "to": 2016
-    },
-    {
-     "name": "Santa Fe Institute",
-     "at": 8,
-     "country": "US",
-     "from": 2002,
-     "to": 2004
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-4480-5535"],
-   "dblp": "241/1832",
-   "openalex": "A5000620746",
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2025,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-0678-282X"],
-   "scholar": "0YrRr1oAAAAJ",
-   "dblp": "10/7115",
-   "openalex": "A5000509268",
-   "institutions": [
-    {
-     "name": "SGH Warsaw School of Economics",
-     "at": 62,
-     "country": "PL",
-     "from": 2021,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0001-9176-8493"],
-   "scholar": "7qWSDHIAAAAJ",
-   "dblp": "p/PawelPralat",
-   "openalex": "A5079925942",
-   "institutions": [
-    {
-     "name": "Toronto Metropolitan University",
-     "at": 23,
-     "country": "CA",
-     "from": 2021,
-     "to": 2026
-    },
-    {
-     "name": "SGH Warsaw School of Economics",
-     "at": 62,
-     "country": "PL",
-     "from": 2025,
-     "to": 2025
     }
    ]
   },
@@ -230,64 +244,94 @@
    ]
   },
   {
-   "orcid": ["0000-0002-5499-3680"],
-   "dblp": "80/1457",
-   "openalex": "A5011601686",
+   "orcid": ["0000-0001-9176-8493"],
+   "scholar": "7qWSDHIAAAAJ",
+   "dblp": "p/PawelPralat",
+   "openalex": "A5079925942",
    "institutions": [
     {
-     "name": "Tutte Institute for Mathematics and Computing",
-     "at": 122,
+     "name": "Toronto Metropolitan University",
+     "at": 24,
      "country": "CA",
+     "from": 2021,
+     "to": 2026
+    },
+    {
+     "name": "SGH Warsaw School of Economics",
+     "at": 62,
+     "country": "PL",
+     "from": 2025,
+     "to": 2025
+    }
+   ]
+  },
+  {
+   "openalex": "A5025311999",
+   "institutions": [
+    {
+     "name": "University of California, Berkeley",
+     "at": 7,
+     "country": "US",
+     "from": 2009,
+     "to": 2017
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9680-2790"],
+   "dblp": "77/6011",
+   "openalex": "A5022615833",
+   "institutions": [
+    {
+     "name": "Uppsala University",
+     "at": 143,
+     "country": "SE",
+     "from": 2009,
+     "to": 2009
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0678-282X"],
+   "scholar": "0YrRr1oAAAAJ",
+   "dblp": "10/7115",
+   "openalex": "A5000509268",
+   "institutions": [
+    {
+     "name": "SGH Warsaw School of Economics",
+     "at": 62,
+     "country": "PL",
      "from": 2021,
      "to": 2026
     }
    ]
   },
   {
-   "orcid": ["0000-0002-3529-8746"],
-   "scholar": "e7VI_HcAAAAJ",
-   "dblp": "97/4275",
-   "openalex": "A5014647140",
+   "orcid": ["0000-0003-2313-2578"],
+   "scholar": "3jDeUlMAAAAJ",
+   "dblp": "25/1282",
+   "openalex": "A5068236230",
    "institutions": [
     {
-     "name": "University of Colorado Boulder",
-     "at": 129,
-     "country": "US",
-     "from": 2017,
-     "to": 2017
+     "name": "École Normale Supérieure - PSL",
+     "at": 79,
+     "country": "FR",
+     "from": 2013,
+     "to": 2014
     },
     {
-     "name": "Santa Fe Institute",
-     "at": 8,
-     "country": "US",
-     "from": 2009,
-     "to": 2017
+     "name": "ESPCI Paris",
+     "at": 49,
+     "country": "FR",
+     "from": 2011,
+     "to": 2013
     },
     {
-     "name": "University of New Mexico",
-     "at": 76,
-     "country": "US",
-     "from": 2004,
-     "to": 2009
-    }
-   ]
-  },
-  {
-   "openalex": "A5086236078",
-   "institutions": [
-    {
-     "name": "University of Chicago",
-     "at": 73,
-     "country": "US",
-     "from": 2017,
-     "to": 2021
-    },
-    {
-     "name": "Yale University",
-     "at": 11,
-     "country": "US",
-     "from": 2015,
-     "to": 2015
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 2011,
+     "to": 2011
     }
    ]
   },
@@ -303,7 +347,7 @@
     },
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 14,
      "country": "IT",
      "from": 2008,
      "to": 2012
@@ -311,36 +355,78 @@
    ]
   },
   {
-   "orcid": ["0000-0002-0713-3450"],
-   "dblp": "49/4503",
-   "openalex": "A5033332525",
+   "orcid": ["0000-0002-5499-3680"],
+   "dblp": "80/1457",
+   "openalex": "A5011601686",
    "institutions": [
     {
-     "name": "University of Michigan",
-     "at": 18,
-     "country": "US",
-     "from": 2011,
-     "to": 2022
+     "name": "Tutte Institute for Mathematics and Computing",
+     "at": 121,
+     "country": "CA",
+     "from": 2021,
+     "to": 2026
     }
    ]
   },
   {
-   "orcid": ["0000-0002-2062-1942"],
-   "openalex": "A5008033989",
+   "orcid": ["0000-0002-8377-3978"],
+   "scholar": "gkCjy_UAAAAJ",
+   "dblp": "27/6064",
+   "openalex": "A5089268172",
    "institutions": [
     {
-     "name": "Santa Fe Institute",
-     "at": 8,
-     "country": "US",
+     "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+     "at": 46,
+     "country": "FR",
      "from": 2011,
      "to": 2014
     },
     {
-     "name": "University of New Mexico",
-     "at": 76,
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 2011,
+     "to": 2014
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-7833-3487"],
+   "openalex": "A5020130354",
+   "institutions": [
+    {
+     "name": "University of Barcelona",
+     "at": 70,
+     "country": "ES",
+     "from": 2010,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-6553-7402"],
+   "openalex": "A5113657664",
+   "institutions": [
+    {
+     "name": "University of California San Diego",
+     "at": 10,
      "country": "US",
-     "from": 2004,
-     "to": 2011
+     "from": 2002,
+     "to": 2006
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-9478-8182"],
+   "dblp": "k/DVKrioukov",
+   "openalex": "A5027757403",
+   "institutions": [
+    {
+     "name": "University of California San Diego",
+     "at": 10,
+     "country": "US",
+     "from": 2010,
+     "to": 2012
     }
    ]
   },
@@ -385,7 +471,7 @@
     },
     {
      "name": "University of Bonn",
-     "at": 126,
+     "at": 125,
      "country": "DE",
      "from": 2016,
      "to": 2018
@@ -396,47 +482,6 @@
      "country": "US",
      "from": 2013,
      "to": 2015
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-8352-1287"],
-   "openalex": "A5048471401",
-   "institutions": [
-    {
-     "name": "Indiana University Bloomington",
-     "at": 6,
-     "country": "US",
-     "from": 2025,
-     "to": 2025
-    },
-    {
-     "name": "Howard Hughes Medical Institute",
-     "at": 97,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    },
-    {
-     "name": "Northwestern University",
-     "at": 59,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    },
-    {
-     "name": "Institute for Scientific Interchange",
-     "at": 13,
-     "country": "IT",
-     "from": 2008,
-     "to": 2008
-    },
-    {
-     "name": "University of Rome Tor Vergata",
-     "at": 138,
-     "country": "IT",
-     "from": 2004,
-     "to": 2004
     }
    ]
   },
@@ -461,306 +506,44 @@
    ]
   },
   {
-   "orcid": ["0000-0002-2823-3506"],
-   "scholar": "SZ_vC90AAAAJ",
-   "dblp": "10/1388-3",
-   "openalex": "A5059665527",
-   "institutions": [
-    {
-     "name": "University of Vienna",
-     "at": 39,
-     "country": "AT",
-     "from": 2018,
-     "to": 2020
-    },
-    {
-     "name": "Karlsruhe Institute of Technology",
-     "at": 14,
-     "country": "DE",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
-  },
-  {
-   "openalex": "A5113872348",
+   "orcid": ["0000-0002-8958-879X"],
+   "scholar": "L82mYv8AAAAJ",
+   "dblp": "s/DanielASpielman",
+   "openalex": "A5061644327",
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 12,
      "country": "US",
-     "from": 2015,
-     "to": 2018
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-2070-385X"],
-   "openalex": "A5075976880",
-   "institutions": [
-    {
-     "name": "Santa Fe Institute",
-     "at": 8,
-     "country": "US",
-     "from": 2008,
-     "to": 2011
-    },
-    {
-     "name": "University of Washington",
-     "at": 26,
-     "country": "US",
-     "from": 2008,
-     "to": 2011
-    }
-   ]
-  },
-  {
-   "openalex": "A5025311999",
-   "institutions": [
-    {
-     "name": "University of California, Berkeley",
-     "at": 7,
-     "country": "US",
-     "from": 2009,
-     "to": 2017
-    }
-   ]
-  },
-  {
-   "orcid": ["0009-0000-3777-3603"],
-   "dblp": "126/1871",
-   "openalex": "A5082436791",
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2026,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-7770-0932"],
-   "dblp": "241/0299",
-   "openalex": "A5091358318",
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2022,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-5008-6530"],
-   "scholar": "NXbggxYAAAAJ",
-   "dblp": "h/MonikaRauchHenzinger",
-   "openalex": "A5003641345",
-   "institutions": [
-    {
-     "name": "University of Vienna",
-     "at": 39,
-     "country": "AT",
-     "from": 2018,
-     "to": 2020
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0003-2313-2578"],
-   "openalex": "A5068236230",
-   "institutions": [
-    {
-     "name": "École Normale Supérieure - PSL",
-     "at": 79,
-     "country": "FR",
-     "from": 2013,
-     "to": 2014
-    },
-    {
-     "name": "ESPCI Paris",
-     "at": 49,
-     "country": "FR",
-     "from": 2011,
-     "to": 2013
-    },
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
      "from": 2011,
      "to": 2011
     }
    ]
   },
   {
-   "orcid": ["0009-0005-4744-4754"],
-   "dblp": "368/7333",
-   "openalex": "A5093747637",
-   "institutions": [
-    {
-     "name": "Insper",
-     "at": 31,
-     "country": "BR",
-     "from": 2024,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-4711-3323"],
-   "dblp": "154/6650",
-   "openalex": "A5062584605",
-   "institutions": [
-    {
-     "name": "University of Vienna",
-     "at": 39,
-     "country": "AT",
-     "from": 2018,
-     "to": 2020
-    }
-   ]
-  },
-  {
-   "openalex": "A5089268172",
-   "institutions": [
-    {
-     "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
-     "at": 46,
-     "country": "FR",
-     "from": 2011,
-     "to": 2014
-    },
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 2011,
-     "to": 2014
-    }
-   ]
-  },
-  {
-   "openalex": "A5061659591",
-   "institutions": [
-    {
-     "name": "Yale University",
-     "at": 11,
-     "country": "US",
-     "from": 2016,
-     "to": 2018
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-4352-4301"],
-   "openalex": "A5059236838",
-   "institutions": [
-    {
-     "name": "Indiana University Bloomington",
-     "at": 6,
-     "country": "US",
-     "from": 2019,
-     "to": 2019
-    },
-    {
-     "name": "Dana-Farber Cancer Institute",
-     "at": 47,
-     "country": "US",
-     "from": 2010,
-     "to": 2010
-    },
-    {
-     "name": "Northeastern University",
-     "at": 22,
-     "country": "US",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-9485-0828"],
-   "openalex": "A5012905268",
-   "institutions": [
-    {
-     "name": "Pennsylvania State University",
-     "at": 33,
-     "country": "US",
-     "from": 2007,
-     "to": 2007
-    },
-    {
-     "name": "University of Notre Dame",
-     "at": 77,
-     "country": "US",
-     "from": 1999,
-     "to": 1999
-    }
-   ]
-  },
-  {
-   "orcid": ["0009-0006-2658-5758"],
-   "dblp": "415/4551",
-   "openalex": "A5120565554",
-   "institutions": [
-    {
-     "name": "Insper",
-     "at": 31,
-     "country": "BR",
-     "from": 2026,
-     "to": 2026
-    }
-   ]
-  },
-  {
-   "dblp": "27/1998",
-   "openalex": "A5007626895",
-   "institutions": [
-    {
-     "name": "Microsoft",
-     "at": 16,
-     "country": "US",
-     "from": 2009,
-     "to": 2009
-    },
-    {
-     "name": "University of California San Diego",
-     "at": 9,
-     "country": "US",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
-  },
-  {
-   "orcid": ["0009-0007-5708-2405"],
-   "dblp": "326/2087",
-   "openalex": "A5111666749",
+   "orcid": ["0000-0002-4480-5535"],
+   "dblp": "241/1832",
+   "openalex": "A5000620746",
    "institutions": [
     {
      "name": "University of Illinois Urbana-Champaign",
      "at": 0,
      "country": "US",
      "from": 2025,
-     "to": 2025
+     "to": 2026
     }
    ]
   },
   {
-   "orcid": ["0009-0000-6821-4687"],
-   "dblp": "44/2361",
-   "openalex": "A5009630456",
+   "scholar": "ObVTD8cAAAAJ",
+   "dblp": "w/NicholasCWormald",
    "institutions": [
     {
-     "name": "Insper",
-     "at": 31,
-     "country": "BR",
-     "from": 2024,
-     "to": 2024
+     "name": "The University of Melbourne",
+     "at": 65,
+     "country": "AU",
+     "from": 1999,
+     "to": 1999
     }
    ]
   },
@@ -794,6 +577,965 @@
    ]
   },
   {
+   "orcid": ["0000-0003-4460-209X"],
+   "dblp": "24/9993"
+  },
+  {
+   "orcid": ["0000-0002-1139-2316"],
+   "dblp": "e/PeterLErdos",
+   "openalex": "A5037065021",
+   "institutions": [
+    {
+     "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
+     "at": 28,
+     "country": "HU",
+     "from": 2017,
+     "to": 2017
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-5411-923X"],
+   "scholar": "Q_kKkIUAAAAJ",
+   "dblp": "l/JureLeskovec",
+   "openalex": "A5091272738",
+   "institutions": [
+    {
+     "name": "Stanford University",
+     "at": 1,
+     "country": "US",
+     "from": 2013,
+     "to": 2013
+    }
+   ]
+  },
+  {
+   "openalex": "A5085275630",
+   "institutions": [
+    {
+     "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
+     "at": 28,
+     "country": "HU",
+     "from": 2017,
+     "to": 2017
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-2823-3506"],
+   "scholar": "SZ_vC90AAAAJ",
+   "dblp": "10/1388-3",
+   "openalex": "A5059665527",
+   "institutions": [
+    {
+     "name": "University of Vienna",
+     "at": 39,
+     "country": "AT",
+     "from": 2018,
+     "to": 2020
+    },
+    {
+     "name": "Karlsruhe Institute of Technology",
+     "at": 9,
+     "country": "DE",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {
+   "openalex": "A5113872348",
+   "institutions": [
+    {
+     "name": "Yale University",
+     "at": 12,
+     "country": "US",
+     "from": 2015,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-3512-0542"],
+   "scholar": "XKCyZk0AAAAJ",
+   "dblp": "a/EdoardoAiroldi",
+   "openalex": "A5035398709",
+   "institutions": [
+    {
+     "name": "Harvard University",
+     "at": 21,
+     "country": "US",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-1332-4883"],
+   "scholar": "vOYl40wAAAAJ",
+   "dblp": "a/NAlon"
+  },
+  {
+   "orcid": ["0000-0002-2070-385X"],
+   "openalex": "A5075976880",
+   "institutions": [
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2008,
+     "to": 2011
+    },
+    {
+     "name": "University of Washington",
+     "at": 26,
+     "country": "US",
+     "from": 2008,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "dblp": "66/6039",
+   "openalex": "A5109915650",
+   "institutions": [
+    {
+     "name": "University of Cambridge",
+     "at": 18,
+     "country": "GB",
+     "from": 2001,
+     "to": 2001
+    },
+    {
+     "name": "University of Memphis",
+     "at": 134,
+     "country": "US",
+     "from": 2001,
+     "to": 2001
+    }
+   ]
+  },
+  {
+   "dblp": "87/3836"
+  },
+  {
+   "openalex": "A5086236078",
+   "institutions": [
+    {
+     "name": "University of Chicago",
+     "at": 73,
+     "country": "US",
+     "from": 2017,
+     "to": 2021
+    },
+    {
+     "name": "Yale University",
+     "at": 12,
+     "country": "US",
+     "from": 2015,
+     "to": 2015
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-5008-6530"],
+   "scholar": "NXbggxYAAAAJ",
+   "dblp": "h/MonikaRauchHenzinger",
+   "openalex": "A5003641345",
+   "institutions": [
+    {
+     "name": "University of Vienna",
+     "at": 39,
+     "country": "AT",
+     "from": 2018,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0583-4595"],
+   "scholar": "lftXi28AAAAJ",
+   "dblp": "66/5185",
+   "openalex": "A5034372799",
+   "institutions": [
+    {
+     "name": "Catholic University of Louvain",
+     "at": 4,
+     "country": "BE",
+     "from": 2008,
+     "to": 2008
+    },
+    {
+     "name": "Imperial College London",
+     "at": 22,
+     "country": "GB",
+     "from": 2008,
+     "to": 2008
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-6596-0465"],
+   "scholar": "LzLCkqEAAAAJ",
+   "dblp": "l/LaszloLovasz",
+   "openalex": "A5067889485",
+   "institutions": [
+    {
+     "name": "Microsoft",
+     "at": 16,
+     "country": "US",
+     "from": 2006,
+     "to": 2006
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0139-7201"],
+   "scholar": "clTVC4UAAAAJ",
+   "dblp": "32/2677"
+  },
+  {
+   "orcid": ["0000-0002-8352-1287"],
+   "openalex": "A5048471401",
+   "institutions": [
+    {
+     "name": "Indiana University Bloomington",
+     "at": 6,
+     "country": "US",
+     "from": 2025,
+     "to": 2025
+    },
+    {
+     "name": "Howard Hughes Medical Institute",
+     "at": 97,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    },
+    {
+     "name": "Northwestern University",
+     "at": 59,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    },
+    {
+     "name": "Institute for Scientific Interchange",
+     "at": 14,
+     "country": "IT",
+     "from": 2008,
+     "to": 2008
+    },
+    {
+     "name": "University of Rome Tor Vergata",
+     "at": 138,
+     "country": "IT",
+     "from": 2004,
+     "to": 2004
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-1420-7187"],
+   "dblp": "56/3229"
+  },
+  {
+   "orcid": ["0000-0001-7505-5768"],
+   "scholar": "lazJixIAAAAJ",
+   "dblp": "t/RobertEndreTarjan",
+   "openalex": "A5051027549",
+   "institutions": [
+    {
+     "name": "Cornell University",
+     "at": 20,
+     "country": "US",
+     "from": 1972,
+     "to": 1972
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-3170-3879"],
+   "openalex": "A5070433540",
+   "institutions": [
+    {
+     "name": "Leiden University",
+     "at": 15,
+     "country": "NL",
+     "from": 2019,
+     "to": 2019
+    },
+    {
+     "name": "Catholic University of Louvain",
+     "at": 4,
+     "country": "BE",
+     "from": 2011,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-6104-4742"],
+   "scholar": "46MDvXcAAAAJ",
+   "dblp": "37/8542-2",
+   "institutions": [
+    {
+     "name": "University of Pennsylvania",
+     "at": 38,
+     "country": "US",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {
+   "openalex": "A5061659591",
+   "institutions": [
+    {
+     "name": "Yale University",
+     "at": 12,
+     "country": "US",
+     "from": 2016,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-8496-2730"],
+   "scholar": "MFnbrRUAAAAJ",
+   "dblp": "29/1005",
+   "openalex": "A5100406335",
+   "institutions": [
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2013,
+     "to": 2014
+    },
+    {
+     "name": "ESPCI Paris",
+     "at": 49,
+     "country": "FR",
+     "from": 2013,
+     "to": 2013
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9485-0828"],
+   "openalex": "A5012905268",
+   "institutions": [
+    {
+     "name": "Pennsylvania State University",
+     "at": 33,
+     "country": "US",
+     "from": 2007,
+     "to": 2007
+    },
+    {
+     "name": "University of Notre Dame",
+     "at": 77,
+     "country": "US",
+     "from": 1999,
+     "to": 1999
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-0937-0334"]
+  },
+  {
+   "orcid": ["0000-0002-1089-5675"],
+   "scholar": "weulBoAAAAAJ",
+   "dblp": "80/8051",
+   "openalex": "A5058010593",
+   "institutions": [
+    {
+     "name": "Imperial College London",
+     "at": 22,
+     "country": "GB",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-5653-0498"]
+  },
+  {
+   "orcid": ["0000-0003-4020-8618"]
+  },
+  {
+   "openalex": "A5085800638",
+   "institutions": [
+    {
+     "name": "Google",
+     "at": 94,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    },
+    {
+     "name": "Alcatel-Lucent",
+     "at": 80,
+     "country": "US",
+     "from": 2009,
+     "to": 2009
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0000-3777-3603"],
+   "dblp": "126/1871",
+   "openalex": "A5082436791",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2026,
+     "to": 2026
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-6753-6016"],
+   "scholar": "3dxS1VYAAAAJ",
+   "dblp": "f/StephenEFienberg"
+  },
+  {
+   "dblp": "01/2256"
+  },
+  {
+   "orcid": ["0000-0001-6998-2282"],
+   "scholar": "4KbfkHsAAAAJ",
+   "dblp": "g/CatherineSGreenhill"
+  },
+  {
+   "orcid": ["0000-0002-3597-4310"],
+   "openalex": "A5074855536",
+   "institutions": [
+    {
+     "name": "Catalan Institution for Research and Advanced Studies",
+     "at": 84,
+     "country": "ES",
+     "from": 2018,
+     "to": 2018
+    },
+    {
+     "name": "Universitat Rovira i Virgili",
+     "at": 36,
+     "country": "ES",
+     "from": 2018,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-8520-0196"],
+   "scholar": "DgCDBbkAAAAJ",
+   "dblp": "h/BruceEHajek",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9985-2785"]
+  },
+  {
+   "orcid": ["0000-0002-7770-0932"],
+   "dblp": "241/0299",
+   "openalex": "A5091358318",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2022,
+     "to": 2026
+    }
+   ]
+  },
+  {},
+  {
+   "orcid": ["0000-0002-0024-5847"],
+   "scholar": "2vQRGrYAAAAJ",
+   "dblp": "k/DavidRKarger"
+  },
+  {
+   "orcid": ["0009-0005-4744-4754"],
+   "dblp": "368/7333",
+   "openalex": "A5093747637",
+   "institutions": [
+    {
+     "name": "Insper",
+     "at": 31,
+     "country": "BR",
+     "from": 2024,
+     "to": 2026
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-5273-5234"],
+   "scholar": "BICiUrQAAAAJ",
+   "dblp": "15/11470",
+   "openalex": "A5027079032",
+   "institutions": [
+    {
+     "name": "Santa Fe Institute",
+     "at": 8,
+     "country": "US",
+     "from": 2017,
+     "to": 2018
+    }
+   ]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-0155-2002"],
+   "scholar": "5W03i0YAAAAJ",
+   "openalex": "A5036596371",
+   "institutions": [
+    {
+     "name": "University of California San Diego",
+     "at": 10,
+     "country": "US",
+     "from": 2002,
+     "to": 2002
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0001-9902-2220"],
+   "scholar": "mMifMdoAAAAJ",
+   "dblp": "06/1082",
+   "openalex": "A5083754306",
+   "institutions": [
+    {
+     "name": "Max Planck Institute for Biological Cybernetics",
+     "at": 102,
+     "country": "DE",
+     "from": 2007,
+     "to": 2007
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4711-3323"],
+   "dblp": "154/6650",
+   "openalex": "A5062584605",
+   "institutions": [
+    {
+     "name": "University of Vienna",
+     "at": 39,
+     "country": "AT",
+     "from": 2018,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4072-5781"],
+   "openalex": "A5089505331",
+   "institutions": [
+    {
+     "name": "Cyprus University of Technology",
+     "at": 88,
+     "country": "CY",
+     "from": 2012,
+     "to": 2012
+    },
+    {
+     "name": "University of Cyprus",
+     "at": 130,
+     "country": "CY",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4784-4169"],
+   "openalex": "A5088934782",
+   "institutions": [
+    {
+     "name": "Illinois Institute of Technology",
+     "at": 99,
+     "country": "US",
+     "from": 2024,
+     "to": 2026
+    }
+   ]
+  },
+  {
+   "dblp": "r/SRao"
+  },
+  {
+   "institutions": [
+    {
+     "name": "University of Bremen",
+     "at": 37,
+     "country": "DE",
+     "from": 2006,
+     "to": 2006
+    }
+   ]
+  },
+  {},
+  {
+   "dblp": "r/OliverRiordan",
+   "openalex": "A5050759286",
+   "institutions": [
+    {
+     "name": "University of Cambridge",
+     "at": 18,
+     "country": "GB",
+     "from": 2001,
+     "to": 2001
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-4904-8876"],
+   "dblp": "135/5944",
+   "openalex": "A5072922535",
+   "institutions": [
+    {
+     "name": "University of Wisconsin–Madison",
+     "at": 40,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-8140-6525"],
+   "openalex": "A5007407500",
+   "institutions": [
+    {
+     "name": "Universitat Rovira i Virgili",
+     "at": 36,
+     "country": "ES",
+     "from": 2018,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "dblp": "120/3958",
+   "openalex": "A5035412316",
+   "institutions": [
+    {
+     "name": "Princeton University",
+     "at": 2,
+     "country": "US",
+     "from": 2015,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9195-1308"],
+   "dblp": "59/5029",
+   "openalex": "A5082953212",
+   "institutions": [
+    {
+     "name": "Carnegie Mellon University",
+     "at": 3,
+     "country": "US",
+     "from": 2009,
+     "to": 2014
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-4141-7059"],
+   "dblp": "134/7415"
+  },
+  {
+   "dblp": "30/2541",
+   "openalex": "A5102776702",
+   "institutions": [
+    {
+     "name": "Yale University",
+     "at": 12,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-7095-8749"],
+   "scholar": "BTW2e5AAAAAJ",
+   "dblp": "18/3295",
+   "openalex": "A5066225806",
+   "institutions": [
+    {
+     "name": "Hamilton College",
+     "at": 96,
+     "country": "US",
+     "from": 2018,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-8307-2610"],
+   "scholar": "dP6zpC8AAAAJ",
+   "dblp": "22/9225"
+  },
+  {
+   "orcid": ["0000-0001-5011-4514"],
+   "scholar": "tn29sAQAAAAJ",
+   "dblp": "t/ShangHuaTeng"
+  },
+  {
+   "orcid": ["0000-0002-3779-433X"],
+   "scholar": "hRggMmIAAAAJ",
+   "dblp": "v/SantoshVempala"
+  },
+  {
+   "scholar": "n3CBm7AAAAAJ",
+   "dblp": "v/VanHVu"
+  },
+  {
+   "openalex": "A5065795662",
+   "institutions": [
+    {
+     "name": "University College London",
+     "at": 122,
+     "country": "GB",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-9239-7671"],
+   "dblp": "24/2219-1",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {
+   "dblp": "91/9023",
+   "openalex": "A5103180391",
+   "institutions": [
+    {
+     "name": "Stanford University",
+     "at": 1,
+     "country": "US",
+     "from": 2013,
+     "to": 2013
+    }
+   ]
+  },
+  {
+   "openalex": "A5101702353",
+   "institutions": [
+    {
+     "name": "Arizona State University",
+     "at": 42,
+     "country": "US",
+     "from": 2020,
+     "to": 2020
+    },
+    {
+     "name": "George Mason University",
+     "at": 50,
+     "country": "US",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-7812-5378"],
+   "openalex": "A5101765550",
+   "institutions": [
+    {
+     "name": "University of Michigan",
+     "at": 19,
+     "country": "US",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4352-4301"],
+   "openalex": "A5059236838",
+   "institutions": [
+    {
+     "name": "Indiana University Bloomington",
+     "at": 6,
+     "country": "US",
+     "from": 2019,
+     "to": 2019
+    },
+    {
+     "name": "Dana-Farber Cancer Institute",
+     "at": 47,
+     "country": "US",
+     "from": 2010,
+     "to": 2010
+    },
+    {
+     "name": "Northeastern University",
+     "at": 23,
+     "country": "US",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0006-2658-5758"],
+   "dblp": "415/4551",
+   "openalex": "A5120565554",
+   "institutions": [
+    {
+     "name": "Insper",
+     "at": 31,
+     "country": "BR",
+     "from": 2026,
+     "to": 2026
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4866-9606"],
+   "openalex": "A5026382332",
+   "institutions": [
+    {
+     "name": "University of Alaska Fairbanks",
+     "at": 69,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-3762-789X"]
+  },
+  {},
+  {
+   "dblp": "27/1998",
+   "openalex": "A5007626895",
+   "institutions": [
+    {
+     "name": "Microsoft",
+     "at": 16,
+     "country": "US",
+     "from": 2009,
+     "to": 2009
+    },
+    {
+     "name": "University of California San Diego",
+     "at": 10,
+     "country": "US",
+     "from": 2006,
+     "to": 2006
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0007-5708-2405"],
+   "dblp": "326/2087",
+   "openalex": "A5111666749",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2025,
+     "to": 2025
+    }
+   ]
+  },
+  {
+   "dblp": "196/6514"
+  },
+  {
+   "orcid": ["0009-0000-6821-4687"],
+   "dblp": "44/2361",
+   "openalex": "A5009630456",
+   "institutions": [
+    {
+     "name": "Insper",
+     "at": 31,
+     "country": "BR",
+     "from": 2024,
+     "to": 2024
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4614-0792"],
+   "openalex": "A5062403203",
+   "institutions": [
+    {
+     "name": "Dana-Farber Cancer Institute",
+     "at": 47,
+     "country": "US",
+     "from": 2010,
+     "to": 2010
+    },
+    {
+     "name": "Northeastern University",
+     "at": 23,
+     "country": "US",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-3769-3811"],
+   "scholar": "ujsYC98AAAAJ",
+   "dblp": "b/JamesBailey",
+   "institutions": [
+    {
+     "name": "The University of Melbourne",
+     "at": 65,
+     "country": "AU",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4028-3522"],
+   "openalex": "A5038976962",
+   "institutions": [
+    {
+     "name": "University of Notre Dame",
+     "at": 77,
+     "country": "US",
+     "from": 1999,
+     "to": 1999
+    }
+   ]
+  },
+  {},
+  {
    "orcid": ["0009-0004-7192-3109"],
    "dblp": "232/2008",
    "openalex": "A5110765000",
@@ -807,13 +1549,14 @@
     },
     {
      "name": "Toronto Metropolitan University",
-     "at": 23,
+     "at": 24,
      "country": "CA",
      "from": 2025,
      "to": 2025
     }
    ]
   },
+  {},
   {
    "orcid": ["0000-0002-0240-9446"],
    "scholar": "H68hVhMAAAAJ",
@@ -837,15 +1580,41 @@
    ]
   },
   {
-   "orcid": ["0000-0001-7833-3487"],
-   "openalex": "A5020130354",
+   "orcid": ["0000-0002-3380-887X"]
+  },
+  {
+   "orcid": ["0000-0002-5588-4611"],
+   "scholar": "8OYE6iEAAAAJ",
+   "dblp": "86/1910"
+  },
+  {
+   "openalex": "A5000758322",
    "institutions": [
     {
-     "name": "University of Barcelona",
-     "at": 70,
-     "country": "ES",
-     "from": 2010,
-     "to": 2012
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 2018,
+     "to": 2018
+    },
+    {
+     "name": "Université Toulouse III - Paul Sabatier",
+     "at": 142,
+     "country": "FR",
+     "from": 2018,
+     "to": 2018
+    }
+   ]
+  },
+  {
+   "openalex": "A5003070798",
+   "institutions": [
+    {
+     "name": "University of Bremen",
+     "at": 37,
+     "country": "DE",
+     "from": 2006,
+     "to": 2006
     }
    ]
   },
@@ -857,7 +1626,7 @@
    "institutions": [
     {
      "name": "University of Konstanz",
-     "at": 134,
+     "at": 133,
      "country": "DE",
      "from": 2005,
      "to": 2008
@@ -865,52 +1634,141 @@
    ]
   },
   {
-   "openalex": "A5085800638",
+   "orcid": ["0000-0002-4205-3691"]
+  },
+  {
+   "orcid": ["0000-0002-3863-4928"],
+   "scholar": "OPg56pYAAAAJ",
+   "dblp": "c/DeepayanChakrabarti"
+  },
+  {
+   "orcid": ["0000-0003-0807-3389"],
+   "scholar": "zX3ba1kAAAAJ",
+   "dblp": "c/MosesCharikar",
+   "openalex": "A5071016611",
    "institutions": [
     {
-     "name": "Google",
-     "at": 94,
+     "name": "Stanford University",
+     "at": 1,
      "country": "US",
+     "from": 2000,
+     "to": 2000
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-3035-1699"],
+   "dblp": "82/3212",
+   "institutions": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "at": 0,
+     "country": "US",
+     "from": 2022,
+     "to": 2022
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-6416-5635"],
+   "scholar": "ze5rCdwAAAAJ",
+   "dblp": "15/1975-1"
+  },
+  {
+   "institutions": [
+    {
+     "name": "Harvard University",
+     "at": 21,
+     "country": "US",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-5264-4401"],
+   "dblp": "41/126"
+  },
+  {
+   "dblp": "36/1520"
+  },
+  {
+   "orcid": ["0000-0002-3017-0858"],
+   "openalex": "A5057697784",
+   "institutions": [
+    {
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
      "from": 2011,
      "to": 2011
     },
     {
-     "name": "Alcatel-Lucent",
-     "at": 80,
-     "country": "US",
-     "from": 2009,
-     "to": 2009
+     "name": "University of Paris-Sud",
+     "at": 137,
+     "country": "FR",
+     "from": 2011,
+     "to": 2011
     }
    ]
   },
   {
-   "orcid": ["0000-0002-6553-7402"],
-   "openalex": "A5113657664",
+   "orcid": ["0000-0003-2356-7790"],
+   "dblp": "61/1084",
+   "openalex": "A5006354562",
    "institutions": [
     {
-     "name": "University of California San Diego",
-     "at": 9,
-     "country": "US",
-     "from": 2002,
-     "to": 2006
+     "name": "Imperial College London",
+     "at": 22,
+     "country": "GB",
+     "from": 2010,
+     "to": 2010
     }
    ]
   },
   {
-   "orcid": ["0000-0002-1139-2316"],
-   "dblp": "e/PeterLErdos",
-   "openalex": "A5037065021",
+   "orcid": ["0000-0002-0115-9932"],
+   "openalex": "A5036923077",
    "institutions": [
     {
-     "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
-     "at": 28,
-     "country": "HU",
-     "from": 2017,
-     "to": 2017
+     "name": "Catholic University of Louvain",
+     "at": 4,
+     "country": "BE",
+     "from": 2011,
+     "to": 2011
     }
    ]
   },
   {
+   "orcid": ["0000-0003-2639-6333"]
+  },
+  {
+   "orcid": ["0000-0002-2018-0374"],
+   "dblp": "82/6798"
+  },
+  {
+   "orcid": ["0000-0001-6624-5551"],
+   "scholar": "VzA-vskAAAAJ",
+   "dblp": "92/6424",
+   "institutions": [
+    {
+     "name": "UNSW Sydney",
+     "at": 67,
+     "country": "AU",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-2996-9790"],
+   "scholar": "nd8lQQIAAAAJ",
+   "dblp": "f/CFaloutsos"
+  },
+  {
+   "orcid": ["0000-0003-3250-7677"],
+   "scholar": "TaF4L4EAAAAJ",
    "institutions": [
     {
      "name": "Princeton University",
@@ -918,6 +1776,73 @@
      "country": "US",
      "from": 2020,
      "to": 2022
+    }
+   ]
+  },
+  {
+   "openalex": "A5089391826",
+   "institutions": [
+    {
+     "name": "Czech Academy of Sciences, Institute of Mathematics",
+     "at": 89,
+     "country": "CZ",
+     "from": 1973,
+     "to": 1973
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-0492-4393"],
+   "dblp": "f/VladimirFilkov",
+   "openalex": "A5064626129",
+   "institutions": [
+    {
+     "name": "University of California, Davis",
+     "at": 11,
+     "country": "US",
+     "from": 2004,
+     "to": 2004
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-5751-7575"],
+   "dblp": "30/4941"
+  },
+  {
+   "orcid": ["0000-0003-2309-6722"]
+  },
+  {
+   "orcid": ["0000-0002-8481-5615"],
+   "scholar": "EqKRQ4YAAAAJ",
+   "dblp": "f/AlanMFrieze"
+  },
+  {
+   "dblp": "54/3104"
+  },
+  {
+   "orcid": ["0000-0001-6035-1783"]
+  },
+  {
+   "orcid": ["0000-0001-9958-017X"]
+  },
+  {
+   "dblp": "61/395",
+   "openalex": "A5017101724",
+   "institutions": [
+    {
+     "name": "Stanford University",
+     "at": 1,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
+    },
+    {
+     "name": "University of California, Berkeley",
+     "at": 7,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
     }
    ]
   },
@@ -956,7 +1881,7 @@
    "institutions": [
     {
      "name": "Cornell University",
-     "at": 19,
+     "at": 20,
      "country": "US",
      "from": 2002,
      "to": 2004
@@ -971,16 +1896,106 @@
    ]
   },
   {
+   "scholar": "U5iFVowAAAAJ",
+   "dblp": "g/AndrewVGoldberg",
+   "institutions": [
+    {
+     "name": "University of California, Berkeley",
+     "at": 7,
+     "country": "US",
+     "from": 1984,
+     "to": 1984
+    }
+   ]
+  },
+  {},
+  {
+   "openalex": "A5011725009",
+   "institutions": [
+    {
+     "name": "Aalto University",
+     "at": 41,
+     "country": "FI",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-6452-4386"],
+   "dblp": "44/9367"
+  },
+  {
+   "orcid": ["0000-0003-0863-7279"],
+   "dblp": "j/MarkJerrum"
+  },
+  {},
+  {
+   "openalex": "A5038907218",
+   "institutions": [
+    {
+     "name": "University of Michigan",
+     "at": 19,
+     "country": "US",
+     "from": 2011,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-9898-839X"],
+   "openalex": "A5020684799",
+   "institutions": [
+    {
+     "name": "Institute of Science Tokyo",
+     "at": 100,
+     "country": "JP",
+     "from": 2015,
+     "to": 2015
+    }
+   ]
+  },
+  {
+   "dblp": "k/JeongHanKim",
+   "institutions": [
+    {
+     "name": "Yonsei University",
+     "at": 146,
+     "country": "KR",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-9966-0807"],
+   "openalex": "A5058731900",
+   "institutions": [
+    {
+     "name": "University of Hong Kong",
+     "at": 131,
+     "country": "HK",
+     "from": 2023,
+     "to": 2023
+    }
+   ]
+  },
+  {
    "openalex": "A5087315606",
    "institutions": [
     {
      "name": "University of California San Diego",
-     "at": 9,
+     "at": 10,
      "country": "US",
      "from": 2010,
      "to": 2012
     }
    ]
+  },
+  {
+   "orcid": ["0000-0002-1929-2512"],
+   "scholar": "VX7d5EQAAAAJ",
+   "dblp": "k/JonMKleinberg"
   },
   {
    "orcid": ["0000-0002-7909-0218"],
@@ -997,45 +2012,110 @@
    ]
   },
   {
-   "orcid": ["0000-0001-9478-8182"],
-   "openalex": "A5027757403",
+   "orcid": ["0000-0003-2357-4982"],
+   "scholar": "VoCbOIYAAAAJ",
+   "dblp": "09/3445"
+  },
+  {
+   "orcid": ["0000-0002-2203-2586"],
+   "scholar": "J_XhIsgAAAAJ",
+   "dblp": "k/RaviKumar"
+  },
+  {
+   "dblp": "67/4988",
    "institutions": [
     {
-     "name": "University of California San Diego",
-     "at": 9,
+     "name": "Yahoo",
+     "at": 145,
      "country": "US",
-     "from": 2010,
-     "to": 2012
+     "from": 2006,
+     "to": 2006
     }
    ]
   },
   {
-   "orcid": ["0000-0001-5273-5234"],
-   "scholar": "BICiUrQAAAAJ",
-   "dblp": "15/11470",
-   "openalex": "A5027079032",
+   "orcid": ["0000-0002-0975-6109"],
+   "dblp": "l/MLatapy",
+   "openalex": "A5031952531",
    "institutions": [
     {
-     "name": "Santa Fe Institute",
-     "at": 8,
-     "country": "US",
-     "from": 2017,
-     "to": 2018
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 2006,
+     "to": 2006
+    },
+    {
+     "name": "Université Paris Cité",
+     "at": 78,
+     "country": "FR",
+     "from": 2006,
+     "to": 2006
     }
    ]
   },
+  {},
   {
    "dblp": "147/5200",
    "openalex": "A5084382352",
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 11,
      "country": "US",
      "from": 2017,
      "to": 2022
     }
    ]
+  },
+  {
+   "openalex": "A5032933169",
+   "institutions": [
+    {
+     "name": "Stanford University",
+     "at": 1,
+     "country": "US",
+     "from": 2020,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0004-4973-7449"],
+   "openalex": "A5111986103",
+   "institutions": [
+    {
+     "name": "National Institute for Research in Digital Science and Technology",
+     "at": 57,
+     "country": "FR",
+     "from": 2018,
+     "to": 2018
+    },
+    {
+     "name": "École Normale Supérieure - PSL",
+     "at": 79,
+     "country": "FR",
+     "from": 2018,
+     "to": 2018
+    }
+   ]
+  },
+  {},
+  {
+   "openalex": "A5101903368",
+   "institutions": [
+    {
+     "name": "University of California, Davis",
+     "at": 11,
+     "country": "US",
+     "from": 2020,
+     "to": 2020
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-5594-8956"],
+   "dblp": "161/7641"
   },
   {
    "orcid": ["0000-0003-2401-0177"],
@@ -1072,6 +2152,68 @@
    ]
   },
   {
+   "orcid": ["0000-0002-0517-112X"],
+   "dblp": "k/ClaireKenyon"
+  },
+  {
+   "orcid": ["0000-0001-6665-2421"],
+   "openalex": "A5082187550",
+   "institutions": [
+    {
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 2011,
+     "to": 2011
+    }
+   ]
+  },
+  {
+   "dblp": "m/ColinMcDiarmid"
+  },
+  {
+   "orcid": ["0000-0002-3553-0496"],
+   "dblp": "74/5295"
+  },
+  {
+   "dblp": "m/MarinaMeila",
+   "openalex": "A5023568227",
+   "institutions": [
+    {
+     "name": "University of Washington",
+     "at": 26,
+     "country": "US",
+     "from": 2007,
+     "to": 2007
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0001-5435-1015"],
+   "dblp": "m/MichaelMolloy",
+   "openalex": "A5072889645",
+   "institutions": [
+    {
+     "name": "Carnegie Mellon University",
+     "at": 3,
+     "country": "US",
+     "from": 1995,
+     "to": 1995
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0267-8574"],
+   "scholar": "r3q68rcAAAAJ",
+   "dblp": "83/5094"
+  },
+  {
+   "dblp": "03/1439"
+  },
+  {
+   "orcid": ["0000-0002-5506-1631"]
+  },
+  {
    "orcid": ["0000-0002-8332-1517"],
    "dblp": "47/6485",
    "openalex": "A5073738140",
@@ -1085,6 +2227,7 @@
     }
    ]
   },
+  {},
   {
    "orcid": ["0009-0000-0987-5901"],
    "dblp": "342/1641",
@@ -1119,7 +2262,7 @@
     },
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 13,
      "country": "HU",
      "from": 2005,
      "to": 2023
@@ -1134,24 +2277,22 @@
    ]
   },
   {
-   "orcid": ["0000-0002-4072-5781"],
-   "openalex": "A5089505331",
+   "orcid": ["0000-0001-7618-9119"],
+   "dblp": "193/7531",
+   "openalex": "A5065826235",
    "institutions": [
     {
-     "name": "Cyprus University of Technology",
-     "at": 88,
-     "country": "CY",
-     "from": 2012,
-     "to": 2012
-    },
-    {
-     "name": "University of Cyprus",
-     "at": 131,
-     "country": "CY",
-     "from": 2010,
-     "to": 2010
+     "name": "Toronto Metropolitan University",
+     "at": 24,
+     "country": "CA",
+     "from": 2022,
+     "to": 2022
     }
    ]
+  },
+  {
+   "orcid": ["0000-0002-3978-5533"],
+   "dblp": "92/3038"
   },
   {
    "orcid": ["0000-0002-5345-8635"],
@@ -1167,17 +2308,79 @@
    ]
   },
   {
-   "openalex": "A5088934782",
+   "orcid": ["0000-0003-4740-7492"],
+   "openalex": "A5072266097",
    "institutions": [
     {
-     "name": "Illinois Institute of Technology",
-     "at": 99,
-     "country": "US",
-     "from": 2024,
-     "to": 2026
+     "name": "Catholic University of Louvain",
+     "at": 4,
+     "country": "BE",
+     "from": 2017,
+     "to": 2017
+    },
+    {
+     "name": "University of Namur",
+     "at": 135,
+     "country": "BE",
+     "from": 2017,
+     "to": 2017
     }
    ]
   },
+  {
+   "orcid": ["0000-0002-5407-7965"],
+   "dblp": "46/7997"
+  },
+  {
+   "dblp": "31/3175",
+   "openalex": "A5020836845",
+   "institutions": [
+    {
+     "name": "Microsoft",
+     "at": 16,
+     "country": "US",
+     "from": 2009,
+     "to": 2009
+    }
+   ]
+  },
+  {
+   "dblp": "40/3478"
+  },
+  {
+   "orcid": ["0000-0002-5166-0717"],
+   "dblp": "01/2405"
+  },
+  {
+   "dblp": "137/0673"
+  },
+  {
+   "dblp": "135/6087",
+   "openalex": "A5060199339",
+   "institutions": [
+    {
+     "name": "University of Wisconsin–Madison",
+     "at": 40,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
+    }
+   ]
+  },
+  {
+   "dblp": "157/8351",
+   "institutions": [
+    {
+     "name": "Purdue University West Lafayette",
+     "at": 110,
+     "country": "US",
+     "from": 2022,
+     "to": 2022
+    }
+   ]
+  },
+  {},
+  {},
   {
    "orcid": ["0009-0001-8875-7213"],
    "dblp": "342/1562",
@@ -1193,68 +2396,207 @@
    ]
   },
   {
-   "dblp": "120/3958",
-   "openalex": "A5035412316",
+   "scholar": "-YRikt0AAAAJ",
+   "dblp": "r/BruceAReed",
+   "openalex": "A5108103165",
    "institutions": [
     {
-     "name": "Princeton University",
-     "at": 2,
-     "country": "US",
-     "from": 2015,
-     "to": 2018
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-9195-1308"],
-   "dblp": "59/5029",
-   "openalex": "A5082953212",
-   "institutions": [
-    {
-     "name": "Carnegie Mellon University",
-     "at": 3,
-     "country": "US",
-     "from": 2009,
-     "to": 2014
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0001-7095-8749"],
-   "scholar": "BTW2e5AAAAAJ",
-   "dblp": "18/3295",
-   "openalex": "A5066225806",
-   "institutions": [
-    {
-     "name": "Hamilton College",
-     "at": 96,
-     "country": "US",
-     "from": 2018,
-     "to": 2020
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0003-3170-3879"],
-   "openalex": "A5070433540",
-   "institutions": [
-    {
-     "name": "Leiden University",
-     "at": 15,
-     "country": "NL",
-     "from": 2019,
-     "to": 2019
+     "name": "French National Centre for Scientific Research",
+     "at": 5,
+     "country": "FR",
+     "from": 1995,
+     "to": 1995
     },
     {
-     "name": "Catholic University of Louvain",
-     "at": 4,
-     "country": "BE",
+     "name": "Pierre and Marie Curie University",
+     "at": 61,
+     "country": "FR",
+     "from": 1995,
+     "to": 1995
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0363-9470"]
+  },
+  {
+   "orcid": ["0000-0001-9921-1091"],
+   "openalex": "A5089193790",
+   "institutions": [
+    {
+     "name": "University of Alaska Fairbanks",
+     "at": 69,
+     "country": "US",
      "from": 2011,
      "to": 2011
     }
    ]
   },
   {
+   "orcid": ["0000-0002-9958-3351"]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-3330-9349"],
+   "scholar": "0xWltyAAAAAJ",
+   "dblp": "s/PeterSanders",
+   "openalex": "A5082922326",
+   "institutions": [
+    {
+     "name": "Karlsruhe Institute of Technology",
+     "at": 9,
+     "country": "DE",
+     "from": 2016,
+     "to": 2016
+    }
+   ]
+  },
+  {},
+  {
+   "orcid": ["0000-0001-8779-5931"],
+   "openalex": "A5030951161",
+   "institutions": [
+    {
+     "name": "University of Barcelona",
+     "at": 70,
+     "country": "ES",
+     "from": 2012,
+     "to": 2012
+    }
+   ]
+  },
+  {
+   "orcid": ["0009-0002-9210-268X"],
+   "dblp": "s/AlistairSinclair"
+  },
+  {
+   "orcid": ["0000-0003-2923-3118"],
+   "openalex": "A5029418921",
+   "institutions": [
+    {
+     "name": "Cornell University",
+     "at": 20,
+     "country": "US",
+     "from": 1998,
+     "to": 1998
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-0565-6928"],
+   "dblp": "256/0506",
+   "institutions": [
+    {
+     "name": "Tsinghua University",
+     "at": 66,
+     "country": "CN",
+     "from": 2021,
+     "to": 2021
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-3307-9475"],
+   "scholar": "yqfXEPIAAAAJ",
+   "dblp": "77/4142"
+  },
+  {
+   "dblp": "77/3602",
+   "openalex": "A5112443030",
+   "institutions": [
+    {
+     "name": "Microsoft",
+     "at": 16,
+     "country": "US",
+     "from": 2006,
+     "to": 2006
+    }
+   ]
+  },
+  {},
+  {
+   "dblp": "34/1161"
+  },
+  {
+   "orcid": ["0000-0002-6602-2849"]
+  },
+  {
+   "orcid": ["0000-0002-6982-8530"],
+   "scholar": "4yuKD_AAAAAJ",
+   "dblp": "t/LucaTrevisan",
+   "openalex": "A5057752375",
+   "institutions": [
+    {
+     "name": "Stanford University",
+     "at": 1,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
+    },
+    {
+     "name": "University of California, Berkeley",
+     "at": 7,
+     "country": "US",
+     "from": 2014,
+     "to": 2014
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0002-4866-1698"],
+   "scholar": "r3aWCRUAAAAJ",
+   "dblp": "v/AminVahdat",
+   "openalex": "A5050245571",
+   "institutions": [
+    {
+     "name": "University of California San Diego",
+     "at": 10,
+     "country": "US",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "dblp": "67/6061",
+   "openalex": "A5070281692",
+   "institutions": [
+    {
+     "name": "University of Michigan",
+     "at": 19,
+     "country": "US",
+     "from": 2017,
+     "to": 2017
+    }
+   ]
+  },
+  {},
+  {},
+  {
+   "orcid": ["0000-0002-7275-750X"],
+   "scholar": "XfBr0_wAAAAJ",
+   "dblp": "83/1296",
+   "institutions": [
+    {
+     "name": "UNSW Sydney",
+     "at": 67,
+     "country": "AU",
+     "from": 2010,
+     "to": 2010
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-2487-6237"],
+   "dblp": "04/700"
+  },
+  {
+   "orcid": ["0000-0003-0891-0255"],
+   "scholar": "gn2qlUoAAAAJ",
+   "dblp": "18/5410-5"
+  },
+  {
+   "orcid": ["0000-0002-0926-2600"],
    "institutions": [
     {
      "name": "Columbia University",
@@ -1273,87 +2615,85 @@
    ]
   },
   {
-   "orcid": ["0000-0001-8496-2730"],
-   "scholar": "MFnbrRUAAAAJ",
-   "openalex": "A5100406335",
+   "openalex": "A5000679279",
    "institutions": [
     {
-     "name": "Santa Fe Institute",
-     "at": 8,
+     "name": "Columbia University",
+     "at": 45,
      "country": "US",
-     "from": 2013,
-     "to": 2014
+     "from": 1998,
+     "to": 1998
     },
     {
-     "name": "ESPCI Paris",
-     "at": 49,
-     "country": "FR",
-     "from": 2013,
-     "to": 2013
-    }
-   ]
-  },
-  {
-   "openalex": "A5101702353",
-   "institutions": [
-    {
-     "name": "Arizona State University",
-     "at": 42,
-     "country": "US",
-     "from": 2020,
-     "to": 2020
-    },
-    {
-     "name": "George Mason University",
-     "at": 50,
-     "country": "US",
-     "from": 2012,
-     "to": 2012
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-3512-0542"],
-   "openalex": "A5035398709",
-   "institutions": [
-    {
-     "name": "Harvard University",
+     "name": "Cornell University",
      "at": 20,
      "country": "US",
-     "from": 2012,
-     "to": 2012
+     "from": 1998,
+     "to": 1998
     }
    ]
   },
+  {},
+  {
+   "institutions": [
+    {
+     "name": "University of Cambridge",
+     "at": 18,
+     "country": "GB",
+     "from": 2015,
+     "to": 2015
+    }
+   ]
+  },
+  {
+   "orcid": ["0000-0003-1423-2702"],
+   "dblp": "256/0378",
+   "institutions": [
+    {
+     "name": "Singapore Management University",
+     "at": 115,
+     "country": "SG",
+     "from": 2021,
+     "to": 2021
+    }
+   ]
+  },
+  {},
+  {
+   "dblp": "130/3978"
+  },
+  {
+   "dblp": "a/WilliamAiello"
+  },
+  {
+   "orcid": ["0000-0003-3796-0294"]
+  },
+  {},
   {
    "orcid": ["0000-0003-3415-9565"],
    "openalex": "A5072236122"
   },
   {
-   "orcid": ["0000-0002-4866-9606"],
-   "openalex": "A5026382332",
-   "institutions": [
-    {
-     "name": "University of Alaska Fairbanks",
-     "at": 69,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0002-3293-7928"]
+  },
+  {
+   "orcid": ["0000-0002-4505-7268"]
   },
   {
    "openalex": "A5092160668",
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 11,
      "country": "US",
      "from": 2026,
      "to": 2026
     }
    ]
   },
+  {},
+  {},
+  {},
   {
    "openalex": "A5083345557",
    "institutions": [
@@ -1365,6 +2705,16 @@
      "to": 1985
     }
    ]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-1462-5733"],
+   "dblp": "170/8135"
+  },
+  {
+   "orcid": ["0000-0002-8636-9970"],
+   "scholar": "RUP4S68AAAAJ",
+   "dblp": "a/SArora"
   },
   {
    "openalex": "A5106628824",
@@ -1399,49 +2749,27 @@
    ]
   },
   {
-   "orcid": ["0000-0002-4614-0792"],
-   "openalex": "A5062403203",
-   "institutions": [
-    {
-     "name": "Dana-Farber Cancer Institute",
-     "at": 47,
-     "country": "US",
-     "from": 2010,
-     "to": 2010
-    },
-    {
-     "name": "Northeastern University",
-     "at": 22,
-     "country": "US",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "scholar": "uXUA1pgAAAAJ",
+   "dblp": "41/3005"
   },
   {
-   "institutions": [
-    {
-     "name": "The University of Melbourne",
-     "at": 65,
-     "country": "AU",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "dblp": "56/8262"
   },
+  {},
   {
    "orcid": ["0000-0003-3417-2655"],
    "openalex": "A5015279869",
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 13,
      "country": "HU",
      "from": 2023,
      "to": 2023
     }
    ]
   },
+  {},
   {
    "orcid": ["0000-0002-6290-0894"],
    "scholar": "3Lmd6AMAAAAJ",
@@ -1454,32 +2782,6 @@
      "country": "US",
      "from": 2004,
      "to": 2004
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-4028-3522"],
-   "openalex": "A5038976962",
-   "institutions": [
-    {
-     "name": "University of Notre Dame",
-     "at": 77,
-     "country": "US",
-     "from": 1999,
-     "to": 1999
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-1089-5675"],
-   "openalex": "A5058010593",
-   "institutions": [
-    {
-     "name": "Imperial College London",
-     "at": 21,
-     "country": "GB",
-     "from": 2010,
-     "to": 2010
     }
    ]
   },
@@ -1501,6 +2803,9 @@
      "to": 2007
     }
    ]
+  },
+  {
+   "dblp": "68/3003"
   },
   {
    "orcid": ["0000-0002-7280-912X"],
@@ -1528,6 +2833,15 @@
     }
    ]
   },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+   "orcid": ["0009-0000-3953-936X"]
+  },
   {
    "openalex": "A5101633698",
    "institutions": [
@@ -1539,6 +2853,11 @@
      "to": 2019
     }
    ]
+  },
+  {},
+  {},
+  {
+   "dblp": "90/9059"
   },
   {
    "openalex": "A5073875709",
@@ -1568,8 +2887,15 @@
    ]
   },
   {
-   "dblp": "66/6039",
-   "openalex": "A5109915650"
+   "dblp": "167/0516"
+  },
+  {
+   "dblp": "16/2406"
+  },
+  {
+   "orcid": ["0000-0001-9464-8315"],
+   "scholar": "R1Jt75cAAAAJ",
+   "dblp": "b/FBonchi"
   },
   {
    "orcid": ["0000-0001-7289-4988"],
@@ -1587,36 +2913,29 @@
    ]
   },
   {
-   "openalex": "A5000758322",
-   "institutions": [
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 2018,
-     "to": 2018
-    },
-    {
-     "name": "Université Toulouse III - Paul Sabatier",
-     "at": 142,
-     "country": "FR",
-     "from": 2018,
-     "to": 2018
-    }
-   ]
+   "dblp": "207/8455"
   },
   {
-   "openalex": "A5003070798",
-   "institutions": [
-    {
-     "name": "University of Bremen",
-     "at": 37,
-     "country": "DE",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
+   "orcid": ["0000-0002-5776-5579"],
+   "scholar": "hlk4a4gAAAAJ",
+   "dblp": "59/5983"
   },
+  {},
+  {
+   "dblp": "68/11142"
+  },
+  {},
+  {
+   "orcid": ["0000-0003-1356-5177"],
+   "scholar": "DhfyBy0AAAAJ",
+   "dblp": "96/2643"
+  },
+  {},
+  {},
+  {
+   "dblp": "412/6908"
+  },
+  {},
   {
    "orcid": ["0000-0003-0100-8410"],
    "openalex": "A5007730744",
@@ -1669,12 +2988,13 @@
     }
    ]
   },
+  {},
   {
    "openalex": "A5048801918",
    "institutions": [
     {
      "name": "University at Albany, State University of New York",
-     "at": 124,
+     "at": 123,
      "country": "US",
      "from": 1982,
      "to": 1982
@@ -1682,20 +3002,17 @@
    ]
   },
   {
-   "orcid": ["0000-0003-0807-3389"],
-   "scholar": "zX3ba1kAAAAJ",
-   "dblp": "c/MosesCharikar",
-   "openalex": "A5071016611",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2000,
-     "to": 2000
-    }
-   ]
+   "dblp": "17/6278"
   },
+  {
+   "orcid": ["0000-0002-8340-235X"],
+   "scholar": "F8_JP6sAAAAJ",
+   "dblp": "c/THHubertChan"
+  },
+  {
+   "dblp": "56/4267"
+  },
+  {},
   {
    "orcid": ["0000-0003-1406-1093"],
    "openalex": "A5101963270",
@@ -1709,6 +3026,7 @@
     }
    ]
   },
+  {},
   {
    "orcid": ["0000-0001-5583-2320"],
    "scholar": "Znp3UkEAAAAJ",
@@ -1725,47 +3043,51 @@
    ]
   },
   {
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2022,
-     "to": 2022
-    }
-   ]
+   "dblp": "279/6749"
   },
   {
-   "institutions": [
-    {
-     "name": "Harvard University",
-     "at": 20,
-     "country": "US",
-     "from": 2012,
-     "to": 2012
-    }
-   ]
+   "orcid": ["0000-0003-1166-6177"]
+  },
+  {},
+  {},
+  {
+   "orcid": ["0000-0002-0779-8962"],
+   "scholar": "xEp-KWgAAAAJ",
+   "dblp": "136/5814"
+  },
+  {},
+  {},
+  {},
+  {
+   "dblp": "137/7917"
   },
   {
-   "orcid": ["0000-0002-3017-0858"],
-   "openalex": "A5057697784",
-   "institutions": [
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 2011,
-     "to": 2011
-    },
-    {
-     "name": "University of Paris-Sud",
-     "at": 137,
-     "country": "FR",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0001-8568-5552"],
+   "dblp": "99/4577"
   },
+  {
+   "orcid": ["0000-0002-0459-6388"]
+  },
+  {
+   "dblp": "133/8169"
+  },
+  {
+   "orcid": ["0000-0002-7076-1871"]
+  },
+  {},
+  {
+   "orcid": ["0000-0002-8494-3692"],
+   "dblp": "54/385-1"
+  },
+  {
+   "orcid": ["0000-0001-5614-5477"],
+   "dblp": "12/1709"
+  },
+  {
+   "scholar": "E5dXOFAAAAAJ",
+   "dblp": "34/5967"
+  },
+  {},
   {
    "scholar": "_CMaWQQAAAAJ",
    "dblp": "10/5981",
@@ -1773,7 +3095,7 @@
    "institutions": [
     {
      "name": "Karlsruhe Institute of Technology",
-     "at": 14,
+     "at": 9,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -1781,16 +3103,9 @@
    ]
   },
   {
-   "openalex": "A5006354562",
-   "institutions": [
-    {
-     "name": "Imperial College London",
-     "at": 21,
-     "country": "GB",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "orcid": ["0000-0003-3803-5703"],
+   "scholar": "6Ff2c8wAAAAJ",
+   "dblp": "d/ErikDDemaine"
   },
   {
    "orcid": ["0000-0003-1171-1214"],
@@ -1798,7 +3113,7 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 13,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -1806,17 +3121,25 @@
    ]
   },
   {
+   "dblp": "71/9224"
+  },
+  {},
+  {
    "orcid": ["0009-0009-3597-4220"],
    "openalex": "A5116082992",
    "institutions": [
     {
      "name": "Toronto Metropolitan University",
-     "at": 23,
+     "at": 24,
      "country": "CA",
      "from": 2026,
      "to": 2026
     }
    ]
+  },
+  {
+   "orcid": ["0000-0002-2759-1416"],
+   "dblp": "d/InderjitSDhillon"
   },
   {
    "orcid": ["0009-0004-5957-8939"],
@@ -1832,13 +3155,20 @@
    ]
   },
   {
+   "dblp": "59/4205"
+  },
+  {
+   "orcid": ["0000-0003-4847-8356"],
+   "dblp": "54/7220"
+  },
+  {
    "orcid": ["0000-0002-6124-2965"],
    "dblp": "59/1669",
    "openalex": "A5059320347",
    "institutions": [
     {
      "name": "University of Bergamo",
-     "at": 125,
+     "at": 124,
      "country": "IT",
      "from": 2008,
      "to": 2008
@@ -1850,17 +3180,7 @@
    "openalex": "A5055403757"
   },
   {
-   "orcid": ["0000-0002-0115-9932"],
-   "openalex": "A5036923077",
-   "institutions": [
-    {
-     "name": "Catholic University of Louvain",
-     "at": 4,
-     "country": "BE",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0002-3320-3387"]
   },
   {
    "orcid": ["0000-0001-6613-0615"],
@@ -1874,6 +3194,12 @@
      "to": 2026
     }
    ]
+  },
+  {
+   "dblp": "122/3079"
+  },
+  {
+   "orcid": ["0000-0002-3114-0984"]
   },
   {
    "orcid": ["0000-0001-8448-4521"],
@@ -1890,15 +3216,19 @@
    ]
   },
   {
-   "institutions": [
-    {
-     "name": "UNSW Sydney",
-     "at": 67,
-     "country": "AU",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "dblp": "94/5412"
+  },
+  {},
+  {
+   "orcid": ["0000-0003-3501-6486"]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-2465-1329"],
+   "dblp": "31/6858"
+  },
+  {
+   "dblp": "38/3635"
   },
   {
    "openalex": "A5051252362",
@@ -1925,6 +3255,16 @@
    ]
   },
   {
+   "orcid": ["0000-0002-3062-4485"],
+   "scholar": "ivW-SnEAAAAJ",
+   "dblp": "163/0451"
+  },
+  {
+   "orcid": ["0009-0006-3749-4392"],
+   "scholar": "4DuiN7AAAAAJ",
+   "dblp": "f/UrielFeige"
+  },
+  {
    "orcid": ["0000-0003-1574-8225"],
    "openalex": "A5108994120",
    "institutions": [
@@ -1938,31 +3278,20 @@
    ]
   },
   {
-   "openalex": "A5089391826",
-   "institutions": [
-    {
-     "name": "Czech Academy of Sciences, Institute of Mathematics",
-     "at": 89,
-     "country": "CZ",
-     "from": 1973,
-     "to": 1973
-    }
-   ]
+   "orcid": ["0000-0001-7746-7598"]
   },
   {
-   "orcid": ["0000-0003-0492-4393"],
-   "dblp": "f/VladimirFilkov",
-   "openalex": "A5064626129",
-   "institutions": [
-    {
-     "name": "University of California, Davis",
-     "at": 10,
-     "country": "US",
-     "from": 2004,
-     "to": 2004
-    }
-   ]
+   "orcid": ["0000-0002-1241-1646"]
   },
+  {
+   "orcid": ["0000-0002-5748-9519"],
+   "scholar": "0MzVIUsAAAAJ",
+   "dblp": "06/894"
+  },
+  {
+   "dblp": "18/4772"
+  },
+  {},
   {
    "orcid": ["0000-0003-3736-2219"],
    "scholar": "0VlQno0AAAAJ",
@@ -1979,16 +3308,52 @@
    ]
   },
   {
-   "dblp": "94/1569",
-   "openalex": "A5108630290"
+   "orcid": ["0000-0001-7795-1638"],
+   "scholar": "vcTq49gAAAAJ",
+   "dblp": "80/5033"
   },
+  {
+   "orcid": ["0000-0003-4778-0254"],
+   "dblp": "08/4223"
+  },
+  {},
+  {
+   "dblp": "06/8509"
+  },
+  {
+   "orcid": ["0000-0001-6196-8312"]
+  },
+  {
+   "orcid": ["0000-0001-7335-991X"],
+   "scholar": "FB29O0sAAAAJ",
+   "dblp": "99/497"
+  },
+  {
+   "dblp": "94/1569",
+   "openalex": "A5108630290",
+   "institutions": [
+    {
+     "name": "Karlsruhe Institute of Technology",
+     "at": 9,
+     "country": "DE",
+     "from": 2008,
+     "to": 2008
+    }
+   ]
+  },
+  {},
+  {
+   "orcid": ["0000-0003-4818-7508"],
+   "dblp": "01/5473"
+  },
+  {},
   {
    "orcid": ["0000-0003-0099-7480"],
    "openalex": "A5047198701",
    "institutions": [
     {
      "name": "Northeastern University",
-     "at": 22,
+     "at": 23,
      "country": "US",
      "from": 2019,
      "to": 2019
@@ -2007,25 +3372,9 @@
     }
    ]
   },
+  {},
   {
-   "dblp": "61/395",
-   "openalex": "A5017101724",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    },
-    {
-     "name": "University of California, Berkeley",
-     "at": 7,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    }
-   ]
+   "orcid": ["0000-0002-3515-3504"]
   },
   {
    "institutions": [
@@ -2039,15 +3388,17 @@
    ]
   },
   {
-   "institutions": [
-    {
-     "name": "University of California, Berkeley",
-     "at": 7,
-     "country": "US",
-     "from": 1984,
-     "to": 1984
-    }
-   ]
+   "orcid": ["0000-0002-8107-6474"],
+   "scholar": "5m5ds6UAAAAJ",
+   "dblp": "40/4457"
+  },
+  {
+   "dblp": "45/1352"
+  },
+  {
+   "orcid": ["0000-0002-2416-833X"],
+   "scholar": "cEepZOEAAAAJ",
+   "dblp": "06/3543"
   },
   {
    "openalex": "A5055720451",
@@ -2062,15 +3413,25 @@
    ]
   },
   {
+   "orcid": ["0000-0002-7757-3347"]
+  },
+  {},
+  {
+   "dblp": "50/5528"
+  },
+  {
    "institutions": [
     {
      "name": "University of Bristol",
-     "at": 127,
+     "at": 126,
      "country": "GB",
      "from": 2010,
      "to": 2010
     }
    ]
+  },
+  {
+   "dblp": "19/1372"
   },
   {
    "orcid": ["0000-0002-3031-1438"],
@@ -2084,6 +3445,12 @@
      "to": 2026
     }
    ]
+  },
+  {
+   "dblp": "84/5797"
+  },
+  {
+   "dblp": "24/11199"
   },
   {
    "orcid": ["0000-0002-4615-1563"],
@@ -2106,38 +3473,26 @@
    ]
   },
   {
-   "orcid": ["0000-0002-3597-4310"],
-   "openalex": "A5074855536",
-   "institutions": [
-    {
-     "name": "Catalan Institution for Research and Advanced Studies",
-     "at": 84,
-     "country": "ES",
-     "from": 2018,
-     "to": 2018
-    },
-    {
-     "name": "Universitat Rovira i Virgili",
-     "at": 36,
-     "country": "ES",
-     "from": 2018,
-     "to": 2018
-    }
-   ]
+   "orcid": ["0000-0001-7926-3396"],
+   "scholar": "Es6jE1kAAAAJ",
+   "dblp": "g/VenkatesanGuruswami"
   },
+  {},
+  {},
   {
    "dblp": "50/1089",
    "openalex": "A5067676371",
    "institutions": [
     {
      "name": "Karlsruhe Institute of Technology",
-     "at": 14,
+     "at": 9,
      "country": "DE",
      "from": 2008,
      "to": 2008
     }
    ]
   },
+  {},
   {
    "dblp": "58/6244",
    "openalex": "A5002373487",
@@ -2152,15 +3507,7 @@
    ]
   },
   {
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
+   "dblp": "52/315"
   },
   {
    "openalex": "A5108528137",
@@ -2206,6 +3553,7 @@
     }
    ]
   },
+  {},
   {
    "orcid": ["0000-0003-1278-0860"],
    "dblp": "79/1471",
@@ -2213,13 +3561,14 @@
    "institutions": [
     {
      "name": "University of Colorado Denver",
-     "at": 130,
+     "at": 129,
      "country": "US",
      "from": 2017,
      "to": 2017
     }
    ]
   },
+  {},
   {
    "openalex": "A5031680938",
    "institutions": [
@@ -2232,6 +3581,8 @@
     }
    ]
   },
+  {},
+  {},
   {
    "orcid": ["0000-0003-3795-576X"],
    "openalex": "A5014922015",
@@ -2259,6 +3610,8 @@
     }
    ]
   },
+  {},
+  {},
   {
    "openalex": "A5067638048",
    "institutions": [
@@ -2271,17 +3624,11 @@
     }
    ]
   },
+  {},
   {
-   "openalex": "A5011725009",
-   "institutions": [
-    {
-     "name": "Aalto University",
-     "at": 41,
-     "country": "FI",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
+   "orcid": ["0000-0001-6519-8079"],
+   "scholar": "E_a3VB4AAAAJ",
+   "dblp": "130/9053-1"
   },
   {
    "institutions": [
@@ -2311,12 +3658,20 @@
    "institutions": [
     {
      "name": "University of California, Santa Barbara",
-     "at": 128,
+     "at": 127,
      "country": "US",
      "from": 1985,
      "to": 1985
     }
    ]
+  },
+  {
+   "orcid": ["0000-0002-4976-9422"]
+  },
+  {
+   "orcid": ["0000-0001-8428-2866"],
+   "scholar": "Xy75cgsW65QC",
+   "dblp": "86/2778"
   },
   {
    "openalex": "A5040989519",
@@ -2349,18 +3704,14 @@
    "openalex": "A5069094985"
   },
   {
-   "orcid": ["0000-0002-9680-2790"],
-   "dblp": "77/6011",
-   "openalex": "A5022615833",
-   "institutions": [
-    {
-     "name": "Uppsala University",
-     "at": 143,
-     "country": "SE",
-     "from": 2009,
-     "to": 2009
-    }
-   ]
+   "orcid": ["0000-0003-4180-4657"],
+   "scholar": "_1hCq3UAAAAJ",
+   "dblp": "43/3631"
+  },
+  {},
+  {
+   "orcid": ["0000-0002-0322-7855"],
+   "dblp": "j/JCMJanssen"
   },
   {
    "openalex": "A5068738485",
@@ -2409,6 +3760,19 @@
     }
    ]
   },
+  {},
+  {},
+  {},
+  {
+   "orcid": ["0000-0002-4009-6815"],
+   "scholar": "FqcSaNkAAAAJ",
+   "dblp": "239/6188"
+  },
+  {
+   "orcid": ["0000-0002-4490-5018"],
+   "scholar": "IUSnNG0AAAAJ",
+   "dblp": "k/AndrewBKahng"
+  },
   {
    "openalex": "A5108356010",
    "institutions": [
@@ -2422,66 +3786,70 @@
    ]
   },
   {
-   "openalex": "A5038907218",
-   "institutions": [
-    {
-     "name": "University of Michigan",
-     "at": 18,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0002-2300-4819"],
+   "dblp": "31/6692"
   },
+  {},
   {
    "openalex": "A5086016834",
    "institutions": [
     {
      "name": "Temple University",
-     "at": 120,
+     "at": 119,
      "country": "US",
      "from": 2024,
      "to": 2024
     }
    ]
   },
+  {},
   {
-   "orcid": ["0000-0002-9898-839X"],
-   "openalex": "A5020684799",
-   "institutions": [
-    {
-     "name": "Institute of Science Tokyo",
-     "at": 100,
-     "country": "JP",
-     "from": 2015,
-     "to": 2015
-    }
-   ]
+   "orcid": ["0000-0001-6056-4287"],
+   "scholar": "DWERCmsAAAAJ",
+   "dblp": "45/6846"
   },
   {
-   "dblp": "k/JeongHanKim",
-   "institutions": [
-    {
-     "name": "Yonsei University",
-     "at": 146,
-     "country": "KR",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "orcid": ["0000-0002-4550-235X"]
   },
   {
-   "orcid": ["0000-0001-9966-0807"],
-   "openalex": "A5058731900",
-   "institutions": [
-    {
-     "name": "University of Hong Kong",
-     "at": 132,
-     "country": "HK",
-     "from": 2023,
-     "to": 2023
-    }
-   ]
+   "orcid": ["0000-0003-0741-9085"],
+   "scholar": "Add33R8AAAAJ",
+   "dblp": "k/BWKernighan"
+  },
+  {},
+  {
+   "dblp": "155/1068"
+  },
+  {
+   "orcid": ["0000-0002-5408-8023"],
+   "scholar": "6vXTtDQAAAAJ",
+   "dblp": "k/SamirKhuller"
+  },
+  {},
+  {},
+  {
+   "orcid": ["0000-0002-9815-5793"],
+   "dblp": "86/4854"
+  },
+  {},
+  {
+   "orcid": ["0000-0001-7716-7800"]
+  },
+  {
+   "dblp": "136/6013"
+  },
+  {
+   "scholar": "t0yrrzQAAAAJ",
+   "dblp": "k/DonaldEKnuth"
+  },
+  {},
+  {
+   "orcid": ["0000-0003-4176-2493"],
+   "dblp": "45/6474"
+  },
+  {},
+  {
+   "dblp": "92/6955"
   },
   {
    "orcid": ["0000-0001-7024-3700"],
@@ -2489,12 +3857,17 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 13,
      "country": "HU",
      "from": 2023,
      "to": 2023
     }
    ]
+  },
+  {},
+  {},
+  {
+   "dblp": "43/3732"
   },
   {
    "openalex": "A5042211113",
@@ -2522,36 +3895,15 @@
    ]
   },
   {
-   "orcid": ["0000-0002-0583-4595"],
-   "openalex": "A5034372799",
-   "institutions": [
-    {
-     "name": "Catholic University of Louvain",
-     "at": 4,
-     "country": "BE",
-     "from": 2008,
-     "to": 2008
-    },
-    {
-     "name": "Imperial College London",
-     "at": 21,
-     "country": "GB",
-     "from": 2008,
-     "to": 2008
-    }
-   ]
+   "orcid": ["0009-0002-9833-203X"],
+   "dblp": "58/11142"
   },
   {
-   "dblp": "67/4988",
-   "institutions": [
-    {
-     "name": "Yahoo",
-     "at": 145,
-     "country": "US",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
+   "dblp": "159/1660"
+  },
+  {
+   "orcid": ["0000-0002-3822-4419"],
+   "dblp": "232/3138"
   },
   {
    "openalex": "A5072260552",
@@ -2566,25 +3918,13 @@
    ]
   },
   {
-   "orcid": ["0000-0002-0975-6109"],
-   "dblp": "l/MLatapy",
-   "openalex": "A5031952531",
-   "institutions": [
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 2006,
-     "to": 2006
-    },
-    {
-     "name": "Université Paris Cité",
-     "at": 78,
-     "country": "FR",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
+   "orcid": ["0000-0001-9142-1393"],
+   "scholar": "umOOMzsAAAAJ",
+   "dblp": "l/LapChiLau"
+  },
+  {
+   "orcid": ["0000-0003-1785-8671"],
+   "dblp": "171/9349"
   },
   {
    "orcid": ["0000-0002-3512-1617"],
@@ -2600,6 +3940,9 @@
      "to": 2014
     }
    ]
+  },
+  {
+   "dblp": "125/2145"
   },
   {
    "openalex": "A5043749084",
@@ -2619,32 +3962,22 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2010,
      "to": 2010
     },
     {
      "name": "Northeastern University",
-     "at": 22,
+     "at": 23,
      "country": "US",
      "from": 2010,
      "to": 2010
     }
    ]
   },
-  {
-   "openalex": "A5032933169",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2020,
-     "to": 2020
-    }
-   ]
-  },
+  {},
+  {},
   {
    "openalex": "A5045317797",
    "institutions": [
@@ -2658,39 +3991,14 @@
    ]
   },
   {
-   "orcid": ["0009-0004-4973-7449"],
-   "openalex": "A5111986103",
-   "institutions": [
-    {
-     "name": "National Institute for Research in Digital Science and Technology",
-     "at": 57,
-     "country": "FR",
-     "from": 2018,
-     "to": 2018
-    },
-    {
-     "name": "École Normale Supérieure - PSL",
-     "at": 79,
-     "country": "FR",
-     "from": 2018,
-     "to": 2018
-    }
-   ]
+   "orcid": ["0000-0003-0004-7629"],
+   "dblp": "42/4603"
   },
+  {},
+  {},
   {
-   "orcid": ["0000-0002-5411-923X"],
-   "scholar": "Q_kKkIUAAAAJ",
-   "dblp": "l/JureLeskovec",
-   "openalex": "A5091272738",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2013,
-     "to": 2013
-    }
-   ]
+   "orcid": ["0000-0001-9269-1248"],
+   "scholar": "avYlcW0AAAAJ"
   },
   {
    "institutions": [
@@ -2703,18 +4011,12 @@
     }
    ]
   },
+  {},
   {
-   "openalex": "A5101903368",
-   "institutions": [
-    {
-     "name": "University of California, Davis",
-     "at": 10,
-     "country": "US",
-     "from": 2020,
-     "to": 2020
-    }
-   ]
+   "dblp": "72/5911"
   },
+  {},
+  {},
   {
    "openalex": "A5058038050",
    "institutions": [
@@ -2733,12 +4035,16 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 11,
      "country": "US",
      "from": 2026,
      "to": 2026
     }
    ]
+  },
+  {},
+  {
+   "dblp": "157/8455"
   },
   {
    "openalex": "A5070657345",
@@ -2764,7 +4070,7 @@
    "institutions": [
     {
      "name": "University of California, Davis",
-     "at": 10,
+     "at": 11,
      "country": "US",
      "from": 2020,
      "to": 2020
@@ -2772,40 +4078,14 @@
    ]
   },
   {
-   "orcid": ["0000-0001-6596-0465"],
-   "scholar": "LzLCkqEAAAAJ",
-   "dblp": "l/LaszloLovasz",
-   "openalex": "A5067889485",
-   "institutions": [
-    {
-     "name": "Microsoft",
-     "at": 16,
-     "country": "US",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0003-0155-2002"],
-   "scholar": "5W03i0YAAAAJ",
-   "openalex": "A5036596371",
-   "institutions": [
-    {
-     "name": "University of California San Diego",
-     "at": 9,
-     "country": "US",
-     "from": 2002,
-     "to": 2002
-    }
-   ]
+   "dblp": "72/7588"
   },
   {
    "openalex": "A5009484350",
    "institutions": [
     {
      "name": "Yale University",
-     "at": 11,
+     "at": 12,
      "country": "US",
      "from": 2015,
      "to": 2015
@@ -2813,20 +4093,15 @@
    ]
   },
   {
-   "orcid": ["0009-0001-9902-2220"],
-   "scholar": "mMifMdoAAAAJ",
-   "dblp": "06/1082",
-   "openalex": "A5083754306",
-   "institutions": [
-    {
-     "name": "Max Planck Institute for Biological Cybernetics",
-     "at": 102,
-     "country": "DE",
-     "from": 2007,
-     "to": 2007
-    }
-   ]
+   "orcid": ["0000-0001-7281-1142"],
+   "scholar": "VTGVl3EAAAAJ",
+   "dblp": "33/1007"
   },
+  {
+   "orcid": ["0000-0002-9451-8825"],
+   "dblp": "19/5771"
+  },
+  {},
   {
    "institutions": [
     {
@@ -2837,6 +4112,17 @@
      "to": 2021
     }
    ]
+  },
+  {
+   "orcid": ["0000-0003-3589-2179"]
+  },
+  {
+   "dblp": "55/6768"
+  },
+  {
+   "orcid": ["0000-0001-7920-4652"],
+   "scholar": "QXyvv94AAAAJ",
+   "dblp": "10/6978"
   },
   {
    "orcid": ["0000-0003-3695-1580"],
@@ -2852,6 +4138,11 @@
      "to": 2000
     }
    ]
+  },
+  {
+   "orcid": ["0000-0003-0363-8547"],
+   "scholar": "b0VTWqMAAAAJ",
+   "dblp": "119/4801"
   },
   {
    "dblp": "m/HMannila",
@@ -2873,44 +4164,31 @@
     }
    ]
   },
+  {},
+  {},
+  {},
   {
-   "openalex": "A5082187550",
-   "institutions": [
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0002-3701-492X"]
   },
   {
-   "openalex": "A5023568227",
-   "institutions": [
-    {
-     "name": "University of Washington",
-     "at": 26,
-     "country": "US",
-     "from": 2007,
-     "to": 2007
-    }
-   ]
+   "dblp": "43/8380"
+  },
+  {
+   "dblp": "59/563"
+  },
+  {
+   "orcid": ["0000-0002-4707-5945"]
   },
   {
    "openalex": "A5072752359"
   },
+  {},
   {
-   "openalex": "A5085275630",
-   "institutions": [
-    {
-     "name": "HUN-REN Alfréd Rényi Institute of Mathematics",
-     "at": 28,
-     "country": "HU",
-     "from": 2017,
-     "to": 2017
-    }
-   ]
+   "orcid": ["0000-0002-1197-3153"],
+   "dblp": "m/UlrichMeyer-1"
+  },
+  {
+   "dblp": "187/3492"
   },
   {
    "orcid": ["0000-0003-4426-0405"],
@@ -2919,7 +4197,7 @@
    "institutions": [
     {
      "name": "Harvard University",
-     "at": 20,
+     "at": 21,
      "country": "US",
      "from": 2011,
      "to": 2011
@@ -2934,19 +4212,19 @@
    ]
   },
   {
-   "orcid": ["0000-0001-5435-1015"],
-   "dblp": "m/MichaelMolloy",
-   "openalex": "A5072889645",
-   "institutions": [
-    {
-     "name": "Carnegie Mellon University",
-     "at": 3,
-     "country": "US",
-     "from": 1995,
-     "to": 1995
-    }
-   ]
+   "dblp": "68/2324"
   },
+  {},
+  {
+   "orcid": ["0000-0002-6416-4026"]
+  },
+  {
+   "orcid": ["0000-0002-6033-6433"],
+   "scholar": "yMyLQ2cAAAAJ",
+   "dblp": "136/5974-1"
+  },
+  {},
+  {},
   {
    "orcid": ["0000-0002-2415-494X"],
    "dblp": "53/7323",
@@ -2962,6 +4240,14 @@
    ]
   },
   {
+   "orcid": ["0000-0003-1046-5218"]
+  },
+  {
+   "orcid": ["0000-0002-5668-7046"],
+   "scholar": "7nMNvc0AAAAJ",
+   "dblp": "30/6642"
+  },
+  {
    "orcid": ["0000-0002-9238-3357"],
    "openalex": "A5091598741",
    "institutions": [
@@ -2975,6 +4261,9 @@
    ]
   },
   {
+   "dblp": "59/1656-1"
+  },
+  {
    "openalex": "A5067792459",
    "institutions": [
     {
@@ -2986,6 +4275,8 @@
     }
    ]
   },
+  {},
+  {},
   {
    "orcid": ["0000-0003-2671-6763"],
    "scholar": "N4oI0yQAAAAJ",
@@ -3028,19 +4319,18 @@
     }
    ]
   },
+  {},
+  {},
+  {},
   {
-   "orcid": ["0000-0001-7618-9119"],
-   "dblp": "193/7531",
-   "openalex": "A5065826235",
-   "institutions": [
-    {
-     "name": "Toronto Metropolitan University",
-     "at": 23,
-     "country": "CA",
-     "from": 2022,
-     "to": 2022
-    }
-   ]
+   "dblp": "196/7820"
+  },
+  {},
+  {},
+  {
+   "orcid": ["0000-0003-0572-7252"],
+   "scholar": "AkNksmkAAAAJ",
+   "dblp": "00/149"
   },
   {
    "openalex": "A5101754106",
@@ -3054,6 +4344,7 @@
     }
    ]
   },
+  {},
   {
    "orcid": ["0000-0002-2448-5378"],
    "openalex": "A5041910623",
@@ -3068,37 +4359,29 @@
    ]
   },
   {
-   "orcid": ["0000-0003-4740-7492"],
-   "openalex": "A5072266097",
-   "institutions": [
-    {
-     "name": "Catholic University of Louvain",
-     "at": 4,
-     "country": "BE",
-     "from": 2017,
-     "to": 2017
-    },
-    {
-     "name": "University of Namur",
-     "at": 135,
-     "country": "BE",
-     "from": 2017,
-     "to": 2017
-    }
-   ]
+   "orcid": ["0000-0002-4051-6007"]
   },
   {
-   "dblp": "31/3175",
-   "openalex": "A5020836845",
-   "institutions": [
-    {
-     "name": "Microsoft",
-     "at": 16,
-     "country": "US",
-     "from": 2009,
-     "to": 2009
-    }
-   ]
+   "orcid": ["0000-0003-2630-7548"],
+   "dblp": "173/4727"
+  },
+  {
+   "orcid": ["0000-0002-7937-7016"]
+  },
+  {
+   "dblp": "31/7563"
+  },
+  {
+   "dblp": "126/6893"
+  },
+  {
+   "orcid": ["0000-0001-8084-5481"],
+   "dblp": "72/1648"
+  },
+  {},
+  {},
+  {
+   "dblp": "00/10102"
   },
   {
    "dblp": "04/5477",
@@ -3121,6 +4404,9 @@
    ]
   },
   {
+   "orcid": ["0000-0002-3421-3325"]
+  },
+  {
    "orcid": ["0000-0002-2126-326X"],
    "dblp": "216/4997",
    "openalex": "A5071915935",
@@ -3133,6 +4419,11 @@
      "to": 2025
     }
    ]
+  },
+  {},
+  {
+   "orcid": ["0000-0002-4679-4673"],
+   "dblp": "p/AlexandreProutiere"
   },
   {
    "openalex": "A5007354836",
@@ -3153,29 +4444,11 @@
     }
    ]
   },
+  {},
   {
-   "openalex": "A5060199339",
-   "institutions": [
-    {
-     "name": "University of Wisconsin–Madison",
-     "at": 40,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    }
-   ]
+   "dblp": "85/10716"
   },
-  {
-   "institutions": [
-    {
-     "name": "Purdue University West Lafayette",
-     "at": 110,
-     "country": "US",
-     "from": 2022,
-     "to": 2022
-    }
-   ]
-  },
+  {},
   {
    "openalex": "A5063753477",
    "institutions": [
@@ -3189,16 +4462,22 @@
    ]
   },
   {
+   "dblp": "69/3746"
+  },
+  {
    "openalex": "A5051890287",
    "institutions": [
     {
      "name": "University of Illinois Chicago",
-     "at": 133,
+     "at": 132,
      "country": "US",
      "from": 2024,
      "to": 2024
     }
    ]
+  },
+  {
+   "dblp": "76/717"
   },
   {
    "openalex": "A5077614350",
@@ -3218,7 +4497,7 @@
    "institutions": [
     {
      "name": "Institute for Scientific Interchange",
-     "at": 13,
+     "at": 14,
      "country": "IT",
      "from": 2011,
      "to": 2011
@@ -3250,38 +4529,9 @@
     }
    ]
   },
-  {
-   "scholar": "-YRikt0AAAAJ",
-   "dblp": "r/BruceAReed",
-   "openalex": "A5108103165",
-   "institutions": [
-    {
-     "name": "French National Centre for Scientific Research",
-     "at": 5,
-     "country": "FR",
-     "from": 1995,
-     "to": 1995
-    },
-    {
-     "name": "Pierre and Marie Curie University",
-     "at": 61,
-     "country": "FR",
-     "from": 1995,
-     "to": 1995
-    }
-   ]
-  },
-  {
-   "institutions": [
-    {
-     "name": "University of Bremen",
-     "at": 37,
-     "country": "DE",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
-  },
+  {},
+  {},
+  {},
   {
    "orcid": ["0000-0002-5043-3950"],
    "openalex": "A5004085701",
@@ -3296,17 +4546,7 @@
    ]
   },
   {
-   "orcid": ["0000-0001-9921-1091"],
-   "openalex": "A5089193790",
-   "institutions": [
-    {
-     "name": "University of Alaska Fairbanks",
-     "at": 69,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0001-7767-452X"]
   },
   {
    "orcid": ["0000-0003-2523-4420"],
@@ -3324,19 +4564,6 @@
    ]
   },
   {
-   "dblp": "r/OliverRiordan",
-   "openalex": "A5050759286",
-   "institutions": [
-    {
-     "name": "University of Cambridge",
-     "at": 24,
-     "country": "GB",
-     "from": 2001,
-     "to": 2001
-    }
-   ]
-  },
-  {
    "dblp": "r/JormaRissanen",
    "openalex": "A5109212464",
    "institutions": [
@@ -3350,19 +4577,25 @@
    ]
   },
   {
-   "orcid": ["0000-0003-4904-8876"],
-   "openalex": "A5072922535",
-   "institutions": [
-    {
-     "name": "University of Wisconsin–Madison",
-     "at": 40,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    }
-   ]
+   "dblp": "14/3104"
+  },
+  {
+   "dblp": "301/9560"
+  },
+  {
+   "dblp": "21/10966"
   },
   {},
+  {},
+  {},
+  {
+   "orcid": ["0000-0002-6260-2926"],
+   "scholar": "n3LTWi8AAAAJ",
+   "dblp": "r/WalterLRuzzo"
+  },
+  {
+   "dblp": "145/7346"
+  },
   {
    "dblp": "28/4017",
    "openalex": "A5001035442",
@@ -3377,24 +4610,17 @@
    ]
   },
   {
-   "orcid": ["0000-0002-8140-6525"],
-   "openalex": "A5007407500",
-   "institutions": [
-    {
-     "name": "Universitat Rovira i Virgili",
-     "at": 36,
-     "country": "ES",
-     "from": 2018,
-     "to": 2018
-    }
-   ]
+   "scholar": "BsmjRdoAAAAJ",
+   "dblp": "66/3027"
   },
+  {},
+  {},
   {
    "openalex": "A5003721823",
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 24,
+     "at": 18,
      "country": "GB",
      "from": 2015,
      "to": 2015
@@ -3402,20 +4628,22 @@
    ]
   },
   {
-   "orcid": ["0000-0003-3330-9349"],
-   "scholar": "0xWltyAAAAAJ",
-   "dblp": "s/PeterSanders",
-   "openalex": "A5082922326",
-   "institutions": [
-    {
-     "name": "Karlsruhe Institute of Technology",
-     "at": 14,
-     "country": "DE",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
+   "dblp": "69/4911"
   },
+  {
+   "dblp": "48/2233"
+  },
+  {
+   "dblp": "124/9326"
+  },
+  {
+   "orcid": ["0000-0003-2426-6404"]
+  },
+  {},
+  {
+   "orcid": ["0000-0001-9901-2797"]
+  },
+  {},
   {
    "openalex": "A5003093056",
    "institutions": [
@@ -3429,19 +4657,15 @@
    ]
   },
   {
-   "orcid": ["0000-0001-8779-5931"],
-   "openalex": "A5030951161",
-   "institutions": [
-    {
-     "name": "University of Barcelona",
-     "at": 70,
-     "country": "ES",
-     "from": 2012,
-     "to": 2012
-    }
-   ]
+   "dblp": "71/3761"
   },
   {
+   "orcid": ["0000-0003-2163-3555"],
+   "dblp": "60/4210"
+  },
+  {
+   "scholar": "2M6S-aAAAAAJ",
+   "dblp": "s/ClaudeEShannon",
    "openalex": "A5108520736"
   },
   {
@@ -3456,6 +4680,17 @@
      "to": 2000
     }
    ]
+  },
+  {
+   "orcid": ["0000-0003-0832-3720"]
+  },
+  {
+   "orcid": ["0000-0002-6975-7955"],
+   "scholar": "h67w8QsAAAAJ",
+   "dblp": "22/3454"
+  },
+  {
+   "dblp": "77/5746-1"
   },
   {
    "orcid": ["0000-0003-0397-7514"],
@@ -3485,6 +4720,18 @@
    ]
   },
   {
+   "dblp": "10/722"
+  },
+  {
+   "orcid": ["0000-0001-9820-3567"]
+  },
+  {
+   "orcid": ["0000-0003-3157-4157"]
+  },
+  {
+   "dblp": "198/7277"
+  },
+  {
    "orcid": ["0000-0003-3451-7414"],
    "openalex": "A5068026412",
    "institutions": [
@@ -3496,6 +4743,12 @@
      "to": 2024
     }
    ]
+  },
+  {
+   "dblp": "06/2985"
+  },
+  {
+   "dblp": "72/3698"
   },
   {
    "dblp": "s/JoelHSpencer",
@@ -3511,44 +4764,22 @@
    ]
   },
   {
-   "orcid": ["0000-0002-8958-879X"],
-   "scholar": "L82mYv8AAAAJ",
-   "dblp": "s/DanielASpielman",
-   "openalex": "A5061644327",
-   "institutions": [
-    {
-     "name": "Yale University",
-     "at": 11,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "orcid": ["0000-0001-9011-966X"]
   },
   {
-   "dblp": "30/2541",
-   "openalex": "A5102776702",
-   "institutions": [
-    {
-     "name": "Yale University",
-     "at": 11,
-     "country": "US",
-     "from": 2011,
-     "to": 2011
-    }
-   ]
+   "dblp": "22/6152"
   },
   {
-   "openalex": "A5062687538",
-   "institutions": [
-    {
-     "name": "Technical University of Munich",
-     "at": 118,
-     "country": "DE",
-     "from": 1999,
-     "to": 1999
-    }
-   ]
+   "openalex": "A5062687538"
+  },
+  {
+   "orcid": ["0000-0002-0614-6620"],
+   "scholar": "r49_E2cAAAAJ",
+   "dblp": "s/CliffordStein"
+  },
+  {
+   "orcid": ["0000-0002-3908-8180"],
+   "dblp": "59/254"
   },
   {
    "dblp": "39/3339",
@@ -3556,7 +4787,7 @@
    "institutions": [
     {
      "name": "Telenor (Norway)",
-     "at": 119,
+     "at": 118,
      "country": "NO",
      "from": 1997,
      "to": 1997
@@ -3574,43 +4805,8 @@
     }
    ]
   },
-  {
-   "orcid": ["0000-0003-2923-3118"],
-   "openalex": "A5029418921",
-   "institutions": [
-    {
-     "name": "Cornell University",
-     "at": 19,
-     "country": "US",
-     "from": 1998,
-     "to": 1998
-    }
-   ]
-  },
-  {
-   "institutions": [
-    {
-     "name": "Tsinghua University",
-     "at": 66,
-     "country": "CN",
-     "from": 2021,
-     "to": 2021
-    }
-   ]
-  },
-  {
-   "dblp": "77/3602",
-   "openalex": "A5112443030",
-   "institutions": [
-    {
-     "name": "Microsoft",
-     "at": 16,
-     "country": "US",
-     "from": 2006,
-     "to": 2006
-    }
-   ]
-  },
+  {},
+  {},
   {
    "orcid": ["0000-0002-7811-5989"],
    "openalex": "A5043584815",
@@ -3625,20 +4821,24 @@
    ]
   },
   {
-   "orcid": ["0000-0001-7505-5768"],
-   "scholar": "lazJixIAAAAJ",
-   "dblp": "t/RobertEndreTarjan",
-   "openalex": "A5051027549",
-   "institutions": [
-    {
-     "name": "Cornell University",
-     "at": 19,
-     "country": "US",
-     "from": 1972,
-     "to": 1972
-    }
-   ]
+   "orcid": ["0000-0003-0015-9954"]
   },
+  {},
+  {
+   "orcid": ["0000-0002-2087-5360"],
+   "scholar": "yRHnNkMAAAAJ",
+   "dblp": "28/488"
+  },
+  {},
+  {},
+  {
+   "orcid": ["0000-0001-7733-6221"]
+  },
+  {
+   "orcid": ["0000-0003-0503-2012"],
+   "dblp": "63/4711"
+  },
+  {},
   {
    "orcid": ["0009-0001-8176-6854"],
    "openalex": "A5067285971",
@@ -3651,6 +4851,15 @@
      "to": 2026
     }
    ]
+  },
+  {
+   "orcid": ["0000-0001-5237-1709"],
+   "scholar": "UPBuOPIAAAAJ",
+   "dblp": "t/MikkelThorup"
+  },
+  {},
+  {
+   "dblp": "61/5476"
   },
   {
    "orcid": ["0000-0001-5162-1155"],
@@ -3666,26 +4875,15 @@
    ]
   },
   {
-   "orcid": ["0000-0002-6982-8530"],
-   "scholar": "4yuKD_AAAAAJ",
-   "dblp": "t/LucaTrevisan",
-   "openalex": "A5057752375",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    },
-    {
-     "name": "University of California, Berkeley",
-     "at": 7,
-     "country": "US",
-     "from": 2014,
-     "to": 2014
-    }
-   ]
+   "orcid": ["0000-0002-1611-9255"],
+   "scholar": "-JOkpfQAAAAJ",
+   "dblp": "t/ATomkins"
+  },
+  {
+   "dblp": "153/5354"
+  },
+  {
+   "dblp": "73/2162"
   },
   {
    "orcid": ["0000-0002-3490-1507"],
@@ -3708,6 +4906,15 @@
     }
    ]
   },
+  {},
+  {
+   "dblp": "18/2174"
+  },
+  {
+   "orcid": ["0000-0001-5591-3585"],
+   "dblp": "29/5273"
+  },
+  {},
   {
    "dblp": "12/1458",
    "institutions": [
@@ -3732,6 +4939,10 @@
      "to": 2018
     }
    ]
+  },
+  {
+   "orcid": ["0000-0002-9321-9460"],
+   "dblp": "u/EliUpfal"
   },
   {
    "orcid": ["0000-0002-8074-2375"],
@@ -3760,18 +4971,6 @@
    ]
   },
   {
-   "openalex": "A5050245571",
-   "institutions": [
-    {
-     "name": "University of California San Diego",
-     "at": 9,
-     "country": "US",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
-  },
-  {
    "orcid": ["0000-0001-7928-0348"],
    "openalex": "A5037840745",
    "institutions": [
@@ -3783,6 +4982,16 @@
      "to": 2018
     }
    ]
+  },
+  {
+   "dblp": "27/9993"
+  },
+  {
+   "orcid": ["0000-0003-0235-1624"],
+   "dblp": "31/6854"
+  },
+  {
+   "dblp": "v/UVVazirani"
   },
   {
    "orcid": ["0000-0001-5584-3089"],
@@ -3799,17 +5008,14 @@
    ]
   },
   {
-   "dblp": "67/6061",
-   "openalex": "A5070281692",
-   "institutions": [
-    {
-     "name": "University of Michigan",
-     "at": 18,
-     "country": "US",
-     "from": 2017,
-     "to": 2017
-    }
-   ]
+   "dblp": "17/8050"
+  },
+  {
+   "orcid": ["0000-0003-3419-4205"]
+  },
+  {
+   "orcid": ["0000-0002-2213-4937"],
+   "dblp": "v/AdrianVetta"
   },
   {
    "orcid": ["0000-0003-1431-2884"],
@@ -3817,7 +5023,7 @@
    "institutions": [
     {
      "name": "Eötvös Loránd University",
-     "at": 12,
+     "at": 13,
      "country": "HU",
      "from": 2005,
      "to": 2005
@@ -3832,22 +5038,14 @@
    ]
   },
   {
-   "institutions": [
-    {
-     "name": "UNSW Sydney",
-     "at": 67,
-     "country": "AU",
-     "from": 2010,
-     "to": 2010
-    }
-   ]
+   "dblp": "71/1352"
   },
   {
    "openalex": "A5045460793",
    "institutions": [
     {
      "name": "Karlsruhe Institute of Technology",
-     "at": 14,
+     "at": 9,
      "country": "DE",
      "from": 2008,
      "to": 2008
@@ -3880,17 +5078,24 @@
    ]
   },
   {
+   "dblp": "137/9936"
+  },
+  {},
+  {
    "orcid": ["0000-0003-2072-6645"],
    "openalex": "A5068716388",
    "institutions": [
     {
      "name": "University of Cambridge",
-     "at": 24,
+     "at": 18,
      "country": "GB",
      "from": 2015,
      "to": 2015
     }
    ]
+  },
+  {
+   "dblp": "242/6845"
   },
   {
    "openalex": "A5046618425",
@@ -3904,25 +5109,7 @@
     }
    ]
   },
-  {
-   "openalex": "A5000679279",
-   "institutions": [
-    {
-     "name": "Columbia University",
-     "at": 45,
-     "country": "US",
-     "from": 1998,
-     "to": 1998
-    },
-    {
-     "name": "Cornell University",
-     "at": 19,
-     "country": "US",
-     "from": 1998,
-     "to": 1998
-    }
-   ]
-  },
+  {},
   {
    "orcid": ["0000-0002-7911-9156"],
    "dblp": "294/3281",
@@ -3937,6 +5124,13 @@
     }
    ]
   },
+  {},
+  {
+   "orcid": ["0000-0001-8818-1667"],
+   "dblp": "10/3889"
+  },
+  {},
+  {},
   {
    "openalex": "A5027952133",
    "institutions": [
@@ -3948,6 +5142,10 @@
      "to": 2024
     }
    ]
+  },
+  {
+   "orcid": ["0000-0003-0736-802X"],
+   "dblp": "04/4243"
   },
   {
    "openalex": "A5103229504",
@@ -3962,17 +5160,14 @@
    ]
   },
   {
-   "openalex": "A5065795662",
-   "institutions": [
-    {
-     "name": "University College London",
-     "at": 123,
-     "country": "GB",
-     "from": 2012,
-     "to": 2012
-    }
-   ]
+   "dblp": "w/DavidBruceWilson"
   },
+  {
+   "orcid": ["0000-0003-3746-6704"],
+   "scholar": "qVuN4MIAAAAJ",
+   "dblp": "27/4913"
+  },
+  {},
   {
    "openalex": "A5014189381",
    "institutions": [
@@ -3985,39 +5180,9 @@
     }
    ]
   },
+  {},
   {
-   "openalex": "A5114010170",
-   "institutions": [
-    {
-     "name": "The University of Melbourne",
-     "at": 65,
-     "country": "AU",
-     "from": 1999,
-     "to": 1999
-    }
-   ]
-  },
-  {
-   "institutions": [
-    {
-     "name": "University of Illinois Urbana-Champaign",
-     "at": 0,
-     "country": "US",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
-  },
-  {
-   "institutions": [
-    {
-     "name": "University of Pennsylvania",
-     "at": 38,
-     "country": "US",
-     "from": 2016,
-     "to": 2016
-    }
-   ]
+   "dblp": "35/2843-1"
   },
   {
    "orcid": ["0000-0002-8968-0713"],
@@ -4025,7 +5190,7 @@
    "institutions": [
     {
      "name": "Imperial College London",
-     "at": 21,
+     "at": 22,
      "country": "GB",
      "from": 2010,
      "to": 2010
@@ -4070,29 +5235,18 @@
     }
    ]
   },
+  {},
   {
-   "dblp": "91/9023",
-   "openalex": "A5103180391",
-   "institutions": [
-    {
-     "name": "Stanford University",
-     "at": 1,
-     "country": "US",
-     "from": 2013,
-     "to": 2013
-    }
-   ]
+   "orcid": ["0000-0002-4464-2692"]
   },
   {
-   "institutions": [
-    {
-     "name": "University of Cambridge",
-     "at": 24,
-     "country": "GB",
-     "from": 2015,
-     "to": 2015
-    }
-   ]
+   "orcid": ["0000-0001-6675-5113"],
+   "scholar": "X_IAjb8AAAAJ",
+   "dblp": "23/8862"
+  },
+  {
+   "orcid": ["0000-0002-4667-2764"],
+   "dblp": "52/9867"
   },
   {
    "dblp": "39/4770",
@@ -4115,10 +5269,14 @@
    ]
   },
   {
+   "dblp": "00/5666"
+  },
+  {},
+  {
    "institutions": [
     {
      "name": "The Alan Turing Institute",
-     "at": 121,
+     "at": 120,
      "country": "GB",
      "from": 2020,
      "to": 2020
@@ -4132,18 +5290,13 @@
     }
    ]
   },
+  {},
+  {},
   {
-   "institutions": [
-    {
-     "name": "Singapore Management University",
-     "at": 115,
-     "country": "SG",
-     "from": 2021,
-     "to": 2021
-    }
-   ]
+   "dblp": "79/3207"
   },
   {
+   "orcid": ["0000-0003-0642-662X"],
    "institutions": [
     {
      "name": "Princeton University",
@@ -4151,19 +5304,6 @@
      "country": "US",
      "from": 2020,
      "to": 2020
-    }
-   ]
-  },
-  {
-   "orcid": ["0000-0002-7812-5378"],
-   "openalex": "A5101765550",
-   "institutions": [
-    {
-     "name": "University of Michigan",
-     "at": 18,
-     "country": "US",
-     "from": 2012,
-     "to": 2012
     }
    ]
   },
@@ -4189,11 +5329,19 @@
      "to": 2021
     }
    ]
-  }
+  },
+  {
+   "orcid": ["0000-0003-2174-700X"]
+  },
+  {
+   "orcid": ["0000-0002-3517-9034"],
+   "dblp": "35/5622"
+  },
+  {}
  ],
  "venues": [
   {
-   "issn": ["1539-3755", "1550-2376", "2470-0045", "2470-0053"],
+   "issn": ["1063-651X", "1095-3787", "1539-3755", "1550-2376", "2470-0045", "2470-0053"],
    "founded": "2001",
    "first_year": 1994,
    "iso4": "Phys. Rev. E",
@@ -4204,19 +5352,6 @@
    "openalex": "S35412551",
    "about": "journal",
    "other_titles": ["Statistical, nonlinear, and soft matter physics", "Chaos, hydrodynamics, plasmas, and related topics", "Soft matter and biological physics", "Phys Rev E Stat Nonlin Soft Matter Phys", "Statistical, nonlinear and soft matter physics", "PRE"]
-  },
-  {
-   "issn": ["0027-8424", "1091-6490"],
-   "founded": "1915",
-   "first_year": 1915,
-   "iso4": "Proc. Natl. Acad. Sci. U.S.A.",
-   "country": "US",
-   "website": "http://www.pnas.org/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Proceedings_of_the_National_Academy_of_Sciences_of_the_United_States_of_America",
-   "wikidata": "Q1146531",
-   "openalex": "S125754415",
-   "about": "academic journal of the National Academy of Sciences",
-   "other_titles": ["PNAS", "PNAS online", "Proc Natl Acad Sci USA", "Proc Natl Acad Sci U S A"]
   },
   {
    "issn": ["0090-5364", "2168-8966"],
@@ -4237,14 +5372,40 @@
    "other_titles": ["Ann. stat."]
   },
   {
-   "issn": ["2364-8228"],
-   "first_year": 2016,
-   "country": "CH",
-   "website": "https://appliednetsci.springeropen.com",
-   "wikidata": "Q50817188",
-   "openalex": "S3035517252",
-   "about": "Academic journal published by Springer, covering the subjects: Technology: Industrial engineering. Management engineering: Applied mathematics. Quantitative methods",
-   "other_titles": ["ANS", "Appl Netw Sci"]
+   "issn": ["0027-8424", "1091-6490"],
+   "founded": "1915",
+   "first_year": 1915,
+   "iso4": "Proc. Natl. Acad. Sci. U.S.A.",
+   "country": "US",
+   "website": "http://www.pnas.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Proceedings_of_the_National_Academy_of_Sciences_of_the_United_States_of_America",
+   "wikidata": "Q1146531",
+   "openalex": "S125754415",
+   "about": "academic journal of the National Academy of Sciences",
+   "other_titles": ["PNAS", "PNAS online", "Proc Natl Acad Sci USA", "Proc Natl Acad Sci U S A"]
+  },
+  {
+   "issn": ["1042-9832", "1098-2418"],
+   "first_year": 1873,
+   "country": "US",
+   "website": "https://onlinelibrary.wiley.com/journal/10982418",
+   "wikidata": "Q15759844",
+   "openalex": "S59667848",
+   "about": "journal",
+   "other_titles": ["Random structures and algorithms", "Random Struct Algorithms"]
+  },
+  {
+   "issn": ["0031-9007", "1079-7114"],
+   "founded": "1958",
+   "first_year": 1955,
+   "iso4": "Phys. Rev. Lett.",
+   "country": "US",
+   "website": "http://journals.aps.org/prl/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Physical_Review_Letters",
+   "wikidata": "Q2018386",
+   "openalex": "S24807848",
+   "about": "physics journal from the American Physical Society",
+   "other_titles": ["Physical review letters online", "Physical review letters on CD-ROM", "PRL", "Phys Rev Lett"]
   },
   {
    "issn": ["0162-1459", "1537-274X"],
@@ -4257,112 +5418,6 @@
    "openalex": "S4394736638",
    "about": "journal",
    "other_titles": ["J Am Stat Assoc"]
-  },
-  {
-   "issn": ["0028-0836", "1476-4687"],
-   "founded": "1869",
-   "first_year": 1869,
-   "iso4": "Nature",
-   "country": "GB",
-   "website": "https://www.nature.com/nature/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Nature_(journal)",
-   "wikidata": "Q180445",
-   "openalex": "S137773608",
-   "about": "British scientific journal since 1869"
-  },
-  {
-   "issn": ["2045-2322"],
-   "founded": "2011",
-   "first_year": 2011,
-   "iso4": "Sci. Rep.",
-   "country": "GB",
-   "website": "http://www.nature.com/srep/index.html",
-   "wikipedia": "https://en.wikipedia.org/wiki/Scientific_Reports",
-   "wikidata": "Q2261792",
-   "openalex": "S196734849",
-   "about": "scientific journal",
-   "other_titles": ["Sci Rep"]
-  },
-  {
-   "issn": ["0006-3444", "1464-3510"],
-   "founded": "1901",
-   "first_year": 1901,
-   "country": "GB",
-   "website": "http://biomet.oupjournals.org/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Biometrika",
-   "wikidata": "Q864602",
-   "openalex": "S172180718",
-   "about": "scientific journal"
-  },
-  {
-   "issn": ["1042-9832", "1098-2418"],
-   "first_year": 1873,
-   "country": "US",
-   "website": "https://onlinelibrary.wiley.com/journal/10982418",
-   "wikidata": "Q15759844",
-   "openalex": "S59667848",
-   "about": "journal",
-   "other_titles": ["Random structures and algorithms", "Random Struct Algorithms"]
-  },
-  {},
-  {
-   "issn": ["0272-5428"],
-   "first_year": 1975,
-   "country": "US",
-   "wikidata": "Q28002610",
-   "openalex": "S4210175768",
-   "about": "Foundations of Computer Science (FOCS), 2011 IEEE 52nd Annual Symposium on",
-   "other_titles": ["Foundations of computer science", "2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)", "Foundations of Computer Science", "IEEE Annual Symposium on Foundations of Computer Science (FOCS)", "Proceedings of 1993 IEEE 34th Annual Foundations of Computer Science", "Proceedings of IEEE 36th Annual Foundations of Computer Science"]
-  },
-  {
-   "issn": ["0963-5483", "1469-2163"],
-   "founded": "1992",
-   "first_year": 1908,
-   "country": "GB",
-   "website": "http://journals.cambridge.org/action/displayJournal?jid=CPC",
-   "wikipedia": "https://en.wikipedia.org/wiki/Combinatorics,_Probability_and_Computing",
-   "wikidata": "Q15759553",
-   "openalex": "S7291079",
-   "about": "Scientific journal",
-   "other_titles": ["Combinatorics, probability & computing", "Combinatorics, probability and computing", "Comb Probab Comput"]
-  },
-  {
-   "issn": ["0018-9448", "1557-9654"],
-   "founded": "1953",
-   "first_year": 1955,
-   "iso4": "IEEE Trans. Inf. Theory",
-   "country": "US",
-   "website": "http://www.comm.utoronto.ca/trans-it/",
-   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Information_Theory",
-   "wikidata": "Q127793",
-   "openalex": "S4502562",
-   "about": "journal",
-   "other_titles": ["Information theory, IEEE transactions on", "Institute of Electrical and Electronics Engineers transactions on information theory", "Transactions on information theory", "Information theory", "IEEE Trans Inf Theory"]
-  },
-  {
-   "issn": ["2051-1329"],
-   "first_year": 2013,
-   "iso4": "J Complex Netw",
-   "country": "GB",
-   "website": "http://comnet.oxfordjournals.org",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Complex_Networks",
-   "wikidata": "Q27726561",
-   "openalex": "S2531583244",
-   "about": "academic journal",
-   "other_titles": ["J Complex Netw"]
-  },
-  {
-   "issn": ["1742-5468"],
-   "founded": "1922",
-   "first_year": 2004,
-   "iso4": "J. Stat. Mech. Theor. Exp.",
-   "country": "GB",
-   "website": "http://iopscience.org/jstat",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Statistical_Mechanics:_Theory_and_Experiment",
-   "wikidata": "Q1709870",
-   "openalex": "S167943036",
-   "about": "journal",
-   "other_titles": ["JSTAT", "J Stat Mech"]
   },
   {
    "issn": ["0004-5411", "1557-735X"],
@@ -4378,12 +5433,161 @@
    "other_titles": ["Journal of the ACM", "JACM"]
   },
   {
-   "issn": ["0368-4245", "2168-3484"],
-   "first_year": 1953,
+   "issn": ["0097-5397", "1095-7111"],
+   "founded": "1972",
+   "first_year": 1972,
+   "iso4": "SIAM J. Comput.",
    "country": "US",
-   "website": "http://www.jstor.org/journals/03684245.html",
-   "wikidata": "Q28807289",
-   "openalex": "S4210214951",
+   "website": "http://www.siam.org/journals/sicomp.php",
+   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Computing",
+   "wikidata": "Q7390263",
+   "openalex": "S153560523",
+   "about": "journal",
+   "other_titles": ["Journal on computing", "Society for Industrial and Applied Mathematics journal on computing"]
+  },
+  {
+   "issn": ["2045-2322"],
+   "founded": "2011",
+   "first_year": 2011,
+   "iso4": "Sci. Rep.",
+   "country": "GB",
+   "website": "http://www.nature.com/srep/index.html",
+   "wikipedia": "https://en.wikipedia.org/wiki/Scientific_Reports",
+   "wikidata": "Q2261792",
+   "openalex": "S196734849",
+   "about": "scientific journal",
+   "other_titles": ["Sci Rep"]
+  },
+  {
+   "issn": ["0209-9683", "1439-6912"],
+   "founded": "1981",
+   "first_year": 1981,
+   "country": "DE",
+   "website": "http://www.springer.com/new+%26+forthcoming+titles+%28default%29/journal/493",
+   "wikipedia": "https://en.wikipedia.org/wiki/Combinatorica",
+   "wikidata": "Q2985068",
+   "openalex": "S72366220",
+   "about": "journal",
+   "societies": ["János Bolyai Mathematical Society"]
+  },
+  {
+   "issn": ["2051-1310", "2051-1329"],
+   "first_year": 2013,
+   "iso4": "J Complex Netw",
+   "country": "GB",
+   "website": "http://comnet.oxfordjournals.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Complex_Networks",
+   "wikidata": "Q27726561",
+   "openalex": "S2531583244",
+   "about": "academic journal",
+   "other_titles": ["J Complex Netw"]
+  },
+  {
+   "issn": ["2160-3308"],
+   "founded": "2011",
+   "first_year": 2011,
+   "iso4": "Phys. Rev. X",
+   "country": "US",
+   "website": "http://journals.aps.org/prx/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Physical_Review_X",
+   "wikidata": "Q15716725",
+   "openalex": "S137042341",
+   "about": "journal for physics",
+   "other_titles": ["Phys. rev. X", "PRX"]
+  },
+  {},
+  {
+   "issn": ["1049-5258"],
+   "website": "http://bibpurl.oclc.org/web/23510",
+   "wikidata": "Q15767446",
+   "about": "conference proceedings series"
+  },
+  {
+   "issn": ["0963-5483", "1469-2163"],
+   "founded": "1992",
+   "first_year": 1908,
+   "country": "GB",
+   "website": "http://journals.cambridge.org/action/displayJournal?jid=CPC",
+   "wikipedia": "https://en.wikipedia.org/wiki/Combinatorics,_Probability_and_Computing",
+   "wikidata": "Q15759553",
+   "openalex": "S7291079",
+   "about": "Scientific journal",
+   "other_titles": ["Combinatorics, probability & computing", "Combinatorics, probability and computing", "Comb Probab Comput"]
+  },
+  {
+   "issn": ["0272-5428"],
+   "first_year": 1975,
+   "country": "US",
+   "wikidata": "Q28002610",
+   "openalex": "S4210175768",
+   "about": "Foundations of Computer Science (FOCS), 2011 IEEE 52nd Annual Symposium on",
+   "other_titles": ["Foundations of computer science", "2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)", "Foundations of Computer Science", "IEEE Annual Symposium on Foundations of Computer Science (FOCS)", "Proceedings of 1993 IEEE 34th Annual Foundations of Computer Science", "Proceedings of IEEE 36th Annual Foundations of Computer Science"]
+  },
+  {
+   "issn": ["2364-8228"],
+   "first_year": 2016,
+   "country": "CH",
+   "website": "https://appliednetsci.springeropen.com",
+   "wikidata": "Q50817188",
+   "openalex": "S3035517252",
+   "about": "Academic journal published by Springer, covering the subjects: Technology: Industrial engineering. Management engineering: Applied mathematics. Quantitative methods",
+   "other_titles": ["ANS", "Appl Netw Sci"]
+  },
+  {
+   "issn": ["0018-9448", "1557-9654"],
+   "founded": "1953",
+   "first_year": 1955,
+   "iso4": "IEEE Trans. Inf. Theory",
+   "country": "US",
+   "website": "http://www.comm.utoronto.ca/trans-it/",
+   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Information_Theory",
+   "wikidata": "Q127793",
+   "openalex": "S4502562",
+   "about": "journal",
+   "other_titles": ["Information theory, IEEE transactions on", "Institute of Electrical and Electronics Engineers transactions on information theory", "Transactions on information theory", "Information theory", "IEEE Trans Inf Theory"]
+  },
+  {},
+  {
+   "issn": ["0028-0836", "1476-4687"],
+   "founded": "1869",
+   "first_year": 1869,
+   "iso4": "Nature",
+   "country": "GB",
+   "website": "https://www.nature.com/nature/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nature_(journal)",
+   "wikidata": "Q180445",
+   "openalex": "S137773608",
+   "about": "British scientific journal since 1869"
+  },
+  {
+   "issn": ["1367-2630"],
+   "founded": "1998",
+   "first_year": 1999,
+   "iso4": "New J. Phys.",
+   "country": "GB",
+   "website": "http://iopscience.iop.org/1367-2630",
+   "wikipedia": "https://en.wikipedia.org/wiki/New_Journal_of_Physics",
+   "wikidata": "Q871387",
+   "openalex": "S148121101",
+   "about": "scientific journal",
+   "other_titles": ["NJP", "New J Phys"]
+  },
+  {
+   "issn": ["0006-3444", "1464-3510"],
+   "founded": "1901",
+   "first_year": 1901,
+   "country": "GB",
+   "website": "http://biomet.oupjournals.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Biometrika",
+   "wikidata": "Q864602",
+   "openalex": "S172180718",
+   "about": "scientific journal"
+  },
+  {},
+  {
+   "issn": ["1542-7951", "1944-9488"],
+   "website": "http://www.internetmathematics.org/",
+   "wikidata": "Q27723060",
    "about": "journal"
   },
   {
@@ -4400,19 +5604,6 @@
    "other_titles": ["Information systems and applications, including internet/web, and HCI (Online)", "Image Processing, Computer Vision, Pattern Recognition, and Graphics (Online)", "Lecture  notes in computer science. Advanced research in computing and software science (Print)", "Lecture notes in computer science. Journal subline", "Lecture notes in computer science. Computer communication networks and telecommunications (Online)", "Lecture notes in computer science. Programming and software engineering (Online)", "Lecture notes in computer science. Image Processing, Computer Vision, Pattern Recognition, and Graphics (Print)", "Lecture notes in artificial intelligence (Online)", "Lecture notes in computer science. FoLLi publications on logic, language and information (Online)", "Lecture notes in computer science. Security and cryptology (Online)", "Lecture notes in computer science. FoLLI publications on logic, language and information (Print)", "Lecture notes in computer science. LNAI. Lecture notes in artificial intelligence", "Advanced research in computing and software science (Online)", "FoLLi publications on logic, language and information (Online)", "Lecture notes in computer science. Lecture notes in artificial intelligence (Online)", "Image Processing, Computer Vision, Pattern Recognition, and Graphics (Print)", "Lecture notes in artificial intelligence (Print)", "Lecture notes in computer science. Information systems and applications, including internet/web, and HCI (Print)", "Lecture notes in computer science. Advanced research in computing and software science (Online)", "Information systems and applications, including internet/web, and HCI (Print)", "LNCS. Lecture notes in computer science (Print)", "Security and cryptology (Online)", "Lecture notes in computer science. Security and cryptology (Print)", "Security and cryptology (Print)", "Lecture noes in computer science.  Image Processing, Computer Vision, Pattern Recognition, and Graphics (Online)", "Lecture notes in computer science. Lecture notes in bioinformatics (Print)", "LNCS. Lecture notes in computer science (Internet)", "Lecture notes in computer science. Information systems and applications, including internet/web, and HCI (Online)", "Advanced research in computing and software science (Print)", "FoLLI publications on logic, language and information (Print)", "Lecture notes in computer science. Lecture notes in bioinformatics (Internet)", "Programming and software engineering (Online)", "Lecture notes in computer science. Lecture notes in artificial intelligence (Print)", "Lecture notes in computer science (Print)", "Computer communication networks and telecommunications (Online)", "LNCS"]
   },
   {
-   "issn": ["1367-2630"],
-   "founded": "1998",
-   "first_year": 1999,
-   "iso4": "New J. Phys.",
-   "country": "GB",
-   "website": "http://iopscience.iop.org/1367-2630",
-   "wikipedia": "https://en.wikipedia.org/wiki/New_Journal_of_Physics",
-   "wikidata": "Q871387",
-   "openalex": "S148121101",
-   "about": "scientific journal",
-   "other_titles": ["NJP", "New J Phys"]
-  },
-  {
    "issn": ["1932-6203"],
    "founded": "2006",
    "first_year": 2002,
@@ -4424,515 +5615,6 @@
    "openalex": "S202381698",
    "about": "peer-reviewed open-access journal",
    "other_titles": ["PLoS ONE", "Public Library of Science one", "PLoS 1"]
-  },
-  {
-   "issn": ["2160-3308"],
-   "founded": "2011",
-   "first_year": 2011,
-   "iso4": "Phys. Rev. X",
-   "country": "US",
-   "website": "http://journals.aps.org/prx/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Physical_Review_X",
-   "wikidata": "Q15716725",
-   "openalex": "S137042341",
-   "about": "journal for physics",
-   "other_titles": ["Phys. rev. X", "PRX"]
-  },
-  {
-   "issn": ["0097-5397", "1095-7111"],
-   "founded": "1972",
-   "first_year": 1972,
-   "iso4": "SIAM J. Comput.",
-   "country": "US",
-   "website": "http://www.siam.org/journals/sicomp.php",
-   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Computing",
-   "wikidata": "Q7390263",
-   "openalex": "S153560523",
-   "about": "journal",
-   "other_titles": ["Journal on computing", "Society for Industrial and Applied Mathematics journal on computing"]
-  },
-  {
-   "issn": ["0036-1445", "1095-7200"],
-   "first_year": 1959,
-   "country": "US",
-   "website": "http://epubs.siam.org/journal/siread",
-   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Review",
-   "wikidata": "Q14293970",
-   "openalex": "S160107561",
-   "about": "journal",
-   "other_titles": ["Society for Industrial and Applied Mathematics review", "SIAM Rev Soc Ind Appl Math"]
-  },
-  {
-   "issn": ["0378-8733"],
-   "founded": "1978",
-   "first_year": 1978,
-   "iso4": "Soc. Networks",
-   "country": "NL",
-   "website": "http://www.journals.elsevier.com/social-networks",
-   "wikipedia": "https://en.wikipedia.org/wiki/Social_Networks_(journal)",
-   "wikidata": "Q2753304",
-   "openalex": "S26186134",
-   "about": "journal",
-   "other_titles": ["Soc Networks"]
-  },
-  {
-   "issn": ["1860-949X", "1860-9503"],
-   "first_year": 2005,
-   "country": "DE",
-   "website": "https://www.springer.com/series/7092",
-   "wikidata": "Q29043830",
-   "openalex": "S2764461748",
-   "about": "book series"
-  },
-  {
-   "issn": ["1530-2075"],
-   "first_year": 1998,
-   "country": "US",
-   "openalex": "S4210174069",
-   "other_titles": ["Symposium on Parallel and Distributed Processing", "IPDPS", "IEEE ... International Symposium on Parallel and Distributed Processing", "2022 IEEE International Parallel and Distributed Processing Symposium (IPDPS)", "IEEE International Parallel and Distributed Processing Symposium (IPDPS)", "International Parallel and Distributed Processing Symposium", "Proceedings 20th IEEE International Parallel & Distributed Processing Symposium", "Proceedings - IEEE International Parallel and Distributed Processing Symposium", "Merged International Parallel Processing Symposium and Symposium on Parallel and Distributed Processing"]
-  },
-  {
-   "issn": ["1084-6654"],
-   "first_year": 1996,
-   "country": "US",
-   "website": "http://dl.acm.org/jea/",
-   "wikidata": "Q15761097",
-   "openalex": "S201104086",
-   "about": "journal",
-   "other_titles": ["ACM JEA", "Association for Computing Machinery journal of experimental algorithmics", "JEA", "Journal of experimental algorithmics"]
-  },
-  {
-   "issn": ["1556-4681", "1556-472X"],
-   "first_year": 2006,
-   "country": "US",
-   "website": "http://tkdd.acm.org",
-   "wikidata": "Q2658570",
-   "openalex": "S41523882",
-   "about": "scientific journal",
-   "other_titles": ["Knowledge discovery from data", "ACM journal on knowledge discovery from data", "Transactions on knowledge discovery from data", "TKDD", "ACM Trans Knowl Discov Data"]
-  },
-  {
-   "issn": ["0001-8678", "1475-6064"],
-   "first_year": 1969,
-   "country": "GB",
-   "website": "http://journals.cambridge.org/APR",
-   "wikidata": "Q15758261",
-   "openalex": "S180803011",
-   "about": "journal",
-   "other_titles": ["Adv. appl. prob.", "AAP", "Adv Appl Probab"]
-  },
-  {
-   "issn": ["0219-5259", "1793-6802"],
-   "founded": "1998",
-   "first_year": 1998,
-   "country": "SG",
-   "website": "http://www.worldscinet.com/acs/acs.shtml",
-   "wikipedia": "https://en.wikipedia.org/wiki/Advances_in_Complex_Systems",
-   "wikidata": "Q4686384",
-   "openalex": "S107361000",
-   "about": "journal",
-   "other_titles": ["IJMSSC", "ACS", "Adv Complex Syst"]
-  },
-  {},
-  {
-   "issn": ["2693-2997", "2693-3004"],
-   "first_year": 2020,
-   "country": "US",
-   "openalex": "S4210203154",
-   "other_titles": ["AStat"]
-  },
-  {
-   "issn": ["0178-4617", "1432-0541"],
-   "founded": "1986",
-   "first_year": 1986,
-   "iso4": "Algorithmica",
-   "country": "US",
-   "website": "http://www.springer.com/computer/theoretical+computer+science/journal/453",
-   "wikipedia": "https://en.wikipedia.org/wiki/Algorithmica",
-   "wikidata": "Q2835897",
-   "openalex": "S89324355",
-   "about": "journal",
-   "other_titles": ["Algorithmica (New York. Print)"]
-  },
-  {
-   "issn": ["0005-1098"],
-   "founded": "1963",
-   "first_year": 1963,
-   "country": "GB",
-   "website": "https://www.journals.elsevier.com/automatica",
-   "wikidata": "Q2373562",
-   "openalex": "S51360982",
-   "about": "journal",
-   "societies": ["IFAC, the International Federation of Automatic Control"],
-   "other_titles": ["Automatica (Oxf)"]
-  },
-  {
-   "issn": ["1931-6690", "1936-0975"],
-   "founded": "2006",
-   "first_year": 2006,
-   "iso4": "Bayesian Anal.",
-   "country": "US",
-   "website": "http://bayesian.org/BA",
-   "wikipedia": "https://en.wikipedia.org/wiki/Bayesian_Analysis_(journal)",
-   "wikidata": "Q15716408",
-   "openalex": "S127898559",
-   "about": "journal",
-   "other_titles": ["Bayesian Anal"]
-  },
-  {
-   "issn": ["0005-8580"],
-   "founded": "1922",
-   "first_year": 1922,
-   "continued_by": [
-    {
-     "name": "AT&T Bell Laboratories Technical Journal",
-     "wikidata": "Q28077332"
-    }
-   ],
-   "iso4": "Bell Syst. Tech. J.",
-   "country": "US",
-   "website": "http://www.alcatel-lucent.com/bstj/",
-   "wikidata": "Q4883266",
-   "openalex": "S127472826",
-   "about": "journal",
-   "other_titles": ["BSTJ"]
-  },
-  {
-   "issn": ["0209-9683", "1439-6912"],
-   "founded": "1981",
-   "first_year": 1981,
-   "country": "DE",
-   "website": "http://www.springer.com/new+%26+forthcoming+titles+%28default%29/journal/493",
-   "wikipedia": "https://en.wikipedia.org/wiki/Combinatorica",
-   "wikidata": "Q2985068",
-   "openalex": "S72366220",
-   "about": "journal",
-   "societies": ["János Bolyai Mathematical Society"]
-  },
-  {
-   "issn": ["2399-3650"],
-   "first_year": 2017,
-   "country": "GB",
-   "website": "https://www.nature.com/commsphys/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Communications_Physics",
-   "wikidata": "Q60049766",
-   "openalex": "S4210200995",
-   "about": "journal of Nature Research",
-   "other_titles": ["Commun Phys"]
-  },
-  {},
-  {
-   "issn": ["0011-4642", "1572-9141"],
-   "first_year": 1951,
-   "country": "NL",
-   "website": "http://dx.doi.org/10.1007/10587.1572-9141",
-   "wikidata": "Q15757793",
-   "openalex": "S123869642",
-   "about": "journal"
-  },
-  {},
-  {
-   "issn": ["1935-7524"],
-   "founded": "2007",
-   "first_year": 2007,
-   "country": "US",
-   "website": "http://imstat.org/ejs/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Electronic_Journal_of_Statistics",
-   "wikidata": "Q15745343",
-   "openalex": "S997959834",
-   "about": "journal",
-   "other_titles": ["Electron J Stat"]
-  },
-  {},
-  {
-   "issn": ["0016-2736", "1730-6329"],
-   "founded": "1920",
-   "first_year": 1920,
-   "country": "PL",
-   "website": "http://journals.impan.gov.pl/fm/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Fundamenta_Mathematicae",
-   "wikidata": "Q771148",
-   "openalex": "S92430692",
-   "about": "Scientific journal"
-  },
-  {
-   "issn": ["1041-4347"],
-   "first_year": 1989,
-   "country": "US",
-   "website": "https://www.computer.org/web/tkde",
-   "wikidata": "Q15755724",
-   "openalex": "S30698027",
-   "about": "journal",
-   "other_titles": ["Knowledge and data engineering", "Institute of Electrical and Electronics Engineers transactions on knowledge and data engineering", "Transactions on knowledge and data engineering", "TKDE", "IEEE Trans Knowl Data Eng"]
-  },
-  {
-   "issn": ["0162-8828"],
-   "founded": "1979",
-   "first_year": 1979,
-   "country": "US",
-   "website": "http://www.computer.org/portal/web/tpami",
-   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Pattern_Analysis_and_Machine_Intelligence",
-   "wikidata": "Q3146632",
-   "openalex": "S199944782",
-   "about": "journal",
-   "other_titles": ["TPAMI", "ITPAMI", "Institute of Electrical and Electronics Engineers transactions on pattern analysis and machine intelligence", "IEEE Trans Pattern Anal Mach Intell", "Transactions on pattern analysis and machine intelligence", "Transactions on Pattern Analysis Machine Intelligence"]
-  },
-  {
-   "issn": ["0020-0190"],
-   "founded": "1971",
-   "first_year": 1971,
-   "iso4": "Inform. Process. Lett.",
-   "country": "NL",
-   "website": "http://www.elsevier.com/locate/ipl",
-   "wikipedia": "https://en.wikipedia.org/wiki/Information_Processing_Letters",
-   "wikidata": "Q129239",
-   "openalex": "S147953040",
-   "about": "journal",
-   "other_titles": ["Inf Process Lett"]
-  },
-  {
-   "issn": ["0218-2130", "1793-6349"],
-   "founded": "1992",
-   "first_year": 1992,
-   "country": "SG",
-   "website": "http://www.worldscinet.com/ijait/ijait.shtml",
-   "wikipedia": "https://en.wikipedia.org/wiki/International_Journal_on_Artificial_Intelligence_Tools",
-   "wikidata": "Q15709973",
-   "openalex": "S178780388",
-   "about": "journal",
-   "other_titles": ["IJAIT", "Int J Artif Intell Tools"]
-  },
-  {
-   "issn": ["0176-4268", "1432-1343"],
-   "first_year": 1984,
-   "country": "US",
-   "website": "https://link.springer.com/journal/357",
-   "wikidata": "Q15762976",
-   "openalex": "S73028643",
-   "about": "journal",
-   "societies": ["The Classification Society"],
-   "other_titles": ["Journal of classification (Print)", "J Classif"]
-  },
-  {
-   "issn": ["0095-8956"],
-   "first_year": 1971,
-   "country": "US",
-   "website": "https://www.sciencedirect.com/journal/journal-of-combinatorial-theory-series-b",
-   "wikidata": "Q15411241",
-   "openalex": "S2939117604",
-   "about": "journal"
-  },
-  {
-   "issn": ["0022-0000"],
-   "first_year": 1967,
-   "country": "US",
-   "website": "http://www.elsevier.com/locate/jcss",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Computer_and_System_Sciences",
-   "wikidata": "Q6295014",
-   "openalex": "S141020589",
-   "about": "journal",
-   "other_titles": ["J Comput Syst Sci"]
-  },
-  {
-   "issn": ["1526-1719"],
-   "founded": "1997",
-   "first_year": 1997,
-   "iso4": "J. Graph Algorithms Appl.",
-   "country": "US",
-   "website": "http://jgaa.info/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Graph_Algorithms_and_Applications",
-   "wikidata": "Q15710060",
-   "openalex": "S33451491",
-   "about": "journal",
-   "other_titles": ["JGAA", "Graph algorithms and applications", "J Graph Algorithms Appl"]
-  },
-  {
-   "issn": ["0047-259X"],
-   "founded": "1971",
-   "first_year": 1970,
-   "iso4": "J. Multivar. Anal.",
-   "country": "US",
-   "website": "http://www.journals.elsevier.com/journal-of-multivariate-analysis/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Multivariate_Analysis",
-   "wikidata": "Q6295609",
-   "openalex": "S133905466",
-   "about": "journal",
-   "other_titles": ["J Multivar Anal"]
-  },
-  {
-   "issn": ["2475-9066"],
-   "founded": "2016-05",
-   "first_year": 2016,
-   "country": "US",
-   "website": "http://joss.theoj.org/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Open_Source_Software",
-   "wikidata": "Q50817797",
-   "openalex": "S4210214273",
-   "about": "academic journal published by Open Journals, covering computer software",
-   "other_titles": ["JOSS", "J Open Source Softw"]
-  },
-  {
-   "issn": ["0378-3758"],
-   "founded": "1977",
-   "first_year": 1977,
-   "iso4": "J. Stat. Plan. Inference",
-   "country": "NL",
-   "website": "http://www.journals.elsevier.com/journal-of-statistical-planning-and-inference/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Statistical_Planning_and_Inference",
-   "wikidata": "Q15759196",
-   "openalex": "S25707077",
-   "about": "journal",
-   "other_titles": ["J Stat Plan Inference"]
-  },
-  {
-   "issn": ["0453-4514", "2188-8299"],
-   "first_year": 1966,
-   "country": "JP",
-   "website": "http://www.sciencedirect.com/science/journal/04534514",
-   "wikidata": "Q15762597",
-   "openalex": "S170775339",
-   "about": "journal",
-   "other_titles": ["Nihon opereshonzu risachi gakkai rombunshi", "Nihon opereshonzu risachi gakkai ronbunshi"]
-  },
-  {
-   "issn": ["1369-7412", "1467-9868"],
-   "first_year": 1934,
-   "continues": [
-    {
-     "name": "Journal of the Royal Statistical Society. Series B: Methodological",
-     "wikidata": "Q96330030"
-    }
-   ],
-   "country": "GB",
-   "website": "https://academic.oup.com/jrsssb",
-   "wikidata": "Q15759195",
-   "openalex": "S145009937",
-   "about": "UK scientific journal; JRSS-B (title since 1998)",
-   "societies": ["Royal Statistical Society"],
-   "other_titles": ["Statistical methodology", "J R Stat Soc Series B Stat Methodol"]
-  },
-  {
-   "issn": ["0885-6125", "1573-0565"],
-   "founded": "1986",
-   "first_year": 1970,
-   "country": "NL",
-   "website": "http://www.springer.com/west/home/computer/artificial?SGWID=4-147-70-35726603-0",
-   "wikipedia": "https://en.wikipedia.org/wiki/Machine_Learning_(journal)",
-   "wikidata": "Q6723676",
-   "openalex": "S62148650",
-   "about": "journal",
-   "other_titles": ["Mach Learn"]
-  },
-  {
-   "issn": ["2050-1242", "2050-1250"],
-   "first_year": 2013,
-   "country": "US",
-   "website": "https://www.cambridge.org/core/journals/network-science",
-   "wikidata": "Q27725103",
-   "openalex": "S2530642067",
-   "about": "journal",
-   "other_titles": ["NWS", "Netw Sci (Camb Univ Press)"]
-  },
-  {
-   "issn": ["2837-8830"],
-   "first_year": 2024,
-   "country": "US",
-   "website": "https://journals.plos.org/complexsystems",
-   "openalex": "S4404660894",
-   "other_titles": ["PLOS complex systems", "PLOS Complex Syst"]
-  },
-  {
-   "issn": ["0031-9007", "1079-7114"],
-   "founded": "1958",
-   "first_year": 1955,
-   "iso4": "Phys. Rev. Lett.",
-   "country": "US",
-   "website": "http://journals.aps.org/prl/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Physical_Review_Letters",
-   "wikidata": "Q2018386",
-   "openalex": "S24807848",
-   "about": "physics journal from the American Physical Society",
-   "other_titles": ["Physical review letters online", "Physical review letters on CD-ROM", "PRL", "Phys Rev Lett"]
-  },
-  {
-   "issn": ["2643-1564"],
-   "first_year": 2019,
-   "country": "US",
-   "website": "https://journals.aps.org/prresearch/",
-   "wikidata": "Q66429599",
-   "openalex": "S4210240247",
-   "about": "broad open-access physics journal published by the American Physical Society",
-   "other_titles": ["PRResearch", "Phys Rev Res"]
-  },
-  {
-   "issn": ["0370-1573"],
-   "founded": "1971",
-   "first_year": 1971,
-   "iso4": "Phys. Rep.",
-   "country": "NL",
-   "website": "http://www.journals.elsevier.com/physics-reports/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Physics_Reports",
-   "wikidata": "Q1187248",
-   "openalex": "S48633963",
-   "about": "journal",
-   "other_titles": ["Physics letters C", "Phys Rep"]
-  },
-  {
-   "issn": ["0178-8051", "1432-2064"],
-   "founded": "1962",
-   "first_year": 1962,
-   "continues": [
-    {
-     "name": "Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete",
-     "wikidata": "Q96335170"
-    }
-   ],
-   "iso4": "Probab. Theory Related Fields",
-   "country": "DE",
-   "website": "http://www.springer.com/mathematics/probability/journal/440",
-   "wikipedia": "https://en.wikipedia.org/wiki/Probability_Theory_and_Related_Fields",
-   "wikidata": "Q7246872",
-   "openalex": "S105693234",
-   "about": "academic journal",
-   "societies": ["Bachelier Finance Society", "Institute of Mathematical Statistics", "Bernouilli Society"],
-   "other_titles": ["Probability theory (Internet)", "Probability theory (Print)", "Probability theory and related fields (Print)", "Probab Theory Relat Fields"]
-  },
-  {},
-  {},
-  {},
-  {},
-  {
-   "issn": ["2641-3337"],
-   "first_year": 2019,
-   "country": "US",
-   "website": "https://www.mitpressjournals.org/loi/qss",
-   "wikidata": "Q86246181",
-   "openalex": "S4210195326",
-   "about": "open access journal launched in 2020",
-   "other_titles": ["Quant Sci Stud"]
-  },
-  {
-   "issn": ["0196-5212", "2168-345X"],
-   "first_year": 1980,
-   "country": "US",
-   "website": "http://locus.siam.org/userimages/ContentEditor/1336678027591/SIMAX1987.pdf",
-   "wikidata": "Q29043806",
-   "openalex": "S4210191297",
-   "about": "US scientific journal",
-   "other_titles": ["Journal on algebraic and discrete methods", "Society for Industrial and Applied Mathematics journal on algebraic and discrete methods", "Algebraic and discrete methods"]
-  },
-  {
-   "issn": ["0895-4801", "1095-7146"],
-   "founded": "1988",
-   "first_year": 1988,
-   "iso4": "SIAM J. Discrete Math.",
-   "country": "US",
-   "website": "http://www.siam.org/journals/sidma.php",
-   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Discrete_Mathematics",
-   "wikidata": "Q7390256",
-   "openalex": "S117679221",
-   "about": "journal",
-   "other_titles": ["Discrete mathematics", "Journal on discrete mathematics", "SIAM j. discrete math.", "Society for Industrial and Applied Mathematics journal on discrete mathematics", "SIAM J Discret Math"]
   },
   {
    "issn": ["0895-4798", "1095-7162"],
@@ -4961,29 +5643,13 @@
    "other_titles": ["Science on-line", "Science online", "Science magazine online", "Science magazine on-line", "Science (1979)"]
   },
   {
-   "issn": ["2375-2548"],
-   "founded": "2015",
-   "first_year": 2015,
-   "iso4": "Sci. Adv.",
-   "country": "US",
-   "website": "https://www.science.org/journal/sciadv",
-   "wikipedia": "https://en.wikipedia.org/wiki/Science_Advances",
-   "wikidata": "Q19881044",
-   "openalex": "S2737427234",
-   "about": "scientific journal",
-   "other_titles": ["Sci Adv"]
-  },
-  {
-   "issn": ["0960-3174", "1573-1375"],
+   "issn": ["1050-5164", "2168-8737"],
    "founded": "1991",
-   "first_year": 1991,
-   "country": "NL",
-   "website": "http://www.springerlink.com/content/100219/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Statistics_and_Computing",
-   "wikidata": "Q7604432",
-   "openalex": "S5437875",
-   "about": "journal",
-   "other_titles": ["Stat Comput"]
+   "iso4": "Ann. Appl. Probab.",
+   "website": "http://books.google.com/books?id=5xNMAQAAIAAJ",
+   "wikipedia": "https://en.wikipedia.org/wiki/Annals_of_Applied_Probability",
+   "wikidata": "Q4767843",
+   "about": "journal"
   },
   {
    "issn": ["0091-1798", "2168-894X"],
@@ -5005,6 +5671,110 @@
    "other_titles": ["Ann. probab."]
   },
   {
+   "issn": ["0304-3975"],
+   "founded": "1975",
+   "first_year": 1975,
+   "country": "NL",
+   "website": "http://www.elsevier.com/locate/tcs",
+   "wikipedia": "https://en.wikipedia.org/wiki/Theoretical_Computer_Science_(journal)",
+   "wikidata": "Q7782354",
+   "openalex": "S90727058",
+   "about": "academic journal",
+   "other_titles": ["Theor Comput Sci"]
+  },
+  {
+   "issn": ["0001-8708"],
+   "founded": "1961",
+   "website": "http://firstsearch.oclc.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/Advances_in_Mathematics",
+   "wikidata": "Q4686387",
+   "about": "journal publishing research on pure mathematics"
+  },
+  {
+   "issn": ["2327-4697", "2334-329X"],
+   "website": "http://ieeexplore.ieee.org/servlet/opac?punumber=6488902",
+   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Network_Science_and_Engineering",
+   "wikidata": "Q85768039",
+   "about": "academic journal"
+  },
+  {
+   "issn": ["0022-0000"],
+   "first_year": 1967,
+   "country": "US",
+   "website": "http://www.elsevier.com/locate/jcss",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Computer_and_System_Sciences",
+   "wikidata": "Q6295014",
+   "openalex": "S141020589",
+   "about": "journal",
+   "other_titles": ["J Comput Syst Sci"]
+  },
+  {
+   "issn": ["1742-5468"],
+   "founded": "1922",
+   "first_year": 2004,
+   "iso4": "J. Stat. Mech. Theor. Exp.",
+   "country": "GB",
+   "website": "http://iopscience.org/jstat",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Statistical_Mechanics:_Theory_and_Experiment",
+   "wikidata": "Q1709870",
+   "openalex": "S167943036",
+   "about": "journal",
+   "other_titles": ["JSTAT", "J Stat Mech"]
+  },
+  {
+   "issn": ["2041-1723"],
+   "founded": "2010",
+   "iso4": "Nat. Commun.",
+   "website": "http://www.nature.com/ncomms/index.html",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nature_Communications",
+   "wikidata": "Q573880",
+   "about": "scientific journal"
+  },
+  {
+   "issn": ["0178-8051", "1432-2064"],
+   "founded": "1962",
+   "first_year": 1962,
+   "continues": [
+    {
+     "name": "Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete",
+     "wikidata": "Q96335170"
+    }
+   ],
+   "iso4": "Probab. Theory Related Fields",
+   "country": "DE",
+   "website": "http://www.springer.com/mathematics/probability/journal/440",
+   "wikipedia": "https://en.wikipedia.org/wiki/Probability_Theory_and_Related_Fields",
+   "wikidata": "Q7246872",
+   "openalex": "S105693234",
+   "about": "academic journal",
+   "societies": ["Bachelier Finance Society", "Institute of Mathematical Statistics", "Bernouilli Society"],
+   "other_titles": ["Probability theory (Internet)", "Probability theory (Print)", "Probability theory and related fields (Print)", "Probab Theory Relat Fields"]
+  },
+  {
+   "issn": ["0036-1445", "1095-7200"],
+   "first_year": 1959,
+   "country": "US",
+   "website": "http://epubs.siam.org/journal/siread",
+   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Review",
+   "wikidata": "Q14293970",
+   "openalex": "S160107561",
+   "about": "journal",
+   "other_titles": ["Society for Industrial and Applied Mathematics review", "SIAM Rev Soc Ind Appl Math"]
+  },
+  {
+   "issn": ["0378-8733"],
+   "founded": "1978",
+   "first_year": 1978,
+   "iso4": "Soc. Networks",
+   "country": "NL",
+   "website": "http://www.journals.elsevier.com/social-networks",
+   "wikipedia": "https://en.wikipedia.org/wiki/Social_Networks_(journal)",
+   "wikidata": "Q2753304",
+   "openalex": "S26186134",
+   "about": "journal",
+   "other_titles": ["Soc Networks"]
+  },
+  {
    "issn": ["1077-8926"],
    "founded": "1994",
    "first_year": 1994,
@@ -5016,6 +5786,827 @@
    "openalex": "S38448739",
    "about": "journal",
    "other_titles": ["Print version of The electronic journal of combinatorics", "Electron J Comb"]
+  },
+  {
+   "issn": ["0002-9947", "1088-6850"],
+   "founded": "1900",
+   "iso4": "Trans. Am. Math. Soc.",
+   "website": "http://firstsearch.oclc.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/Transactions_of_the_American_Mathematical_Society",
+   "wikidata": "Q2379946",
+   "about": "journal"
+  },
+  {
+   "issn": ["1550-4786"],
+   "website": "http://ieeexplore.ieee.org/xpl/conhome.jsp?punumber=1000179",
+   "wikidata": "Q27722988",
+   "about": "ICDM proceedings series"
+  },
+  {
+   "issn": ["1084-6654"],
+   "first_year": 1996,
+   "country": "US",
+   "website": "http://dl.acm.org/jea/",
+   "wikidata": "Q15761097",
+   "openalex": "S201104086",
+   "about": "journal",
+   "other_titles": ["ACM JEA", "Association for Computing Machinery journal of experimental algorithmics", "JEA", "Journal of experimental algorithmics"]
+  },
+  {
+   "issn": ["1556-4681", "1556-472X"],
+   "first_year": 2006,
+   "country": "US",
+   "website": "http://tkdd.acm.org",
+   "wikidata": "Q2658570",
+   "openalex": "S41523882",
+   "about": "scientific journal",
+   "other_titles": ["Knowledge discovery from data", "ACM journal on knowledge discovery from data", "Transactions on knowledge discovery from data", "TKDD", "ACM Trans Knowl Discov Data"]
+  },
+  {
+   "issn": ["0003-486X"],
+   "founded": "1884",
+   "continues": [
+    {
+     "name": "The Analyst",
+     "wikidata": "Q28464927"
+    }
+   ],
+   "iso4": "Ann. Math.",
+   "website": "http://annals.math.princeton.edu/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Annals_of_Mathematics",
+   "wikidata": "Q564426",
+   "about": "journal"
+  },
+  {
+   "issn": ["0005-8580"],
+   "founded": "1922",
+   "first_year": 1922,
+   "continued_by": [
+    {
+     "name": "AT&T Bell Laboratories Technical Journal",
+     "wikidata": "Q28077332"
+    }
+   ],
+   "iso4": "Bell Syst. Tech. J.",
+   "country": "US",
+   "website": "http://www.alcatel-lucent.com/bstj/",
+   "wikidata": "Q4883266",
+   "openalex": "S127472826",
+   "about": "journal",
+   "other_titles": ["BSTJ"]
+  },
+  {
+   "issn": ["2399-3650"],
+   "first_year": 2017,
+   "country": "GB",
+   "website": "https://www.nature.com/commsphys/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Communications_Physics",
+   "wikidata": "Q60049766",
+   "openalex": "S4210200995",
+   "about": "journal of Nature Research",
+   "other_titles": ["Commun Phys"]
+  },
+  {
+   "issn": ["0011-4642", "1572-9141"],
+   "first_year": 1951,
+   "country": "NL",
+   "website": "http://dx.doi.org/10.1007/10587.1572-9141",
+   "wikidata": "Q15757793",
+   "openalex": "S123869642",
+   "about": "journal"
+  },
+  {
+   "issn": ["1083-6489"],
+   "founded": "1995",
+   "iso4": "Electron. J. Probab.",
+   "website": "ftp://math.washington.edu",
+   "wikipedia": "https://en.wikipedia.org/wiki/Electronic_Journal_of_Probability",
+   "wikidata": "Q5358263",
+   "about": "journal"
+  },
+  {
+   "issn": ["1935-7524"],
+   "founded": "2007",
+   "first_year": 2007,
+   "country": "US",
+   "website": "http://imstat.org/ejs/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Electronic_Journal_of_Statistics",
+   "wikidata": "Q15745343",
+   "openalex": "S997959834",
+   "about": "journal",
+   "other_titles": ["Electron J Stat"]
+  },
+  {
+   "issn": ["0195-6698"],
+   "founded": "1993",
+   "website": "http://firstsearch.oclc.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/European_Journal_of_Combinatorics",
+   "wikidata": "Q5412712",
+   "about": "journal"
+  },
+  {
+   "issn": ["0162-8828"],
+   "founded": "1979",
+   "first_year": 1979,
+   "country": "US",
+   "website": "http://www.computer.org/portal/web/tpami",
+   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Pattern_Analysis_and_Machine_Intelligence",
+   "wikidata": "Q3146632",
+   "openalex": "S199944782",
+   "about": "journal",
+   "other_titles": ["TPAMI", "ITPAMI", "Institute of Electrical and Electronics Engineers transactions on pattern analysis and machine intelligence", "IEEE Trans Pattern Anal Mach Intell", "Transactions on pattern analysis and machine intelligence", "Transactions on Pattern Analysis Machine Intelligence"]
+  },
+  {
+   "issn": ["0196-6774"],
+   "website": "http://firstsearch.oclc.org",
+   "wikidata": "Q15757919",
+   "about": "journal"
+  },
+  {
+   "issn": ["0176-4268", "1432-1343"],
+   "first_year": 1984,
+   "country": "US",
+   "website": "https://link.springer.com/journal/357",
+   "wikidata": "Q15762976",
+   "openalex": "S73028643",
+   "about": "journal",
+   "societies": ["The Classification Society"],
+   "other_titles": ["Journal of classification (Print)", "J Classif"]
+  },
+  {
+   "issn": ["0095-8956"],
+   "first_year": 1971,
+   "country": "US",
+   "website": "https://www.sciencedirect.com/journal/journal-of-combinatorial-theory-series-b",
+   "wikidata": "Q15411241",
+   "openalex": "S2939117604",
+   "about": "journal"
+  },
+  {
+   "issn": ["1369-7412", "1467-9868"],
+   "first_year": 1934,
+   "continues": [
+    {
+     "name": "Journal of the Royal Statistical Society. Series B: Methodological",
+     "wikidata": "Q96330030"
+    }
+   ],
+   "country": "GB",
+   "website": "https://academic.oup.com/jrsssb",
+   "wikidata": "Q15759195",
+   "openalex": "S145009937",
+   "about": "UK scientific journal; JRSS-B (title since 1998)",
+   "societies": ["Royal Statistical Society"],
+   "other_titles": ["Statistical methodology", "J R Stat Soc Series B Stat Methodol"]
+  },
+  {
+   "issn": ["0368-4245", "2168-3484"],
+   "first_year": 1953,
+   "country": "US",
+   "website": "http://www.jstor.org/journals/03684245.html",
+   "wikidata": "Q28807289",
+   "openalex": "S4210214951",
+   "about": "journal"
+  },
+  {
+   "issn": ["0370-1573"],
+   "founded": "1971",
+   "first_year": 1971,
+   "iso4": "Phys. Rep.",
+   "country": "NL",
+   "website": "http://www.journals.elsevier.com/physics-reports/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Physics_Reports",
+   "wikidata": "Q1187248",
+   "openalex": "S48633963",
+   "about": "journal",
+   "other_titles": ["Physics letters C", "Phys Rep"]
+  },
+  {},
+  {},
+  {
+   "issn": ["1471-082X", "1477-0342"],
+   "founded": "2007",
+   "website": "http://firstsearch.oclc.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/Statistical_Modelling",
+   "wikidata": "Q15750833",
+   "about": "journal"
+  },
+  {
+   "issn": ["0960-3174", "1573-1375"],
+   "founded": "1991",
+   "first_year": 1991,
+   "country": "NL",
+   "website": "http://www.springerlink.com/content/100219/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Statistics_and_Computing",
+   "wikidata": "Q7604432",
+   "openalex": "S5437875",
+   "about": "journal",
+   "other_titles": ["Stat Comput"]
+  },
+  {
+   "issn": ["1860-949X", "1860-9503"],
+   "first_year": 2005,
+   "country": "DE",
+   "website": "https://www.springer.com/series/7092",
+   "wikidata": "Q29043830",
+   "openalex": "S2764461748",
+   "about": "book series"
+  },
+  {},
+  {
+   "issn": ["1530-2075"],
+   "first_year": 1998,
+   "country": "US",
+   "openalex": "S4210174069",
+   "other_titles": ["Symposium on Parallel and Distributed Processing", "IPDPS", "IEEE ... International Symposium on Parallel and Distributed Processing", "2022 IEEE International Parallel and Distributed Processing Symposium (IPDPS)", "IEEE International Parallel and Distributed Processing Symposium (IPDPS)", "International Parallel and Distributed Processing Symposium", "Proceedings 20th IEEE International Parallel & Distributed Processing Symposium", "Proceedings - IEEE International Parallel and Distributed Processing Symposium", "Merged International Parallel Processing Symposium and Symposium on Parallel and Distributed Processing"]
+  },
+  {
+   "issn": ["0360-0300", "1557-7341"],
+   "founded": "1969",
+   "iso4": "ACM Comput. Surv.",
+   "website": "http://catalog.hathitrust.org/api/volumes/oclc/1731026.html",
+   "wikipedia": "https://en.wikipedia.org/wiki/ACM_Computing_Surveys",
+   "wikidata": "Q3295299",
+   "about": "academic journal"
+  },
+  {
+   "issn": ["0146-4833"],
+   "founded": "2007",
+   "iso4": "SIGCOMM Comput. Commun. Rev.",
+   "website": "http://catalog.hathitrust.org/api/volumes/oclc/2681898.html",
+   "wikidata": "Q2471947",
+   "about": "journal"
+  },
+  {
+   "issn": ["0001-8678", "1475-6064"],
+   "first_year": 1969,
+   "country": "GB",
+   "website": "http://journals.cambridge.org/APR",
+   "wikidata": "Q15758261",
+   "openalex": "S180803011",
+   "about": "journal",
+   "other_titles": ["Adv. appl. prob.", "AAP", "Adv Appl Probab"]
+  },
+  {
+   "issn": ["0219-5259", "1793-6802"],
+   "founded": "1998",
+   "first_year": 1998,
+   "country": "SG",
+   "website": "http://www.worldscinet.com/acs/acs.shtml",
+   "wikipedia": "https://en.wikipedia.org/wiki/Advances_in_Complex_Systems",
+   "wikidata": "Q4686384",
+   "openalex": "S107361000",
+   "about": "journal",
+   "other_titles": ["IJMSSC", "ACS", "Adv Complex Syst"]
+  },
+  {},
+  {
+   "issn": ["0001-8732", "1460-6976"],
+   "founded": "1952",
+   "iso4": "Adv. Phys.",
+   "website": "http://www.tandf.co.uk/journals/tf/00018732.html",
+   "wikipedia": "https://en.wikipedia.org/wiki/Advances_in_Physics",
+   "wikidata": "Q1954531",
+   "about": "bimonthly physics journal published by Taylor & Francis"
+  },
+  {
+   "issn": ["2693-2997", "2693-3004"],
+   "first_year": 2020,
+   "country": "US",
+   "openalex": "S4210203154",
+   "other_titles": ["AStat"]
+  },
+  {
+   "issn": ["0178-4617", "1432-0541"],
+   "founded": "1986",
+   "first_year": 1986,
+   "iso4": "Algorithmica",
+   "country": "US",
+   "website": "http://www.springer.com/computer/theoretical+computer+science/journal/453",
+   "wikipedia": "https://en.wikipedia.org/wiki/Algorithmica",
+   "wikidata": "Q2835897",
+   "openalex": "S89324355",
+   "about": "journal",
+   "other_titles": ["Algorithmica (New York. Print)"]
+  },
+  {
+   "issn": ["0003-3804", "1521-3889"],
+   "founded": "1790",
+   "iso4": "Ann. Phys. (Berlin)",
+   "website": "http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1521-3889",
+   "wikipedia": "https://en.wikipedia.org/wiki/Annalen_der_Physik",
+   "wikidata": "Q275655",
+   "about": "German physics journal"
+  },
+  {
+   "issn": ["0012-9593", "1873-2151"],
+   "founded": "1864",
+   "website": "http://www.dma.ens.fr/edition/annales",
+   "wikipedia": "https://en.wikipedia.org/wiki/Annales_scientifiques_de_l%27%C3%89cole_normale_sup%C3%A9rieure",
+   "wikidata": "Q4767821",
+   "about": "journal"
+  },
+  {
+   "issn": ["0218-0006"],
+   "website": "http://www.springerlink.com/openurl.asp?genre=journal&issn=0218-0006",
+   "wikipedia": "https://en.wikipedia.org/wiki/Annals_of_Combinatorics",
+   "wikidata": "Q13429697",
+   "about": "journal"
+  },
+  {
+   "issn": ["2296-5009", "2296-5017"],
+   "website": "https://www.springer.com/series/4968",
+   "wikidata": "Q96326585"
+  },
+  {
+   "issn": ["0005-1098"],
+   "founded": "1963",
+   "first_year": 1963,
+   "country": "GB",
+   "website": "https://www.journals.elsevier.com/automatica",
+   "wikidata": "Q2373562",
+   "openalex": "S51360982",
+   "about": "journal",
+   "societies": ["IFAC, the International Federation of Automatic Control"],
+   "other_titles": ["Automatica (Oxf)"]
+  },
+  {
+   "issn": ["1931-6690", "1936-0975"],
+   "founded": "2006",
+   "first_year": 2006,
+   "iso4": "Bayesian Anal.",
+   "country": "US",
+   "website": "http://bayesian.org/BA",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bayesian_Analysis_(journal)",
+   "wikidata": "Q15716408",
+   "openalex": "S127898559",
+   "about": "journal",
+   "other_titles": ["Bayesian Anal"]
+  },
+  {
+   "issn": ["2214-5796"],
+   "founded": "2014-03",
+   "website": "http://www.sciencedirect.com/science/journal/22145796",
+   "wikidata": "Q28806984",
+   "about": "journal"
+  },
+  {
+   "issn": ["0273-0979", "1088-9485"],
+   "founded": "1891",
+   "iso4": "Bull., New Ser., Am. Math. Soc.",
+   "website": "https://www.ams.org/publications/journals/journalsframework/bull",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bulletin_of_the_American_Mathematical_Society",
+   "wikidata": "Q2928101",
+   "about": "journal"
+  },
+  {},
+  {
+   "issn": ["0008-414X", "1496-4279"],
+   "founded": "1949",
+   "website": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics",
+   "wikipedia": "https://en.wikipedia.org/wiki/Canadian_Journal_of_Mathematics",
+   "wikidata": "Q2780987",
+   "about": "journal"
+  },
+  {
+   "issn": ["0010-3640", "1097-0312"],
+   "founded": "1948",
+   "iso4": "Comm. Pure Appl. Math.",
+   "website": "http://books.google.com/books?id=AIk_AQAAIAAJ",
+   "wikipedia": "https://en.wikipedia.org/wiki/Communications_on_Pure_and_Applied_Mathematics",
+   "wikidata": "Q5154224",
+   "about": "peer-reviewed scientific journal"
+  },
+  {
+   "issn": ["1016-3328", "1420-8954"],
+   "website": "https://link.springer.com/journal/37/volumes-and-issues",
+   "wikidata": "Q15754732",
+   "about": "journal"
+  },
+  {
+   "issn": ["0167-9473"],
+   "founded": "1983",
+   "iso4": "Comput. Stat. Data Anal.",
+   "website": "http://www.journals.elsevier.com/computational-statistics-and-data-analysis/#description",
+   "wikipedia": "https://en.wikipedia.org/wiki/Computational_Statistics_%26_Data_Analysis",
+   "wikidata": "Q5157296",
+   "about": "journal"
+  },
+  {},
+  {
+   "issn": ["0166-218X"],
+   "founded": "1979",
+   "website": "http://www.journals.elsevier.com/discrete-applied-mathematics/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Discrete_Applied_Mathematics",
+   "wikidata": "Q5808319",
+   "about": "journal"
+  },
+  {
+   "issn": ["0012-365X"],
+   "founded": "1971",
+   "iso4": "Discrete Math.",
+   "website": "http://www.journals.elsevier.com/discrete-mathematics/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Discrete_Mathematics_(journal)",
+   "wikidata": "Q5282038",
+   "about": "academic journal"
+  },
+  {
+   "issn": ["1935-8237", "1935-8245"],
+   "website": "https://nowpublishers.com/mal",
+   "wikidata": "Q53952311",
+   "about": "journal"
+  },
+  {
+   "issn": ["1615-3375", "1615-3383"],
+   "founded": "1995",
+   "website": "http://focm-society.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Foundations_of_Computational_Mathematics",
+   "wikidata": "Q15754941",
+   "about": "journal"
+  },
+  {
+   "issn": ["0016-2736", "1730-6329"],
+   "founded": "1920",
+   "first_year": 1920,
+   "country": "PL",
+   "website": "http://journals.impan.gov.pl/fm/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fundamenta_Mathematicae",
+   "wikidata": "Q771148",
+   "openalex": "S92430692",
+   "about": "Scientific journal"
+  },
+  {
+   "issn": ["1016-443X", "1420-8970"],
+   "founded": "1991",
+   "website": "http://www.springer.com/birkhauser/mathematics/journal/39",
+   "wikipedia": "https://en.wikipedia.org/wiki/Geometric_and_Functional_Analysis",
+   "wikidata": "Q5535473",
+   "about": "journal"
+  },
+  {
+   "issn": ["0278-0070"],
+   "founded": "1982",
+   "website": "http://books.google.com/books?id=3wJUAAAAMAAJ",
+   "wikipedia": "https://en.wikipedia.org/wiki/IEEE_Transactions_on_Computer-Aided_Design_of_Integrated_Circuits_and_Systems",
+   "wikidata": "Q5970503",
+   "about": "journal"
+  },
+  {
+   "issn": ["1041-4347"],
+   "first_year": 1989,
+   "country": "US",
+   "website": "https://www.computer.org/web/tkde",
+   "wikidata": "Q15755724",
+   "openalex": "S30698027",
+   "about": "journal",
+   "other_titles": ["Knowledge and data engineering", "Institute of Electrical and Electronics Engineers transactions on knowledge and data engineering", "Transactions on knowledge and data engineering", "TKDE", "IEEE Trans Knowl Data Eng"]
+  },
+  {
+   "issn": ["0020-0190"],
+   "founded": "1971",
+   "first_year": 1971,
+   "iso4": "Inform. Process. Lett.",
+   "country": "NL",
+   "website": "http://www.elsevier.com/locate/ipl",
+   "wikipedia": "https://en.wikipedia.org/wiki/Information_Processing_Letters",
+   "wikidata": "Q129239",
+   "openalex": "S147953040",
+   "about": "journal",
+   "other_titles": ["Inf Process Lett"]
+  },
+  {
+   "issn": ["0890-5401"],
+   "founded": "1957",
+   "iso4": "Inform. Comput.",
+   "website": "http://books.google.com/books?id=8PZUAAAAMAAJ",
+   "wikipedia": "https://en.wikipedia.org/wiki/Information_and_Computation",
+   "wikidata": "Q6030974",
+   "about": "journal"
+  },
+  {
+   "issn": ["2049-8764", "2049-8772"],
+   "website": "http://imaiai.oxfordjournals.org/",
+   "wikidata": "Q27724951",
+   "about": "journal"
+  },
+  {},
+  {
+   "issn": ["0218-2130", "1793-6349"],
+   "founded": "1992",
+   "first_year": 1992,
+   "country": "SG",
+   "website": "http://www.worldscinet.com/ijait/ijait.shtml",
+   "wikipedia": "https://en.wikipedia.org/wiki/International_Journal_on_Artificial_Intelligence_Tools",
+   "wikidata": "Q15709973",
+   "openalex": "S178780388",
+   "about": "journal",
+   "other_titles": ["IJAIT", "Int J Artif Intell Tools"]
+  },
+  {
+   "issn": ["0021-9002", "1475-6072"],
+   "website": "http://journals.cambridge.org/JPR",
+   "wikidata": "Q15758553",
+   "about": "journal"
+  },
+  {
+   "issn": ["1061-8600", "1537-2715"],
+   "founded": "1992",
+   "iso4": "J. Comp. Graph. Stat.",
+   "website": "http://openurl.ingenta.com/content?genre=journal&issn=1061-8600",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Computational_and_Graphical_Statistics",
+   "wikidata": "Q6295010",
+   "about": "journal"
+  },
+  {
+   "issn": ["1526-1719"],
+   "founded": "1997",
+   "first_year": 1997,
+   "iso4": "J. Graph Algorithms Appl.",
+   "country": "US",
+   "website": "http://jgaa.info/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Graph_Algorithms_and_Applications",
+   "wikidata": "Q15710060",
+   "openalex": "S33451491",
+   "about": "journal",
+   "other_titles": ["JGAA", "Graph algorithms and applications", "J Graph Algorithms Appl"]
+  },
+  {
+   "issn": ["0259-9791", "1572-8897"],
+   "website": "http://dx.doi.org/10.1007/10910.1572-8897",
+   "wikidata": "Q15761639",
+   "about": "journal"
+  },
+  {
+   "issn": ["0047-259X"],
+   "founded": "1971",
+   "first_year": 1970,
+   "iso4": "J. Multivar. Anal.",
+   "country": "US",
+   "website": "http://www.journals.elsevier.com/journal-of-multivariate-analysis/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Multivariate_Analysis",
+   "wikidata": "Q6295609",
+   "openalex": "S133905466",
+   "about": "journal",
+   "other_titles": ["J Multivar Anal"]
+  },
+  {
+   "issn": ["2475-9066"],
+   "founded": "2016-05",
+   "first_year": 2016,
+   "country": "US",
+   "website": "http://joss.theoj.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Open_Source_Software",
+   "wikidata": "Q50817797",
+   "openalex": "S4210214273",
+   "about": "academic journal published by Open Journals, covering computer software",
+   "other_titles": ["JOSS", "J Open Source Softw"]
+  },
+  {
+   "issn": ["0743-7315"],
+   "website": "http://firstsearch.oclc.org",
+   "wikidata": "Q15749424",
+   "about": "journal"
+  },
+  {
+   "issn": ["0022-4715", "1572-9613"],
+   "founded": "1975",
+   "iso4": "J. Stat. Phys.",
+   "website": "http://firstsearch.oclc.org",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Statistical_Physics",
+   "wikidata": "Q1878468",
+   "about": "journal"
+  },
+  {
+   "issn": ["0378-3758"],
+   "founded": "1977",
+   "first_year": 1977,
+   "iso4": "J. Stat. Plan. Inference",
+   "country": "NL",
+   "website": "http://www.journals.elsevier.com/journal-of-statistical-planning-and-inference/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_Statistical_Planning_and_Inference",
+   "wikidata": "Q15759196",
+   "openalex": "S25707077",
+   "about": "journal",
+   "other_titles": ["J Stat Plan Inference"]
+  },
+  {
+   "issn": ["0002-8231", "1097-4571"],
+   "founded": "1950",
+   "iso4": "J. Assoc. Inf. Sci. Technol.",
+   "website": "https://onlinelibrary.wiley.com/journal/10.1002/(ISSN)2330-1643",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_the_Association_for_Information_Science_and_Technology",
+   "wikidata": "Q152040",
+   "about": "Peer-reviewed academic journal of information science"
+  },
+  {
+   "issn": ["0453-4514", "2188-8299"],
+   "first_year": 1966,
+   "country": "JP",
+   "website": "http://www.sciencedirect.com/science/journal/04534514",
+   "wikidata": "Q15762597",
+   "openalex": "S170775339",
+   "about": "journal",
+   "other_titles": ["Nihon opereshonzu risachi gakkai rombunshi", "Nihon opereshonzu risachi gakkai ronbunshi"]
+  },
+  {
+   "issn": ["0964-1998", "1467-985X"],
+   "continues": [
+    {
+     "name": "Journal of the Royal Statistical Society. Series A (General)",
+     "wikidata": "Q27715464"
+    }
+   ],
+   "iso4": "J. R. Stat. Soc.",
+   "website": "https://rss.org.uk/news-publication/publications/journals/series-a/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Journal_of_the_Royal_Statistical_Society",
+   "wikidata": "Q6296202",
+   "about": "UK scientific journal, title from 1988"
+  },
+  {
+   "issn": ["0219-1377", "0219-3116"],
+   "website": "http://link.springer.com/journal/10115",
+   "wikidata": "Q15767578",
+   "about": "journal"
+  },
+  {
+   "issn": ["0885-6125", "1573-0565"],
+   "founded": "1986",
+   "first_year": 1970,
+   "country": "NL",
+   "website": "http://www.springer.com/west/home/computer/artificial?SGWID=4-147-70-35726603-0",
+   "wikipedia": "https://en.wikipedia.org/wiki/Machine_Learning_(journal)",
+   "wikidata": "Q6723676",
+   "openalex": "S62148650",
+   "about": "journal",
+   "other_titles": ["Mach Learn"]
+  },
+  {
+   "issn": ["0065-9266", "1947-6221"],
+   "website": "http://www.ams.org/journals/memo",
+   "wikipedia": "https://en.wikipedia.org/wiki/Memoirs_of_the_American_Mathematical_Society",
+   "wikidata": "Q6815285",
+   "about": "journal"
+  },
+  {
+   "issn": ["1745-2473", "1745-2481"],
+   "founded": "2005",
+   "iso4": "Nat. Phys.",
+   "website": "http://www.nature.com/nphys/archive/index.html",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nature_Physics",
+   "wikidata": "Q2108381",
+   "about": "journal"
+  },
+  {
+   "issn": ["2050-1242", "2050-1250"],
+   "first_year": 2013,
+   "country": "US",
+   "website": "https://www.cambridge.org/core/journals/network-science",
+   "wikidata": "Q27725103",
+   "openalex": "S2530642067",
+   "about": "journal",
+   "other_titles": ["NWS", "Netw Sci (Camb Univ Press)"]
+  },
+  {
+   "issn": ["2837-8830"],
+   "first_year": 2024,
+   "country": "US",
+   "website": "https://journals.plos.org/complexsystems",
+   "openalex": "S4404660894",
+   "other_titles": ["PLOS complex systems", "PLOS Complex Syst"]
+  },
+  {
+   "issn": ["0030-8730"],
+   "founded": "1951",
+   "website": "http://bibpurl.oclc.org/web/10081",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pacific_Journal_of_Mathematics",
+   "wikidata": "Q4046287",
+   "about": "journal"
+  },
+  {
+   "issn": ["2643-1564"],
+   "first_year": 2019,
+   "country": "US",
+   "website": "https://journals.aps.org/prresearch/",
+   "wikidata": "Q66429599",
+   "openalex": "S4210240247",
+   "about": "broad open-access physics journal published by the American Physical Society",
+   "other_titles": ["PRResearch", "Phys Rev Res"]
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+   "issn": ["2150-8097"],
+   "website": "http://portal.acm.org/toc.cfm?id=J1174&idx=J1174&type=periodical&coll=ACM&dl=ACM&part=affil&WantType=Affiliated%2520Organizations&title=VLDB%20Endowment&CFID=21632689&CFTOKEN=99329904",
+   "wikidata": "Q27722874",
+   "about": "journal"
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+   "issn": ["0033-3883"],
+   "founded": "1949",
+   "website": "https://publi.math.unideb.hu/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Publicationes_Mathematicae_Debrecen",
+   "wikidata": "Q7258060",
+   "about": "journal"
+  },
+  {
+   "issn": ["2641-3337"],
+   "first_year": 2019,
+   "country": "US",
+   "website": "https://www.mitpressjournals.org/loi/qss",
+   "wikidata": "Q86246181",
+   "openalex": "S4210195326",
+   "about": "open access journal launched in 2020",
+   "other_titles": ["Quant Sci Stud"]
+  },
+  {},
+  {
+   "issn": ["0034-6861", "1539-0756"],
+   "founded": "1929",
+   "iso4": "Rev. Mod. Phys.",
+   "website": "http://rmp.aps.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Reviews_of_Modern_Physics",
+   "wikidata": "Q26572",
+   "about": "quarterly peer-reviewed scientific journal"
+  },
+  {
+   "issn": ["0196-5212", "2168-345X"],
+   "first_year": 1980,
+   "country": "US",
+   "website": "http://locus.siam.org/userimages/ContentEditor/1336678027591/SIMAX1987.pdf",
+   "wikidata": "Q29043806",
+   "openalex": "S4210191297",
+   "about": "US scientific journal",
+   "other_titles": ["Journal on algebraic and discrete methods", "Society for Industrial and Applied Mathematics journal on algebraic and discrete methods", "Algebraic and discrete methods"]
+  },
+  {
+   "issn": ["0036-1399", "1095-712X"],
+   "founded": "1953",
+   "website": "http://epubs.siam.org/journal/smjmap",
+   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Applied_Mathematics",
+   "wikidata": "Q14715698",
+   "about": "journal"
+  },
+  {
+   "issn": ["0895-4801", "1095-7146"],
+   "founded": "1988",
+   "first_year": 1988,
+   "iso4": "SIAM J. Discrete Math.",
+   "country": "US",
+   "website": "http://www.siam.org/journals/sidma.php",
+   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Discrete_Mathematics",
+   "wikidata": "Q7390256",
+   "openalex": "S117679221",
+   "about": "journal",
+   "other_titles": ["Discrete mathematics", "Journal on discrete mathematics", "SIAM j. discrete math.", "Society for Industrial and Applied Mathematics journal on discrete mathematics", "SIAM J Discret Math"]
+  },
+  {
+   "issn": ["1064-8275", "1095-7197"],
+   "iso4": "SIAM J. Sci. Comput.",
+   "website": "http://www.siam.org/journals/sisc.php",
+   "wikipedia": "https://en.wikipedia.org/wiki/SIAM_Journal_on_Scientific_Computing",
+   "wikidata": "Q7390259",
+   "about": "scientific journal"
+  },
+  {
+   "issn": ["2375-2548"],
+   "founded": "2015",
+   "first_year": 2015,
+   "iso4": "Sci. Adv.",
+   "country": "US",
+   "website": "https://www.science.org/journal/sciadv",
+   "wikipedia": "https://en.wikipedia.org/wiki/Science_Advances",
+   "wikidata": "Q19881044",
+   "openalex": "S2737427234",
+   "about": "scientific journal",
+   "other_titles": ["Sci Adv"]
+  },
+  {},
+  {
+   "issn": ["1434-6028", "1434-6036"],
+   "founded": "1998",
+   "continues": [
+    {
+     "name": "Zeitschrift für Physik B-Condensed Matter",
+     "wikidata": "Q96335159"
+    }
+   ],
+   "website": "http://epjb.epj.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/European_Physical_Journal_B",
+   "wikidata": "Q1940257",
+   "about": "journal"
   },
   {
    "issn": ["1951-6355", "1951-6401"],
@@ -5034,16 +6625,13 @@
    "other_titles": ["EPJ. Special topics", "EPJST", "Eur Phys J Spec Top"]
   },
   {
-   "issn": ["0304-3975"],
-   "founded": "1975",
-   "first_year": 1975,
-   "country": "NL",
-   "website": "http://www.elsevier.com/locate/tcs",
-   "wikipedia": "https://en.wikipedia.org/wiki/Theoretical_Computer_Science_(journal)",
-   "wikidata": "Q7782354",
-   "openalex": "S90727058",
-   "about": "academic journal",
-   "other_titles": ["Theor Comput Sci"]
+   "issn": ["0021-9606", "1089-7690"],
+   "founded": "1933",
+   "iso4": "J. Chem. Phys",
+   "website": "http://jcp-bcp.aip.org/bcp/",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Journal_of_Chemical_Physics",
+   "wikidata": "Q900472",
+   "about": "scientific journal"
   },
   {
    "issn": ["1017-0405"],
@@ -5052,11 +6640,30 @@
    "country": "TW",
    "website": "http://www3.stat.sinica.edu.tw/statistica",
    "wikipedia": "https://en.wikipedia.org/wiki/Statistica_Sinica",
-   "wikidata": "Q110067456",
+   "wikidata": "Q15763606",
    "openalex": "S23408671",
    "about": "scientific journal",
    "other_titles": ["Stat Sin"]
   },
+  {
+   "issn": ["0528-2195"],
+   "founded": "1951",
+   "continues": [
+    {
+     "name": "Časopis pro pěstování matematiky a fysiky",
+     "wikidata": "Q55973825"
+    }
+   ],
+   "continued_by": [
+    {
+     "name": "Mathematica Bohemica",
+     "wikidata": "Q15761040"
+    }
+   ],
+   "wikidata": "Q106966538",
+   "about": "former Czechoslovak scientific magazine (1951–1990)"
+  },
+  {},
   {}
  ]
 }
