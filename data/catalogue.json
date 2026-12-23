@@ -10269,9 +10269,20 @@
      "status": "todo"
     },
     {
-     "id": "gabow1995",
+     "id": "nagamochi1994-mincut",
      "family": 2,
      "order": 26,
+     "kind": "theory+algorithm",
+     "authors": "Nagamochi, Ono, Ibaraki",
+     "year": "1994",
+     "title": "Implementing an efficient minimum capacity cut algorithm",
+     "url": "https://doi.org/10.1007/BF01582226",
+     "status": "todo"
+    },
+    {
+     "id": "gabow1995",
+     "family": 2,
+     "order": 27,
      "kind": "theory+algorithm",
      "authors": "Gabow",
      "year": "1995",
@@ -10282,7 +10293,7 @@
     {
      "id": "nagamochi1996",
      "family": 2,
-     "order": 27,
+     "order": 28,
      "kind": "theory+algorithm",
      "authors": "Nagamochi, Kameda",
      "year": "1996",
@@ -10293,7 +10304,7 @@
     {
      "id": "karger1996",
      "family": 2,
-     "order": 28,
+     "order": 29,
      "kind": "theory+algorithm",
      "authors": "Karger, Stein",
      "year": "1996",
@@ -10304,7 +10315,7 @@
     {
      "id": "stoer1997",
      "family": 2,
-     "order": 29,
+     "order": 30,
      "kind": "theory+algorithm",
      "authors": "Stoer, Wagner",
      "year": "1997",
@@ -10316,7 +10327,7 @@
     {
      "id": "karger2000",
      "family": 2,
-     "order": 30,
+     "order": 31,
      "kind": "theory+algorithm",
      "authors": "Karger",
      "year": "2000",
@@ -10327,7 +10338,7 @@
     {
      "id": "even2000",
      "family": 2,
-     "order": 31,
+     "order": 32,
      "kind": "theory+algorithm",
      "authors": "Even, Naor, Schieber, Zosin",
      "year": "2000",
@@ -10336,9 +10347,20 @@
      "status": "todo"
     },
     {
+     "id": "nagamochi2000",
+     "family": 2,
+     "order": 33,
+     "kind": "theory+algorithm",
+     "authors": "Nagamochi, Nakao, Ibaraki",
+     "year": "2000",
+     "title": "A fast algorithm for cactus representations of minimum cuts",
+     "url": "https://doi.org/10.1007/BF03167346",
+     "status": "todo"
+    },
+    {
      "id": "kempe2002",
      "family": 2,
-     "order": 32,
+     "order": 34,
      "kind": "theory+algorithm",
      "authors": "Kempe, Kleinberg, Kumar",
      "year": "2002",
@@ -10349,7 +10371,7 @@
     {
      "id": "chlebik2006",
      "family": 2,
-     "order": 33,
+     "order": 35,
      "kind": "theory",
      "authors": "Chlebík, Chlebíková",
      "year": "2006",
@@ -10360,7 +10382,7 @@
     {
      "id": "gabow2016",
      "family": 2,
-     "order": 34,
+     "order": 36,
      "kind": "theory+algorithm",
      "authors": "Gabow",
      "year": "2016",
@@ -10371,7 +10393,7 @@
     {
      "id": "henzinger2018",
      "family": 2,
-     "order": 35,
+     "order": 37,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz, Strash",
      "year": "2018",
@@ -10382,7 +10404,7 @@
     {
      "id": "henzinger2019",
      "family": 2,
-     "order": 36,
+     "order": 38,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz",
      "year": "2019",
@@ -10393,7 +10415,7 @@
     {
      "id": "kawarabayashi2019",
      "family": 2,
-     "order": 37,
+     "order": 39,
      "kind": "theory+algorithm",
      "authors": "Kawarabayashi, Thorup",
      "year": "2019",
@@ -10404,7 +10426,7 @@
     {
      "id": "henzinger2020",
      "family": 2,
-     "order": 38,
+     "order": 40,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Noe, Schulz, Strash",
      "year": "2020",
@@ -10415,7 +10437,7 @@
     {
      "id": "henzinger2020-flow",
      "family": 2,
-     "order": 39,
+     "order": 41,
      "kind": "theory+algorithm",
      "authors": "Henzinger, Rao, Wang",
      "year": "2020",
@@ -10426,7 +10448,7 @@
     {
      "id": "chekuri2020",
      "family": 2,
-     "order": 40,
+     "order": 42,
      "kind": "theory",
      "authors": "Chekuri, Quanrud, Xu",
      "year": "2020",
@@ -10437,7 +10459,7 @@
     {
      "id": "abboud2021",
      "family": 2,
-     "order": 41,
+     "order": 43,
      "kind": "theory+algorithm",
      "authors": "Abboud, Krauthgamer, Trabelsi",
      "year": "2021",
@@ -10448,7 +10470,7 @@
     {
      "id": "li2021",
      "family": 2,
-     "order": 42,
+     "order": 44,
      "kind": "theory+algorithm",
      "authors": "Li",
      "year": "2021",
@@ -10459,7 +10481,7 @@
     {
      "id": "saranurak2021",
      "family": 2,
-     "order": 43,
+     "order": 45,
      "kind": "theory+algorithm",
      "authors": "Saranurak",
      "year": "2021",
@@ -10470,7 +10492,7 @@
     {
      "id": "chen2022-flow",
      "family": 2,
-     "order": 44,
+     "order": 46,
      "kind": "theory+algorithm",
      "authors": "Chen, Kyng, Liu, Peng, Probst Gutenberg, Sachdeva",
      "year": "2022",
@@ -10481,7 +10503,7 @@
     {
      "id": "cen2024",
      "family": 2,
-     "order": 45,
+     "order": 47,
      "kind": "theory+algorithm",
      "authors": "Cen, He, Li, Panigrahi",
      "year": "2024",
@@ -10492,7 +10514,7 @@
     {
      "id": "he2024",
      "family": 2,
-     "order": 46,
+     "order": 48,
      "kind": "theory+algorithm",
      "authors": "He, Huang, Saranurak",
      "year": "2024",
@@ -10503,7 +10525,7 @@
     {
      "id": "li2025",
      "family": 2,
-     "order": 47,
+     "order": 49,
      "kind": "theory+algorithm",
      "authors": "Li, Panigrahi",
      "year": "2025",
