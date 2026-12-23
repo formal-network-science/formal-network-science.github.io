@@ -10022,7 +10022,7 @@
      "year": "1956",
      "title": "Maximal Flow Through a Network",
      "url": "https://doi.org/10.4153/CJM-1956-045-5",
-     "status": "todo",
+     "status": "partial",
      "starred": true
     },
     {
@@ -10211,7 +10211,8 @@
      "year": "1992",
      "title": "Computing Edge-Connectivity in Multigraphs and Capacitated Graphs",
      "url": "https://doi.org/10.1137/0405004",
-     "status": "todo"
+     "status": "formalized",
+     "commit": "8b0d817a1ef2a510cde1fa489c44a80cf36e13da"
     },
     {
      "id": "nagamochi1992-sparse",
@@ -10222,7 +10223,7 @@
      "year": "1992",
      "title": "A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph",
      "url": "https://doi.org/10.1007/BF01758778",
-     "status": "todo"
+     "status": "partial"
     },
     {
      "id": "karger1993",
