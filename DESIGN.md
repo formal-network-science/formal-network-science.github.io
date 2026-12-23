@@ -20,6 +20,16 @@ colors:
   night-amber: "#f5a524"
   hub-community-detection: "#0e7490"
   hub-network-generation: "#4338ca"
+  hub-centrality: "#1d4ed8"
+  hub-representation-learning: "#7e22ce"
+  hub-alignment: "#0f766e"
+  hub-reconstruction: "#2e7d32"
+  hub-anomaly-detection: "#4c1d95"
+  hub-connectivity: "#0c4a6e"
+  hub-dense-subgraphs: "#14532d"
+  hub-sampling: "#5b7010"
+  hub-reduction: "#52606d"
+  hub-signed-networks: "#a21caf"
   hub-graph-theory: "#b91c1c"
   hub-random-graphs: "#be185d"
   hub-spectral: "#c2410c"
@@ -201,12 +211,12 @@ A restrained paper-and-ink palette, with hub colours and one amber as the only v
   the panel; by night **Night Amber** (night-amber). It means one direction and nothing else.
 
 ### Tertiary
-- **Hub colours** (hub-community-detection, hub-network-generation, hub-graph-theory,
-  hub-random-graphs, hub-spectral, hub-statistics): each hub's identity, set on the marks of its
+- **Hub colours** (the colours whose names start with `hub-`): each hub's identity, set on the marks of its
   entries, its row of the timeline, the border of a formalized tag and the name in a panel's head.
   A hub of methods takes a cool hue and a hub of theory a warm one, as the two sides of the cover
-  do. Each has a lighter night variant (see the sidecar). A hub added later
-  takes the next spare colour.
+  do. Each has a lighter night variant of the same hue (see the sidecar). The cool hues are many and some
+  lie close, so a hub's name always stands with its colour. A hub added later takes the next spare
+  colour.
 
 ### Neutral
 - **Archive Paper** (archive-paper): the page. By night **Forest Night** (forest-night).

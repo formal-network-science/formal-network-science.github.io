@@ -294,6 +294,176 @@
           "#dde9ff"
         ]
       },
+      "hub-centrality": {
+        "role": "tertiary",
+        "displayName": "Centrality Blue",
+        "canonical": "#1d4ed8",
+        "oklch": "oklch(48.8% 0.217 264.4)",
+        "night": "#6f9dff",
+        "tonalRamp": [
+          "#000134",
+          "#011173",
+          "#0b31a4",
+          "#2052dc",
+          "#477af4",
+          "#77a2fe",
+          "#acc7fe",
+          "#e2ebff"
+        ]
+      },
+      "hub-representation-learning": {
+        "role": "tertiary",
+        "displayName": "Representation Purple",
+        "canonical": "#7e22ce",
+        "oklch": "oklch(49.6% 0.237 301.9)",
+        "night": "#c084fc",
+        "tonalRamp": [
+          "#120125",
+          "#35005e",
+          "#580c94",
+          "#7f24d0",
+          "#9c5ae8",
+          "#b988fb",
+          "#d3b9fd",
+          "#efe6fe"
+        ]
+      },
+      "hub-alignment": {
+        "role": "tertiary",
+        "displayName": "Alignment Teal",
+        "canonical": "#0f766e",
+        "oklch": "oklch(51.1% 0.086 186.4)",
+        "night": "#2fbfa5",
+        "tonalRamp": [
+          "#000f0d",
+          "#032d2a",
+          "#054d48",
+          "#07736b",
+          "#47928a",
+          "#74b2ab",
+          "#9fd3cd",
+          "#cbf5f0"
+        ]
+      },
+      "hub-reconstruction": {
+        "role": "tertiary",
+        "displayName": "Reconstruction Green",
+        "canonical": "#2e7d32",
+        "oklch": "oklch(52.3% 0.135 144.2)",
+        "night": "#5fc46a",
+        "tonalRamp": [
+          "#001001",
+          "#003005",
+          "#085111",
+          "#26762b",
+          "#539554",
+          "#7cb67c",
+          "#a6d6a4",
+          "#d0f8ce"
+        ]
+      },
+      "hub-anomaly-detection": {
+        "role": "tertiary",
+        "displayName": "Anomaly Violet",
+        "canonical": "#4c1d95",
+        "oklch": "oklch(38.0% 0.178 293.7)",
+        "night": "#dccbff",
+        "tonalRamp": [
+          "#0f0029",
+          "#2d0b5f",
+          "#4a278a",
+          "#6c45bd",
+          "#8a6dd7",
+          "#a993f1",
+          "#cabcfe",
+          "#ece8ff"
+        ]
+      },
+      "hub-connectivity": {
+        "role": "tertiary",
+        "displayName": "Connectivity Navy",
+        "canonical": "#0c4a6e",
+        "oklch": "oklch(39.1% 0.085 240.9)",
+        "night": "#a5d8ff",
+        "tonalRamp": [
+          "#000d18",
+          "#002942",
+          "#164766",
+          "#31698f",
+          "#5989ac",
+          "#81aac9",
+          "#a9cde8",
+          "#daeefe"
+        ]
+      },
+      "hub-dense-subgraphs": {
+        "role": "tertiary",
+        "displayName": "Dense Green",
+        "canonical": "#14532d",
+        "oklch": "oklch(39.3% 0.090 152.5)",
+        "night": "#a9e5b8",
+        "tonalRamp": [
+          "#001004",
+          "#032f15",
+          "#1b4e2d",
+          "#36724a",
+          "#5e916c",
+          "#85b190",
+          "#acd3b6",
+          "#d5f5dd"
+        ]
+      },
+      "hub-sampling": {
+        "role": "tertiary",
+        "displayName": "Sampling Olive",
+        "canonical": "#5b7010",
+        "oklch": "oklch(51.0% 0.117 122.1)",
+        "night": "#b7cf4a",
+        "tonalRamp": [
+          "#090d00",
+          "#212b00",
+          "#3b4906",
+          "#586d0a",
+          "#798d43",
+          "#9bae6e",
+          "#bfd099",
+          "#e4f2c6"
+        ]
+      },
+      "hub-reduction": {
+        "role": "tertiary",
+        "displayName": "Reduction Slate",
+        "canonical": "#52606d",
+        "oklch": "oklch(48.2% 0.027 246.4)",
+        "night": "#a9b8c4",
+        "tonalRamp": [
+          "#060c12",
+          "#1e2830",
+          "#38444e",
+          "#576572",
+          "#788591",
+          "#9ba6b1",
+          "#bfc9d2",
+          "#e4ecf4"
+        ]
+      },
+      "hub-signed-networks": {
+        "role": "tertiary",
+        "displayName": "Signed Fuchsia",
+        "canonical": "#a21caf",
+        "oklch": "oklch(51.8% 0.226 323.9)",
+        "night": "#ee9bf5",
+        "tonalRamp": [
+          "#18001c",
+          "#420048",
+          "#6a0b73",
+          "#9c11a9",
+          "#ba4fc5",
+          "#d87be0",
+          "#f5a6fc",
+          "#fce1fe"
+        ]
+      },
       "hub-graph-theory": {
         "role": "tertiary",
         "displayName": "Graph Red",

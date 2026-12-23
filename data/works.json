@@ -1,4 +1,449 @@
 {
+ "lean4-netsci-alignment/bagrow2019": {
+  "authors": ["James P. Bagrow", "Erik M. Bollt"],
+  "venue": "Applied Network Science",
+  "where": "4(1):45"
+ },
+ "lean4-netsci-alignment/bayati2013-message": {
+  "authors": ["Mohsen Bayati", "David F. Gleich", "Amin Saberi", "Ying Wang"],
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "where": "7(1):1–31"
+ },
+ "lean4-netsci-alignment/bento2018": {
+  "authors": ["José Bento", "Stratis Ioannidis"],
+  "venue": "Proceedings of the 2018 SIAM International Conference on Data Mining",
+  "where": "333–341"
+ },
+ "lean4-netsci-alignment/blondel2004": {
+  "authors": ["Vincent D. Blondel", "Anahí Gajardo", "Maureen Heymans", "Pierre Senellart", "Paul Van Dooren"],
+  "venue": "SIAM Review",
+  "where": "46(4):647–666"
+ },
+ "lean4-netsci-alignment/chowdhury2019": {
+  "authors": ["Samir Chowdhury", "Facundo Mémoli"],
+  "venue": "Information and Inference: A Journal of the IMA",
+  "where": "8(4):757–787"
+ },
+ "lean4-netsci-alignment/cour2007": {
+  "authors": ["Timothee Cour", "Praveen Srinivasan", "Jianbo Shi"],
+  "venue": "Advances in Neural Information Processing Systems 19",
+  "where": "19:313–320"
+ },
+ "lean4-netsci-alignment/de-domenico2016": {
+  "authors": ["Manlio De Domenico", "Jacob Biamonte"],
+  "venue": "Physical Review X",
+  "where": "6(4):041062"
+ },
+ "lean4-netsci-alignment/du2019": {
+  "authors": ["Simon S. Du", "Kangcheng Hou", "Barnabás Póczos", "Ruslan Salakhutdinov", "Ruosong Wang", "Keyulu Xu"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "32"
+ },
+ "lean4-netsci-alignment/dym2017": {
+  "authors": ["Nadav Dym", "Haggai Maron", "Yaron Lipman"],
+  "venue": "ACM Transactions on Graphics",
+  "where": "36(6):1–14"
+ },
+ "lean4-netsci-alignment/feizi2020": {
+  "authors": ["Soheil Feizi", "Gerald Quon", "Mariana Recamonde-Mendoza", "Muriel Médard", "Manolis Kellis", "Ali Jadbabaie"],
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "where": "7(3):1182–1197"
+ },
+ "lean4-netsci-alignment/final": {
+  "authors": ["Si Zhang", "Hanghang Tong"],
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "1345–1354"
+ },
+ "lean4-netsci-alignment/fishkind2019": {
+  "authors": ["Donniell E. Fishkind", "Sancar Adali", "Heather G. Patsolic", "Lingyao Meng", "Digvijay Singh", "Vince Lyzinski", "Carey E. Priebe"],
+  "venue": "Pattern Recognition",
+  "where": "87:203–215"
+ },
+ "lean4-netsci-alignment/gold1996": {
+  "authors": ["Steven Gold", "Anand Rangarajan"],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "where": "18(4):377–388"
+ },
+ "lean4-netsci-alignment/grohe2018": {
+  "authors": ["Martin Grohe", "Gaurav Rattan", "Gerhard J. Woeginger"],
+  "venue": "43rd International Symposium on Mathematical Foundations of Computer Science (Leibniz International Proceedings in Informatics)",
+  "where": "117:20:1–20:16"
+ },
+ "lean4-netsci-alignment/kashima2003": {
+  "authors": ["Hisashi Kashima", "Koji Tsuda", "Akihiro Inokuchi"],
+  "venue": "Proceedings of the Twentieth International Conference on Machine Learning",
+  "where": "321–328"
+ },
+ "lean4-netsci-alignment/kazemi2015": {
+  "authors": ["Ehsan Kazemi", "S. Hamed Hassani", "Matthias Grossglauser"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "8(10):1010–1021"
+ },
+ "lean4-netsci-alignment/kondor2016": {
+  "authors": ["Risi Kondor", "Horace Pan"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "29"
+ },
+ "lean4-netsci-alignment/korula2014": {
+  "authors": ["Nitish Korula", "Silvio Lattanzi"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "7(5):377–388"
+ },
+ "lean4-netsci-alignment/koutra2013": {
+  "authors": ["Danai Koutra", "Joshua T. Vogelstein", "Christos Faloutsos"],
+  "venue": "Proceedings of the 2013 SIAM International Conference on Data Mining",
+  "where": "162–170"
+ },
+ "lean4-netsci-alignment/kriege2016": {
+  "authors": ["Nils M. Kriege", "Pierre-Louis Giscard", "Richard C. Wilson"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "29"
+ },
+ "lean4-netsci-alignment/kriege2018": {
+  "authors": ["Nils M. Kriege", "Christopher Morris", "Anja Rey", "Christian Sohler"],
+  "venue": "Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence",
+  "where": "2348–2354"
+ },
+ "lean4-netsci-alignment/lyzinski2016": {
+  "authors": ["Vince Lyzinski", "Donniell E. Fishkind", "Marcelo Fiori", "Joshua T. Vogelstein", "Carey E. Priebe", "Guillermo Sapiro"],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "where": "38(1):60–73"
+ },
+ "lean4-netsci-alignment/monnig2018": {
+  "authors": ["Nathan D. Monnig", "François G. Meyer"],
+  "venue": "Discrete Applied Mathematics",
+  "where": "236:347–386"
+ },
+ "lean4-netsci-alignment/narayanan2009": {
+  "authors": ["Arvind Narayanan", "Vitaly Shmatikov"],
+  "venue": "2009 30th IEEE Symposium on Security and Privacy",
+  "where": "173–187"
+ },
+ "lean4-netsci-alignment/nassar2018": {
+  "authors": ["Huda Nassar", "Nate Veldt", "Shahin Mohammadi", "Ananth Grama", "David F. Gleich"],
+  "venue": "Proceedings of the 2018 World Wide Web Conference on World Wide Web - WWW '18",
+  "where": "619–628"
+ },
+ "lean4-netsci-alignment/regal": {
+  "authors": ["Mark Heimann", "Haoming Shen", "Tara Safavi", "Danai Koutra"],
+  "venue": "Proceedings of the 27th ACM International Conference on Information and Knowledge Management",
+  "where": "117–126"
+ },
+ "lean4-netsci-alignment/shervashidze2009": {
+  "authors": ["Nino Shervashidze", "S. V. N. Vishwanathan", "Tobias H. Petri", "Kurt Mehlhorn", "Karsten M. Borgwardt"],
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "where": "5:488–495"
+ },
+ "lean4-netsci-alignment/shervashidze2011": {
+  "authors": ["Nino Shervashidze", "Pascal Schweitzer", "Erik Jan van Leeuwen", "Kurt Mehlhorn", "Karsten M. Borgwardt"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "12:2539–2561"
+ },
+ "lean4-netsci-alignment/smola2003": {
+  "authors": ["Alexander J. Smola", "Risi Kondor"],
+  "venue": "Learning Theory and Kernel Machines (Lecture Notes in Computer Science)",
+  "where": "2777:144–158"
+ },
+ "lean4-netsci-alignment/tsitsulin2018": {
+  "authors": ["Anton Tsitsulin", "Davide Mottin", "Panagiotis Karras", "Alexander Bronstein", "Emmanuel Müller"],
+  "venue": "Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "where": "2347–2356"
+ },
+ "lean4-netsci-alignment/vishwanathan2010": {
+  "authors": ["S. V. N. Vishwanathan", "Nicol N. Schraudolph", "Risi Kondor", "Karsten M. Borgwardt"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "11:1201–1242"
+ },
+ "lean4-netsci-alignment/vogelstein2015": {
+  "authors": ["Joshua T. Vogelstein", "John M. Conroy", "Vince Lyzinski", "Louis J. Podrazik", "Steven G. Kratzer", "Eric T. Harley", "Donniell E. Fishkind", "R. Jacob Vogelstein", "Carey E. Priebe"],
+  "venue": "PLOS ONE",
+  "where": "10(4):e0121002"
+ },
+ "lean4-netsci-alignment/xu2019": {
+  "authors": ["Hongteng Xu", "Dixin Luo", "Hongyuan Zha", "Lawrence Carin"],
+  "venue": "International Conference on Machine Learning",
+  "where": "97:6932–6941"
+ },
+ "lean4-netsci-alignment/zaslavskiy2009": {
+  "authors": ["Mikhail Zaslavskiy", "Francis Bach", "Jean-Philippe Vert"],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "where": "31(12):2227–2242"
+ },
+ "lean4-netsci-alignment/zeng2009": {
+  "authors": ["Zhiping Zeng", "Anthony K. H. Tung", "Jianyong Wang", "Jianhua Feng", "Lizhu Zhou"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "2(1):25–36"
+ },
+ "lean4-netsci-anomaly-detection/addario-berry2010": {
+  "authors": ["Louigi Addario-Berry", "Nicolas Broutin", "Luc Devroye", "Gábor Lugosi"],
+  "venue": "The Annals of Statistics",
+  "where": "38(5):3063–3092"
+ },
+ "lean4-netsci-anomaly-detection/akoglu2015": {
+  "authors": ["Leman Akoglu", "Hanghang Tong", "Danai Koutra"],
+  "venue": "Data Mining and Knowledge Discovery",
+  "where": "29(3):626–688"
+ },
+ "lean4-netsci-anomaly-detection/arias-castro2008": {
+  "authors": ["Ery Arias-Castro", "Emmanuel J. Candès", "Hannes Helgason", "Ofer Zeitouni"],
+  "venue": "The Annals of Statistics",
+  "where": "36(4):1726–1757"
+ },
+ "lean4-netsci-anomaly-detection/arias-castro2011": {
+  "authors": ["Ery Arias-Castro", "Emmanuel J. Candès", "Arnaud Durand"],
+  "venue": "The Annals of Statistics",
+  "where": "39(1):278–304"
+ },
+ "lean4-netsci-anomaly-detection/bhatia2020": {
+  "authors": ["Siddharth Bhatia", "Bryan Hooi", "Minji Yoon", "Kijung Shin", "Christos Faloutsos"],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "where": "34(04):3242–3249"
+ },
+ "lean4-netsci-anomaly-detection/bhattacharjee2020": {
+  "authors": ["Monika Bhattacharjee", "Moulinath Banerjee", "George Michailidis"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "21:1–59"
+ },
+ "lean4-netsci-anomaly-detection/chakrabarti2004": {
+  "authors": ["Deepayan Chakrabarti"],
+  "venue": "Knowledge Discovery in Databases: PKDD 2004 (Lecture Notes in Computer Science)",
+  "where": "3202:112–124"
+ },
+ "lean4-netsci-anomaly-detection/enikeeva2025": {
+  "authors": ["Farida Enikeeva", "Olga Klopp"],
+  "venue": "Operations Research",
+  "where": "73(5):2417–2429"
+ },
+ "lean4-netsci-anomaly-detection/eswaran2018": {
+  "authors": ["Dhivya Eswaran", "Christos Faloutsos", "Sudipto Guha", "Nina Mishra"],
+  "venue": "Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "where": "1378–1386"
+ },
+ "lean4-netsci-anomaly-detection/hooi2016": {
+  "authors": ["Bryan Hooi", "Hyun Ah Song", "Alex Beutel", "Neil Shah", "Kijung Shin", "Christos Faloutsos"],
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "895–904"
+ },
+ "lean4-netsci-anomaly-detection/miller2015": {
+  "authors": ["Benjamin A. Miller", "Michelle S. Beard", "Patrick J. Wolfe", "Nadya T. Bliss"],
+  "venue": "IEEE Transactions on Signal Processing",
+  "where": "63(16):4191–4206"
+ },
+ "lean4-netsci-anomaly-detection/noble2003": {
+  "authors": ["Caleb C. Noble", "Diane J. Cook"],
+  "venue": "Proceedings of the ninth ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "631–636"
+ },
+ "lean4-netsci-anomaly-detection/padilla2022": {
+  "authors": ["Oscar Hernan Madrid Padilla", "Yi Yu", "Carey E. Priebe"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "23:1–59"
+ },
+ "lean4-netsci-anomaly-detection/qian2014": {
+  "authors": ["Jing Qian", "Venkatesh Saligrama"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "27"
+ },
+ "lean4-netsci-anomaly-detection/sharpnack2013-lovasz": {
+  "authors": ["James Sharpnack", "Akshay Krishnamurthy", "Aarti Singh"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "26"
+ },
+ "lean4-netsci-anomaly-detection/sharpnack2013-spectral": {
+  "authors": ["James Sharpnack", "Aarti Singh", "Alessandro Rinaldo"],
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "where": "31:545–553"
+ },
+ "lean4-netsci-anomaly-detection/sharpnack2016": {
+  "authors": ["James Sharpnack", "Alessandro Rinaldo", "Aarti Singh"],
+  "venue": "IEEE Transactions on Signal Processing",
+  "where": "64(2):364–379"
+ },
+ "lean4-netsci-anomaly-detection/sun2005": {
+  "authors": ["Jimeng Sun", "Huiming Qu", "Deepayan Chakrabarti", "Christos Faloutsos"],
+  "venue": "Fifth IEEE International Conference on Data Mining (ICDM'05)",
+  "where": "418–425"
+ },
+ "lean4-netsci-anomaly-detection/tang2022": {
+  "authors": ["Jianheng Tang", "Jiajin Li", "Ziqi Gao", "Jia Li"],
+  "venue": "International Conference on Machine Learning",
+  "where": "162:21076–21089"
+ },
+ "lean4-netsci-anomaly-detection/tong2011": {
+  "authors": ["Hanghang Tong", "Ching-Yung Lin"],
+  "venue": "Proceedings of the 2011 SIAM International Conference on Data Mining",
+  "where": "143–153"
+ },
+ "lean4-netsci-anomaly-detection/wang2014-locality": {
+  "authors": ["Heng Wang", "Minh Tang", "Youngser Park", "Carey E. Priebe"],
+  "venue": "IEEE Transactions on Signal Processing",
+  "where": "62(3):703–717"
+ },
+ "lean4-netsci-anomaly-detection/wang2021-changepoint": {
+  "authors": ["Daren Wang", "Yi Yu", "Alessandro Rinaldo"],
+  "venue": "The Annals of Statistics",
+  "where": "49(1):203–232"
+ },
+ "lean4-netsci-anomaly-detection/yu2024": {
+  "authors": ["Yi Yu", "Oscar H. Madrid Padilla", "Daren Wang", "Alessandro Rinaldo"],
+  "venue": "SIAM Journal on Mathematics of Data Science",
+  "where": "6(1):176–198"
+ },
+ "lean4-netsci-centrality/altman2005": {
+  "authors": ["Alon Altman", "Moshe Tennenholtz"],
+  "venue": "Proceedings of the 6th ACM conference on Electronic commerce",
+  "where": "1–8"
+ },
+ "lean4-netsci-centrality/avrachenkov2007": {
+  "authors": ["Konstantin Avrachenkov", "Nelly Litvak", "Danil Nemirovsky", "Natalia Osipova"],
+  "venue": "SIAM Journal on Numerical Analysis",
+  "where": "45(2):890–904"
+ },
+ "lean4-netsci-centrality/bahmani2010": {
+  "authors": ["Bahman Bahmani", "Abdur Chowdhury", "Ashish Goel"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "4(3):173–184"
+ },
+ "lean4-netsci-centrality/ballester2006": {
+  "authors": ["Coralio Ballester", "Antoni Calvó-Armengol", "Yves Zenou"],
+  "venue": "Econometrica",
+  "where": "74(5):1403–1417"
+ },
+ "lean4-netsci-centrality/benzi2015": {
+  "authors": ["Michele Benzi", "Christine Klymko"],
+  "venue": "SIAM Journal on Matrix Analysis and Applications",
+  "where": "36(2):686–706"
+ },
+ "lean4-netsci-centrality/bloch2023": {
+  "authors": ["Francis Bloch", "Matthew O. Jackson", "Pietro Tebaldi"],
+  "venue": "Social Choice and Welfare",
+  "where": "61(2):413–453"
+ },
+ "lean4-netsci-centrality/boldi2005": {
+  "authors": ["Paolo Boldi", "Massimo Santini", "Sebastiano Vigna"],
+  "venue": "Proceedings of the 14th international conference on World Wide Web - WWW '05",
+  "where": "557–566"
+ },
+ "lean4-netsci-centrality/boldi2014": {
+  "authors": ["Paolo Boldi", "Sebastiano Vigna"],
+  "venue": "Internet Mathematics",
+  "where": "10(3-4):222–262"
+ },
+ "lean4-netsci-centrality/boldi2017": {
+  "authors": ["Paolo Boldi", "Alessandro Luongo", "Sebastiano Vigna"],
+  "venue": "Network Science",
+  "where": "5(4):529–550"
+ },
+ "lean4-netsci-centrality/borassi2019": {
+  "authors": ["Michele Borassi", "Emanuele Natale"],
+  "venue": "ACM Journal of Experimental Algorithmics",
+  "where": "24:1–35"
+ },
+ "lean4-netsci-centrality/brandes2001": {
+  "authors": ["Ulrik Brandes"],
+  "venue": "The Journal of Mathematical Sociology",
+  "where": "25(2):163–177"
+ },
+ "lean4-netsci-centrality/brandes2005": {
+  "authors": ["Ulrik Brandes", "Daniel Fleischer"],
+  "venue": "STACS 2005 (Lecture Notes in Computer Science)",
+  "where": "3404:533–544"
+ },
+ "lean4-netsci-centrality/brautbar2010": {
+  "authors": ["Mickey Brautbar", "Michael Kearns"],
+  "venue": "Innovations in Computer Science",
+  "where": "188–199"
+ },
+ "lean4-netsci-centrality/chen2017": {
+  "authors": ["Ningyuan Chen", "Nelly Litvak", "Mariana Olvera-Cravioto"],
+  "venue": "Random Structures & Algorithms",
+  "where": "51(2):237–274"
+ },
+ "lean4-netsci-centrality/chung2007": {
+  "authors": ["Fan Chung"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "104(50):19735–19740"
+ },
+ "lean4-netsci-centrality/de-bacco2018": {
+  "authors": ["Caterina De Bacco", "Daniel B. Larremore", "Cristopher Moore"],
+  "venue": "Science Advances",
+  "where": "4(7):eaar8260"
+ },
+ "lean4-netsci-centrality/eppstein2004": {
+  "authors": ["David Eppstein", "Joseph Wang"],
+  "venue": "Journal of Graph Algorithms and Applications",
+  "where": "8(1):39–45"
+ },
+ "lean4-netsci-centrality/estrada2005": {
+  "authors": ["Ernesto Estrada", "Juan A. Rodríguez-Velázquez"],
+  "venue": "Physical Review E",
+  "where": "71(5):056103"
+ },
+ "lean4-netsci-centrality/estrada2008": {
+  "authors": ["Ernesto Estrada", "Naomichi Hatano"],
+  "venue": "Physical Review E",
+  "where": "77(3):036111"
+ },
+ "lean4-netsci-centrality/freeman1978": {
+  "authors": ["Linton C. Freeman"],
+  "venue": "Social Networks",
+  "where": "1(3):215–239"
+ },
+ "lean4-netsci-centrality/freeman1991": {
+  "authors": ["Linton C. Freeman", "Stephen P. Borgatti", "Douglas R. White"],
+  "venue": "Social Networks",
+  "where": "13(2):141–154"
+ },
+ "lean4-netsci-centrality/garavaglia2020": {
+  "authors": ["Alessandro Garavaglia", "Remco van der Hofstad", "Nelly Litvak"],
+  "venue": "The Annals of Applied Probability",
+  "where": "30(1):40–79"
+ },
+ "lean4-netsci-centrality/jeh2003": {
+  "authors": ["Glen Jeh", "Jennifer Widom"],
+  "venue": "Proceedings of the twelfth international conference on World Wide Web - WWW '03",
+  "where": "271–279"
+ },
+ "lean4-netsci-centrality/kleinberg1999": {
+  "authors": ["Jon M. Kleinberg"],
+  "venue": "Journal of the ACM",
+  "where": "46(5):604–632"
+ },
+ "lean4-netsci-centrality/martin2014": {
+  "authors": ["Travis Martin", "Xiao Zhang", "M. E. J. Newman"],
+  "venue": "Physical Review E",
+  "where": "90(5):052808"
+ },
+ "lean4-netsci-centrality/newman2005": {
+  "authors": ["M. E. J. Newman"],
+  "venue": "Social Networks",
+  "where": "27(1):39–54"
+ },
+ "lean4-netsci-centrality/ng2001-link": {
+  "authors": ["Andrew Y. Ng", "Alice X. Zheng", "Michael I. Jordan"],
+  "venue": "Proceedings of the 24th annual international ACM SIGIR conference on Research and development in information retrieval",
+  "where": "258–266"
+ },
+ "lean4-netsci-centrality/palacios-huerta2004": {
+  "authors": ["Ignacio Palacios-Huerta", "Oscar Volij"],
+  "venue": "Econometrica",
+  "where": "72(3):963–977"
+ },
+ "lean4-netsci-centrality/riondato2016": {
+  "authors": ["Matteo Riondato", "Evgenios M. Kornaropoulos"],
+  "venue": "Data Mining and Knowledge Discovery",
+  "where": "30(2):438–475"
+ },
+ "lean4-netsci-centrality/schoch2016": {
+  "authors": ["David Schoch", "Ulrik Brandes"],
+  "venue": "European Journal of Applied Mathematics",
+  "where": "27(6):971–985"
+ },
+ "lean4-netsci-centrality/was2023": {
+  "authors": ["Tomasz Wąs", "Oskar Skibski"],
+  "venue": "Artificial Intelligence",
+  "where": "318:103900"
+ },
  "lean4-netsci-community-detection/ackerman2008": {
   "authors": ["Margareta Ackerman", "Shai Ben-David"],
   "venue": "Advances in Neural Information Processing Systems",
@@ -20,15 +465,15 @@
   "where": "466(7307):761–764",
   "byline": [
    [
-    92,
+    126,
     [39, 112]
    ],
    [
-    265,
+    205,
     [39, 112]
    ],
    [
-    907,
+    1237,
     [10, 39]
    ]
   ]
@@ -44,15 +489,15 @@
   "where": "3(2):221–248",
   "byline": [
    [
-    477,
+    641,
     [42]
    ],
    [
-    333,
+    432,
     [42]
    ],
    [
-    18,
+    23,
     [42, 12]
    ]
   ]
@@ -63,15 +508,15 @@
   "where": "55(5):23:1–23:27",
   "byline": [
    [
-    478,
+    642,
     [80]
    ],
    [
-    103,
+    99,
     [6]
    ],
    [
-    210,
+    278,
     [26]
    ]
   ]
@@ -82,19 +527,19 @@
   "where": "9:1981–2014",
   "byline": [
    [
-    93,
+    127,
     [6]
    ],
    [
-    272,
+    355,
     [6]
    ],
    [
-    109,
+    146,
     [2]
    ],
    [
-    1317,
+    1840,
     [2]
    ]
   ]
@@ -125,15 +570,15 @@
   "where": "475–486",
   "byline": [
    [
-    70,
+    94,
     [8]
    ],
    [
-    15,
+    14,
     [8]
    ],
    [
-    192,
+    257,
     [45]
    ]
   ]
@@ -154,11 +599,11 @@
   "where": "235–244",
   "byline": [
    [
-    70,
+    94,
     [9]
    ],
    [
-    7,
+    9,
     [9]
    ]
   ]
@@ -184,15 +629,15 @@
   "where": "10(5):053039",
   "byline": [
    [
-    23,
+    28,
     [27, 279, 200]
    ],
    [
-    173,
+    230,
     [27]
    ],
    [
-    58,
+    75,
     [27]
    ]
   ]
@@ -208,7 +653,7 @@
   "where": "85(6):066118",
   "byline": [
    [
-    265,
+    205,
     [28]
    ]
   ]
@@ -219,11 +664,11 @@
   "where": "84(3):036103",
   "byline": [
    [
-    509,
+    685,
     [7]
    ],
    [
-    120,
+    156,
     [7]
    ],
    [
@@ -238,15 +683,15 @@
   "where": "56(1-3):89–113",
   "byline": [
    [
-    513,
+    691,
     [2]
    ],
    [
-    273,
+    357,
     [2]
    ],
    [
-    283,
+    368,
     [2]
    ]
   ]
@@ -257,7 +702,7 @@
   "where": "76(6):066102",
   "byline": [
    [
-    266,
+    345,
     [154]
    ]
   ]
@@ -268,11 +713,11 @@
   "where": "80(2):026129",
   "byline": [
    [
-    266,
+    345,
     [154]
    ],
    [
-    621,
+    844,
     [106]
    ]
   ]
@@ -308,7 +753,7 @@
   "where": "79(3):036114",
   "byline": [
    [
-    101,
+    136,
     [247]
    ]
   ]
@@ -324,11 +769,11 @@
   "where": "587–596",
   "byline": [
    [
-    252,
+    324,
     [4]
    ],
    [
-    39,
+    8,
     [4]
    ]
   ]
@@ -349,19 +794,19 @@
   "where": "74(5):671–696",
   "byline": [
    [
-    550,
+    742,
     [144]
    ],
    [
-    1261,
+    1752,
     [144]
    ],
    [
-    663,
+    903,
     [253]
    ],
    [
-    829,
+    1136,
     [99, 133]
    ]
   ]
@@ -372,11 +817,11 @@
   "where": "21(4):375–395",
   "byline": [
    [
-    555,
+    212,
     [162]
    ],
    [
-    683,
+    934,
     [261]
    ]
   ]
@@ -397,31 +842,31 @@
   "where": "20(2):172–188",
   "byline": [
    [
-    276,
+    97,
     [264]
    ],
    [
-    648,
+    885,
     [24]
    ],
    [
-    710,
+    971,
     [24]
    ],
    [
-    760,
+    1037,
     [24]
    ],
    [
-    793,
+    1084,
     [230]
    ],
    [
-    1041,
+    1426,
     [205]
    ],
    [
-    1271,
+    1770,
     [24]
    ]
   ]
@@ -442,15 +887,15 @@
   "where": "71(3):360–383",
   "byline": [
    [
-    103,
+    99,
     [6]
    ],
    [
-    756,
+    1031,
     [11]
    ],
    [
-    250,
+    320,
     [6]
    ]
   ]
@@ -496,7 +941,7 @@
   "where": "70(6):066111",
   "byline": [
    [
-    18,
+    23,
     [146]
    ],
    [
@@ -504,7 +949,7 @@
     [7]
    ],
    [
-    6,
+    7,
     [146]
    ]
   ]
@@ -515,7 +960,7 @@
   "where": "72(2):026132",
   "byline": [
    [
-    18,
+    23,
     [146]
    ]
   ]
@@ -526,11 +971,11 @@
   "where": "453(7191):98–101",
   "byline": [
    [
-    18,
+    23,
     [146, 12]
    ],
    [
-    6,
+    7,
     [146, 12]
    ],
    [
@@ -545,43 +990,43 @@
   "where": "1(3):e0000009",
   "byline": [
    [
-    28,
+    34,
     [0]
    ],
    [
-    439,
+    574,
     [0]
    ],
    [
-    402,
+    524,
     [0]
    ],
    [
-    365,
+    479,
     [0]
    ],
    [
-    386,
+    509,
     [0]
    ],
    [
-    1105,
+    1522,
     [0]
    ],
    [
-    349,
+    454,
     [210]
    ],
    [
-    263,
+    341,
     [81]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -592,31 +1037,31 @@
   "where": "9(93):6073",
   "byline": [
    [
-    402,
+    524,
     [0]
    ],
    [
-    263,
+    341,
     [81]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    386,
+    509,
     [0]
    ],
    [
-    191,
+    256,
     [81]
    ],
    [
-    17,
+    22,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ]
   ]
@@ -642,11 +1087,11 @@
   "where": "15(6):564–589",
   "byline": [
    [
-    636,
+    868,
     [128, 115]
    ],
    [
-    193,
+    258,
     [224]
    ]
   ]
@@ -657,7 +1102,7 @@
   "where": "12(10):103018",
   "byline": [
    [
-    745,
+    1018,
     [67]
    ]
   ]
@@ -683,35 +1128,35 @@
   "where": "11(1):53",
   "byline": [
    [
-    66,
+    89,
     [0]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    165,
+    218,
     [0]
    ],
    [
-    191,
+    256,
     [81]
    ],
    [
-    257,
+    334,
     [81]
    ],
    [
-    180,
+    240,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -727,19 +1172,19 @@
   "where": "2005(9):P09008",
   "byline": [
    [
-    643,
+    877,
     [65, 27]
    ],
    [
-    303,
+    395,
     [65]
    ],
    [
-    170,
+    226,
     [27]
    ],
    [
-    23,
+    28,
     [27]
    ]
   ]
@@ -750,11 +1195,11 @@
   "where": "79(1):50–67",
   "byline": [
    [
-    645,
+    880,
     [142]
    ],
    [
-    653,
+    891,
     [26]
    ]
   ]
@@ -765,15 +1210,15 @@
   "where": "18(2):173–183",
   "byline": [
    [
-    107,
+    143,
     [89, 59]
    ],
    [
-    394,
+    517,
     [89, 59]
    ],
    [
-    137,
+    177,
     [89, 59]
    ]
   ]
@@ -804,19 +1249,19 @@
   "where": "84(6):066106",
   "byline": [
    [
-    293,
+    382,
     [44, 5]
    ],
    [
-    20,
+    25,
     [5, 113]
    ],
    [
-    6,
+    7,
     [12, 146]
    ],
    [
-    12,
+    13,
     [110, 5]
    ]
   ]
@@ -827,19 +1272,19 @@
   "where": "107(6):065701",
   "byline": [
    [
-    293,
+    382,
     [44, 5]
    ],
    [
-    20,
+    25,
     [5, 113]
    ],
    [
-    6,
+    7,
     [146, 12]
    ],
    [
-    12,
+    13,
     [110, 5]
    ]
   ]
@@ -850,15 +1295,15 @@
   "where": "107(29):12755–12760",
   "byline": [
    [
-    56,
+    72,
     [36]
    ],
    [
-    458,
+    614,
     [36]
    ],
    [
-    97,
+    95,
     [36]
    ]
   ]
@@ -869,19 +1314,19 @@
   "where": "361(2-3):172–187",
   "byline": [
    [
-    650,
+    384,
     [3]
    ],
    [
-    675,
+    923,
     [19]
    ],
    [
-    695,
+    952,
     [19]
    ],
    [
-    817,
+    1117,
     [3]
    ]
   ]
@@ -892,15 +1337,15 @@
   "where": "29(11):1944–1957",
   "byline": [
    [
-    656,
+    387,
     [30]
    ],
    [
-    749,
+    1025,
     [9]
    ],
    [
-    886,
+    1210,
     [30]
    ]
   ]
@@ -911,31 +1356,31 @@
   "where": "1266:41–53",
   "byline": [
    [
-    658,
+    896,
     [60]
    ],
    [
-    1124,
+    1549,
     [60]
    ],
    [
-    570,
+    769,
     [60]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ],
    [
-    505,
+    681,
     [60]
    ]
   ]
@@ -956,15 +1401,15 @@
   "where": "101–110",
   "byline": [
    [
-    168,
+    224,
     [285]
    ],
    [
-    921,
+    1258,
     [139]
    ],
    [
-    239,
+    310,
     [139]
    ]
   ]
@@ -980,11 +1425,11 @@
   "where": "72(2):027104",
   "byline": [
    [
-    170,
+    226,
     [27]
    ],
    [
-    23,
+    28,
     [27]
    ]
   ]
@@ -1000,11 +1445,11 @@
   "where": "80(1):016105",
   "byline": [
    [
-    681,
+    932,
     [36]
    ],
    [
-    50,
+    58,
     [36]
    ]
   ]
@@ -1045,11 +1490,11 @@
   "where": "13(4):863–880",
   "byline": [
    [
-    696,
+    955,
     [31]
    ],
    [
-    1175,
+    558,
     [241]
    ]
   ]
@@ -1060,7 +1505,7 @@
   "where": "1(4):385–408",
   "byline": [
    [
-    697,
+    957,
     [45]
    ],
    [
@@ -1068,7 +1513,7 @@
     [6]
    ],
    [
-    1242,
+    1732,
     [87]
    ]
   ]
@@ -1083,7 +1528,7 @@
     [17, 160, 37]
    ],
    [
-    519,
+    699,
     [17, 110]
    ]
   ]
@@ -1109,7 +1554,7 @@
     [17, 52]
    ],
    [
-    181,
+    241,
     [52]
    ]
   ]
@@ -1140,11 +1585,11 @@
   "where": "78(383):553–569",
   "byline": [
    [
-    701,
+    962,
     [46]
    ],
    [
-    971,
+    1325,
     [46]
    ]
   ]
@@ -1160,19 +1605,19 @@
   "where": "9(1):8574",
   "byline": [
    [
-    310,
+    405,
     [39]
    ],
    [
-    1309,
+    1825,
     [17]
    ],
    [
-    789,
+    1077,
     [17]
    ],
    [
-    92,
+    126,
     [17]
    ]
   ]
@@ -1193,15 +1638,15 @@
   "where": "1(1):4",
   "byline": [
    [
-    176,
+    151,
     [54, 51]
    ],
    [
-    973,
+    1327,
     [54, 51]
    ],
    [
-    1239,
+    1728,
     [54, 51]
    ]
   ]
@@ -1212,7 +1657,7 @@
   "where": "99(12):7821–7826",
   "byline": [
    [
-    313,
+    410,
     [12, 15]
    ],
    [
@@ -1232,15 +1677,15 @@
   "where": "81(4):046106",
   "byline": [
    [
-    738,
+    1009,
     [242, 12]
    ],
    [
-    1018,
+    1386,
     [14, 12]
    ],
    [
-    18,
+    23,
     [12]
    ]
   ]
@@ -1251,11 +1696,11 @@
   "where": "110(36):14534–14539",
   "byline": [
    [
-    740,
+    1011,
     [6]
    ],
    [
-    272,
+    355,
     [6]
    ]
   ]
@@ -1266,15 +1711,15 @@
   "where": "139:3799–3808",
   "byline": [
    [
-    178,
+    238,
     [178]
    ],
    [
-    1226,
+    1715,
     [153]
    ],
    [
-    396,
+    519,
     [153, 125, 216]
    ]
   ]
@@ -1300,15 +1745,15 @@
   "where": "70(2):025101",
   "byline": [
    [
-    116,
+    110,
     [28]
    ],
    [
-    140,
+    120,
     [28]
    ],
    [
-    154,
+    202,
     [28]
    ]
   ]
@@ -1329,11 +1774,11 @@
   "where": "11(9):1074–1085",
   "byline": [
    [
-    764,
+    1040,
     [69]
    ],
    [
-    337,
+    438,
     [69]
    ]
   ]
@@ -1344,7 +1789,7 @@
   "where": "74(3):035102",
   "byline": [
    [
-    777,
+    1060,
     [84]
    ]
   ]
@@ -1355,11 +1800,11 @@
   "where": "76(4-6):175–181",
   "byline": [
    [
-    775,
+    1054,
     [19]
    ],
    [
-    423,
+    555,
     [19]
    ]
   ]
@@ -1375,11 +1820,11 @@
   "where": "100(25):258701",
   "byline": [
    [
-    796,
+    1087,
     [20]
    ],
    [
-    1301,
+    1813,
     [20]
    ]
   ]
@@ -1390,15 +1835,15 @@
   "where": "5(2):109–137",
   "byline": [
    [
-    320,
+    418,
     [177]
    ],
    [
-    899,
+    1226,
     [2]
    ],
    [
-    360,
+    468,
     [2]
    ]
   ]
@@ -1409,11 +1854,11 @@
   "where": "90(6):062805",
   "byline": [
    [
-    181,
+    241,
     [52]
    ],
    [
-    291,
+    380,
     [52]
    ],
    [
@@ -1448,11 +1893,11 @@
   "where": "2(1):193–218",
   "byline": [
    [
-    809,
+    1109,
     [255]
    ],
    [
-    498,
+    669,
     [0]
    ]
   ]
@@ -1463,19 +1908,19 @@
   "where": "15(1):3788",
   "byline": [
    [
-    812,
+    1112,
     [17]
    ],
    [
-    766,
+    1042,
     [126]
    ],
    [
-    599,
+    811,
     [126]
    ],
    [
-    43,
+    51,
     [17]
    ],
    [
@@ -1483,7 +1928,7 @@
     [17]
    ],
    [
-    503,
+    677,
     [17, 93]
    ]
   ]
@@ -1519,15 +1964,15 @@
   "where": "51(3):497–515",
   "byline": [
    [
-    118,
+    154,
     [13]
    ],
    [
-    148,
+    189,
     [3]
    ],
    [
-    1265,
+    1756,
     [3]
    ]
   ]
@@ -1543,7 +1988,7 @@
   "where": "83(1):016107",
   "byline": [
    [
-    120,
+    156,
     [7]
    ],
    [
@@ -1558,39 +2003,39 @@
   "where": "86(1):90–121",
   "byline": [
    [
-    844,
+    1155,
     [245]
    ],
    [
-    390,
+    512,
     [93]
    ],
    [
-    217,
+    285,
     [190]
    ],
    [
-    1184,
+    1646,
     [57]
    ],
    [
-    484,
+    653,
     []
    ],
    [
-    1103,
+    1520,
     [142]
    ],
    [
-    1302,
+    1814,
     [209]
    ],
    [
-    1304,
+    1816,
     [233]
    ],
    [
-    1321,
+    1846,
     [169]
    ]
   ]
@@ -1611,11 +2056,11 @@
   "where": "91(1):012809",
   "byline": [
    [
-    183,
+    246,
     [118]
    ],
    [
-    33,
+    42,
     [97]
    ]
   ]
@@ -1626,11 +2071,11 @@
   "where": "7(1):3327",
   "byline": [
    [
-    183,
+    246,
     [212]
    ],
    [
-    840,
+    1149,
     [118]
    ]
   ]
@@ -1646,11 +2091,11 @@
   "where": "49(2):291–307",
   "byline": [
    [
-    850,
+    1165,
     []
    ],
    [
-    932,
+    1271,
     []
    ]
   ]
@@ -1661,7 +2106,7 @@
   "where": "5(1):40",
   "byline": [
    [
-    121,
+    111,
     [7, 170]
    ],
    [
@@ -1686,11 +2131,11 @@
   "where": "1386–1395",
   "byline": [
    [
-    862,
+    1178,
     [90]
    ],
    [
-    47,
+    39,
     [90]
    ]
   ]
@@ -1726,11 +2171,11 @@
   "where": "23(3):311–323",
   "byline": [
    [
-    893,
+    1219,
     [232]
    ],
    [
-    1023,
+    1393,
     [111]
    ]
   ]
@@ -1741,11 +2186,11 @@
   "where": "110(52):20935–20940",
   "byline": [
    [
-    20,
+    25,
     [113, 74]
    ],
    [
-    6,
+    7,
     [12]
    ],
    [
@@ -1753,19 +2198,19 @@
     [1]
    ],
    [
-    59,
+    81,
     [1]
    ],
    [
-    9,
+    10,
     [1]
    ],
    [
-    12,
+    13,
     [110, 5]
    ],
    [
-    67,
+    90,
     [113, 12]
    ]
   ]
@@ -1791,15 +2236,15 @@
   "where": "1(2):76–90",
   "byline": [
    [
-    50,
+    58,
     [145]
    ],
    [
-    56,
+    72,
     [14]
    ],
    [
-    97,
+    95,
     [36]
    ]
   ]
@@ -1810,7 +2255,7 @@
   "where": "80(5):056117",
   "byline": [
    [
-    27,
+    33,
     [37, 227]
    ],
    [
@@ -1825,7 +2270,7 @@
   "where": "11(3):033015",
   "byline": [
    [
-    27,
+    33,
     [37]
    ],
    [
@@ -1833,7 +2278,7 @@
     [37]
    ],
    [
-    185,
+    249,
     [164]
    ]
   ]
@@ -1849,7 +2294,7 @@
   "where": "84(6):066122",
   "byline": [
    [
-    27,
+    33,
     [37, 227]
    ],
    [
@@ -1864,7 +2309,7 @@
   "where": "2(1):336",
   "byline": [
    [
-    27,
+    33,
     [37, 227]
    ],
    [
@@ -1879,15 +2324,15 @@
   "where": "90(1):012805",
   "byline": [
    [
-    80,
+    78,
     [10]
    ],
    [
-    18,
+    23,
     [42, 12]
    ],
    [
-    333,
+    432,
     [42]
    ]
   ]
@@ -1908,15 +2353,15 @@
   "where": "12(1):93–115",
   "byline": [
    [
-    193,
+    258,
     [5, 73]
    ],
    [
-    270,
+    353,
     [5, 73]
    ],
    [
-    260,
+    336,
     [5, 73]
    ]
   ]
@@ -1927,11 +2372,11 @@
   "where": "16(1):3315–3342",
   "byline": [
    [
-    355,
+    261,
     [31]
    ],
    [
-    16,
+    11,
     [7]
    ]
   ]
@@ -1942,11 +2387,11 @@
   "where": "4(1):122",
   "byline": [
    [
-    903,
+    1230,
     [199]
    ],
    [
-    1303,
+    1815,
     [218, 132]
    ]
   ]
@@ -1962,15 +2407,15 @@
   "where": "9(1):5233",
   "byline": [
    [
-    65,
+    66,
     [18]
    ],
    [
-    450,
+    598,
     [18]
    ],
    [
-    304,
+    396,
     [18]
    ]
   ]
@@ -1981,19 +2426,19 @@
   "where": "6(1):29–123",
   "byline": [
    [
-    39,
+    8,
     [4]
    ],
    [
-    192,
+    257,
     [45]
    ],
    [
-    292,
+    381,
     [45]
    ],
    [
-    201,
+    268,
     [4]
    ]
   ]
@@ -2009,11 +2454,11 @@
   "where": "1(1):49–80",
   "byline": [
    [
-    951,
+    1296,
     [10]
    ],
    [
-    454,
+    610,
     [10]
    ]
   ]
@@ -2024,19 +2469,19 @@
   "where": "2008(10):P10008",
   "byline": [
    [
-    546,
+    356,
     [14]
    ],
    [
-    753,
+    1028,
     [14, 29]
    ],
    [
-    50,
+    58,
     [14, 36]
    ],
    [
-    906,
+    1235,
     [14]
    ]
   ]
@@ -2047,15 +2492,15 @@
   "where": "76(3):036106",
   "byline": [
    [
-    1101,
+    1518,
     [25]
    ],
    [
-    153,
+    201,
     [25]
    ],
    [
-    888,
+    1213,
     [25]
    ]
   ]
@@ -2099,19 +2544,19 @@
   "where": "60:12–31",
   "byline": [
    [
-    373,
+    491,
     [64]
    ],
    [
-    1025,
+    1397,
     [64]
    ],
    [
-    704,
+    966,
     [64]
    ],
    [
-    330,
+    429,
     [64]
    ]
   ]
@@ -2140,7 +2585,7 @@
   "where": "577–584",
   "byline": [
    [
-    204,
+    271,
     [11]
    ]
   ]
@@ -2151,7 +2596,7 @@
   "where": "98(5):873–895",
   "byline": [
    [
-    204,
+    271,
     [11]
    ]
   ]
@@ -2167,23 +2612,23 @@
   "where": "328(5980):876–878",
   "byline": [
    [
-    133,
+    173,
     [70]
    ],
    [
-    1117,
+    1540,
     [70, 220]
    ],
    [
-    964,
+    1317,
     [70]
    ],
    [
-    60,
+    82,
     [43]
    ],
    [
-    1053,
+    1443,
     [10]
    ]
   ]
@@ -2194,11 +2639,11 @@
   "where": "22(8):888–905",
   "byline": [
    [
-    229,
+    182,
     [2]
    ],
    [
-    970,
+    1324,
     [1]
    ]
   ]
@@ -2213,7 +2658,7 @@
     [7, 12]
    ],
    [
-    313,
+    410,
     [12, 15]
    ]
   ]
@@ -2266,7 +2711,7 @@
     [7]
    ],
    [
-    359,
+    263,
     [7]
    ]
   ]
@@ -2313,7 +2758,7 @@
     [7, 12]
    ],
    [
-    18,
+    23,
     [12, 42]
    ]
   ]
@@ -2328,7 +2773,7 @@
     [7, 43]
    ],
    [
-    404,
+    528,
     [43]
    ]
   ]
@@ -2343,11 +2788,11 @@
     [7]
    ],
    [
-    279,
+    215,
     [7]
    ],
    [
-    460,
+    325,
     [7]
    ]
   ]
@@ -2358,15 +2803,15 @@
   "where": "14:849–856",
   "byline": [
    [
-    1038,
+    501,
     [1]
    ],
    [
-    835,
+    245,
     [1]
    ],
    [
-    1296,
+    1807,
     [53]
    ]
   ]
@@ -2392,11 +2837,11 @@
   "where": "96(455):1077–1087",
   "byline": [
    [
-    382,
+    504,
     [123]
    ],
    [
-    231,
+    303,
     [194, 262]
    ]
   ]
@@ -2417,15 +2862,15 @@
   "where": "6(4):e18961",
   "byline": [
    [
-    27,
+    33,
     [37, 227]
    ],
    [
-    43,
+    51,
     [186, 28]
    ],
    [
-    222,
+    293,
     [37, 240, 280]
    ],
    [
@@ -2450,19 +2895,19 @@
   "where": "435(7043):814–818",
   "byline": [
    [
-    213,
+    281,
     [55, 21]
    ],
    [
-    295,
+    385,
     [21]
    ],
    [
-    688,
+    940,
     [55]
    ],
    [
-    447,
+    594,
     [55, 21]
    ]
   ]
@@ -2483,15 +2928,15 @@
   "where": "3(5):e1602548",
   "byline": [
    [
-    135,
+    176,
     [14, 145]
    ],
    [
-    80,
+    78,
     [12]
    ],
    [
-    18,
+    23,
     [12, 42]
    ]
   ]
@@ -2665,7 +3110,7 @@
     [166]
    ],
    [
-    121,
+    111,
     [140]
    ]
   ]
@@ -2701,15 +3146,15 @@
   "where": "11(3):430–452",
   "byline": [
    [
-    1087,
+    1498,
     [25]
    ],
    [
-    230,
+    301,
     [158]
    ],
    [
-    935,
+    1276,
     [25]
    ]
   ]
@@ -2725,23 +3170,23 @@
   "where": "101(9):2658–2663",
   "byline": [
    [
-    43,
+    51,
     [274]
    ],
    [
-    588,
+    795,
     [92, 120]
    ],
    [
-    589,
+    797,
     [116]
    ],
    [
-    950,
+    1295,
     [92, 120]
    ],
    [
-    1064,
+    1466,
     [116]
    ]
   ]
@@ -2757,7 +3202,7 @@
   "where": "66(336):846–850",
   "byline": [
    [
-    1106,
+    1524,
     [3]
    ]
   ]
@@ -2768,11 +3213,11 @@
   "where": "93(21):218701",
   "byline": [
    [
-    62,
+    84,
     [83, 98]
    ],
    [
-    102,
+    139,
     [83, 98]
    ]
   ]
@@ -2783,11 +3228,11 @@
   "where": "74(1):016110",
   "byline": [
    [
-    62,
+    84,
     [98]
    ],
    [
-    102,
+    139,
     [98]
    ]
   ]
@@ -2818,15 +3263,15 @@
   "where": "96(3):032310",
   "byline": [
    [
-    225,
+    295,
     [7]
    ],
    [
-    279,
+    215,
     [7]
    ],
    [
-    404,
+    528,
     [43]
    ],
    [
@@ -2841,7 +3286,7 @@
   "where": "101(5):052306",
   "byline": [
    [
-    225,
+    295,
     [12, 7]
    ],
    [
@@ -2856,19 +3301,19 @@
   "where": "74(1):167–190",
   "byline": [
    [
-    1127,
+    1551,
     [43, 69]
    ],
    [
-    60,
+    82,
     [43]
    ],
    [
-    700,
+    961,
     [8]
    ],
    [
-    133,
+    173,
     [70]
    ]
   ]
@@ -2879,11 +3324,11 @@
   "where": "80(1):016109",
   "byline": [
    [
-    408,
+    536,
     [106]
    ],
    [
-    383,
+    505,
     [106]
    ]
   ]
@@ -2899,11 +3344,11 @@
   "where": "104(18):7327–7331",
   "byline": [
    [
-    33,
+    42,
     [11]
    ],
    [
-    99,
+    134,
     [11]
    ]
   ]
@@ -2914,11 +3359,11 @@
   "where": "105(4):1118–1123",
   "byline": [
    [
-    33,
+    42,
     [11]
    ],
    [
-    99,
+    134,
     [11, 12]
    ]
   ]
@@ -2929,15 +3374,15 @@
   "where": "178(1):13–23",
   "byline": [
    [
-    33,
+    42,
     [97]
    ],
    [
-    502,
+    676,
     [97]
    ],
    [
-    99,
+    134,
     [11]
    ]
   ]
@@ -2948,11 +3393,11 @@
   "where": "6(4):e18209",
   "byline": [
    [
-    33,
+    42,
     [97]
    ],
    [
-    99,
+    134,
     [11, 12]
    ]
   ]
@@ -2968,15 +3413,15 @@
   "where": "27:406–414",
   "byline": [
    [
-    411,
+    540,
     [5, 29, 74]
    ],
    [
-    20,
+    25,
     [5, 29, 74, 113]
    ],
    [
-    12,
+    13,
     [110, 5]
    ]
   ]
@@ -2987,19 +3432,19 @@
   "where": "104(39):15224–15229",
   "byline": [
    [
-    140,
+    120,
     [28]
    ],
    [
-    116,
+    110,
     [28]
    ],
    [
-    1019,
+    1388,
     [28]
    ],
    [
-    154,
+    202,
     [28]
    ]
   ]
@@ -3010,15 +3455,15 @@
   "where": "86(2):026112",
   "byline": [
    [
-    63,
+    62,
     [36]
    ],
    [
-    50,
+    58,
     [145]
    ],
    [
-    97,
+    95,
     [36]
    ]
   ]
@@ -3059,11 +3504,11 @@
   "where": "14(1):75–100",
   "byline": [
    [
-    231,
+    303,
     [262]
    ],
    [
-    382,
+    504,
     [123]
    ]
   ]
@@ -3079,11 +3524,11 @@
   "where": "42(1):1–26",
   "byline": [
    [
-    53,
+    64,
     [13]
    ],
    [
-    145,
+    123,
     [150]
    ]
   ]
@@ -3094,11 +3539,11 @@
   "where": "3:583–617",
   "byline": [
    [
-    1201,
+    1671,
     [30]
    ],
    [
-    731,
+    996,
     [30]
    ]
   ]
@@ -3114,19 +3559,19 @@
   "where": "99(4):042301",
   "byline": [
    [
-    1212,
+    1690,
     [17]
    ],
    [
-    481,
+    650,
     [82]
    ],
    [
-    1221,
+    1707,
     [82]
    ],
    [
-    485,
+    654,
     [82]
    ],
    [
@@ -3161,15 +3606,15 @@
   "where": "27(12):1866–1881",
   "byline": [
    [
-    1231,
+    1719,
     [219]
    ],
    [
-    821,
+    1127,
     [124]
    ],
    [
-    1093,
+    1504,
     [124]
    ]
   ]
@@ -3180,15 +3625,15 @@
   "where": "84(1):016114",
   "byline": [
    [
-    65,
+    66,
     [14]
    ],
    [
-    300,
+    225,
     [14]
    ],
    [
-    1036,
+    1418,
     [14]
    ]
   ]
@@ -3199,15 +3644,15 @@
   "where": "3(1):2930",
   "byline": [
    [
-    65,
+    66,
     [14, 234]
    ],
    [
-    883,
+    1205,
     [231]
    ],
    [
-    300,
+    225,
     [14]
    ]
   ]
@@ -3228,11 +3673,11 @@
   "where": "13(1):2701",
   "byline": [
    [
-    65,
+    66,
     [18]
    ],
    [
-    1363,
+    1915,
     [101]
    ]
   ]
@@ -3252,7 +3697,7 @@
   "where": "30(1):121–141",
   "byline": [
    [
-    299,
+    392,
     [288]
    ]
   ]
@@ -3278,11 +3723,11 @@
   "where": "1(2):021025",
   "byline": [
    [
-    679,
+    929,
     [97]
    ],
    [
-    33,
+    42,
     [97]
    ]
   ]
@@ -3293,15 +3738,15 @@
   "where": "11:2837–2854",
   "byline": [
    [
-    1270,
+    1762,
     [96]
    ],
    [
-    676,
+    926,
     [96]
    ],
    [
-    507,
+    682,
     [95]
    ]
   ]
@@ -3312,7 +3757,7 @@
   "where": "17(4):395–416",
   "byline": [
    [
-    199,
+    266,
     [203]
    ]
   ]
@@ -3323,35 +3768,35 @@
   "where": "1266:29–40",
   "byline": [
    [
-    66,
+    89,
     [0]
    ],
    [
-    191,
+    256,
     [81]
    ],
    [
-    257,
+    334,
     [81]
    ],
    [
-    165,
+    218,
     [0]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    180,
+    240,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -3362,19 +3807,19 @@
   "where": "11(1):2",
   "byline": [
    [
-    66,
+    89,
     [0]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    165,
+    218,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -3385,11 +3830,11 @@
   "where": "10(2):191–218",
   "byline": [
    [
-    1085,
+    1496,
     [5, 104]
    ],
    [
-    354,
+    464,
     [5, 104]
    ]
   ]
@@ -3400,11 +3845,11 @@
   "where": "82(397):8–19",
   "byline": [
    [
-    1288,
+    1796,
     [26]
    ],
    [
-    1308,
+    1824,
     [206]
    ]
   ]
@@ -3415,27 +3860,27 @@
   "where": "1189:103–114",
   "byline": [
    [
-    28,
+    34,
     [0]
    ],
    [
-    693,
+    947,
     [0]
    ],
    [
-    657,
+    895,
     [0]
    ],
    [
-    66,
+    89,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -3446,23 +3891,23 @@
   "where": "3(1):289–314",
   "byline": [
    [
-    452,
+    606,
     [0]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    349,
+    454,
     [210]
    ],
    [
-    17,
+    22,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ]
   ]
@@ -3473,15 +3918,15 @@
   "where": "81(4):730–780",
   "byline": [
    [
-    454,
+    610,
     [10]
    ],
    [
-    552,
+    744,
     [32]
    ],
    [
-    563,
+    756,
     [10]
    ]
   ]
@@ -3502,11 +3947,11 @@
   "where": "1170–1175",
   "byline": [
    [
-    252,
+    324,
     [4]
    ],
    [
-    39,
+    8,
     [4]
    ]
   ]
@@ -3517,11 +3962,11 @@
   "where": "42(1):181–213",
   "byline": [
    [
-    252,
+    324,
     [4]
    ],
    [
-    39,
+    8,
     [4]
    ]
   ]
@@ -3557,11 +4002,11 @@
   "where": "111(51):18144–18149",
   "byline": [
    [
-    67,
+    90,
     [12]
    ],
    [
-    6,
+    7,
     [12]
    ]
   ]
@@ -3572,11 +4017,11 @@
   "where": "91(3):032803",
   "byline": [
    [
-    465,
+    330,
     [7]
    ],
    [
-    982,
+    490,
     [7]
    ],
    [
@@ -3606,7 +4051,7 @@
   "where": "2(4):043271",
   "byline": [
    [
-    1347,
+    1887,
     [137, 132]
    ],
    [
@@ -3630,39 +4075,595 @@
   "venue": "International Conference on Machine Learning",
   "where": "28:396–404"
  },
- "lean4-netsci-graph-theory/abboud2021": {
-  "authors": ["Amir Abboud", "Robert Krauthgamer", "Ohad Trabelsi"],
-  "venue": "Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing",
-  "where": "1725–1737"
+ "lean4-netsci-connectivity/alon2000": {
+  "authors": ["Noga Alon", "András Gyárfás", "Miklós Ruszinkó"],
+  "venue": "Journal of Graph Theory",
+  "where": "35(3):161–172"
  },
- "lean4-netsci-graph-theory/alba1973": {
+ "lean4-netsci-connectivity/arulselvan2009": {
+  "authors": ["Ashwin Arulselvan", "Clayton W. Commander", "Lily Elefteriadou", "Panos M. Pardalos"],
+  "venue": "Computers & Operations Research",
+  "where": "36(7):2193–2200"
+ },
+ "lean4-netsci-connectivity/bergamini2018": {
+  "authors": ["Elisabetta Bergamini", "Pierluigi Crescenzi", "Gianlorenzo D'Angelo", "Henning Meyerhenke", "Lorenzo Severini", "Yllka Velaj"],
+  "venue": "ACM Journal of Experimental Algorithmics",
+  "where": "23:1–32"
+ },
+ "lean4-netsci-connectivity/borgatti2006": {
+  "authors": ["Stephen P. Borgatti"],
+  "venue": "Computational and Mathematical Organization Theory",
+  "where": "12(1):21–34"
+ },
+ "lean4-netsci-connectivity/braunstein2016": {
+  "authors": ["Alfredo Braunstein", "Luca Dall'Asta", "Guilhem Semerjian", "Lenka Zdeborová"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "113(44):12368–12373"
+ },
+ "lean4-netsci-connectivity/byrka2020": {
+  "authors": ["Jarosław Byrka", "Fabrizio Grandoni", "Afrouz Jabal Ameli"],
+  "venue": "Proceedings of the 52nd Annual ACM SIGACT Symposium on Theory of Computing",
+  "where": "815–825"
+ },
+ "lean4-netsci-connectivity/cen2022": {
+  "authors": ["Ruoxu Cen", "Jason Li", "Debmalya Panigrahi"],
+  "venue": "Proceedings of the 2022 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)",
+  "where": "3237–3252"
+ },
+ "lean4-netsci-connectivity/chen2016-immunization": {
+  "authors": ["Chen Chen", "Hanghang Tong", "B. Aditya Prakash", "Charalampos E. Tsourakakis", "Tina Eliassi-Rad", "Christos Faloutsos", "Duen Horng Chau"],
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "where": "28(1):113–126"
+ },
+ "lean4-netsci-connectivity/chen2018-network": {
+  "authors": ["Chen Chen", "Ruiyue Peng", "Lei Ying", "Hanghang Tong"],
+  "venue": "Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "where": "1167–1176"
+ },
+ "lean4-netsci-connectivity/crescenzi2016": {
+  "authors": ["Pierluigi Crescenzi", "Gianlorenzo D'Angelo", "Lorenzo Severini", "Yllka Velaj"],
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "where": "11(1):9:1–9:32"
+ },
+ "lean4-netsci-connectivity/demaine2010": {
+  "authors": ["Erik D. Demaine", "Morteza Zadimoghaddam"],
+  "venue": "Algorithm Theory - SWAT 2010 (Lecture Notes in Computer Science)",
+  "where": "6139:420–431"
+ },
+ "lean4-netsci-connectivity/di-summa2011": {
+  "authors": ["Marco Di Summa", "Andrea Grosso", "Marco Locatelli"],
+  "venue": "Computers & Operations Research",
+  "where": "38(12):1766–1774"
+ },
+ "lean4-netsci-connectivity/ellens2011": {
+  "authors": ["Wendy Ellens", "Flora M. Spieksma", "Piet Van Mieghem", "Almerima Jamakovic", "Robert E. Kooij"],
+  "venue": "Linear Algebra and its Applications",
+  "where": "435(10):2491–2506"
+ },
+ "lean4-netsci-connectivity/eswaran1976": {
+  "authors": ["Kapali P. Eswaran", "Robert Endre Tarjan"],
+  "venue": "SIAM Journal on Computing",
+  "where": "5(4):653–665"
+ },
+ "lean4-netsci-connectivity/frank1992": {
+  "authors": ["András Frank"],
+  "venue": "SIAM Journal on Discrete Mathematics",
+  "where": "5(1):25–53"
+ },
+ "lean4-netsci-connectivity/frank1995": {
+  "authors": ["András Frank", "Tibor Jordán"],
+  "venue": "Journal of Combinatorial Theory, Series B",
+  "where": "65(1):73–110"
+ },
+ "lean4-netsci-connectivity/ghosh2006": {
+  "authors": ["Arpita Ghosh", "Stephen Boyd"],
+  "venue": "Proceedings of the 45th IEEE Conference on Decision and Control",
+  "where": "6605–6611"
+ },
+ "lean4-netsci-connectivity/ghosh2008": {
+  "authors": ["Arpita Ghosh", "Stephen Boyd", "Amin Saberi"],
+  "venue": "SIAM Review",
+  "where": "50(1):37–66"
+ },
+ "lean4-netsci-connectivity/goring2008": {
+  "authors": ["Frank Göring", "Christoph Helmberg", "Markus Wappler"],
+  "venue": "SIAM Journal on Optimization",
+  "where": "19(1):472–501"
+ },
+ "lean4-netsci-connectivity/jackson2005": {
+  "authors": ["Bill Jackson", "Tibor Jordán"],
+  "venue": "Journal of Combinatorial Theory, Series B",
+  "where": "94(1):31–77"
+ },
+ "lean4-netsci-connectivity/janson2008-dismantling": {
+  "authors": ["Svante Janson", "Andrew Thomason"],
+  "venue": "Combinatorics, Probability and Computing",
+  "where": "17(2):259–264"
+ },
+ "lean4-netsci-connectivity/khuller1993": {
+  "authors": ["Samir Khuller", "Ramakrishna Thurimella"],
+  "venue": "Journal of Algorithms",
+  "where": "14(2):214–225"
+ },
+ "lean4-netsci-connectivity/khuller1994": {
+  "authors": ["Samir Khuller", "Uzi Vishkin"],
+  "venue": "Journal of the ACM",
+  "where": "41(2):214–235"
+ },
+ "lean4-netsci-connectivity/kolla2010": {
+  "authors": ["Alexandra Kolla", "Yury Makarychev", "Amin Saberi", "Shang-Hua Teng"],
+  "venue": "Proceedings of the forty-second ACM symposium on Theory of computing",
+  "where": "57–66"
+ },
+ "lean4-netsci-connectivity/kolokolnikov2015": {
+  "authors": ["Theodore Kolokolnikov"],
+  "venue": "Linear Algebra and its Applications",
+  "where": "471:122–140"
+ },
+ "lean4-netsci-connectivity/li2020-spanning-trees": {
+  "authors": ["Huan Li", "Stacy Patterson", "Yuhao Yi", "Zhongzhi Zhang"],
+  "venue": "IEEE Transactions on Information Theory",
+  "where": "66(2):1248–1260"
+ },
+ "lean4-netsci-connectivity/milanese2010": {
+  "authors": ["Attilio Milanese", "Jie Sun", "Takashi Nishikawa"],
+  "venue": "Physical Review E",
+  "where": "81(4):046112"
+ },
+ "lean4-netsci-connectivity/morone2015": {
+  "authors": ["Flaviano Morone", "Hernán A. Makse"],
+  "venue": "Nature",
+  "where": "524(7563):65–68"
+ },
+ "lean4-netsci-connectivity/mosk-aoyama2008": {
+  "authors": ["Damon Mosk-Aoyama"],
+  "venue": "Operations Research Letters",
+  "where": "36(6):677–679"
+ },
+ "lean4-netsci-connectivity/olesker-taylor2024": {
+  "authors": ["Sam Olesker-Taylor", "Luca Zanetti"],
+  "venue": "Probability Theory and Related Fields",
+  "where": "188(3-4):1017–1062"
+ },
+ "lean4-netsci-connectivity/summers2015": {
+  "authors": ["Tyler Summers", "Iman Shames", "John Lygeros", "Florian Dörfler"],
+  "venue": "2015 European Control Conference (ECC)",
+  "where": "575–580"
+ },
+ "lean4-netsci-connectivity/sun2006": {
+  "authors": ["Jun Sun", "Stephen Boyd", "Lin Xiao", "Persi Diaconis"],
+  "venue": "SIAM Review",
+  "where": "48(4):681–699"
+ },
+ "lean4-netsci-connectivity/tong2010": {
+  "authors": ["Hanghang Tong", "B. Aditya Prakash", "Charalampos Tsourakakis", "Tina Eliassi-Rad", "Christos Faloutsos", "Duen Horng Chau"],
+  "venue": "2010 IEEE International Conference on Data Mining",
+  "where": "1091–1096"
+ },
+ "lean4-netsci-connectivity/tong2012": {
+  "authors": ["Hanghang Tong", "B. Aditya Prakash", "Tina Eliassi-Rad", "Michalis Faloutsos", "Christos Faloutsos"],
+  "venue": "Proceedings of the 21st ACM international conference on Information and knowledge management",
+  "where": "245–254"
+ },
+ "lean4-netsci-connectivity/traub2022": {
+  "authors": ["Vera Traub", "Rico Zenklusen"],
+  "venue": "2021 IEEE 62nd Annual Symposium on Foundations of Computer Science (FOCS)",
+  "where": "1–12"
+ },
+ "lean4-netsci-connectivity/traub2023": {
+  "authors": ["Vera Traub", "Rico Zenklusen"],
+  "venue": "Proceedings of the 55th Annual ACM Symposium on Theory of Computing",
+  "where": "1820–1833"
+ },
+ "lean4-netsci-connectivity/van-mieghem2011": {
+  "authors": ["Piet Van Mieghem", "Dragan Stevanović", "Fernando Kuipers", "Cong Li", "Ruud van de Bovenkamp", "Daijie Liu", "Huijuan Wang"],
+  "venue": "Physical Review E",
+  "where": "84(1):016101"
+ },
+ "lean4-netsci-connectivity/vegh2011": {
+  "authors": ["László A. Végh"],
+  "venue": "SIAM Journal on Discrete Mathematics",
+  "where": "25(2):695–718"
+ },
+ "lean4-netsci-connectivity/wu2011": {
+  "authors": ["Jun Wu", "Mauricio Barahona", "Yue-Jin Tan", "Hong-Zhong Deng"],
+  "venue": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
+  "where": "41(6):1244–1252"
+ },
+ "lean4-netsci-dense-subgraphs/alba1973": {
   "authors": ["Richard D. Alba"],
   "venue": "The Journal of Mathematical Sociology",
   "where": "3(1):113–126",
   "byline": [
    [
-    480,
+    648,
     [20]
    ]
   ]
  },
- "lean4-netsci-graph-theory/amanatidis2015": {
-  "authors": ["Georgios Amanatidis", "Bradley Green", "Milena Mihail"]
- },
- "lean4-netsci-graph-theory/andersen2009-dense": {
+ "lean4-netsci-dense-subgraphs/andersen2009-dense": {
   "authors": ["Reid Andersen", "Kumar Chellapilla"],
   "venue": "Algorithms and Models for the Web-Graph (Lecture Notes in Computer Science)",
   "where": "5427:25–37",
   "byline": [
    [
-    70,
+    94,
     [9]
    ],
    [
-    603,
+    815,
     [9]
    ]
   ]
+ },
+ "lean4-netsci-dense-subgraphs/asahiro2002": {
+  "authors": ["Yuichi Asahiro", "Refael Hassin", "Kazuo Iwama"],
+  "venue": "Discrete Applied Mathematics",
+  "where": "121(1-3):15–26"
+ },
+ "lean4-netsci-dense-subgraphs/bahmani2012": {
+  "authors": ["Bahman Bahmani", "Ravi Kumar", "Sergei Vassilvitskii"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "5(5):454–465",
+  "byline": [
+   [
+    344,
+    [4]
+   ],
+   [
+    160,
+    [45]
+   ],
+   [
+    1750,
+    [45]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/batagelj2003": {
+  "authors": ["Vladimir Batagelj", "Matjaž Zaveršnik"],
+  "byline": [
+   [
+    347,
+    [101, 117]
+   ],
+   [
+    1876,
+    [101, 117]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/bhaskara2010": {
+  "authors": ["Aditya Bhaskara", "Moses Charikar", "Eden Chlamtáč", "Uriel Feige", "Aravindan Vijayaraghavan"],
+  "venue": "Proceedings of the forty-second ACM symposium on Theory of computing",
+  "where": "201–210"
+ },
+ "lean4-netsci-dense-subgraphs/bhattacharya2015": {
+  "authors": ["Sayan Bhattacharya", "Monika Henzinger", "Danupon Nanongkai", "Charalampos E. Tsourakakis"],
+  "venue": "Proceedings of the forty-seventh annual ACM symposium on Theory of Computing",
+  "where": "173–182"
+ },
+ "lean4-netsci-dense-subgraphs/bonchi2021": {
+  "authors": ["Francesco Bonchi", "David García-Soriano", "Atsushi Miyauchi", "Charalampos E. Tsourakakis"],
+  "venue": "Discrete Applied Mathematics",
+  "where": "305:34–47"
+ },
+ "lean4-netsci-dense-subgraphs/boob2020": {
+  "authors": ["Digvijay Boob", "Yu Gao", "Richard Peng", "Saurabh Sawlani", "Charalampos E. Tsourakakis", "Di Wang", "Junxing Wang"],
+  "venue": "Proceedings of The Web Conference 2020",
+  "where": "573–583",
+  "byline": [
+   [
+    743,
+    [16]
+   ],
+   [
+    983,
+    [16]
+   ],
+   [
+    284,
+    [16]
+   ],
+   [
+    545,
+    [16]
+   ],
+   [
+    17,
+    [47]
+   ],
+   [
+    193,
+    [80]
+   ],
+   [
+    601,
+    [2]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/chandrasekaran2024": {
+  "authors": ["Karthekeyan Chandrasekaran", "Chandra Chekuri", "Manuel R. Torres", "Weihao Zhu"],
+  "venue": "Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (Leibniz International Proceedings in Informatics)",
+  "where": "317:9:1–9:21"
+ },
+ "lean4-netsci-dense-subgraphs/charikar2000": {
+  "authors": ["Moses Charikar"],
+  "venue": "Approximation Algorithms for Combinatorial Optimization (Lecture Notes in Computer Science)",
+  "where": "1913:84–95",
+  "byline": [
+   [
+    99,
+    [4]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/chekuri2022": {
+  "authors": ["Chandra Chekuri", "Kent Quanrud", "Manuel R. Torres"],
+  "venue": "Proceedings of the 2022 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)",
+  "where": "1531–1555",
+  "byline": [
+   [
+    101,
+    [0]
+   ],
+   [
+    291,
+    [90]
+   ],
+   [
+    580,
+    [0]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/danisch2017": {
+  "authors": ["Maximilien Danisch", "T.-H. Hubert Chan", "Mauro Sozio"],
+  "venue": "Proceedings of the 26th International Conference on World Wide Web",
+  "where": "233–242",
+  "byline": [
+   [
+    875,
+    [134, 44]
+   ],
+   [
+    804,
+    [140]
+   ],
+   [
+    563,
+    [134, 44]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/eppstein2010": {
+  "authors": ["David Eppstein", "Maarten Löffler", "Darren Strash"],
+  "venue": "Algorithms and Computation (Lecture Notes in Computer Science)",
+  "where": "6506:403–414"
+ },
+ "lean4-netsci-dense-subgraphs/fang2019": {
+  "authors": ["Yixiang Fang", "Kaiqiang Yu", "Reynold Cheng", "Laks V. S. Lakshmanan", "Xuemin Lin"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "12(11):1719–1732"
+ },
+ "lean4-netsci-dense-subgraphs/feige2001-dense": {
+  "authors": ["Uriel Feige", "David Peleg", "Guy Kortsarz"],
+  "venue": "Algorithmica",
+  "where": "29(3):410–421"
+ },
+ "lean4-netsci-dense-subgraphs/goldberg1984": {
+  "authors": ["A. V. Goldberg"],
+  "venue": "Technical Report UCB/CSD 84/171",
+  "byline": [
+   [
+    411,
+    [1]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/harb2022": {
+  "authors": ["Elfarouk Harb", "Kent Quanrud", "Chandra Chekuri"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:26966–26979",
+  "byline": [
+   [
+    240,
+    [0]
+   ],
+   [
+    291,
+    [90]
+   ],
+   [
+    101,
+    [0]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/kawase2018": {
+  "authors": ["Yasushi Kawase", "Atsushi Miyauchi"],
+  "venue": "Algorithmica",
+  "where": "80(12):3461–3480"
+ },
+ "lean4-netsci-dense-subgraphs/khuller2009": {
+  "authors": ["Samir Khuller", "Barna Saha"],
+  "venue": "Automata, Languages and Programming (Lecture Notes in Computer Science)",
+  "where": "5555:597–608",
+  "byline": [
+   [
+    250,
+    [143]
+   ],
+   [
+    541,
+    [143]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/lanciano2024": {
+  "authors": ["Tommaso Lanciano", "Atsushi Miyauchi", "Adriano Fazzone", "Francesco Bonchi"],
+  "venue": "ACM Computing Surveys",
+  "where": "56(8):208:1–208:40",
+  "byline": [
+   [
+    1224,
+    [57, 92]
+   ],
+   [
+    118,
+    [48]
+   ],
+   [
+    942,
+    [48]
+   ],
+   [
+    70,
+    [48]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/luce1949": {
+  "authors": ["R. Duncan Luce", "Albert D. Perry"],
+  "venue": "Psychometrika",
+  "where": "14(1):95–116",
+  "byline": [
+   [
+    484,
+    [3]
+   ],
+   [
+    1484,
+    [3]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/luce1950": {
+  "authors": ["R. Duncan Luce"],
+  "venue": "Psychometrika",
+  "where": "15(2):169–190",
+  "byline": [
+   [
+    484,
+    [3]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/manurangsi2017": {
+  "authors": ["Pasin Manurangsi"],
+  "venue": "Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing",
+  "where": "954–961"
+ },
+ "lean4-netsci-dense-subgraphs/matula1983": {
+  "authors": ["David W. Matula", "Leland L. Beck"],
+  "venue": "Journal of the ACM",
+  "where": "30(3):417–427",
+  "byline": [
+   [
+    1345,
+    [239]
+   ],
+   [
+    707,
+    [236]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/mcgregor2015": {
+  "authors": ["Andrew McGregor", "David Tench", "Sofya Vorotnikova", "Hoa T. Vu"],
+  "venue": "Mathematical Foundations of Computer Science 2015 (Lecture Notes in Computer Science)",
+  "where": "9235:472–482"
+ },
+ "lean4-netsci-dense-subgraphs/miyauchi2018": {
+  "authors": ["Atsushi Miyauchi", "Akiko Takeda"],
+  "venue": "2018 IEEE International Conference on Data Mining (ICDM)",
+  "where": "1188–1193"
+ },
+ "lean4-netsci-dense-subgraphs/mokken1979": {
+  "authors": ["Robert J. Mokken"],
+  "venue": "Quality & Quantity",
+  "where": "13(2):161–173"
+ },
+ "lean4-netsci-dense-subgraphs/qin2015": {
+  "authors": ["Lu Qin", "Rong-Hua Li", "Lijun Chang", "Chengqi Zhang"],
+  "venue": "Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "965–974"
+ },
+ "lean4-netsci-dense-subgraphs/sariyuce2015": {
+  "authors": ["Ahmet Erdem Sarıyüce", "C. Seshadhri", "Ali Pinar", "Ümit V. Çatalyürek"],
+  "venue": "Proceedings of the 24th International Conference on World Wide Web",
+  "where": "927–937"
+ },
+ "lean4-netsci-dense-subgraphs/sawlani2020": {
+  "authors": ["Saurabh Sawlani", "Junxing Wang"],
+  "venue": "Proceedings of the 52nd Annual ACM SIGACT Symposium on Theory of Computing",
+  "where": "181–193"
+ },
+ "lean4-netsci-dense-subgraphs/seidman1978": {
+  "authors": ["Stephen B. Seidman", "Brian L. Foster"],
+  "venue": "The Journal of Mathematical Sociology",
+  "where": "6(1):139–154",
+  "byline": [
+   [
+    551,
+    [114]
+   ],
+   [
+    960,
+    [161]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/seidman1983": {
+  "authors": ["Stephen B. Seidman"],
+  "venue": "Social Networks",
+  "where": "5(3):269–287",
+  "byline": [
+   [
+    551,
+    [114]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/tatti2019": {
+  "authors": ["Nikolaj Tatti"],
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "where": "13(5):54:1–54:29",
+  "byline": [
+   [
+    1698,
+    [54, 51, 52]
+   ]
+  ]
+ },
+ "lean4-netsci-dense-subgraphs/tsourakakis2013": {
+  "authors": ["Charalampos Tsourakakis", "Francesco Bonchi", "Aristides Gionis", "Francesco Gullo", "Maria Tsiarli"],
+  "venue": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "104–112"
+ },
+ "lean4-netsci-dense-subgraphs/tsourakakis2015": {
+  "authors": ["Charalampos Tsourakakis"],
+  "venue": "Proceedings of the 24th International Conference on World Wide Web",
+  "where": "1122–1132"
+ },
+ "lean4-netsci-dense-subgraphs/veldt2021": {
+  "authors": ["Nate Veldt", "Austin R. Benson", "Jon Kleinberg"],
+  "venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining",
+  "where": "1604–1614"
+ },
+ "lean4-netsci-dense-subgraphs/wang2012": {
+  "authors": ["Jia Wang", "James Cheng"],
+  "venue": "Proceedings of the VLDB Endowment",
+  "where": "5(9):812–823"
+ },
+ "lean4-netsci-graph-theory/abboud2021": {
+  "authors": ["Amir Abboud", "Robert Krauthgamer", "Ohad Trabelsi"],
+  "venue": "Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing",
+  "where": "1725–1737"
+ },
+ "lean4-netsci-graph-theory/amanatidis2015": {
+  "authors": ["Georgios Amanatidis", "Bradley Green", "Milena Mihail"]
  },
  "lean4-netsci-graph-theory/babai1980": {
   "authors": ["László Babai", "Paul Erdős", "Stanley M. Selkow"],
@@ -3674,77 +4675,10 @@
   "venue": "Proceedings of the forty-eighth annual ACM symposium on Theory of Computing",
   "where": "684–697"
  },
- "lean4-netsci-graph-theory/bahmani2012": {
-  "authors": ["Bahman Bahmani", "Ravi Kumar", "Sergei Vassilvitskii"],
-  "venue": "Proceedings of the VLDB Endowment",
-  "where": "5(5):454–465",
-  "byline": [
-   [
-    506,
-    [4]
-   ],
-   [
-    190,
-    [45]
-   ],
-   [
-    1259,
-    [45]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/batagelj2003": {
-  "authors": ["Vladimir Batagelj", "Matjaž Zaveršnik"],
-  "byline": [
-   [
-    268,
-    [101, 117]
-   ],
-   [
-    1340,
-    [101, 117]
-   ]
-  ]
- },
  "lean4-netsci-graph-theory/bhatt1984": {
   "authors": ["Sandeep N. Bhatt", "F. Thomson Leighton"],
   "venue": "Journal of Computer and System Sciences",
   "where": "28(2):300–343"
- },
- "lean4-netsci-graph-theory/boob2020": {
-  "authors": ["Digvijay Boob", "Yu Gao", "Richard Peng", "Saurabh Sawlani", "Charalampos E. Tsourakakis", "Di Wang", "Junxing Wang"],
-  "venue": "Proceedings of The Web Conference 2020",
-  "where": "573–583",
-  "byline": [
-   [
-    551,
-    [16]
-   ],
-   [
-    721,
-    [16]
-   ],
-   [
-    216,
-    [16]
-   ],
-   [
-    1149,
-    [16]
-   ],
-   [
-    147,
-    [47]
-   ],
-   [
-    149,
-    [80]
-   ],
-   [
-    1279,
-    [2]
-   ]
-  ]
  },
  "lean4-netsci-graph-theory/borchardt1860": {
   "authors": ["Carl Wilhelm Borchardt"],
@@ -3767,19 +4701,8 @@
   "where": "3(3):319–329",
   "byline": [
    [
-    593,
+    800,
     [249]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/charikar2000": {
-  "authors": ["Moses Charikar"],
-  "venue": "Approximation Algorithms for Combinatorial Optimization (Lecture Notes in Computer Science)",
-  "where": "1913:84–95",
-  "byline": [
-   [
-    103,
-    [4]
    ]
   ]
  },
@@ -3787,25 +4710,6 @@
   "authors": ["Chandra Chekuri", "Kent Quanrud", "Chao Xu"],
   "venue": "SIAM Journal on Discrete Mathematics",
   "where": "34(2):1334–1353"
- },
- "lean4-netsci-graph-theory/chekuri2022": {
-  "authors": ["Chandra Chekuri", "Kent Quanrud", "Manuel R. Torres"],
-  "venue": "Proceedings of the 2022 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)",
-  "where": "1531–1555",
-  "byline": [
-   [
-    104,
-    [0]
-   ],
-   [
-    221,
-    [90]
-   ],
-   [
-    1232,
-    [0]
-   ]
-  ]
  },
  "lean4-netsci-graph-theory/chen2022-flow": {
   "authors": ["Li Chen", "Rasmus Kyng", "Yang P. Liu", "Richard Peng", "Maximilian Probst Gutenberg", "Sushant Sachdeva"],
@@ -3816,25 +4720,6 @@
   "authors": ["Maria Chudnovsky", "Paul Seymour"],
   "venue": "Journal of Combinatorial Theory, Series B",
   "where": "97(3):350–357"
- },
- "lean4-netsci-graph-theory/danisch2017": {
-  "authors": ["Maximilien Danisch", "T.-H. Hubert Chan", "Mauro Sozio"],
-  "venue": "Proceedings of the 26th International Conference on World Wide Web",
-  "where": "233–242",
-  "byline": [
-   [
-    641,
-    [134, 44]
-   ],
-   [
-    595,
-    [140]
-   ],
-   [
-    429,
-    [134, 44]
-   ]
-  ]
  },
  "lean4-netsci-graph-theory/dinitz1976": {
   "authors": ["Efim A. Dinitz", "Alexander V. Karzanov", "Michael V. Lomonosov"],
@@ -3852,15 +4737,15 @@
   "where": "22(3):366–383",
   "byline": [
    [
-    10,
+    15,
     [22]
    ],
    [
-    857,
+    1172,
     [21, 55]
    ],
    [
-    11,
+    16,
     [22]
    ]
   ]
@@ -3871,19 +4756,19 @@
   "where": "24(2):P2.47",
   "byline": [
    [
-    10,
+    15,
     [22]
    ],
    [
-    774,
+    1053,
     [257]
    ],
    [
-    815,
+    1115,
     [174]
    ],
    [
-    11,
+    16,
     [22]
    ]
   ]
@@ -3894,11 +4779,11 @@
   "where": "8:399–404",
   "byline": [
    [
-    839,
+    1148,
     [91]
    ],
    [
-    706,
+    967,
     [91]
    ]
   ]
@@ -3909,7 +4794,7 @@
   "where": "50(2):259–273",
   "byline": [
    [
-    709,
+    970,
     [42]
    ]
   ]
@@ -3920,7 +4805,7 @@
   "where": "7(2):1073–1082",
   "byline": [
    [
-    711,
+    973,
     [91, 109]
    ]
   ]
@@ -3931,26 +4816,16 @@
   "where": "18(1):30–55",
   "byline": [
    [
-    715,
+    977,
     [272]
    ],
    [
-    747,
+    1020,
     [26]
    ],
    [
     87,
     [6, 46]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/goldberg1984": {
-  "authors": ["A. V. Goldberg"],
-  "venue": "Technical Report UCB/CSD 84/171",
-  "byline": [
-   [
-    314,
-    [1]
    ]
   ]
  },
@@ -3960,7 +4835,7 @@
   "where": "35(4):921–940",
   "byline": [
    [
-    314,
+    411,
     [3, 4]
    ],
    [
@@ -3975,11 +4850,11 @@
   "where": "9(4):551–570",
   "byline": [
    [
-    736,
+    1007,
     [35]
    ],
    [
-    804,
+    1098,
     [35]
    ]
   ]
@@ -3990,7 +4865,7 @@
   "where": "19(1):143–155",
   "byline": [
    [
-    317,
+    414,
     [31]
    ]
   ]
@@ -4001,27 +4876,8 @@
   "where": "10(3):496–506",
   "byline": [
    [
-    765,
+    1041,
     [28, 0]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/harb2022": {
-  "authors": ["Elfarouk Harb", "Kent Quanrud", "Chandra Chekuri"],
-  "venue": "Advances in Neural Information Processing Systems",
-  "where": "35:26966–26979",
-  "byline": [
-   [
-    180,
-    [0]
-   ],
-   [
-    221,
-    [90]
-   ],
-   [
-    104,
-    [0]
    ]
   ]
  },
@@ -4031,7 +4887,7 @@
   "where": "80(4):477–480",
   "byline": [
    [
-    778,
+    1062,
     []
    ]
   ]
@@ -4047,19 +4903,19 @@
   "where": "23(1):1.8:1–1.8:22",
   "byline": [
    [
-    78,
+    77,
     [103]
    ],
    [
-    211,
+    279,
     [103]
    ],
    [
-    84,
+    121,
     [103]
    ],
    [
-    236,
+    185,
     [184]
    ]
   ]
@@ -4070,15 +4926,15 @@
   "where": "13–22",
   "byline": [
    [
-    78,
+    77,
     [103]
    ],
    [
-    211,
+    279,
     [103]
    ],
    [
-    84,
+    121,
     [103]
    ]
   ]
@@ -4089,19 +4945,19 @@
   "where": "173:59:1–59:20",
   "byline": [
    [
-    78,
+    77,
     [103]
    ],
    [
-    211,
+    279,
     [103]
    ],
    [
-    84,
+    121,
     [103]
    ],
    [
-    236,
+    185,
     [184]
    ]
   ]
@@ -4112,15 +4968,15 @@
   "where": "49(1):1–36",
   "byline": [
    [
-    78,
+    77,
     [103]
    ],
    [
-    61,
+    83,
     [1]
    ],
    [
-    149,
+    193,
     [16]
    ]
   ]
@@ -4136,11 +4992,11 @@
   "where": "43(4):601–640",
   "byline": [
    [
-    119,
+    155,
     [3]
    ],
    [
-    1195,
+    1665,
     [173]
    ]
   ]
@@ -4151,7 +5007,7 @@
   "where": "47(1):46–76",
   "byline": [
    [
-    119,
+    155,
     [3]
    ]
   ]
@@ -4162,11 +5018,11 @@
   "where": "22(2):156–162",
   "byline": [
    [
-    341,
+    442,
     []
    ],
    [
-    1227,
+    1716,
     []
    ]
   ]
@@ -4177,11 +5033,11 @@
   "where": "66(1):4:1–4:50",
   "byline": [
    [
-    847,
+    444,
     [213]
    ],
    [
-    1223,
+    579,
     [258]
    ]
   ]
@@ -4190,21 +5046,6 @@
   "authors": ["David Kempe", "Jon Kleinberg", "Amit Kumar"],
   "venue": "Journal of Computer and System Sciences",
   "where": "64(4):820–842"
- },
- "lean4-netsci-graph-theory/khuller2009": {
-  "authors": ["Samir Khuller", "Barna Saha"],
-  "venue": "Automata, Languages and Programming (Lecture Notes in Computer Science)",
-  "where": "5555:597–608",
-  "byline": [
-   [
-    854,
-    [143]
-   ],
-   [
-    412,
-    [143]
-   ]
-  ]
  },
  "lean4-netsci-graph-theory/kim2009": {
   "authors": ["Hyunju Kim", "Zoltán Toroczkai", "Péter L. Erdős", "István Miklós", "László A. Székely"],
@@ -4217,31 +5058,8 @@
   "where": "148(12):497–508",
   "byline": [
    [
-    856,
+    1171,
     []
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/lanciano2024": {
-  "authors": ["Tommaso Lanciano", "Atsushi Miyauchi", "Adriano Fazzone", "Francesco Bonchi"],
-  "venue": "ACM Computing Surveys",
-  "where": "56(8):208:1–208:40",
-  "byline": [
-   [
-    897,
-    [57, 92]
-   ],
-   [
-    376,
-    [48]
-   ],
-   [
-    690,
-    [48]
-   ],
-   [
-    160,
-    [48]
    ]
   ]
  },
@@ -4260,47 +5078,6 @@
   "venue": "Journal of the ACM",
   "where": "72(4):1–18"
  },
- "lean4-netsci-graph-theory/luce1949": {
-  "authors": ["R. Duncan Luce", "Albert D. Perry"],
-  "venue": "Psychometrika",
-  "where": "14(1):95–116",
-  "byline": [
-   [
-    369,
-    [3]
-   ],
-   [
-    1076,
-    [3]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/luce1950": {
-  "authors": ["R. Duncan Luce"],
-  "venue": "Psychometrika",
-  "where": "15(2):169–190",
-  "byline": [
-   [
-    369,
-    [3]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/matula1983": {
-  "authors": ["David W. Matula", "Leland L. Beck"],
-  "venue": "Journal of the ACM",
-  "where": "30(3):417–427",
-  "byline": [
-   [
-    987,
-    [239]
-   ],
-   [
-    525,
-    [236]
-   ]
-  ]
- },
  "lean4-netsci-graph-theory/megiddo1974": {
   "authors": ["Nimrod Megiddo"],
   "venue": "Mathematical Programming",
@@ -4312,7 +5089,7 @@
   "where": "10:96–115",
   "byline": [
    [
-    998,
+    1361,
     []
    ]
   ]
@@ -4323,11 +5100,11 @@
   "where": "5(1):54–66",
   "byline": [
    [
-    209,
+    277,
     [121]
    ],
    [
-    331,
+    430,
     [121]
    ]
   ]
@@ -4338,11 +5115,11 @@
   "where": "7(1-6):583–596",
   "byline": [
    [
-    209,
+    277,
     [121]
    ],
    [
-    331,
+    430,
     [121]
    ]
   ]
@@ -4353,11 +5130,11 @@
   "where": "39(2):135–158",
   "byline": [
    [
-    209,
+    277,
     [121]
    ],
    [
-    842,
+    1152,
     [238]
    ]
   ]
@@ -4368,7 +5145,7 @@
   "where": "36(1):445–450",
   "byline": [
    [
-    1035,
+    1412,
     [250]
    ]
   ]
@@ -4379,11 +5156,11 @@
   "where": "47(1-3):19–36",
   "byline": [
    [
-    1057,
+    1452,
     [38]
    ],
    [
-    1119,
+    1543,
     [195]
    ]
   ]
@@ -4404,7 +5181,7 @@
   "where": "9:371–377",
   "byline": [
    [
-    1134,
+    1565,
     [94]
    ]
   ]
@@ -4414,43 +5191,17 @@
   "venue": "Symposium on Simplicity in Algorithms (SOSA)",
   "where": "80–85"
  },
- "lean4-netsci-graph-theory/seidman1978": {
-  "authors": ["Stephen B. Seidman", "Brian L. Foster"],
-  "venue": "The Journal of Mathematical Sociology",
-  "where": "6(1):139–154",
-  "byline": [
-   [
-    420,
-    [114]
-   ],
-   [
-    699,
-    [161]
-   ]
-  ]
- },
- "lean4-netsci-graph-theory/seidman1983": {
-  "authors": ["Stephen B. Seidman"],
-  "venue": "Social Networks",
-  "where": "5(3):269–287",
-  "byline": [
-   [
-    420,
-    [114]
-   ]
-  ]
- },
  "lean4-netsci-graph-theory/stoer1997": {
   "authors": ["Mechthild Stoer", "Frank Wagner"],
   "venue": "Journal of the ACM",
   "where": "44(4):585–591",
   "byline": [
    [
-    1198,
+    1667,
     [244]
    ],
    [
-    1272,
+    1771,
     [180]
    ]
   ]
@@ -4466,24 +5217,13 @@
    ]
   ]
  },
- "lean4-netsci-graph-theory/tatti2019": {
-  "authors": ["Nikolaj Tatti"],
-  "venue": "ACM Transactions on Knowledge Discovery from Data",
-  "where": "13(5):54:1–54:29",
-  "byline": [
-   [
-    1217,
-    [54, 51, 52]
-   ]
-  ]
- },
  "lean4-netsci-graph-theory/taylor1981": {
   "authors": ["R. Taylor"],
   "venue": "Combinatorial Mathematics VIII (Lecture Notes in Mathematics)",
   "where": "884:314–336",
   "byline": [
    [
-    1218,
+    1699,
     [95]
    ]
   ]
@@ -4494,15 +5234,15 @@
   "where": "310(4):843–844",
   "byline": [
    [
-    1235,
+    1724,
     [191]
    ],
    [
-    1262,
+    1753,
     [26]
    ],
    [
-    1298,
+    1809,
     [0]
    ]
   ]
@@ -4518,7 +5258,7 @@
   "where": "44(4):463–482",
   "byline": [
    [
-    443,
+    584,
     [41]
    ]
   ]
@@ -4529,7 +5269,7 @@
   "where": "36(1):221–230",
   "byline": [
    [
-    443,
+    584,
     [102]
    ]
   ]
@@ -4540,7 +5280,7 @@
   "where": "54(1):150–168",
   "byline": [
    [
-    1300,
+    1811,
     [10]
    ]
   ]
@@ -4551,7 +5291,7 @@
   "where": "296–303",
   "byline": [
    [
-    1306,
+    1819,
     [3]
    ]
   ]
@@ -4562,15 +5302,15 @@
   "where": "9(2):153–178",
   "byline": [
    [
-    31,
+    40,
     [61]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -4581,15 +5321,15 @@
   "where": "8(1):25",
   "byline": [
    [
-    31,
+    40,
     [61]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -4600,27 +5340,27 @@
   "where": "14(4):cnag023",
   "byline": [
    [
-    267,
+    346,
     [77]
    ],
    [
-    655,
+    894,
     [50]
    ],
    [
-    31,
+    40,
     [61]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    1176,
+    1635,
     [271]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -4631,23 +5371,23 @@
   "where": "30:100348",
   "byline": [
    [
-    31,
+    40,
     [61]
    ],
    [
-    1051,
+    1439,
     [61]
    ],
    [
-    388,
+    510,
     [61]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -4663,15 +5403,15 @@
   "where": "17(1):101–123",
   "byline": [
    [
-    487,
+    656,
     [31]
    ],
    [
-    944,
+    1288,
     [31]
    ],
    [
-    217,
+    285,
     [190]
    ]
   ]
@@ -4697,11 +5437,11 @@
   "where": "59(3):291–314",
   "byline": [
    [
-    262,
+    340,
     [86]
    ],
    [
-    77,
+    108,
     [277]
    ],
    [
@@ -4721,23 +5461,23 @@
   "where": "17(8):083052",
   "byline": [
    [
-    98,
+    132,
     [141, 85]
    ],
    [
-    175,
+    233,
     [276, 85]
    ],
    [
-    10,
+    15,
     [22]
    ],
    [
-    11,
+    16,
     [22, 182]
    ],
    [
-    54,
+    65,
     [71, 85]
    ]
   ]
@@ -4748,11 +5488,11 @@
   "where": "71(3):036113",
   "byline": [
    [
-    268,
+    347,
     [101]
    ],
    [
-    276,
+    97,
     [264]
    ]
   ]
@@ -4763,15 +5503,15 @@
   "where": "58(4):860–910",
   "byline": [
    [
-    158,
+    133,
     [4]
    ],
    [
-    187,
+    252,
     [290]
    ],
    [
-    139,
+    61,
     [4]
    ]
   ]
@@ -4797,11 +5537,11 @@
   "where": "6(4):489–522",
   "byline": [
    [
-    545,
+    736,
     [10]
    ],
    [
-    30,
+    31,
     [4]
    ]
   ]
@@ -4812,15 +5552,15 @@
   "where": "1(1):62",
   "byline": [
    [
-    35,
+    38,
     [65]
    ],
    [
-    214,
+    283,
     [259]
    ],
    [
-    49,
+    57,
     [8]
    ]
   ]
@@ -4831,15 +5571,15 @@
   "where": "760:35–54",
   "byline": [
    [
-    565,
+    759,
     [204]
    ],
    [
-    851,
+    1166,
     [49]
    ],
    [
-    910,
+    1240,
     [49]
    ]
   ]
@@ -4850,19 +5590,19 @@
   "where": "36(5):C424–C452",
   "byline": [
    [
-    188,
+    158,
     [62]
    ],
    [
-    136,
+    59,
     [62]
    ],
    [
-    1084,
+    1494,
     [62]
    ],
    [
-    227,
+    43,
     [62]
    ]
   ]
@@ -4898,15 +5638,15 @@
   "where": "16(4):557–593",
   "byline": [
    [
-    73,
+    102,
     [198]
    ],
    [
-    37,
+    46,
     [265]
    ],
    [
-    26,
+    32,
     [96]
    ]
   ]
@@ -4927,19 +5667,19 @@
   "where": "181:283–288",
   "byline": [
    [
-    634,
+    866,
     [149]
    ],
    [
-    670,
+    913,
     [149]
    ],
    [
-    10,
+    15,
     [22]
    ],
    [
-    11,
+    16,
     [22]
    ]
   ]
@@ -4950,19 +5690,19 @@
   "where": "5(4):e10012",
   "byline": [
    [
-    175,
+    233,
     [141]
    ],
    [
-    186,
+    251,
     [71]
    ],
    [
-    54,
+    65,
     [71]
    ],
    [
-    98,
+    132,
     [141]
    ]
   ]
@@ -4997,19 +5737,19 @@
   "where": "10(1):15",
   "byline": [
    [
-    66,
+    89,
     [0]
    ],
    [
-    261,
+    338,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ]
   ]
@@ -5040,27 +5780,27 @@
   "where": "99:103421",
   "byline": [
    [
-    10,
+    15,
     [22]
    ],
    [
-    26,
+    32,
     [96]
    ],
    [
-    205,
+    272,
     [22]
    ],
    [
-    11,
+    16,
     [22]
    ],
    [
-    425,
+    560,
     [22]
    ],
    [
-    143,
+    184,
     [22]
    ]
   ]
@@ -5086,19 +5826,19 @@
   "where": "60(2):315–355",
   "byline": [
    [
-    698,
+    959,
     [171]
    ],
    [
-    80,
+    78,
     [12]
    ],
    [
-    381,
+    502,
     [107]
    ],
    [
-    444,
+    585,
     [4]
    ]
   ]
@@ -5109,35 +5849,35 @@
   "where": "131:200–217",
   "byline": [
    [
-    707,
+    968,
     [24]
    ],
    [
-    896,
+    1223,
     [24]
    ],
    [
-    999,
+    1363,
     [79]
    ],
    [
-    1073,
+    1480,
     [79]
    ],
    [
-    413,
+    543,
     [24]
    ],
    [
-    84,
+    121,
     [103]
    ],
    [
-    236,
+    185,
     [184]
    ],
    [
-    367,
+    481,
     [187]
    ]
   ]
@@ -5148,7 +5888,7 @@
   "where": "46(4):1395–1427",
   "byline": [
    [
-    77,
+    108,
     [86]
    ],
    [
@@ -5213,15 +5953,15 @@
   "where": "11(4):cnad028",
   "byline": [
    [
-    31,
+    40,
     [61]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -5237,11 +5977,11 @@
   "where": "73(1):91–100",
   "byline": [
    [
-    48,
+    56,
     [100]
    ],
    [
-    85,
+    122,
     [100]
    ]
   ]
@@ -5252,15 +5992,15 @@
   "where": "14(4):293–308",
   "byline": [
    [
-    118,
+    154,
     [2]
    ],
    [
-    146,
+    187,
     [16]
    ],
    [
-    148,
+    189,
     [2]
    ]
   ]
@@ -5271,11 +6011,11 @@
   "where": "26(6):683–708",
   "byline": [
    [
-    187,
+    252,
     [9, 290]
    ],
    [
-    248,
+    318,
     [8]
    ]
   ]
@@ -5296,7 +6036,7 @@
   "where": "80(1):016118",
   "byline": [
    [
-    27,
+    33,
     [37]
    ],
    [
@@ -5311,23 +6051,23 @@
   "where": "11:985–1042",
   "byline": [
    [
-    39,
+    8,
     [4]
    ],
    [
-    163,
+    71,
     [45]
    ],
    [
-    38,
+    24,
     [15]
    ],
    [
-    108,
+    20,
     [2]
    ],
    [
-    729,
+    406,
     [41]
    ]
   ]
@@ -5338,7 +6078,7 @@
   "where": "78(4):046110",
   "byline": [
    [
-    27,
+    33,
     [37]
    ],
    [
@@ -5346,7 +6086,7 @@
     [37]
    ],
    [
-    43,
+    51,
     [37]
    ]
   ]
@@ -5362,19 +6102,19 @@
   "where": "36(4):135–146",
   "byline": [
    [
-    371,
+    488,
     [8]
    ],
    [
-    49,
+    57,
     [8]
    ],
    [
-    685,
+    936,
     [193]
    ],
    [
-    243,
+    314,
     [8]
    ]
   ]
@@ -5385,11 +6125,11 @@
   "where": "296(5569):910–913",
   "byline": [
    [
-    985,
+    1342,
     [163]
    ],
    [
-    1178,
+    1638,
     [222]
    ]
   ]
@@ -5400,7 +6140,7 @@
   "where": "11(1):52–67",
   "byline": [
    [
-    41,
+    49,
     [108]
    ],
    [
@@ -5425,11 +6165,11 @@
   "where": "6732:115–126",
   "byline": [
    [
-    1005,
+    1370,
     [10, 214]
    ],
    [
-    763,
+    1039,
     [84]
    ]
   ]
@@ -5443,15 +6183,15 @@
   "authors": ["R. Milo", "N. Kashtan", "S. Itzkovitz", "M. E. J. Newman", "U. Alon"],
   "byline": [
    [
-    375,
+    494,
     [33]
    ],
    [
-    342,
+    443,
     [33]
    ],
    [
-    332,
+    431,
     [33]
    ],
    [
@@ -5459,7 +6199,7 @@
     [7]
    ],
    [
-    259,
+    128,
     [33]
    ]
   ]
@@ -5502,11 +6242,11 @@
   "where": "20(5):052002",
   "byline": [
    [
-    1027,
+    1399,
     [131]
    ],
    [
-    581,
+    785,
     [131, 168]
    ]
   ]
@@ -5526,23 +6266,23 @@
   "where": "489(7417):537–540",
   "byline": [
    [
-    214,
+    283,
     [172]
    ],
    [
-    344,
+    447,
     [8]
    ],
    [
-    421,
+    298,
     [65]
    ],
    [
-    35,
+    38,
     [65]
    ],
    [
-    49,
+    57,
     [8]
    ]
   ]
@@ -5553,19 +6293,19 @@
   "where": "30–39",
   "byline": [
    [
-    395,
+    518,
     [48]
    ],
    [
-    406,
+    119,
     [159]
    ],
    [
-    176,
+    151,
     [57]
    ],
    [
-    378,
+    498,
     [48]
    ]
   ]
@@ -5581,15 +6321,15 @@
   "where": "442–446",
   "byline": [
    [
-    163,
+    71,
     [2]
    ],
    [
-    1342,
+    1880,
     [2]
    ],
    [
-    108,
+    20,
     [2]
    ]
   ]
@@ -5600,23 +6340,23 @@
   "where": "28(5):2540004",
   "byline": [
    [
-    261,
+    338,
     [0]
    ],
    [
-    66,
+    89,
     [0]
    ],
    [
-    28,
+    34,
     [0]
    ],
    [
-    17,
+    22,
     [0]
    ],
    [
-    24,
+    29,
     [0]
    ]
   ]
@@ -5627,11 +6367,11 @@
   "where": "116(7):489–491",
   "byline": [
    [
-    413,
+    543,
     [24]
    ],
    [
-    84,
+    121,
     [24]
    ]
   ]
@@ -5642,15 +6382,15 @@
   "where": "100(7):078701",
   "byline": [
    [
-    421,
+    298,
     [40]
    ],
    [
-    49,
+    57,
     [8]
    ],
    [
-    35,
+    38,
     [65]
    ]
   ]
@@ -5676,11 +6416,11 @@
   "where": "17(3):3.5:1–3.5:25",
   "byline": [
    [
-    432,
+    566,
     [1]
    ],
    [
-    136,
+    59,
     [62]
    ]
   ]
@@ -5691,7 +6431,7 @@
   "where": "8(4):377–396",
   "byline": [
    [
-    1194,
+    1664,
     [243]
    ],
    [
@@ -5721,11 +6461,11 @@
   "where": "4(1):15–37",
   "byline": [
    [
-    1267,
+    1758,
     [29, 5]
    ],
    [
-    354,
+    464,
     [29, 5]
    ]
   ]
@@ -5752,19 +6492,19 @@
   "where": "5(1):9421",
   "byline": [
    [
-    1361,
+    1911,
     [39]
    ],
    [
-    35,
+    38,
     [65]
    ],
    [
-    101,
+    136,
     [129]
    ],
    [
-    49,
+    57,
     [39]
    ]
   ]
@@ -5795,23 +6535,23 @@
   "where": "5(1-2):175–196",
   "byline": [
    [
-    256,
+    333,
     [68]
    ],
    [
-    549,
+    741,
     [50]
    ],
    [
-    73,
+    102,
     [198]
    ],
    [
-    824,
+    1129,
     [77]
    ],
    [
-    21,
+    26,
     [77]
    ]
   ]
@@ -5822,11 +6562,11 @@
   "where": "74(1):47–97",
   "byline": [
    [
-    153,
+    201,
     [71, 269]
    ],
    [
-    157,
+    207,
     [71]
    ]
   ]
@@ -5837,7 +6577,7 @@
   "where": "25(2):812–854",
   "byline": [
    [
-    69,
+    93,
     [1]
    ]
   ]
@@ -5873,15 +6613,15 @@
   "where": "6(1):76",
   "byline": [
    [
-    511,
+    688,
     [21]
    ],
    [
-    878,
+    1199,
     [21]
    ],
    [
-    213,
+    281,
     [21, 215, 237]
    ]
   ]
@@ -5892,11 +6632,11 @@
   "where": "286(5439):509–512",
   "byline": [
    [
-    157,
+    207,
     [71]
    ],
    [
-    153,
+    201,
     [71]
    ]
   ]
@@ -5912,19 +6652,19 @@
   "where": "1026:115012",
   "byline": [
    [
-    267,
+    346,
     [50]
    ],
    [
-    31,
+    40,
     [61]
    ],
    [
-    21,
+    26,
     [61]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -5935,11 +6675,11 @@
   "where": "24(3):296–307",
   "byline": [
    [
-    533,
+    714,
     [8]
    ],
    [
-    580,
+    784,
     [260]
    ]
   ]
@@ -5960,11 +6700,11 @@
   "where": "6:1–13",
   "byline": [
    [
-    55,
+    68,
     [33, 9]
    ],
    [
-    416,
+    546,
     [9]
    ]
   ]
@@ -6010,15 +6750,15 @@
   "where": "22(3):P3.24",
   "byline": [
    [
-    547,
+    738,
     [66]
    ],
    [
-    111,
+    147,
     [66]
    ],
    [
-    1032,
+    1407,
     [282]
    ]
   ]
@@ -6034,15 +6774,15 @@
   "where": "38(2):205–209",
   "byline": [
    [
-    35,
+    38,
     [65]
    ],
    [
-    389,
+    511,
     [226]
    ],
    [
-    1264,
+    593,
     [44, 5]
    ]
   ]
@@ -6053,7 +6793,7 @@
   "where": "1(4):311–316",
   "byline": [
    [
-    14,
+    19,
     [41]
    ]
   ]
@@ -6064,7 +6804,7 @@
   "where": "286(1):257–274",
   "byline": [
    [
-    14,
+    19,
     [122]
    ]
   ]
@@ -6085,19 +6825,19 @@
   "where": "18(3):279–290",
   "byline": [
    [
-    14,
+    19,
     [268, 41]
    ],
    [
-    32,
+    41,
     [41]
    ],
    [
-    64,
+    85,
     [38]
    ],
    [
-    1248,
+    1741,
     [22]
    ]
   ]
@@ -6108,11 +6848,11 @@
   "where": "24(1):5–34",
   "byline": [
    [
-    14,
+    19,
     [268, 41]
    ],
    [
-    32,
+    41,
     [41]
    ]
   ]
@@ -6133,7 +6873,7 @@
   "where": "31(1):3–122",
   "byline": [
    [
-    14,
+    19,
     [41, 268]
    ],
    [
@@ -6141,7 +6881,7 @@
     [152, 41]
    ],
    [
-    32,
+    41,
     [41]
    ]
   ]
@@ -6182,23 +6922,23 @@
   "where": "219(6):1801–1851",
   "byline": [
    [
-    36,
+    45,
     [9]
    ],
    [
-    46,
+    54,
     [9]
    ],
    [
-    40,
+    47,
     [9, 21]
    ],
    [
-    238,
+    309,
     [22]
    ],
    [
-    245,
+    316,
     [21]
    ]
   ]
@@ -6209,23 +6949,23 @@
   "where": "176(1):151–219",
   "byline": [
    [
-    36,
+    45,
     [58]
    ],
    [
-    46,
+    54,
     [58]
    ],
    [
-    40,
+    47,
     [21]
    ],
    [
-    238,
+    309,
     [22]
    ],
    [
-    245,
+    316,
     [21]
    ]
   ]
@@ -6236,19 +6976,19 @@
   "where": "372(5):3019–3062",
   "byline": [
    [
-    36,
+    45,
     [58]
    ],
    [
-    46,
+    54,
     [58]
    ],
    [
-    623,
+    847,
     [58]
    ],
    [
-    1353,
+    1898,
     [3]
    ]
   ]
@@ -6259,15 +6999,15 @@
   "where": "124(6):1377–1397",
   "byline": [
    [
-    567,
+    761,
     [63]
    ],
    [
-    294,
+    383,
     [63]
    ],
    [
-    983,
+    1339,
     [63]
    ]
   ]
@@ -6298,11 +7038,11 @@
   "where": "32(7):1000–1017",
   "byline": [
    [
-    72,
+    100,
     [38]
    ],
    [
-    1257,
+    1748,
     [38]
    ]
   ]
@@ -6318,15 +7058,15 @@
   "where": "10(1):cnab051",
   "byline": [
    [
-    604,
+    816,
     [66]
    ],
    [
-    111,
+    147,
     [66]
    ],
    [
-    52,
+    63,
     [152]
    ]
   ]
@@ -6342,11 +7082,11 @@
   "where": "99(25):15879–15882",
   "byline": [
    [
-    15,
+    14,
     [8]
    ],
    [
-    125,
+    79,
     [8]
    ]
   ]
@@ -6357,11 +7097,11 @@
   "where": "6(2):125–145",
   "byline": [
    [
-    15,
+    14,
     [8]
    ],
    [
-    125,
+    79,
     [8]
    ]
   ]
@@ -6392,7 +7132,7 @@
   "where": "28:33–61",
   "byline": [
    [
-    30,
+    31,
     [4, 281]
    ],
    [
@@ -6412,15 +7152,15 @@
   "where": "85(21):4633–4636",
   "byline": [
    [
-    664,
+    905,
     [147, 119]
    ],
    [
-    997,
+    1359,
     [147]
    ],
    [
-    1141,
+    1577,
     [119]
    ]
   ]
@@ -6436,11 +7176,11 @@
   "where": "6(3-4):290–297",
   "byline": [
    [
-    171,
+    228,
     []
    ],
    [
-    138,
+    179,
     []
    ]
   ]
@@ -6451,11 +7191,11 @@
   "where": "5(1-2):17–61",
   "byline": [
    [
-    171,
+    228,
     []
    ],
    [
-    138,
+    179,
     []
    ]
   ]
@@ -6481,11 +7221,11 @@
   "where": "19(2):175–220",
   "byline": [
    [
-    57,
+    73,
     [2]
    ],
    [
-    118,
+    154,
     [13]
    ]
   ]
@@ -6501,7 +7241,7 @@
   "where": "30(4):1141–1144",
   "byline": [
    [
-    312,
+    409,
     [46]
    ]
   ]
@@ -6512,7 +7252,7 @@
   "where": "9(4):533–543",
   "byline": [
    [
-    312,
+    409,
     [46]
    ]
   ]
@@ -6528,15 +7268,15 @@
   "where": "7392:573–585",
   "byline": [
    [
-    751,
+    1027,
     [49]
    ],
    [
-    1061,
+    1461,
     [202]
    ],
    [
-    1078,
+    1486,
     [49]
    ]
   ]
@@ -6576,15 +7316,15 @@
     [152]
    ],
    [
-    863,
+    1180,
     [4]
    ],
    [
-    91,
+    125,
     [155]
    ],
    [
-    218,
+    286,
     [94]
    ]
   ]
@@ -6620,7 +7360,7 @@
     [152]
    ],
    [
-    198,
+    265,
     [201]
    ]
   ]
@@ -6668,19 +7408,19 @@
   "where": "10(6):cnac050",
   "byline": [
    [
-    31,
+    40,
     [61]
    ],
    [
-    388,
+    510,
     [50]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    22,
+    27,
     [248]
    ]
   ]
@@ -6706,7 +7446,7 @@
   "where": "163–170",
   "byline": [
    [
-    38,
+    24,
     [15]
    ]
   ]
@@ -6727,15 +7467,15 @@
   "where": "85(21):4629–4632",
   "byline": [
    [
-    350,
+    456,
     [47, 5, 151]
    ],
    [
-    403,
+    527,
     [47]
    ],
    [
-    914,
+    1245,
     [167]
    ]
   ]
@@ -6751,23 +7491,23 @@
   "where": "82(3):036106",
   "byline": [
    [
-    49,
+    57,
     [8]
    ],
    [
-    214,
+    283,
     [259]
    ],
    [
-    344,
+    447,
     [8]
    ],
    [
-    243,
+    314,
     [8]
    ],
    [
-    35,
+    38,
     [65]
    ]
   ]
@@ -6778,27 +7518,27 @@
   "where": "57–65",
   "byline": [
    [
-    190,
+    160,
     [34]
    ],
    [
-    400,
+    292,
     [284]
    ],
    [
-    1104,
+    1521,
     [34]
    ],
    [
-    1174,
+    1632,
     [34]
    ],
    [
-    241,
+    312,
     [34]
    ],
    [
-    1249,
+    586,
     [109]
    ]
   ]
@@ -6814,11 +7554,11 @@
   "where": "96(6):933–957",
   "byline": [
    [
-    40,
+    47,
     [9]
    ],
    [
-    438,
+    573,
     [9]
    ]
   ]
@@ -6829,11 +7569,11 @@
   "where": "17(1):252–270",
   "byline": [
    [
-    40,
+    47,
     [9]
    ],
    [
-    438,
+    573,
     [9]
    ]
   ]
@@ -6844,7 +7584,7 @@
   "where": "1(3):287–310",
   "byline": [
    [
-    91,
+    125,
     [155]
    ]
   ]
@@ -6865,11 +7605,11 @@
   "where": "6(4):596–619",
   "byline": [
    [
-    131,
+    171,
     []
    ],
    [
-    52,
+    63,
     []
    ]
   ]
@@ -6880,11 +7620,11 @@
   "where": "57(1):211–243",
   "byline": [
    [
-    131,
+    171,
     [43]
    ],
    [
-    52,
+    63,
     [152, 185, 67]
    ]
   ]
@@ -6910,7 +7650,7 @@
   "where": "11(4):369–382",
   "byline": [
    [
-    41,
+    49,
     [108]
    ],
    [
@@ -6930,11 +7670,11 @@
   "where": "6(2-3):161–180",
   "byline": [
    [
-    132,
+    172,
     [2]
    ],
    [
-    223,
+    294,
     [5, 29]
    ]
   ]
@@ -6950,11 +7690,11 @@
   "where": "7(3):295–305",
   "byline": [
    [
-    132,
+    172,
     [102]
    ],
    [
-    223,
+    294,
     [5, 29]
    ]
   ]
@@ -6984,11 +7724,11 @@
     [12, 15]
    ],
    [
-    144,
+    186,
     [15]
    ],
    [
-    249,
+    319,
     [12, 20]
    ]
   ]
@@ -7010,15 +7750,15 @@
   "where": "61:947–953",
   "byline": [
    [
-    396,
+    519,
     [125]
    ],
    [
-    21,
+    26,
     [50]
    ],
    [
-    1102,
+    1519,
     [125]
    ]
   ]
@@ -7054,7 +7794,7 @@
   "where": "27(5):292–306",
   "byline": [
    [
-    1089,
+    1500,
     [13]
    ]
   ]
@@ -7085,7 +7825,7 @@
   "where": "66(6):066121",
   "byline": [
    [
-    1209,
+    1688,
     [123]
    ]
   ]
@@ -7101,19 +7841,19 @@
   "where": "115(26):268701",
   "byline": [
    [
-    233,
+    305,
     [18, 189]
    ],
    [
-    1016,
+    1382,
     [18]
    ],
    [
-    321,
+    419,
     [18]
    ],
    [
-    112,
+    148,
     [18]
    ]
   ]
@@ -7142,11 +7882,11 @@
   "where": "393(6684):440–442",
   "byline": [
    [
-    249,
+    319,
     [15, 20]
    ],
    [
-    144,
+    186,
     [15]
    ]
   ]
@@ -7161,6 +7901,744 @@
     [95]
    ]
   ]
+ },
+ "lean4-netsci-reconstruction/adamic2003": {
+  "authors": ["Lada A Adamic", "Eytan Adar"],
+  "venue": "Social Networks",
+  "where": "25(3):211–230"
+ },
+ "lean4-netsci-reconstruction/alon2005": {
+  "authors": ["Noga Alon", "Vera Asodi"],
+  "venue": "SIAM Journal on Discrete Mathematics",
+  "where": "18(4):697–712"
+ },
+ "lean4-netsci-reconstruction/anandkumar2012": {
+  "authors": ["Animashree Anandkumar", "Vincent Y. F. Tan", "Furong Huang", "Alan S. Willsky"],
+  "venue": "The Annals of Statistics",
+  "where": "40(3):1346–1375"
+ },
+ "lean4-netsci-reconstruction/backstrom2011": {
+  "authors": ["Lars Backstrom", "Jure Leskovec"],
+  "venue": "Proceedings of the fourth ACM international conference on Web search and data mining",
+  "where": "635–644"
+ },
+ "lean4-netsci-reconstruction/balachandran2017": {
+  "authors": ["Prakash Balachandran", "Eric D. Kolaczyk", "Weston Viles"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "18:1–33"
+ },
+ "lean4-netsci-reconstruction/bresler2013": {
+  "authors": ["Guy Bresler", "Elchanan Mossel", "Allan Sly"],
+  "venue": "SIAM Journal on Computing",
+  "where": "42(2):563–578"
+ },
+ "lean4-netsci-reconstruction/bresler2015": {
+  "authors": ["Guy Bresler"],
+  "venue": "Proceedings of the forty-seventh annual ACM symposium on Theory of Computing",
+  "where": "771–782"
+ },
+ "lean4-netsci-reconstruction/chang2022": {
+  "authors": ["Jinyuan Chang", "Eric D. Kolaczyk", "Qiwei Yao"],
+  "venue": "Journal of the American Statistical Association",
+  "where": "117(537):361–374"
+ },
+ "lean4-netsci-reconstruction/cohen2015": {
+  "authors": ["Sara Cohen", "Aviv Zohar"],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "where": "29(1):58–64"
+ },
+ "lean4-netsci-reconstruction/dong2016": {
+  "authors": ["Xiaowen Dong", "Dorina Thanou", "Pascal Frossard", "Pierre Vandergheynst"],
+  "venue": "IEEE Transactions on Signal Processing",
+  "where": "64(23):6160–6173"
+ },
+ "lean4-netsci-reconstruction/egilmez2017": {
+  "authors": ["Hilmi E. Egilmez", "Eduardo Pavez", "Antonio Ortega"],
+  "venue": "IEEE Journal of Selected Topics in Signal Processing",
+  "where": "11(6):825–841"
+ },
+ "lean4-netsci-reconstruction/friedman2008-lasso": {
+  "authors": ["Jerome Friedman", "Trevor Hastie", "Robert Tibshirani"],
+  "venue": "Biostatistics",
+  "where": "9(3):432–441"
+ },
+ "lean4-netsci-reconstruction/guimera2009": {
+  "authors": ["Roger Guimerà", "Marta Sales-Pardo"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "106(52):22073–22078"
+ },
+ "lean4-netsci-reconstruction/kalofolias2016": {
+  "authors": ["Vassilis Kalofolias"],
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "where": "51:920–929"
+ },
+ "lean4-netsci-reconstruction/klivans2017": {
+  "authors": ["Adam Klivans", "Raghu Meka"],
+  "venue": "2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS)",
+  "where": "343–354"
+ },
+ "lean4-netsci-reconstruction/kumar2020": {
+  "authors": ["Sandeep Kumar", "Jiaxi Ying", "José Vinícius de M. Cardoso", "Daniel P. Palomar"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "21:1–60"
+ },
+ "lean4-netsci-reconstruction/le2018": {
+  "authors": ["Can M. Le", "Keith Levin", "Elizaveta Levina"],
+  "venue": "Electronic Journal of Statistics",
+  "where": "12(2):4697–4740"
+ },
+ "lean4-netsci-reconstruction/leicht2006": {
+  "authors": ["E. A. Leicht", "Petter Holme", "M. E. J. Newman"],
+  "venue": "Physical Review E",
+  "where": "73(2):026120"
+ },
+ "lean4-netsci-reconstruction/liben-nowell2007": {
+  "authors": ["David Liben-Nowell", "Jon Kleinberg"],
+  "venue": "Journal of the American Society for Information Science and Technology",
+  "where": "58(7):1019–1031"
+ },
+ "lean4-netsci-reconstruction/lu2015": {
+  "authors": ["Linyuan Lü", "Liming Pan", "Tao Zhou", "Yi-Cheng Zhang", "H. Eugene Stanley"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "112(8):2325–2330"
+ },
+ "lean4-netsci-reconstruction/meinshausen2006": {
+  "authors": ["Nicolai Meinshausen", "Peter Bühlmann"],
+  "venue": "The Annals of Statistics",
+  "where": "34(3):1436–1462"
+ },
+ "lean4-netsci-reconstruction/montanari2009": {
+  "authors": ["Andrea Montanari", "José Bento"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "22"
+ },
+ "lean4-netsci-reconstruction/newman2018": {
+  "authors": ["M. E. J. Newman"],
+  "venue": "Nature Physics",
+  "where": "14(6):542–545"
+ },
+ "lean4-netsci-reconstruction/newman2018-unreliable": {
+  "authors": ["M. E. J. Newman"],
+  "venue": "Physical Review E",
+  "where": "98(6):062321"
+ },
+ "lean4-netsci-reconstruction/peixoto2019-network": {
+  "authors": ["Tiago P. Peixoto"],
+  "venue": "Physical Review Letters",
+  "where": "123(12):128301"
+ },
+ "lean4-netsci-reconstruction/priebe2015": {
+  "authors": ["Carey E. Priebe", "Daniel L. Sussman", "Minh Tang", "Joshua T. Vogelstein"],
+  "venue": "Journal of Computational and Graphical Statistics",
+  "where": "24(4):930–953"
+ },
+ "lean4-netsci-reconstruction/ravikumar2010": {
+  "authors": ["Pradeep Ravikumar", "Martin J. Wainwright", "John D. Lafferty"],
+  "venue": "The Annals of Statistics",
+  "where": "38(3):1287–1319"
+ },
+ "lean4-netsci-reconstruction/ravikumar2011": {
+  "authors": ["Pradeep Ravikumar", "Martin J. Wainwright", "Garvesh Raskutti", "Bin Yu"],
+  "venue": "Electronic Journal of Statistics",
+  "where": "5(none):935–980"
+ },
+ "lean4-netsci-reconstruction/santhanam2012": {
+  "authors": ["Narayana P. Santhanam", "Martin J. Wainwright"],
+  "venue": "IEEE Transactions on Information Theory",
+  "where": "58(7):4117–4134"
+ },
+ "lean4-netsci-reconstruction/sarkar2011": {
+  "authors": ["Purnamrita Sarkar", "Deepayan Chakrabarti", "Andrew W. Moore"],
+  "venue": "Proceedings of the Twenty-Second International Joint Conference on Artificial Intelligence",
+  "where": "2722–2727"
+ },
+ "lean4-netsci-reconstruction/segarra2017": {
+  "authors": ["Santiago Segarra", "Antonio G. Marques", "Gonzalo Mateos", "Alejandro Ribeiro"],
+  "venue": "IEEE Transactions on Signal and Information Processing over Networks",
+  "where": "3(3):467–483"
+ },
+ "lean4-netsci-reconstruction/young2021": {
+  "authors": ["Jean-Gabriel Young", "Giovanni Petri", "Tiago P. Peixoto"],
+  "venue": "Communications Physics",
+  "where": "4(1):135"
+ },
+ "lean4-netsci-reconstruction/yuan2007": {
+  "authors": ["Ming Yuan", "Yi Lin"],
+  "venue": "Biometrika",
+  "where": "94(1):19–35"
+ },
+ "lean4-netsci-reconstruction/zhang2018": {
+  "authors": ["Muhan Zhang", "Yixin Chen"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "31"
+ },
+ "lean4-netsci-reconstruction/zhang2021": {
+  "authors": ["Muhan Zhang", "Pan Li", "Yinglong Xia", "Kai Wang", "Long Jin"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "34:9061–9073"
+ },
+ "lean4-netsci-reconstruction/zhao2017": {
+  "authors": ["Yunpeng Zhao", "Yun-Jhong Wu", "Elizaveta Levina", "Ji Zhu"],
+  "venue": "Journal of Computational and Graphical Statistics",
+  "where": "26(3):725–733"
+ },
+ "lean4-netsci-reconstruction/zhou2009": {
+  "authors": ["Tao Zhou", "Linyuan Lü", "Yi-Cheng Zhang"],
+  "venue": "The European Physical Journal B",
+  "where": "71(4):623–630"
+ },
+ "lean4-netsci-reduction/althofer1993": {
+  "authors": ["Ingo Althöfer", "Gautam Das", "David Dobkin", "Deborah Joseph", "José Soares"],
+  "venue": "Discrete & Computational Geometry",
+  "where": "9(1):81–100"
+ },
+ "lean4-netsci-reduction/boldi2004": {
+  "authors": ["Paolo Boldi", "Sebastiano Vigna"],
+  "venue": "Proceedings of the 13th international conference on World Wide Web",
+  "where": "595–602"
+ },
+ "lean4-netsci-reduction/chierichetti2009": {
+  "authors": ["Flavio Chierichetti", "Ravi Kumar", "Silvio Lattanzi", "Michael Mitzenmacher", "Alessandro Panconesi", "Prabhakar Raghavan"],
+  "venue": "Proceedings of the 15th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "219–228"
+ },
+ "lean4-netsci-reduction/choi2012-compression": {
+  "authors": ["Yongwook Choi", "Wojciech Szpankowski"],
+  "venue": "IEEE Transactions on Information Theory",
+  "where": "58(2):620–638"
+ },
+ "lean4-netsci-reduction/kortsarz1994": {
+  "authors": ["Guy Kortsarz", "David Peleg"],
+  "venue": "Journal of Algorithms",
+  "where": "17(2):222–236"
+ },
+ "lean4-netsci-reduction/lefevre2010": {
+  "authors": ["Kristen LeFevre", "Evimaria Terzi"],
+  "venue": "Proceedings of the 2010 SIAM International Conference on Data Mining",
+  "where": "454–465"
+ },
+ "lean4-netsci-reduction/loukas2019": {
+  "authors": ["Andreas Loukas"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "20:1–42"
+ },
+ "lean4-netsci-reduction/navlakha2008": {
+  "authors": ["Saket Navlakha", "Rajeev Rastogi", "Nisheeth Shrivastava"],
+  "venue": "Proceedings of the 2008 ACM SIGMOD international conference on Management of data",
+  "where": "419–432"
+ },
+ "lean4-netsci-reduction/riondato2017": {
+  "authors": ["Matteo Riondato", "David García-Soriano", "Francesco Bonchi"],
+  "venue": "Data Mining and Knowledge Discovery",
+  "where": "31(2):314–349"
+ },
+ "lean4-netsci-reduction/serrano2009": {
+  "authors": ["M. Ángeles Serrano", "Marián Boguñá", "Alessandro Vespignani"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "106(16):6483–6488"
+ },
+ "lean4-netsci-reduction/thorup2005": {
+  "authors": ["Mikkel Thorup", "Uri Zwick"],
+  "venue": "Journal of the ACM",
+  "where": "52(1):1–24"
+ },
+ "lean4-netsci-representation-learning/alon2021-bottleneck": {
+  "authors": ["Uri Alon", "Eran Yahav"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/appnp": {
+  "authors": ["Johannes Gasteiger", "Aleksandar Bojchevski", "Stephan Günnemann"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/azizian2021": {
+  "authors": ["Waïss Azizian", "Marc Lelarge"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/baranwal2021": {
+  "authors": ["Aseem Baranwal", "Kimon Fountoulakis", "Aukosh Jagannath"],
+  "venue": "International Conference on Machine Learning",
+  "where": "139:684–693"
+ },
+ "lean4-netsci-representation-learning/baranwal2023": {
+  "authors": ["Aseem Baranwal", "Kimon Fountoulakis", "Aukosh Jagannath"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/barcelo2020": {
+  "authors": ["Pablo Barceló", "Egor V. Kostylev", "Mikaël Monet", "Jorge Pérez", "Juan Reutter", "Juan-Pablo Silva"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/belkin2003": {
+  "authors": ["Mikhail Belkin", "Partha Niyogi"],
+  "venue": "Neural Computation",
+  "where": "15(6):1373–1396"
+ },
+ "lean4-netsci-representation-learning/belkin2004": {
+  "authors": ["Mikhail Belkin", "Irina Matveeva", "Partha Niyogi"],
+  "venue": "Learning Theory (Lecture Notes in Computer Science)",
+  "where": "3120:624–638"
+ },
+ "lean4-netsci-representation-learning/black2023": {
+  "authors": ["Mitchell Black", "Zhengchao Wan", "Amir Nayyeri", "Yusu Wang"],
+  "venue": "International Conference on Machine Learning",
+  "where": "202:2528–2547"
+ },
+ "lean4-netsci-representation-learning/bodnar2022": {
+  "authors": ["Cristian Bodnar", "Francesco Di Giovanni", "Benjamin P. Chamberlain", "Pietro Liò", "Michael M. Bronstein"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:18527–18541"
+ },
+ "lean4-netsci-representation-learning/bruna2014": {
+  "authors": ["Joan Bruna", "Wojciech Zaremba", "Arthur Szlam", "Yann LeCun"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/cai2020": {
+  "authors": ["Chen Cai", "Yusu Wang"],
+  "venue": "ICML Workshop on Graph Representation Learning and Beyond"
+ },
+ "lean4-netsci-representation-learning/calder2020": {
+  "authors": ["Jeff Calder", "Dejan Slepčev"],
+  "venue": "Applied Mathematics & Optimization",
+  "where": "82(3):1111–1159"
+ },
+ "lean4-netsci-representation-learning/chanpuriya2020-infinitewalk": {
+  "authors": ["Sudhanshu Chanpuriya", "Cameron Musco"],
+  "venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "where": "1325–1333"
+ },
+ "lean4-netsci-representation-learning/chanpuriya2020-node": {
+  "authors": ["Sudhanshu Chanpuriya", "Cameron Musco", "Konstantinos Sotiropoulos", "Charalampos E. Tsourakakis"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "33:13185–13198"
+ },
+ "lean4-netsci-representation-learning/chanpuriya2021-deepwalking": {
+  "authors": ["Sudhanshu Chanpuriya", "Cameron Musco", "Konstantinos Sotiropoulos", "Charalampos E. Tsourakakis"],
+  "venue": "International Conference on Machine Learning",
+  "where": "139:1473–1483"
+ },
+ "lean4-netsci-representation-learning/chebnet": {
+  "authors": ["Michaël Defferrard", "Xavier Bresson", "Pierre Vandergheynst"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "29"
+ },
+ "lean4-netsci-representation-learning/chen2019-equivalence": {
+  "authors": ["Zhengdao Chen", "Soledad Villar", "Lei Chen", "Joan Bruna"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "32"
+ },
+ "lean4-netsci-representation-learning/chen2020": {
+  "authors": ["Zhengdao Chen", "Lei Chen", "Soledad Villar", "Joan Bruna"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "33:10383–10395"
+ },
+ "lean4-netsci-representation-learning/davison2022": {
+  "authors": ["Andrew Davison"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:24960–24974"
+ },
+ "lean4-netsci-representation-learning/davison2023-asymptotics": {
+  "authors": ["Andrew Davison", "Morgane Austern"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "24:1–120"
+ },
+ "lean4-netsci-representation-learning/deepwalk": {
+  "authors": ["Bryan Perozzi", "Rami Al-Rfou", "Steven Skiena"],
+  "venue": "Proceedings of the 20th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "701–710"
+ },
+ "lean4-netsci-representation-learning/dgi": {
+  "authors": ["Petar Veličković", "William Fedus", "William L. Hamilton", "Pietro Liò", "Yoshua Bengio", "R Devon Hjelm"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/di-giovanni2023-energies": {
+  "authors": ["Francesco Di Giovanni", "James Rowbottom", "Benjamin P. Chamberlain", "Thomas Markovich", "Michael M. Bronstein"],
+  "venue": "Transactions on Machine Learning Research",
+  "where": "2023"
+ },
+ "lean4-netsci-representation-learning/di-giovanni2023-squashing": {
+  "authors": ["Francesco Di Giovanni", "Lorenzo Giusti", "Federico Barbero", "Giulia Luise", "Pietro Liò", "Michael M. Bronstein"],
+  "venue": "International Conference on Machine Learning",
+  "where": "202:7865–7885"
+ },
+ "lean4-netsci-representation-learning/di-giovanni2024": {
+  "authors": ["Francesco Di Giovanni", "T. Konstantin Rusch", "Michael M. Bronstein", "Andreea Deac", "Marc Lackenby", "Siddhartha Mishra", "Petar Veličković"],
+  "venue": "Transactions on Machine Learning Research"
+ },
+ "lean4-netsci-representation-learning/diffpool": {
+  "authors": ["Rex Ying", "Jiaxuan You", "Christopher Morris", "Xiang Ren", "William L. Hamilton", "Jure Leskovec"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "31"
+ },
+ "lean4-netsci-representation-learning/dropedge": {
+  "authors": ["Yu Rong", "Wenbing Huang", "Tingyang Xu", "Junzhou Huang"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/el-alaoui2016": {
+  "authors": ["Ahmed El Alaoui", "Xiang Cheng", "Aaditya Ramdas", "Martin J. Wainwright", "Michael I. Jordan"],
+  "venue": "Conference on Learning Theory",
+  "where": "49:879–906"
+ },
+ "lean4-netsci-representation-learning/fountoulakis2023": {
+  "authors": ["Kimon Fountoulakis", "Amit Levi", "Shenghao Yang", "Aseem Baranwal", "Aukosh Jagannath"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "24:1–52"
+ },
+ "lean4-netsci-representation-learning/garg2020": {
+  "authors": ["Vikas K. Garg", "Stefanie Jegelka", "Tommi Jaakkola"],
+  "venue": "International Conference on Machine Learning",
+  "where": "119:3419–3430"
+ },
+ "lean4-netsci-representation-learning/gat": {
+  "authors": ["Petar Veličković", "Guillem Cucurull", "Arantxa Casanova", "Adriana Romero", "Pietro Liò", "Yoshua Bengio"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/gatv2": {
+  "authors": ["Shaked Brody", "Uri Alon", "Eran Yahav"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/gcn": {
+  "authors": ["Thomas N. Kipf", "Max Welling"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/gcnii": {
+  "authors": ["Ming Chen", "Zhewei Wei", "Zengfeng Huang", "Bolin Ding", "Yaliang Li"],
+  "venue": "International Conference on Machine Learning",
+  "where": "119:1725–1735"
+ },
+ "lean4-netsci-representation-learning/geerts2022": {
+  "authors": ["Floris Geerts", "Juan L. Reutter"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/ggnn": {
+  "authors": ["Yujia Li", "Daniel Tarlow", "Marc Brockschmidt", "Richard Zemel"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/gin": {
+  "authors": ["Keyulu Xu", "Weihua Hu", "Jure Leskovec", "Stefanie Jegelka"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/graphormer": {
+  "authors": ["Chengxuan Ying", "Tianle Cai", "Shengjie Luo", "Shuxin Zheng", "Guolin Ke", "Di He", "Yanming Shen", "Tie-Yan Liu"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "34:28877–28888"
+ },
+ "lean4-netsci-representation-learning/graphsage": {
+  "authors": ["William L. Hamilton", "Rex Ying", "Jure Leskovec"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "30"
+ },
+ "lean4-netsci-representation-learning/graphwave": {
+  "authors": ["Claire Donnat", "Marinka Zitnik", "David Hallac", "Jure Leskovec"],
+  "venue": "Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "where": "1320–1329"
+ },
+ "lean4-netsci-representation-learning/grohe2021": {
+  "authors": ["Martin Grohe"],
+  "venue": "2021 36th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)",
+  "where": "1–17"
+ },
+ "lean4-netsci-representation-learning/hgcn": {
+  "authors": ["Ines Chami", "Rex Ying", "Christopher Ré", "Jure Leskovec"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "32"
+ },
+ "lean4-netsci-representation-learning/hope": {
+  "authors": ["Mingdong Ou", "Peng Cui", "Jian Pei", "Ziwei Zhang", "Wenwu Zhu"],
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "1105–1114"
+ },
+ "lean4-netsci-representation-learning/jk-net": {
+  "authors": ["Keyulu Xu", "Chengtao Li", "Yonglong Tian", "Tomohiro Sonobe", "Ken-ichi Kawarabayashi", "Stefanie Jegelka"],
+  "venue": "International Conference on Machine Learning",
+  "where": "80:5453–5462"
+ },
+ "lean4-netsci-representation-learning/keriven2020": {
+  "authors": ["Nicolas Keriven", "Alberto Bietti", "Samuel Vaiter"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "33:21512–21523"
+ },
+ "lean4-netsci-representation-learning/keriven2022-smoothing": {
+  "authors": ["Nicolas Keriven"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:2268–2281"
+ },
+ "lean4-netsci-representation-learning/levie2021": {
+  "authors": ["Ron Levie", "Wei Huang", "Lorenzo Bucci", "Michael M. Bronstein", "Gitta Kutyniok"],
+  "venue": "Journal of Machine Learning Research",
+  "where": "22:1–59"
+ },
+ "lean4-netsci-representation-learning/li2018": {
+  "authors": ["Qimai Li", "Zhichao Han", "Xiao-Ming Wu"],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "where": "32(1)"
+ },
+ "lean4-netsci-representation-learning/liao2021": {
+  "authors": ["Renjie Liao", "Raquel Urtasun", "Richard Zemel"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/line": {
+  "authors": ["Jian Tang", "Meng Qu", "Mingzhe Wang", "Ming Zhang", "Jun Yan", "Qiaozhu Mei"],
+  "venue": "Proceedings of the 24th International Conference on World Wide Web",
+  "where": "1067–1077"
+ },
+ "lean4-netsci-representation-learning/loukas2020": {
+  "authors": ["Andreas Loukas"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/maron2019-invariant": {
+  "authors": ["Haggai Maron", "Heli Ben-Hamu", "Nadav Shamir", "Yaron Lipman"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/maron2019-provably": {
+  "authors": ["Haggai Maron", "Heli Ben-Hamu", "Hadar Serviansky", "Yaron Lipman"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "32"
+ },
+ "lean4-netsci-representation-learning/maron2019-universality": {
+  "authors": ["Haggai Maron", "Ethan Fetaya", "Nimrod Segol", "Yaron Lipman"],
+  "venue": "International Conference on Machine Learning",
+  "where": "97:4363–4371"
+ },
+ "lean4-netsci-representation-learning/maskey2022": {
+  "authors": ["Sohir Maskey", "Ron Levie", "Yunseok Lee", "Gitta Kutyniok"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "35:4805–4817"
+ },
+ "lean4-netsci-representation-learning/morris2019": {
+  "authors": ["Christopher Morris", "Martin Ritzert", "Matthias Fey", "William L. Hamilton", "Jan Eric Lenssen", "Gaurav Rattan", "Martin Grohe"],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "where": "33(01):4602–4609"
+ },
+ "lean4-netsci-representation-learning/mpnn": {
+  "authors": ["Justin Gilmer", "Samuel S. Schoenholz", "Patrick F. Riley", "Oriol Vinyals", "George E. Dahl"],
+  "venue": "International Conference on Machine Learning",
+  "where": "70:1263–1272"
+ },
+ "lean4-netsci-representation-learning/netsmf": {
+  "authors": ["Jiezhong Qiu", "Yuxiao Dong", "Hao Ma", "Jian Li", "Chi Wang", "Kuansan Wang", "Jie Tang"],
+  "venue": "The World Wide Web Conference",
+  "where": "1509–1520"
+ },
+ "lean4-netsci-representation-learning/nguyen2023": {
+  "authors": ["Khang Nguyen", "Hieu Nong", "Vinh Nguyen", "Nhat Ho", "Stanley Osher", "Tan Nguyen"],
+  "venue": "International Conference on Machine Learning",
+  "where": "202:25956–25979"
+ },
+ "lean4-netsci-representation-learning/nickel2017": {
+  "authors": ["Maximilian Nickel", "Douwe Kiela"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "30"
+ },
+ "lean4-netsci-representation-learning/node2vec": {
+  "authors": ["Aditya Grover", "Jure Leskovec"],
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "855–864"
+ },
+ "lean4-netsci-representation-learning/oono2020": {
+  "authors": ["Kenta Oono", "Taiji Suzuki"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/pna": {
+  "authors": ["Gabriele Corso", "Luca Cavalleri", "Dominique Beaini", "Pietro Liò", "Petar Veličković"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "33:13260–13271"
+ },
+ "lean4-netsci-representation-learning/qiu2018": {
+  "authors": ["Jiezhong Qiu", "Yuxiao Dong", "Hao Ma", "Jian Li", "Kuansan Wang", "Jie Tang"],
+  "venue": "Proceedings of the Eleventh ACM International Conference on Web Search and Data Mining",
+  "where": "459–467"
+ },
+ "lean4-netsci-representation-learning/roth2024": {
+  "authors": ["Andreas Roth", "Thomas Liebig"],
+  "venue": "Learning on Graphs Conference",
+  "where": "231:35:1–35:23"
+ },
+ "lean4-netsci-representation-learning/ruiz2020": {
+  "authors": ["Luana Ruiz", "Luiz F. O. Chamon", "Alejandro Ribeiro"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "33:1702–1712"
+ },
+ "lean4-netsci-representation-learning/sala2018": {
+  "authors": ["Frederic Sala", "Christopher De Sa", "Albert Gu", "Christopher Ré"],
+  "venue": "International Conference on Machine Learning",
+  "where": "80:4460–4469"
+ },
+ "lean4-netsci-representation-learning/scholkemper2025": {
+  "authors": ["Michael Scholkemper", "Xinyi Wu", "Ali Jadbabaie", "Michael T. Schaub"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/sdne": {
+  "authors": ["Daixin Wang", "Peng Cui", "Wenwu Zhu"],
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "1225–1234"
+ },
+ "lean4-netsci-representation-learning/seshadhri2020": {
+  "authors": ["C. Seshadhri", "Aneesh Sharma", "Andrew Stolman", "Ashish Goel"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "117(11):5631–5637"
+ },
+ "lean4-netsci-representation-learning/sgc": {
+  "authors": ["Felix Wu", "Tianyi Zhang", "Amauri Holanda de Souza Jr.", "Christopher Fifty", "Tao Yu", "Kilian Q. Weinberger"],
+  "venue": "International Conference on Machine Learning",
+  "where": "97:6861–6871"
+ },
+ "lean4-netsci-representation-learning/southern2025": {
+  "authors": ["Joshua Southern", "Francesco Di Giovanni", "Michael Bronstein", "Johannes F. Lutzeyer"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/srinivasan2020": {
+  "authors": ["Balasubramaniam Srinivasan", "Bruno Ribeiro"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/struc2vec": {
+  "authors": ["Leonardo F. R. Ribeiro", "Pedro H. P. Savarese", "Daniel R. Figueiredo"],
+  "venue": "Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "where": "385–394"
+ },
+ "lean4-netsci-representation-learning/topping2022": {
+  "authors": ["Jake Topping", "Francesco Di Giovanni", "Benjamin Paul Chamberlain", "Xiaowen Dong", "Michael M. Bronstein"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/vgae": {
+  "authors": ["Thomas N. Kipf", "Max Welling"],
+  "venue": "NeurIPS Workshop on Bayesian Deep Learning"
+ },
+ "lean4-netsci-representation-learning/wu2023": {
+  "authors": ["Xinyi Wu", "Amir Ajorlou", "Zihui Wu", "Ali Jadbabaie"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "36:35084–35106"
+ },
+ "lean4-netsci-representation-learning/wu2023-asymptotic": {
+  "authors": ["Xinyi Wu", "Zhengdao Chen", "William Wang", "Ali Jadbabaie"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/yan2022": {
+  "authors": ["Yujun Yan", "Milad Hashemi", "Kevin Swersky", "Yaoqing Yang", "Danai Koutra"],
+  "venue": "2022 IEEE International Conference on Data Mining (ICDM)",
+  "where": "1287–1292"
+ },
+ "lean4-netsci-representation-learning/zhang2023-rethinking": {
+  "authors": ["Bohang Zhang", "Shengjie Luo", "Liwei Wang", "Di He"],
+  "venue": "International Conference on Learning Representations"
+ },
+ "lean4-netsci-representation-learning/zhou2003": {
+  "authors": ["Dengyong Zhou", "Olivier Bousquet", "Thomas N. Lal", "Jason Weston", "Bernhard Schölkopf"],
+  "venue": "Advances in Neural Information Processing Systems",
+  "where": "16"
+ },
+ "lean4-netsci-representation-learning/zhu2003": {
+  "authors": ["Xiaojin Zhu", "Zoubin Ghahramani", "John Lafferty"],
+  "venue": "Proceedings of the Twentieth International Conference on Machine Learning",
+  "where": "912–919"
+ },
+ "lean4-netsci-sampling/crane2021": {
+  "authors": ["Harry Crane", "Walter Dempsey"],
+  "venue": "Statistical Science",
+  "where": "36(1):51–67"
+ },
+ "lean4-netsci-sampling/de-stefani2017": {
+  "authors": ["Lorenzo De Stefani", "Alessandro Epasto", "Matteo Riondato", "Eli Upfal"],
+  "venue": "ACM Transactions on Knowledge Discovery from Data",
+  "where": "11(4):1–50"
+ },
+ "lean4-netsci-sampling/eden2017": {
+  "authors": ["Talya Eden", "Amit Levi", "Dana Ron", "C. Seshadhri"],
+  "venue": "SIAM Journal on Computing",
+  "where": "46(5):1603–1646"
+ },
+ "lean4-netsci-sampling/eden2018": {
+  "authors": ["Talya Eden", "Dana Ron", "C. Seshadhri"],
+  "venue": "Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing",
+  "where": "722–734"
+ },
+ "lean4-netsci-sampling/goel2010": {
+  "authors": ["Sharad Goel", "Matthew J. Salganik"],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "where": "107(15):6743–6747"
+ },
+ "lean4-netsci-sampling/goldreich2008": {
+  "authors": ["Oded Goldreich", "Dana Ron"],
+  "venue": "Random Structures & Algorithms",
+  "where": "32(4):473–493"
+ },
+ "lean4-netsci-sampling/jha2013": {
+  "authors": ["Madhav Jha", "C. Seshadhri", "Ali Pinar"],
+  "venue": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "589–597"
+ },
+ "lean4-netsci-sampling/klusowski2018": {
+  "authors": ["Jason M. Klusowski", "Yihong Wu"],
+  "venue": "Conference on Learning Theory",
+  "where": "75:1966–2011"
+ },
+ "lean4-netsci-sampling/klusowski2020": {
+  "authors": ["Jason M. Klusowski", "Yihong Wu"],
+  "venue": "Bernoulli",
+  "where": "26(3):1635–1664"
+ },
+ "lean4-netsci-sampling/pagh2012": {
+  "authors": ["Rasmus Pagh", "Charalampos E. Tsourakakis"],
+  "venue": "Information Processing Letters",
+  "where": "112(7):277–281"
+ },
+ "lean4-netsci-sampling/ribeiro2010": {
+  "authors": ["Bruno Ribeiro", "Don Towsley"],
+  "venue": "Proceedings of the 10th ACM SIGCOMM conference on Internet measurement",
+  "where": "390–403"
+ },
+ "lean4-netsci-sampling/rohe2019": {
+  "authors": ["Karl Rohe"],
+  "venue": "The Annals of Statistics",
+  "where": "47(1):556–582"
+ },
+ "lean4-netsci-sampling/salganik2004": {
+  "authors": ["Matthew J. Salganik", "Douglas D. Heckathorn"],
+  "venue": "Sociological Methodology",
+  "where": "34(1):193–240"
+ },
+ "lean4-netsci-sampling/seshadhri2014": {
+  "authors": ["C. Seshadhri", "Ali Pinar", "Tamara G. Kolda"],
+  "venue": "Statistical Analysis and Data Mining: The ASA Data Science Journal",
+  "where": "7(4):294–307"
+ },
+ "lean4-netsci-signed-networks/aref2018": {
+  "authors": ["Samin Aref", "Mark C. Wilson"],
+  "venue": "Journal of Complex Networks",
+  "where": "6(4):566–595"
+ },
+ "lean4-netsci-signed-networks/cucuringu2019": {
+  "authors": ["Mihai Cucuringu", "Peter Davies", "Aldo Glielmo", "Hemant Tyagi"],
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "where": "89:1088–1098"
+ },
+ "lean4-netsci-signed-networks/estrada2014": {
+  "authors": ["Ernesto Estrada", "Michele Benzi"],
+  "venue": "Physical Review E",
+  "where": "90(4):042802"
+ },
+ "lean4-netsci-signed-networks/hsieh2012": {
+  "authors": ["Cho-Jui Hsieh", "Kai-Yang Chiang", "Inderjit S. Dhillon"],
+  "venue": "Proceedings of the 18th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "where": "507–515"
+ },
+ "lean4-netsci-signed-networks/kirkley2019": {
+  "authors": ["Alec Kirkley", "George T. Cantwell", "M. E. J. Newman"],
+  "venue": "Physical Review E",
+  "where": "99(1):012320"
+ },
+ "lean4-netsci-signed-networks/kunegis2010": {
+  "authors": ["Jérôme Kunegis", "Stephan Schmidt", "Andreas Lommatzsch", "Jürgen Lerner", "Ernesto W. De Luca", "Sahin Albayrak"],
+  "venue": "Proceedings of the 2010 SIAM International Conference on Data Mining",
+  "where": "559–570"
+ },
+ "lean4-netsci-signed-networks/traag2009": {
+  "authors": ["Vincent A. Traag", "Jeroen Bruggeman"],
+  "venue": "Physical Review E",
+  "where": "80(3):036115"
+ },
+ "lean4-netsci-signed-networks/zaslavsky1982": {
+  "authors": ["Thomas Zaslavsky"],
+  "venue": "Discrete Applied Mathematics",
+  "where": "4(1):47–74"
  },
  "lean4-netsci-spectral/aldous1983-mixing": {
   "authors": ["David Aldous"],
@@ -7188,11 +8666,11 @@
   "where": "38(1):73–88",
   "byline": [
    [
-    8,
+    6,
     [3]
    ],
    [
-    1006,
+    1371,
     [19]
    ]
   ]
@@ -7203,7 +8681,7 @@
   "where": "6(2):83–96",
   "byline": [
    [
-    8,
+    6,
     [3, 19]
    ]
   ]
@@ -7234,11 +8712,11 @@
   "where": "26(6):1733–1748",
   "byline": [
    [
-    8,
+    6,
     [56, 19]
    ],
    [
-    335,
+    436,
     [46]
    ]
   ]
@@ -7284,15 +8762,15 @@
   "where": "367(6):4287–4318",
   "byline": [
    [
-    496,
+    667,
     [68]
    ],
    [
-    75,
+    106,
     [68]
    ],
    [
-    324,
+    423,
     [188, 228]
    ]
   ]
@@ -7303,15 +8781,15 @@
   "where": "56(2):5:1–5:37",
   "byline": [
    [
-    501,
+    670,
     [6]
    ],
    [
-    61,
+    83,
     [1]
    ],
    [
-    244,
+    315,
     [1]
    ]
   ]
@@ -7322,7 +8800,7 @@
   "where": "3(6):717–797",
   "byline": [
    [
-    520,
+    700,
     [20]
    ]
   ]
@@ -7338,15 +8816,15 @@
   "where": "41(6):1704–1721",
   "byline": [
    [
-    522,
+    702,
     [3]
    ],
    [
-    53,
+    64,
     [13]
    ],
    [
-    234,
+    306,
     [13]
    ]
   ]
@@ -7367,11 +8845,11 @@
   "where": "47–55",
   "byline": [
    [
-    532,
+    713,
     [3]
    ],
    [
-    119,
+    155,
     [3]
    ]
   ]
@@ -7397,15 +8875,15 @@
   "where": "46(1):1–71",
   "byline": [
    [
-    161,
+    211,
     [5, 151]
    ],
    [
-    124,
+    114,
     [88, 74]
    ],
    [
-    129,
+    169,
     [207, 88]
    ]
   ]
@@ -7416,7 +8894,7 @@
   "where": "53(6):1393–1439",
   "byline": [
    [
-    161,
+    211,
     [5, 156]
    ]
   ]
@@ -7447,23 +8925,23 @@
   "where": "6(4):312–340",
   "byline": [
    [
-    596,
+    805,
     [34]
    ],
    [
-    400,
+    292,
     [34]
    ],
    [
-    1132,
+    1563,
     [11]
    ],
    [
-    1177,
+    1637,
     []
    ],
    [
-    1228,
+    1717,
     [35]
    ]
   ]
@@ -7499,15 +8977,15 @@
   "where": "100(11):6313–6318",
   "byline": [
    [
-    15,
+    14,
     [8]
    ],
    [
-    125,
+    79,
     [8]
    ],
    [
-    248,
+    318,
     [8]
    ]
   ]
@@ -7518,11 +8996,11 @@
   "where": "18(1):P215",
   "byline": [
    [
-    15,
+    14,
     [8]
    ],
    [
-    1098,
+    1515,
     [8]
    ]
   ]
@@ -7548,7 +9026,7 @@
   "where": "284(2):787–794",
   "byline": [
    [
-    661,
+    901,
     [229]
    ]
   ]
@@ -7559,11 +9037,11 @@
   "where": "17(5):420–425",
   "byline": [
    [
-    662,
+    902,
     [35]
    ],
    [
-    795,
+    1086,
     [35]
    ]
   ]
@@ -7589,11 +9067,11 @@
   "where": "27(2):251–275",
   "byline": [
    [
-    172,
+    104,
     [33]
    ],
    [
-    1050,
+    1438,
     [33]
    ]
   ]
@@ -7604,7 +9082,7 @@
   "where": "23(2):298–305",
   "byline": [
    [
-    174,
+    231,
     [111]
    ]
   ]
@@ -7615,7 +9093,7 @@
   "where": "25(4):619–633",
   "byline": [
    [
-    174,
+    231,
     [111]
    ]
   ]
@@ -7636,15 +9114,15 @@
   "where": "587–598",
   "byline": [
    [
-    75,
+    106,
     [6]
    ],
    [
-    336,
+    437,
     [26]
    ],
    [
-    1206,
+    1683,
     [26, 22]
    ]
   ]
@@ -7660,7 +9138,7 @@
   "where": "195(910)",
   "byline": [
    [
-    75,
+    106,
     [68]
    ]
   ]
@@ -7679,7 +9157,7 @@
   "where": "15:211–280",
   "byline": [
    [
-    776,
+    1056,
     [287]
    ]
   ]
@@ -7695,15 +9173,15 @@
   "where": "43(4):439–561",
   "byline": [
    [
-    324,
+    423,
     [188]
    ],
    [
-    197,
+    264,
     [53]
    ],
    [
-    150,
+    194,
     [56]
    ]
   ]
@@ -7757,11 +9235,11 @@
   "where": "12(1):81–95",
   "byline": [
    [
-    860,
+    1175,
     [246]
    ],
    [
-    1107,
+    1525,
     [175]
    ]
   ]
@@ -7772,11 +9250,11 @@
   "where": "12(1):61–72",
   "byline": [
    [
-    189,
+    255,
     [19]
    ],
    [
-    437,
+    572,
     [6, 56]
    ]
   ]
@@ -7787,23 +9265,23 @@
   "where": "11–20",
   "byline": [
    [
-    353,
+    461,
     [76]
    ],
    [
-    194,
+    260,
     [76]
    ],
    [
-    357,
+    466,
     [76, 3]
    ],
    [
-    114,
+    150,
     [4]
    ],
    [
-    242,
+    313,
     [4]
    ]
   ]
@@ -7824,11 +9302,11 @@
   "where": "309(2):557–580",
   "byline": [
    [
-    902,
+    1228,
     [78]
    ],
    [
-    1182,
+    1644,
     [38]
    ]
   ]
@@ -7839,15 +9317,15 @@
   "where": "51(3):538–561",
   "byline": [
    [
-    355,
+    261,
     [31]
    ],
    [
-    16,
+    11,
     [7]
    ],
    [
-    445,
+    591,
     [7]
    ]
   ]
@@ -7863,15 +9341,15 @@
   "where": "61(6):37:1–37:30",
   "byline": [
    [
-    195,
+    262,
     [11]
    ],
    [
-    114,
+    150,
     [4, 1]
    ],
    [
-    242,
+    313,
     [4, 1]
    ]
   ]
@@ -7882,11 +9360,11 @@
   "where": "46(6):787–832",
   "byline": [
    [
-    123,
+    161,
     [3]
    ],
    [
-    61,
+    83,
     [87, 1]
    ]
   ]
@@ -7907,19 +9385,19 @@
   "where": "1131–1140",
   "byline": [
    [
-    953,
+    1298,
     [16]
    ],
    [
-    401,
+    523,
     [16]
    ],
    [
-    146,
+    187,
     [16]
    ],
    [
-    148,
+    189,
     [16]
    ]
   ]
@@ -7950,15 +9428,15 @@
   "where": "8(3):261–277",
   "byline": [
    [
-    368,
+    483,
     [53]
    ],
    [
-    1080,
+    1490,
     [4]
    ],
    [
-    1147,
+    1586,
     [4]
    ]
   ]
@@ -7979,15 +9457,15 @@
   "where": "182(1):307–325",
   "byline": [
    [
-    976,
+    1331,
     [13]
    ],
    [
-    53,
+    64,
     [13]
    ],
    [
-    234,
+    306,
     [208]
    ]
   ]
@@ -8023,7 +9501,7 @@
   "where": "91(2):207–210",
   "byline": [
    [
-    1042,
+    1427,
     [19]
    ]
   ]
@@ -8037,7 +9515,7 @@
   "authors": ["Roberto Imbuzeiro Oliveira"],
   "byline": [
    [
-    1052,
+    1441,
     [211]
    ]
   ]
@@ -8053,15 +9531,15 @@
   "where": "46(2):710–743",
   "byline": [
    [
-    216,
+    284,
     [16]
    ],
    [
-    1204,
+    1676,
     [67]
    ],
    [
-    1339,
+    619,
     [67]
    ]
   ]
@@ -8087,11 +9565,11 @@
   "where": "82(1):93–133",
   "byline": [
    [
-    85,
+    122,
     [100]
    ],
    [
-    48,
+    56,
     [100]
    ]
   ]
@@ -8117,11 +9595,11 @@
   "where": "40(6):1913–1926",
   "byline": [
    [
-    53,
+    64,
     [13]
    ],
    [
-    234,
+    306,
     [13]
    ]
   ]
@@ -8132,11 +9610,11 @@
   "where": "40(4):981–1025",
   "byline": [
    [
-    53,
+    64,
     [13]
    ],
    [
-    145,
+    123,
     [150]
    ]
   ]
@@ -8147,11 +9625,11 @@
   "where": "35(3):835–885",
   "byline": [
    [
-    53,
+    64,
     [13]
    ],
    [
-    145,
+    123,
     [150]
    ]
   ]
@@ -8162,11 +9640,11 @@
   "where": "121(1):124–165",
   "byline": [
    [
-    1191,
+    1660,
     [8]
    ],
    [
-    1219,
+    1703,
     [8]
    ]
   ]
@@ -8187,15 +9665,15 @@
   "where": "15:1751–1798",
   "byline": [
    [
-    199,
+    266,
     [263]
    ],
    [
-    1099,
+    1516,
     [83]
    ],
    [
-    785,
+    1071,
     [235]
    ]
   ]
@@ -8221,19 +9699,19 @@
   "where": "1(1):10–22",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    96,
+    131,
     [6]
    ],
    [
-    560,
+    751,
     [49]
    ],
    [
-    1171,
+    1628,
     [6]
    ]
   ]
@@ -8244,11 +9722,11 @@
   "where": "670–688",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    141,
+    180,
     [6]
    ]
   ]
@@ -8259,11 +9737,11 @@
   "where": "28:676–684",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    141,
+    180,
     [6]
    ]
   ]
@@ -8279,15 +9757,15 @@
   "where": "62(1):471–487",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    96,
+    131,
     [6, 3]
    ],
    [
-    767,
+    1043,
     [6]
    ]
   ]
@@ -8298,11 +9776,11 @@
   "where": "71(7):1334–1406",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    141,
+    180,
     [6]
    ]
   ]
@@ -8313,7 +9791,7 @@
   "where": "18(177):1–86",
   "byline": [
    [
-    13,
+    18,
     [6]
    ]
   ]
@@ -8324,19 +9802,19 @@
   "where": "48(3):1452–1474",
   "byline": [
    [
-    13,
+    18,
     [6]
    ],
    [
-    305,
+    399,
     [6]
    ],
    [
-    451,
+    602,
     [6]
    ],
    [
-    1355,
+    1900,
     [6]
    ]
   ]
@@ -8352,15 +9830,15 @@
   "where": "50(4):2359–2385",
   "byline": [
    [
-    13,
+    18,
     [40]
    ],
    [
-    305,
+    399,
     [6]
    ],
    [
-    451,
+    602,
     [20]
    ]
   ]
@@ -8371,15 +9849,15 @@
   "where": "51(2):599–623",
   "byline": [
    [
-    13,
+    18,
     [40]
    ],
    [
-    919,
+    1256,
     [6]
    ],
    [
-    9,
+    10,
     [6]
    ]
   ]
@@ -8395,19 +9873,19 @@
   "where": "125–162",
   "byline": [
    [
-    474,
+    638,
     [6]
    ],
    [
-    96,
+    131,
     [38]
    ],
    [
-    867,
+    1184,
     [0]
    ],
    [
-    871,
+    453,
     [0]
    ]
   ]
@@ -8418,15 +9896,15 @@
   "where": "26:692–700",
   "byline": [
    [
-    93,
+    127,
     [10]
    ],
    [
-    631,
+    859,
     [10]
    ],
    [
-    594,
+    803,
     [10]
    ]
   ]
@@ -8437,15 +9915,15 @@
   "where": "37(6A):3099–3132",
   "byline": [
    [
-    258,
+    335,
     [136]
    ],
    [
-    203,
+    269,
     [73, 5]
    ],
    [
-    405,
+    531,
     [136]
    ]
   ]
@@ -8456,15 +9934,15 @@
   "where": "141(5):1719–1736",
   "byline": [
    [
-    258,
+    335,
     [136]
    ],
    [
-    203,
+    269,
     [5]
    ],
    [
-    405,
+    531,
     [136]
    ]
   ]
@@ -8475,15 +9953,15 @@
   "where": "13(3-4):457–466",
   "byline": [
    [
-    8,
+    6,
     [19]
    ],
    [
-    189,
+    255,
     [19]
    ],
    [
-    437,
+    572,
     [19]
    ]
   ]
@@ -8499,19 +9977,19 @@
   "where": "41(4):2097–2122",
   "byline": [
    [
-    155,
+    203,
     [7]
    ],
    [
-    164,
+    217,
     [80]
    ],
    [
-    34,
+    44,
     [1]
    ],
    [
-    16,
+    11,
     [7]
    ]
   ]
@@ -8522,11 +10000,11 @@
   "where": "46(1):149–179",
   "byline": [
    [
-    155,
+    203,
     [69]
    ],
    [
-    16,
+    11,
     [7]
    ]
   ]
@@ -8537,11 +10015,11 @@
   "where": "42(3):940–969",
   "byline": [
    [
-    500,
+    204,
     [8]
    ],
    [
-    446,
+    592,
     [59]
    ]
   ]
@@ -8552,39 +10030,39 @@
   "where": "18(226):1–92",
   "byline": [
    [
-    95,
+    130,
     [23]
    ],
    [
-    110,
+    55,
     [23]
    ],
    [
-    44,
+    35,
     [23]
    ],
    [
-    42,
+    12,
     [23]
    ],
    [
-    215,
+    175,
     [23]
    ],
    [
-    449,
+    88,
     [23]
    ],
    [
-    913,
+    472,
     [7]
    ],
    [
-    83,
+    48,
     [267]
    ],
    [
-    1095,
+    1509,
     [256]
    ],
    [
@@ -8604,7 +10082,7 @@
   "where": "18(2):345–379",
   "byline": [
    [
-    96,
+    131,
     [38]
    ]
   ]
@@ -8615,19 +10093,19 @@
   "where": "49:383–416",
   "byline": [
    [
-    512,
+    690,
     [12]
    ],
    [
-    6,
+    7,
     [12]
    ],
    [
-    59,
+    81,
     [254, 30]
    ],
    [
-    1037,
+    1419,
     [58]
    ]
   ]
@@ -8666,15 +10144,15 @@
   "where": "21(6):2146–2170",
   "byline": [
    [
-    100,
+    135,
     [70]
    ],
    [
-    277,
+    140,
     [1]
    ],
    [
-    9,
+    10,
     [9]
    ]
   ]
@@ -8690,11 +10168,11 @@
   "where": "106(50):21068–21073",
   "byline": [
    [
-    34,
+    44,
     [1]
    ],
    [
-    164,
+    217,
     [157]
    ]
   ]
@@ -8705,15 +10183,15 @@
   "where": "39(5):2280–2301",
   "byline": [
    [
-    34,
+    44,
     [1]
    ],
    [
-    164,
+    217,
     [80]
    ],
    [
-    16,
+    11,
     [7]
    ]
   ]
@@ -8724,19 +10202,19 @@
   "where": "41(4):1922–1943",
   "byline": [
    [
-    34,
+    44,
     [1]
    ],
    [
-    288,
+    374,
     [2]
    ],
    [
-    597,
+    809,
     [289]
    ],
    [
-    1345,
+    1885,
     [221]
    ]
   ]
@@ -8747,11 +10225,11 @@
   "where": "78(1):253–273",
   "byline": [
    [
-    34,
+    44,
     [1]
    ],
    [
-    415,
+    297,
     [30]
    ]
   ]
@@ -8767,7 +10245,7 @@
   "where": "280–285",
   "byline": [
    [
-    553,
+    745,
     [26]
    ]
   ]
@@ -8783,11 +10261,11 @@
   "where": "10(1):1017",
   "byline": [
    [
-    568,
+    764,
     [42]
    ],
    [
-    18,
+    23,
     [42, 12]
    ]
   ]
@@ -8798,19 +10276,19 @@
   "where": "7(2):171–191",
   "byline": [
    [
-    572,
+    772,
     [3, 25]
    ],
    [
-    602,
+    814,
     [3, 11]
    ],
    [
-    123,
+    161,
     [3]
    ],
    [
-    1172,
+    1630,
     [3]
    ]
   ]
@@ -8821,11 +10299,11 @@
   "where": "43(3):1027–1059",
   "byline": [
    [
-    578,
+    361,
     [32]
    ],
    [
-    363,
+    476,
     [32]
    ]
   ]
@@ -8836,15 +10314,15 @@
   "where": "6:1847–1899",
   "byline": [
    [
-    590,
+    798,
     [5, 266]
    ],
    [
-    107,
+    143,
     [89, 59]
    ],
    [
-    1082,
+    1492,
     [127]
    ]
   ]
@@ -8870,15 +10348,15 @@
   "where": "21(4):1400–1435",
   "byline": [
    [
-    72,
+    100,
     [38]
    ],
    [
-    30,
+    31,
     [4]
    ],
    [
-    9,
+    10,
     [9]
    ]
   ]
@@ -8889,11 +10367,11 @@
   "where": "41(5):2428–2461",
   "byline": [
    [
-    72,
+    100,
     [4]
    ],
    [
-    30,
+    31,
     [4]
    ]
   ]
@@ -8904,7 +10382,7 @@
   "where": "43(1):177–214",
   "byline": [
    [
-    72,
+    100,
     [4]
    ]
   ]
@@ -8915,15 +10393,15 @@
   "where": "23:35.1–35.23",
   "byline": [
    [
-    601,
+    813,
     [8]
    ],
    [
-    15,
+    14,
     [8]
    ],
    [
-    1241,
+    1731,
     [8]
    ]
   ]
@@ -8934,15 +10412,15 @@
   "where": "60(10):6440–6455",
   "byline": [
    [
-    284,
+    371,
     [1]
    ],
    [
-    1142,
+    1578,
     [30]
    ],
    [
-    1319,
+    1843,
     [217]
    ]
   ]
@@ -8953,11 +10431,11 @@
   "where": "17(27):1–57",
   "byline": [
    [
-    284,
+    371,
     [15]
    ],
    [
-    29,
+    37,
     [32]
    ]
   ]
@@ -8968,11 +10446,11 @@
   "where": "113(521):241–251",
   "byline": [
    [
-    608,
+    820,
     [273]
    ],
    [
-    81,
+    113,
     [2]
    ]
   ]
@@ -8993,15 +10471,15 @@
   "where": "40:391–423",
   "byline": [
    [
-    617,
+    836,
     [47]
    ],
    [
-    1108,
+    1527,
     [13]
    ],
    [
-    248,
+    318,
     [13]
    ]
   ]
@@ -9017,15 +10495,15 @@
   "where": "99(2):273–284",
   "byline": [
    [
-    288,
+    374,
     [10]
    ],
    [
-    251,
+    195,
     [135]
    ],
    [
-    93,
+    127,
     [10]
    ]
   ]
@@ -9036,11 +10514,11 @@
   "where": "51(4):661–703",
   "byline": [
    [
-    18,
+    23,
     [12, 146]
    ],
    [
-    228,
+    299,
     [2]
    ],
    [
@@ -9055,19 +10533,19 @@
   "where": "66(4):26:1–26:42",
   "byline": [
    [
-    105,
+    141,
     [29, 5]
    ],
    [
-    843,
+    1153,
     [43]
    ],
    [
-    372,
+    489,
     [3]
    ],
    [
-    130,
+    170,
     [104, 5]
    ]
   ]
@@ -9083,7 +10561,7 @@
   "where": "19(2):227–284",
   "byline": [
    [
-    25,
+    30,
     [100]
    ]
   ]
@@ -9104,19 +10582,19 @@
   "where": "333:694–795",
   "byline": [
    [
-    25,
+    30,
     [79]
    ],
    [
-    20,
+    25,
     [5, 105, 74, 29]
    ],
    [
-    393,
+    516,
     [66]
    ],
    [
-    12,
+    13,
     [5, 110, 44]
    ]
   ]
@@ -9137,11 +10615,11 @@
   "where": "18(2):116–140",
   "byline": [
    [
-    627,
+    852,
     [72, 68]
    ],
    [
-    339,
+    440,
     [11, 1]
    ]
   ]
@@ -9180,19 +10658,19 @@
   "where": "4168:256–267",
   "byline": [
    [
-    292,
+    381,
     [45]
    ],
    [
-    325,
+    424,
     [15]
    ],
    [
-    118,
+    154,
     [13]
    ],
    [
-    1010,
+    1375,
     [13]
    ]
   ]
@@ -9203,7 +10681,7 @@
   "where": "118–127",
   "byline": [
    [
-    646,
+    881,
     [8]
    ]
   ]
@@ -9229,15 +10707,15 @@
   "where": "6(2):125–170",
   "byline": [
    [
-    296,
+    386,
     [4]
    ],
    [
-    13,
+    18,
     [6]
    ],
    [
-    51,
+    50,
     [4]
    ]
   ]
@@ -9283,19 +10761,19 @@
   "where": "121(554):1284–1295",
   "byline": [
    [
-    665,
+    906,
     [40]
    ],
    [
-    891,
+    1217,
     [40]
    ],
    [
-    115,
+    109,
     [40]
    ],
    [
-    1222,
+    1708,
     [40]
    ]
   ]
@@ -9311,11 +10789,11 @@
   "where": "10(4):451–489",
   "byline": [
    [
-    37,
+    46,
     [265]
    ],
    [
-    57,
+    73,
     [2, 129]
    ]
   ]
@@ -9326,19 +10804,19 @@
   "where": "10(2):410–433",
   "byline": [
    [
-    682,
+    933,
     [251]
    ],
    [
-    130,
+    170,
     [44]
    ],
    [
-    7,
+    9,
     [53, 1]
    ],
    [
-    418,
+    548,
     [16]
    ]
   ]
@@ -9364,11 +10842,11 @@
   "where": "63(4):639–671",
   "byline": [
    [
-    172,
+    104,
     [33]
    ],
    [
-    855,
+    1170,
     [87]
    ]
   ]
@@ -9379,7 +10857,7 @@
   "where": "34(1):23–39",
   "byline": [
    [
-    110,
+    55,
     [23]
    ],
    [
@@ -9387,15 +10865,15 @@
     [23]
    ],
    [
-    44,
+    35,
     [23]
    ],
    [
-    449,
+    88,
     [23]
    ],
    [
-    42,
+    12,
     [23]
    ]
   ]
@@ -9406,11 +10884,11 @@
   "where": "81(395):832–842",
   "byline": [
    [
-    702,
+    963,
     [63]
    ],
    [
-    1200,
+    1670,
     [99]
    ]
   ]
@@ -9431,15 +10909,15 @@
   "where": "43(6):2624–2652",
   "byline": [
    [
-    76,
+    107,
     [13]
    ],
    [
-    957,
+    1302,
     [13]
    ],
    [
-    89,
+    124,
     [13]
    ]
   ]
@@ -9450,19 +10928,19 @@
   "where": "18(60):1–45",
   "byline": [
    [
-    76,
+    107,
     [138]
    ],
    [
-    126,
+    164,
     [32]
    ],
    [
-    151,
+    198,
     [13]
    ],
    [
-    89,
+    124,
     [13]
    ]
   ]
@@ -9473,19 +10951,19 @@
   "where": "46(5):2153–2185",
   "byline": [
    [
-    76,
+    107,
     [138]
    ],
    [
-    126,
+    164,
     [32]
    ],
    [
-    151,
+    198,
     [13]
    ],
    [
-    89,
+    124,
     [13]
    ]
   ]
@@ -9496,11 +10974,11 @@
   "where": "78(1):015101",
   "byline": [
    [
-    112,
+    148,
     [148]
    ],
    [
-    945,
+    1289,
     [148]
    ]
   ]
@@ -9531,15 +11009,15 @@
   "where": "114(526):893–905",
   "byline": [
    [
-    728,
+    994,
     [179]
    ],
    [
-    543,
+    729,
     [93]
    ],
    [
-    390,
+    512,
     [93]
    ]
   ]
@@ -9550,23 +11028,23 @@
   "where": "6(3):031005",
   "byline": [
    [
-    730,
+    995,
     [42]
    ],
    [
-    67,
+    90,
     [192]
    ],
    [
-    18,
+    23,
     [42, 12]
    ],
    [
-    6,
+    7,
     [12]
    ],
    [
-    135,
+    176,
     [14, 145]
    ]
   ]
@@ -9577,19 +11055,19 @@
   "where": "2(2):129–233",
   "byline": [
    [
-    735,
+    1005,
     [102]
    ],
    [
-    1354,
+    625,
     [9]
    ],
    [
-    109,
+    146,
     [2]
    ],
    [
-    93,
+    127,
     [10]
    ]
   ]
@@ -9610,11 +11088,11 @@
   "where": "165(3-4):1025–1049",
   "byline": [
    [
-    758,
+    1033,
     [128, 115]
    ],
    [
-    445,
+    591,
     [7]
    ]
   ]
@@ -9635,15 +11113,15 @@
   "where": "40:899–928",
   "byline": [
    [
-    179,
+    239,
     [0]
    ],
    [
-    45,
+    36,
     [0]
    ],
    [
-    29,
+    37,
     [32]
    ]
   ]
@@ -9654,15 +11132,15 @@
   "where": "62(5):2788–2797",
   "byline": [
    [
-    179,
+    239,
     [0]
    ],
    [
-    45,
+    36,
     [0]
    ],
    [
-    29,
+    37,
     [32]
    ]
   ]
@@ -9673,15 +11151,15 @@
   "where": "62(10):5918–5937",
   "byline": [
    [
-    179,
+    239,
     [0]
    ],
    [
-    45,
+    36,
     [0]
    ],
    [
-    29,
+    37,
     [1]
    ]
   ]
@@ -9692,15 +11170,15 @@
   "where": "170(2):301–354",
   "byline": [
    [
-    117,
+    152,
     [11]
    ],
    [
-    399,
+    522,
     [11]
    ],
    [
-    1214,
+    1694,
     [9]
    ]
   ]
@@ -9711,15 +11189,15 @@
   "where": "97(460):1090–1098",
   "byline": [
    [
-    794,
+    1085,
     [11]
    ],
    [
-    399,
+    522,
     [11]
    ],
    [
-    117,
+    152,
     [11]
    ]
   ]
@@ -9730,11 +11208,11 @@
   "where": "76(373):33–50",
   "byline": [
    [
-    320,
+    418,
     [177]
    ],
    [
-    360,
+    468,
     [2]
    ]
   ]
@@ -9745,11 +11223,11 @@
   "where": "379–390",
   "byline": [
    [
-    798,
+    1090,
     [15]
    ],
    [
-    433,
+    567,
     [15, 56]
    ]
   ]
@@ -9765,19 +11243,19 @@
   "where": "115(532):1771–1783",
   "byline": [
    [
-    803,
+    1097,
     [75]
    ],
    [
-    1094,
+    1508,
     [75, 291]
    ],
    [
-    1322,
+    1848,
     [75]
    ],
    [
-    255,
+    199,
     [107]
    ]
   ]
@@ -9788,15 +11266,15 @@
   "where": "103(481):248–258",
   "byline": [
    [
-    811,
+    1111,
     [25]
    ],
    [
-    739,
+    1010,
     [11]
    ],
    [
-    117,
+    152,
     [11]
    ]
   ]
@@ -9812,11 +11290,11 @@
   "where": "82(1-3):155–175",
   "byline": [
    [
-    48,
+    56,
     [100]
    ],
    [
-    427,
+    562,
     [35]
    ]
   ]
@@ -9825,11 +11303,11 @@
   "authors": ["Sheng Jiang", "Surya T. Tokdar"],
   "byline": [
    [
-    828,
+    1135,
     [78]
    ],
    [
-    1229,
+    1718,
     [78]
    ]
   ]
@@ -9840,19 +11318,19 @@
   "where": "118(543):2101–2116",
   "byline": [
    [
-    182,
+    244,
     [2]
    ],
    [
-    343,
+    445,
     [10]
    ],
    [
-    959,
+    1308,
     [2]
    ],
    [
-    1281,
+    1788,
     [197]
    ]
   ]
@@ -9871,11 +11349,11 @@
   "where": "44(4):1765–1791",
   "byline": [
    [
-    837,
+    1144,
     [286]
    ],
    [
-    461,
+    326,
     [1]
    ]
   ]
@@ -9891,15 +11369,15 @@
   "where": "45(1):316–354",
   "byline": [
    [
-    345,
+    253,
     [127]
    ],
    [
-    1244,
+    1736,
     [176, 5]
    ],
    [
-    446,
+    592,
     [59]
    ]
   ]
@@ -9915,11 +11393,11 @@
   "where": "43(1):215–237",
   "byline": [
    [
-    81,
+    113,
     [2]
    ],
    [
-    224,
+    60,
     [2]
    ]
   ]
@@ -9930,7 +11408,7 @@
   "where": "44(1):401–424",
   "byline": [
    [
-    81,
+    113,
     [2]
    ]
   ]
@@ -9939,15 +11417,15 @@
   "authors": ["Lihua Lei", "Xiaodong Li", "Xingmei Lou"],
   "byline": [
    [
-    358,
+    467,
     [4]
    ],
    [
-    363,
+    476,
     [31]
    ],
    [
-    952,
+    1297,
     [31]
    ]
   ]
@@ -9968,11 +11446,11 @@
   "where": "173(3-4):859–929",
   "byline": [
    [
-    124,
+    114,
     [74, 5, 105, 88]
    ],
    [
-    1007,
+    1372,
     [74, 5, 105, 88]
    ]
   ]
@@ -9983,15 +11461,15 @@
   "where": "107(2):257–276",
   "byline": [
    [
-    362,
+    475,
     [275]
    ],
    [
-    16,
+    11,
     [7]
    ],
    [
-    90,
+    91,
     [7]
    ]
   ]
@@ -10002,31 +11480,31 @@
   "where": "117(538):951–968",
   "byline": [
    [
-    362,
+    475,
     [275]
    ],
    [
-    358,
+    467,
     [4]
    ],
    [
-    269,
+    352,
     [223]
    ],
    [
-    536,
+    718,
     [1, 181]
    ],
    [
-    415,
+    297,
     [30]
    ],
    [
-    34,
+    44,
     [1]
    ],
    [
-    16,
+    11,
     [7]
    ]
   ]
@@ -10067,23 +11545,23 @@
   "where": "4(1):13–26",
   "byline": [
    [
-    83,
+    48,
     [23]
    ],
    [
-    44,
+    35,
     [23]
    ],
    [
-    95,
+    130,
     [23]
    ],
    [
-    215,
+    175,
     [23]
    ],
    [
-    42,
+    12,
     [23]
    ]
   ]
@@ -10094,15 +11572,15 @@
   "where": "22(69):1–63",
   "byline": [
    [
-    963,
+    1316,
     [99]
    ],
    [
-    436,
+    571,
     [133]
    ],
    [
-    466,
+    624,
     [130]
    ]
   ]
@@ -10128,7 +11606,7 @@
   "where": "694–703",
   "byline": [
    [
-    129,
+    169,
     [207, 88]
    ]
   ]
@@ -10144,7 +11622,7 @@
   "where": "529–537",
   "byline": [
    [
-    993,
+    1353,
     [11]
    ]
   ]
@@ -10170,11 +11648,11 @@
   "where": "814–827",
   "byline": [
    [
-    51,
+    50,
     [4]
    ],
    [
-    142,
+    181,
     [4]
    ]
   ]
@@ -10185,7 +11663,7 @@
   "where": "121",
   "byline": [
    [
-    6,
+    7,
     [12]
    ]
   ]
@@ -10221,11 +11699,11 @@
     [1]
    ],
    [
-    59,
+    81,
     [1]
    ],
    [
-    9,
+    10,
     [108]
    ]
   ]
@@ -10240,11 +11718,11 @@
     [1, 32]
    ],
    [
-    59,
+    81,
     [30, 254]
    ],
    [
-    9,
+    10,
     [1, 108]
    ]
   ]
@@ -10264,11 +11742,11 @@
     [32, 1]
    ],
    [
-    59,
+    81,
     [254, 30]
    ],
    [
-    9,
+    10,
     [1, 108]
    ]
   ]
@@ -10283,11 +11761,11 @@
     [3]
    ],
    [
-    59,
+    81,
     [30, 254]
    ],
    [
-    9,
+    10,
     [6]
    ]
   ]
@@ -10318,7 +11796,7 @@
   "where": "108(18):188701",
   "byline": [
    [
-    1033,
+    1408,
     [7]
    ],
    [
@@ -10333,15 +11811,15 @@
   "where": "54(1):202–226",
   "byline": [
    [
-    1047,
+    1435,
     [51]
    ],
    [
-    1113,
+    1535,
     [283]
    ],
    [
-    523,
+    703,
     [183]
    ]
   ]
@@ -10352,11 +11830,11 @@
   "where": "111(41):14722–14727",
   "byline": [
    [
-    385,
+    507,
     [135]
    ],
    [
-    251,
+    195,
     [135]
    ]
   ]
@@ -10367,7 +11845,7 @@
   "where": "70(6):066117",
   "byline": [
    [
-    134,
+    174,
     [7]
    ],
    [
@@ -10402,11 +11880,11 @@
   "where": "26:3120–3128",
   "byline": [
    [
-    398,
+    520,
     [72]
    ],
    [
-    226,
+    178,
     [72]
    ]
   ]
@@ -10422,11 +11900,11 @@
   "where": "101(7):078701",
   "byline": [
    [
-    62,
+    84,
     [278]
    ],
    [
-    911,
+    1242,
     [37]
    ]
   ]
@@ -10437,15 +11915,15 @@
   "where": "41(3):1085–1110",
   "byline": [
    [
-    224,
+    60,
     [2]
    ],
    [
-    217,
+    285,
     [25]
    ],
    [
-    109,
+    146,
     [2]
    ]
   ]
@@ -10456,15 +11934,15 @@
   "where": "39(4):1878–1915",
   "byline": [
    [
-    226,
+    178,
     [1]
    ],
    [
-    72,
+    100,
     [1]
    ],
    [
-    461,
+    326,
     [1]
    ]
   ]
@@ -10475,15 +11953,15 @@
   "where": "24(4):1771–1786",
   "byline": [
    [
-    226,
+    178,
     [72]
    ],
    [
-    398,
+    520,
     [72]
    ],
    [
-    686,
+    938,
     [72]
    ]
   ]
@@ -10504,15 +11982,15 @@
   "where": "26(1):171–181",
   "byline": [
    [
-    1139,
+    1574,
     [20]
    ],
    [
-    1336,
+    197,
     [41]
    ],
    [
-    308,
+    401,
     [20]
    ]
   ]
@@ -10528,7 +12006,7 @@
   "where": "43(1):57–89",
   "byline": [
    [
-    182,
+    244,
     [2]
    ]
   ]
@@ -10544,11 +12022,11 @@
   "where": "41(2):508–535",
   "byline": [
    [
-    228,
+    299,
     [2]
    ],
    [
-    224,
+    60,
     [2]
    ]
   ]
@@ -10564,7 +12042,7 @@
   "where": "39(4):1365–1406",
   "byline": [
    [
-    9,
+    10,
     [9]
    ]
   ]
@@ -10595,15 +12073,15 @@
   "where": "66(1):324–338",
   "byline": [
    [
-    436,
+    571,
     [130]
    ],
    [
-    1286,
+    1795,
     [196]
    ],
    [
-    466,
+    624,
     [130]
    ]
   ]
@@ -10618,15 +12096,15 @@
     [23]
    ],
    [
-    44,
+    35,
     [23]
    ],
    [
-    110,
+    55,
     [23]
    ],
    [
-    42,
+    12,
     [23]
    ]
   ]
@@ -10642,7 +12120,7 @@
   "where": "97(6):062316",
   "byline": [
    [
-    1256,
+    1747,
     [27]
    ],
    [
@@ -10650,11 +12128,11 @@
     [137, 37]
    ],
    [
-    140,
+    120,
     [27]
    ],
    [
-    116,
+    110,
     [27, 165]
    ]
   ]
@@ -10665,11 +12143,11 @@
   "where": "13(3):767–796",
   "byline": [
    [
-    1066,
+    1468,
     [18]
    ],
    [
-    1251,
+    1743,
     [18]
    ]
   ]
@@ -10680,15 +12158,15 @@
   "where": "36(2):555–586",
   "byline": [
    [
-    199,
+    266,
     [203]
    ],
    [
-    526,
+    209,
     [94]
    ],
    [
-    557,
+    360,
     [225]
    ]
   ]
@@ -10699,11 +12177,11 @@
   "where": "45(2):500–528",
   "byline": [
    [
-    1287,
+    604,
     [4]
    ],
    [
-    34,
+    44,
     [1]
    ]
   ]
@@ -10722,11 +12200,11 @@
   "authors": ["Patrick J. Wolfe", "Sofia C. Olhede"],
   "byline": [
    [
-    251,
+    195,
     [135]
    ],
    [
-    385,
+    507,
     [135]
    ]
   ]
@@ -10752,35 +12230,35 @@
   "where": "2014(5):P05007",
   "byline": [
    [
-    1323,
+    1849,
     [150]
    ],
    [
-    228,
+    299,
     [2]
    ],
    [
-    825,
+    1131,
     [4]
    ],
    [
-    20,
+    25,
     [74]
    ],
    [
-    6,
+    7,
     [12]
    ],
    [
-    12,
+    13,
     [110, 5]
    ],
    [
-    67,
+    90,
     [12]
    ],
    [
-    1357,
+    1905,
     [9]
    ]
   ]
@@ -10806,11 +12284,11 @@
   "where": "29:965–973",
   "byline": [
    [
-    1338,
+    1871,
     [84]
    ],
    [
-    1090,
+    1501,
     [57]
    ]
   ]
@@ -10826,11 +12304,11 @@
   "where": "65(5):453–552",
   "byline": [
    [
-    12,
+    13,
     [5, 110, 44]
    ],
    [
-    20,
+    25,
     [29, 74]
    ]
   ]
@@ -10846,11 +12324,11 @@
   "where": "44(5):2252–2280",
   "byline": [
    [
-    151,
+    198,
     [13]
    ],
    [
-    89,
+    124,
     [13]
    ]
   ]
@@ -10861,11 +12339,11 @@
   "where": "48(5):2575–2598",
   "byline": [
    [
-    151,
+    198,
     [32]
    ],
    [
-    89,
+    124,
     [13]
    ]
   ]
@@ -10896,15 +12374,15 @@
   "where": "108(18):7321–7326",
   "byline": [
    [
-    255,
+    199,
     [7]
    ],
    [
-    16,
+    11,
     [7]
    ],
    [
-    90,
+    91,
     [7]
    ]
   ]
@@ -10915,15 +12393,15 @@
   "where": "40(4):2266–2292",
   "byline": [
    [
-    255,
+    199,
     [114]
    ],
    [
-    16,
+    11,
     [7]
    ],
    [
-    90,
+    91,
     [7]
    ]
   ]
@@ -10934,11 +12412,11 @@
   "where": "22(10):1–89",
   "byline": [
    [
-    1359,
+    1907,
     [138]
    ],
    [
-    76,
+    107,
     [138]
    ]
   ]

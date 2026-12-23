@@ -19,6 +19,96 @@
    "url": "https://github.com/formal-network-science/lean4-netsci-network-generation"
   },
   {
+   "name": "lean4-netsci-centrality",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Centrality and ranking",
+   "package": "NetSciCentrality",
+   "url": "https://github.com/formal-network-science/lean4-netsci-centrality"
+  },
+  {
+   "name": "lean4-netsci-representation-learning",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Representation learning",
+   "package": "NetSciRepresentationLearning",
+   "url": "https://github.com/formal-network-science/lean4-netsci-representation-learning"
+  },
+  {
+   "name": "lean4-netsci-alignment",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Network alignment and comparison",
+   "package": "NetSciAlignment",
+   "url": "https://github.com/formal-network-science/lean4-netsci-alignment"
+  },
+  {
+   "name": "lean4-netsci-reconstruction",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Network reconstruction and link prediction",
+   "package": "NetSciReconstruction",
+   "url": "https://github.com/formal-network-science/lean4-netsci-reconstruction"
+  },
+  {
+   "name": "lean4-netsci-anomaly-detection",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Anomaly detection",
+   "package": "NetSciAnomalyDetection",
+   "url": "https://github.com/formal-network-science/lean4-netsci-anomaly-detection"
+  },
+  {
+   "name": "lean4-netsci-connectivity",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Connectivity optimization",
+   "package": "NetSciConnectivity",
+   "url": "https://github.com/formal-network-science/lean4-netsci-connectivity"
+  },
+  {
+   "name": "lean4-netsci-dense-subgraphs",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Dense subgraphs",
+   "package": "NetSciDenseSubgraphs",
+   "url": "https://github.com/formal-network-science/lean4-netsci-dense-subgraphs"
+  },
+  {
+   "name": "lean4-netsci-sampling",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Sampling and estimation",
+   "package": "NetSciSampling",
+   "url": "https://github.com/formal-network-science/lean4-netsci-sampling"
+  },
+  {
+   "name": "lean4-netsci-reduction",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Network reduction",
+   "package": "NetSciReduction",
+   "url": "https://github.com/formal-network-science/lean4-netsci-reduction"
+  },
+  {
+   "name": "lean4-netsci-signed-networks",
+   "role": "hub",
+   "parents": ["lean4-netsci"],
+   "kind": "method",
+   "title": "Signed networks",
+   "package": "NetSciSignedNetworks",
+   "url": "https://github.com/formal-network-science/lean4-netsci-signed-networks"
+  },
+  {
    "name": "lean4-netsci-graph-theory",
    "role": "hub",
    "parents": ["lean4-netsci"],
@@ -4933,6 +5023,3776 @@
     }
    ]
   },
+  "lean4-netsci-centrality": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Shortest paths and flows"
+    },
+    {
+     "id": 2,
+     "title": "Walks and spectra"
+    },
+    {
+     "id": 3,
+     "title": "PageRank and link analysis"
+    },
+    {
+     "id": 4,
+     "title": "Axioms and characterizations"
+    },
+    {
+     "id": 5,
+     "title": "Ranking from directed interactions"
+    }
+   ],
+   "paper": [
+    {
+     "id": "freeman1978",
+     "family": 1,
+     "order": 1,
+     "kind": "method",
+     "authors": "Freeman",
+     "year": "1978",
+     "title": "Centrality in social networks conceptual clarification",
+     "url": "https://doi.org/10.1016/0378-8733(78)90021-7",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "freeman1991",
+     "family": 1,
+     "order": 2,
+     "kind": "theory+method",
+     "authors": "Freeman, Borgatti, White",
+     "year": "1991",
+     "title": "Centrality in valued graphs: A measure of betweenness based on network flow",
+     "url": "https://doi.org/10.1016/0378-8733(91)90017-n",
+     "status": "todo"
+    },
+    {
+     "id": "brandes2001",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Brandes",
+     "year": "2001",
+     "title": "A faster algorithm for betweenness centrality",
+     "url": "https://doi.org/10.1080/0022250x.2001.9990249",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "eppstein2004",
+     "family": 1,
+     "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Eppstein, Wang",
+     "year": "2004",
+     "title": "Fast Approximation of Centrality",
+     "url": "https://doi.org/10.7155/jgaa.00081",
+     "status": "todo"
+    },
+    {
+     "id": "brandes2005",
+     "family": 1,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Brandes, Fleischer",
+     "year": "2005",
+     "title": "Centrality Measures Based on Current Flow",
+     "url": "https://doi.org/10.1007/978-3-540-31856-9_44",
+     "status": "todo"
+    },
+    {
+     "id": "newman2005",
+     "family": 1,
+     "order": 6,
+     "kind": "theory+method",
+     "authors": "Newman",
+     "year": "2005",
+     "title": "A measure of betweenness centrality based on random walks",
+     "url": "https://doi.org/10.1016/j.socnet.2004.11.009",
+     "status": "todo"
+    },
+    {
+     "id": "brautbar2010",
+     "family": 1,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Brautbar, Kearns",
+     "year": "2010",
+     "title": "Local Algorithms for Finding Interesting Individuals in Large Networks",
+     "url": "https://www.cis.upenn.edu/~mkearns/papers/nwlocal.pdf",
+     "status": "todo"
+    },
+    {
+     "id": "riondato2016",
+     "family": 1,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Riondato, Kornaropoulos",
+     "year": "2016",
+     "title": "Fast approximation of betweenness centrality through sampling",
+     "url": "https://doi.org/10.1007/s10618-015-0423-0",
+     "status": "todo"
+    },
+    {
+     "id": "borassi2019",
+     "family": 1,
+     "order": 9,
+     "kind": "theory+algorithm",
+     "authors": "Borassi, Natale",
+     "year": "2019",
+     "title": "KADABRA is an ADaptive Algorithm for Betweenness via Random Approximation",
+     "url": "https://doi.org/10.1145/3284359",
+     "status": "todo"
+    },
+    {
+     "id": "estrada2005",
+     "family": 2,
+     "order": 1,
+     "kind": "theory+method",
+     "authors": "Estrada, Rodríguez-Velázquez",
+     "year": "2005",
+     "title": "Subgraph centrality in complex networks",
+     "url": "https://doi.org/10.1103/PhysRevE.71.056103",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "ballester2006",
+     "family": 2,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Ballester, Calvó-Armengol, Zenou",
+     "year": "2006",
+     "title": "Who's Who in Networks. Wanted: The Key Player",
+     "url": "https://doi.org/10.1111/j.1468-0262.2006.00709.x",
+     "status": "todo"
+    },
+    {
+     "id": "estrada2008",
+     "family": 2,
+     "order": 3,
+     "kind": "theory+method",
+     "authors": "Estrada, Hatano",
+     "year": "2008",
+     "title": "Communicability in complex networks",
+     "url": "https://doi.org/10.1103/PhysRevE.77.036111",
+     "status": "todo"
+    },
+    {
+     "id": "martin2014",
+     "family": 2,
+     "order": 4,
+     "kind": "theory+method",
+     "authors": "Martin, Zhang, Newman",
+     "year": "2014",
+     "title": "Localization and centrality in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.90.052808",
+     "status": "todo"
+    },
+    {
+     "id": "benzi2015",
+     "family": 2,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Benzi, Klymko",
+     "year": "2015",
+     "title": "On the Limiting Behavior of Parameter-Dependent Network Centrality Measures",
+     "url": "https://doi.org/10.1137/130950550",
+     "status": "todo"
+    },
+    {
+     "id": "kleinberg1999",
+     "family": 3,
+     "order": 1,
+     "kind": "theory+method",
+     "authors": "Kleinberg",
+     "year": "1999",
+     "title": "Authoritative sources in a hyperlinked environment",
+     "url": "https://doi.org/10.1145/324133.324140",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "ng2001-link",
+     "family": 3,
+     "order": 2,
+     "kind": "theory+method",
+     "authors": "Ng, Zheng, Jordan",
+     "year": "2001",
+     "title": "Stable algorithms for link analysis",
+     "url": "https://doi.org/10.1145/383952.384003",
+     "status": "todo"
+    },
+    {
+     "id": "jeh2003",
+     "family": 3,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Jeh, Widom",
+     "year": "2003",
+     "title": "Scaling personalized web search",
+     "url": "https://doi.org/10.1145/775152.775191",
+     "status": "todo"
+    },
+    {
+     "id": "boldi2005",
+     "family": 3,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Boldi, Santini, Vigna",
+     "year": "2005",
+     "title": "PageRank as a function of the damping factor",
+     "url": "https://doi.org/10.1145/1060745.1060827",
+     "status": "todo"
+    },
+    {
+     "id": "avrachenkov2007",
+     "family": 3,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Avrachenkov, Litvak, Nemirovsky, Osipova",
+     "year": "2007",
+     "title": "Monte Carlo Methods in PageRank Computation: When One Iteration is Sufficient",
+     "url": "https://doi.org/10.1137/050643799",
+     "status": "todo"
+    },
+    {
+     "id": "chung2007",
+     "family": 3,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Chung",
+     "year": "2007",
+     "title": "The heat kernel as the pagerank of a graph",
+     "url": "https://doi.org/10.1073/pnas.0708838104",
+     "status": "todo"
+    },
+    {
+     "id": "bahmani2010",
+     "family": 3,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Bahmani, Chowdhury, Goel",
+     "year": "2010",
+     "title": "Fast incremental and personalized PageRank",
+     "url": "https://doi.org/10.14778/1929861.1929864",
+     "status": "todo"
+    },
+    {
+     "id": "chen2017",
+     "family": 3,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Chen, Litvak, Olvera-Cravioto",
+     "year": "2017",
+     "title": "Generalized PageRank on directed configuration networks",
+     "url": "https://doi.org/10.1002/rsa.20700",
+     "status": "todo"
+    },
+    {
+     "id": "garavaglia2020",
+     "family": 3,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Garavaglia, van der Hofstad, Litvak",
+     "year": "2020",
+     "title": "Local weak convergence for PageRank",
+     "url": "https://doi.org/10.1214/19-aap1494",
+     "status": "todo"
+    },
+    {
+     "id": "palacios-huerta2004",
+     "family": 4,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Palacios-Huerta, Volij",
+     "year": "2004",
+     "title": "The Measurement of Intellectual Influence",
+     "url": "https://doi.org/10.1111/j.1468-0262.2004.00519.x",
+     "status": "todo"
+    },
+    {
+     "id": "altman2005",
+     "family": 4,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Altman, Tennenholtz",
+     "year": "2005",
+     "title": "Ranking systems: the PageRank axioms",
+     "url": "https://doi.org/10.1145/1064009.1064010",
+     "status": "todo"
+    },
+    {
+     "id": "boldi2014",
+     "family": 4,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Boldi, Vigna",
+     "year": "2014",
+     "title": "Axioms for Centrality",
+     "url": "https://doi.org/10.1080/15427951.2013.865686",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "schoch2016",
+     "family": 4,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Schoch, Brandes",
+     "year": "2016",
+     "title": "Re-conceptualizing centrality in social networks",
+     "url": "https://doi.org/10.1017/s0956792516000401",
+     "status": "todo"
+    },
+    {
+     "id": "boldi2017",
+     "family": 4,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Boldi, Luongo, Vigna",
+     "year": "2017",
+     "title": "Rank monotonicity in centrality measures",
+     "url": "https://doi.org/10.1017/nws.2017.21",
+     "status": "todo"
+    },
+    {
+     "id": "bloch2023",
+     "family": 4,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Bloch, Jackson, Tebaldi",
+     "year": "2023",
+     "title": "Centrality measures in networks",
+     "url": "https://doi.org/10.1007/s00355-023-01456-4",
+     "status": "todo"
+    },
+    {
+     "id": "was2023",
+     "family": 4,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Wąs, Skibski",
+     "year": "2023",
+     "title": "Axiomatic characterization of PageRank",
+     "url": "https://doi.org/10.1016/j.artint.2023.103900",
+     "status": "todo"
+    },
+    {
+     "id": "de-bacco2018",
+     "family": 5,
+     "order": 1,
+     "kind": "theory+method",
+     "authors": "De Bacco, Larremore, Moore",
+     "year": "2018",
+     "title": "A physical model for efficient ranking in networks",
+     "url": "https://doi.org/10.1126/sciadv.aar8260",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-representation-learning": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Node embeddings"
+    },
+    {
+     "id": 2,
+     "title": "Graph neural network models"
+    },
+    {
+     "id": 3,
+     "title": "Expressive power"
+    },
+    {
+     "id": 4,
+     "title": "Oversmoothing and over-squashing"
+    },
+    {
+     "id": 5,
+     "title": "Generalization and transferability"
+    },
+    {
+     "id": 6,
+     "title": "Semi-supervised learning"
+    }
+   ],
+   "paper": [
+    {
+     "id": "belkin2003",
+     "family": 1,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Belkin, Niyogi",
+     "year": "2003",
+     "title": "Laplacian Eigenmaps for Dimensionality Reduction and Data Representation",
+     "url": "https://doi.org/10.1162/089976603321780317",
+     "status": "todo"
+    },
+    {
+     "id": "deepwalk",
+     "family": 1,
+     "order": 2,
+     "short": "DeepWalk",
+     "kind": "method",
+     "authors": "Perozzi, Al-Rfou, Skiena",
+     "year": "2014",
+     "title": "DeepWalk: Online Learning of Social Representations",
+     "url": "https://doi.org/10.1145/2623330.2623732",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "line",
+     "family": 1,
+     "order": 3,
+     "short": "LINE",
+     "kind": "method",
+     "authors": "Tang, Qu, Wang, Zhang, Yan, Mei",
+     "year": "2015",
+     "title": "LINE: Large-scale Information Network Embedding",
+     "url": "https://doi.org/10.1145/2736277.2741093",
+     "status": "todo"
+    },
+    {
+     "id": "node2vec",
+     "family": 1,
+     "order": 4,
+     "short": "node2vec",
+     "kind": "method",
+     "authors": "Grover, Leskovec",
+     "year": "2016",
+     "title": "node2vec: scalable feature learning for networks",
+     "url": "https://doi.org/10.1145/2939672.2939754",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "hope",
+     "family": 1,
+     "order": 5,
+     "kind": "theory+method",
+     "authors": "Ou, Cui, Pei, Zhang, Zhu",
+     "year": "2016",
+     "title": "Asymmetric Transitivity Preserving Graph Embedding",
+     "url": "https://doi.org/10.1145/2939672.2939751",
+     "status": "todo"
+    },
+    {
+     "id": "sdne",
+     "family": 1,
+     "order": 6,
+     "kind": "method",
+     "authors": "Wang, Cui, Zhu",
+     "year": "2016",
+     "title": "Structural Deep Network Embedding",
+     "url": "https://doi.org/10.1145/2939672.2939753",
+     "status": "todo"
+    },
+    {
+     "id": "nickel2017",
+     "family": 1,
+     "order": 7,
+     "kind": "method",
+     "authors": "Nickel, Kiela",
+     "year": "2017",
+     "title": "Poincaré Embeddings for Learning Hierarchical Representations",
+     "url": "https://papers.nips.cc/paper_files/paper/2017/hash/59dfa2df42d9e3d41f5b02bfc32229dd-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "struc2vec",
+     "family": 1,
+     "order": 8,
+     "short": "struc2vec",
+     "kind": "method",
+     "authors": "Ribeiro, Savarese, Figueiredo",
+     "year": "2017",
+     "title": "struc2vec: Learning Node Representations from Structural Identity",
+     "url": "https://doi.org/10.1145/3097983.3098061",
+     "status": "todo"
+    },
+    {
+     "id": "graphwave",
+     "family": 1,
+     "order": 9,
+     "short": "GraphWave",
+     "kind": "theory+method",
+     "authors": "Donnat, Zitnik, Hallac, Leskovec",
+     "year": "2018",
+     "title": "Learning Structural Node Embeddings via Diffusion Wavelets",
+     "url": "https://doi.org/10.1145/3219819.3220025",
+     "status": "todo"
+    },
+    {
+     "id": "qiu2018",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Qiu, Dong, Ma, Li, Wang, Tang",
+     "year": "2018",
+     "title": "Network Embedding as Matrix Factorization",
+     "url": "https://doi.org/10.1145/3159652.3159706",
+     "status": "todo"
+    },
+    {
+     "id": "sala2018",
+     "family": 1,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Sala, De Sa, Gu, Ré",
+     "year": "2018",
+     "title": "Representation Tradeoffs for Hyperbolic Embeddings",
+     "url": "https://proceedings.mlr.press/v80/sala18a.html",
+     "status": "todo"
+    },
+    {
+     "id": "netsmf",
+     "family": 1,
+     "order": 12,
+     "short": "NetSMF",
+     "kind": "theory+algorithm",
+     "authors": "Qiu, Dong, Ma, Li, Wang, Wang, Tang",
+     "year": "2019",
+     "title": "NetSMF: Large-Scale Network Embedding as Sparse Matrix Factorization",
+     "url": "https://doi.org/10.1145/3308558.3313446",
+     "status": "todo"
+    },
+    {
+     "id": "chanpuriya2020-infinitewalk",
+     "family": 1,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Chanpuriya, Musco",
+     "year": "2020",
+     "title": "InfiniteWalk: Deep Network Embeddings as Laplacian Embeddings with a Nonlinearity",
+     "url": "https://doi.org/10.1145/3394486.3403185",
+     "status": "todo"
+    },
+    {
+     "id": "chanpuriya2020-node",
+     "family": 1,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Chanpuriya, Musco, Sotiropoulos, Tsourakakis",
+     "year": "2020",
+     "title": "Node Embeddings and Exact Low-Rank Representations of Complex Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2020/hash/99503bdd3c5a4c4671ada72d6fd81433-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "seshadhri2020",
+     "family": 1,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Seshadhri, Sharma, Stolman, Goel",
+     "year": "2020",
+     "title": "The impossibility of low-rank representations for triangle-rich complex networks",
+     "url": "https://doi.org/10.1073/pnas.1911030117",
+     "status": "todo"
+    },
+    {
+     "id": "srinivasan2020",
+     "family": 1,
+     "order": 16,
+     "kind": "theory",
+     "authors": "Srinivasan, Ribeiro",
+     "year": "2020",
+     "title": "On the Equivalence between Positional Node Embeddings and Structural Graph Representations",
+     "url": "https://arxiv.org/abs/1910.00452",
+     "status": "todo"
+    },
+    {
+     "id": "chanpuriya2021-deepwalking",
+     "family": 1,
+     "order": 17,
+     "kind": "theory",
+     "authors": "Chanpuriya, Musco, Sotiropoulos, Tsourakakis",
+     "year": "2021",
+     "title": "DeepWalking Backwards: From Embeddings Back to Graphs",
+     "url": "https://proceedings.mlr.press/v139/chanpuriya21a.html",
+     "status": "todo"
+    },
+    {
+     "id": "davison2022",
+     "family": 1,
+     "order": 18,
+     "kind": "theory",
+     "authors": "Davison",
+     "year": "2022",
+     "title": "Asymptotics of ℓ2 Regularized Network Embeddings",
+     "url": "https://papers.nips.cc/paper_files/paper/2022/hash/9e800ca1a4898f49a77fc0fcf7ec77e5-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "davison2023-asymptotics",
+     "family": 1,
+     "order": 19,
+     "kind": "theory",
+     "authors": "Davison, Austern",
+     "year": "2023",
+     "title": "Asymptotics of Network Embeddings Learned via Subsampling",
+     "url": "https://www.jmlr.org/papers/v24/21-0841.html",
+     "status": "todo"
+    },
+    {
+     "id": "bruna2014",
+     "family": 2,
+     "order": 1,
+     "kind": "method",
+     "authors": "Bruna, Zaremba, Szlam, LeCun",
+     "year": "2014",
+     "title": "Spectral Networks and Locally Connected Networks on Graphs",
+     "url": "https://arxiv.org/abs/1312.6203",
+     "status": "todo"
+    },
+    {
+     "id": "chebnet",
+     "family": 2,
+     "order": 2,
+     "short": "ChebNet",
+     "kind": "method",
+     "authors": "Defferrard, Bresson, Vandergheynst",
+     "year": "2016",
+     "title": "Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering",
+     "url": "https://papers.nips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "vgae",
+     "family": 2,
+     "order": 3,
+     "short": "VGAE",
+     "kind": "method",
+     "authors": "Kipf, Welling",
+     "year": "2016",
+     "title": "Variational Graph Auto-Encoders",
+     "url": "https://arxiv.org/abs/1611.07308",
+     "status": "todo"
+    },
+    {
+     "id": "ggnn",
+     "family": 2,
+     "order": 4,
+     "short": "GGNN",
+     "kind": "method",
+     "authors": "Li, Tarlow, Brockschmidt, Zemel",
+     "year": "2016",
+     "title": "Gated Graph Sequence Neural Networks",
+     "url": "https://arxiv.org/abs/1511.05493",
+     "status": "todo"
+    },
+    {
+     "id": "mpnn",
+     "family": 2,
+     "order": 5,
+     "short": "MPNN",
+     "kind": "method",
+     "authors": "Gilmer, Schoenholz, Riley, Vinyals, Dahl",
+     "year": "2017",
+     "title": "Neural Message Passing for Quantum Chemistry",
+     "url": "https://proceedings.mlr.press/v70/gilmer17a.html",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "graphsage",
+     "family": 2,
+     "order": 6,
+     "short": "GraphSAGE",
+     "kind": "method",
+     "authors": "Hamilton, Ying, Leskovec",
+     "year": "2017",
+     "title": "Inductive Representation Learning on Large Graphs",
+     "url": "https://papers.nips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "gcn",
+     "family": 2,
+     "order": 7,
+     "short": "GCN",
+     "kind": "method",
+     "authors": "Kipf, Welling",
+     "year": "2017",
+     "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+     "url": "https://arxiv.org/abs/1609.02907",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "gat",
+     "family": 2,
+     "order": 8,
+     "short": "GAT",
+     "kind": "method",
+     "authors": "Veličković, Cucurull, Casanova, Romero, Liò, Bengio",
+     "year": "2018",
+     "title": "Graph Attention Networks",
+     "url": "https://arxiv.org/abs/1710.10903",
+     "status": "todo"
+    },
+    {
+     "id": "jk-net",
+     "family": 2,
+     "order": 9,
+     "short": "JK-Net",
+     "kind": "method",
+     "authors": "Xu, Li, Tian, Sonobe, Kawarabayashi, Jegelka",
+     "year": "2018",
+     "title": "Representation Learning on Graphs with Jumping Knowledge Networks",
+     "url": "https://proceedings.mlr.press/v80/xu18c.html",
+     "status": "todo"
+    },
+    {
+     "id": "diffpool",
+     "family": 2,
+     "order": 10,
+     "short": "DiffPool",
+     "kind": "method",
+     "authors": "Ying, You, Morris, Ren, Hamilton, Leskovec",
+     "year": "2018",
+     "title": "Hierarchical Graph Representation Learning with Differentiable Pooling",
+     "url": "https://papers.nips.cc/paper_files/paper/2018/hash/e77dbaf6759253c7c6d0efc5690369c7-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "hgcn",
+     "family": 2,
+     "order": 11,
+     "short": "HGCN",
+     "kind": "method",
+     "authors": "Chami, Ying, Ré, Leskovec",
+     "year": "2019",
+     "title": "Hyperbolic Graph Convolutional Neural Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2019/hash/0415740eaa4d9decbc8da001d3fd805f-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "appnp",
+     "family": 2,
+     "order": 12,
+     "short": "APPNP",
+     "kind": "method",
+     "authors": "Gasteiger, Bojchevski, Günnemann",
+     "year": "2019",
+     "title": "Predict then Propagate: Graph Neural Networks meet Personalized PageRank",
+     "url": "https://arxiv.org/abs/1810.05997",
+     "status": "todo"
+    },
+    {
+     "id": "dgi",
+     "family": 2,
+     "order": 13,
+     "short": "DGI",
+     "kind": "method",
+     "authors": "Veličković, Fedus, Hamilton, Liò, Bengio, Hjelm",
+     "year": "2019",
+     "title": "Deep Graph Infomax",
+     "url": "https://arxiv.org/abs/1809.10341",
+     "status": "todo"
+    },
+    {
+     "id": "sgc",
+     "family": 2,
+     "order": 14,
+     "short": "SGC",
+     "kind": "method",
+     "authors": "Wu, Zhang, de Souza, Fifty, Yu, Weinberger",
+     "year": "2019",
+     "title": "Simplifying Graph Convolutional Networks",
+     "url": "https://proceedings.mlr.press/v97/wu19e.html",
+     "status": "todo"
+    },
+    {
+     "id": "gcnii",
+     "family": 2,
+     "order": 15,
+     "short": "GCNII",
+     "kind": "method",
+     "authors": "Chen, Wei, Huang, Ding, Li",
+     "year": "2020",
+     "title": "Simple and Deep Graph Convolutional Networks",
+     "url": "https://proceedings.mlr.press/v119/chen20v.html",
+     "status": "todo"
+    },
+    {
+     "id": "pna",
+     "family": 2,
+     "order": 16,
+     "short": "PNA",
+     "kind": "method",
+     "authors": "Corso, Cavalleri, Beaini, Liò, Veličković",
+     "year": "2020",
+     "title": "Principal Neighbourhood Aggregation for Graph Nets",
+     "url": "https://papers.nips.cc/paper_files/paper/2020/hash/99cad265a1768cc2dd013f0e740300ae-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "dropedge",
+     "family": 2,
+     "order": 17,
+     "short": "DropEdge",
+     "kind": "method",
+     "authors": "Rong, Huang, Xu, Huang",
+     "year": "2020",
+     "title": "DropEdge: Towards Deep Graph Convolutional Networks on Node Classification",
+     "url": "https://arxiv.org/abs/1907.10903",
+     "status": "todo"
+    },
+    {
+     "id": "graphormer",
+     "family": 2,
+     "order": 18,
+     "short": "Graphormer",
+     "kind": "method",
+     "authors": "Ying, Cai, Luo, Zheng, Ke, He, Shen, Liu",
+     "year": "2021",
+     "title": "Do Transformers Really Perform Badly for Graph Representation?",
+     "url": "https://papers.nips.cc/paper_files/paper/2021/hash/f1c1592588411002af340cbaedd6fc33-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "gatv2",
+     "family": 2,
+     "order": 19,
+     "short": "GATv2",
+     "kind": "method",
+     "authors": "Brody, Alon, Yahav",
+     "year": "2022",
+     "title": "How Attentive are Graph Attention Networks?",
+     "url": "https://arxiv.org/abs/2105.14491",
+     "status": "todo"
+    },
+    {
+     "id": "chen2019-equivalence",
+     "family": 3,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Chen, Villar, Chen, Bruna",
+     "year": "2019",
+     "title": "On the equivalence between graph isomorphism testing and function approximation with GNNs",
+     "url": "https://papers.nips.cc/paper_files/paper/2019/hash/71ee911dd06428a96c143a0b135041a4-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "maron2019-provably",
+     "family": 3,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Maron, Ben-Hamu, Serviansky, Lipman",
+     "year": "2019",
+     "title": "Provably Powerful Graph Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2019/hash/bb04af0f7ecaee4aae62035497da1387-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "maron2019-invariant",
+     "family": 3,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Maron, Ben-Hamu, Shamir, Lipman",
+     "year": "2019",
+     "title": "Invariant and Equivariant Graph Networks",
+     "url": "https://arxiv.org/abs/1812.09902",
+     "status": "todo"
+    },
+    {
+     "id": "maron2019-universality",
+     "family": 3,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Maron, Fetaya, Segol, Lipman",
+     "year": "2019",
+     "title": "On the Universality of Invariant Networks",
+     "url": "https://proceedings.mlr.press/v97/maron19a.html",
+     "status": "todo"
+    },
+    {
+     "id": "morris2019",
+     "family": 3,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Morris, Ritzert, Fey, Hamilton, Lenssen, Rattan, Grohe",
+     "year": "2019",
+     "title": "Weisfeiler and Leman Go Neural: Higher-Order Graph Neural Networks",
+     "url": "https://doi.org/10.1609/aaai.v33i01.33014602",
+     "status": "todo"
+    },
+    {
+     "id": "gin",
+     "family": 3,
+     "order": 6,
+     "short": "GIN",
+     "kind": "theory",
+     "authors": "Xu, Hu, Leskovec, Jegelka",
+     "year": "2019",
+     "title": "How Powerful are Graph Neural Networks?",
+     "url": "https://arxiv.org/abs/1810.00826",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "barcelo2020",
+     "family": 3,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Barceló, Kostylev, Monet, Pérez, Reutter, Silva",
+     "year": "2020",
+     "title": "The logical expressiveness of graph neural networks",
+     "url": "https://hal.science/hal-03356968",
+     "status": "todo"
+    },
+    {
+     "id": "chen2020",
+     "family": 3,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Chen, Chen, Villar, Bruna",
+     "year": "2020",
+     "title": "Can Graph Neural Networks Count Substructures?",
+     "url": "https://papers.nips.cc/paper_files/paper/2020/hash/75877cb75154206c4e65e76b88a12712-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "loukas2020",
+     "family": 3,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Loukas",
+     "year": "2020",
+     "title": "What graph neural networks cannot learn: depth vs width",
+     "url": "https://arxiv.org/abs/1907.03199",
+     "status": "todo"
+    },
+    {
+     "id": "azizian2021",
+     "family": 3,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Azizian, Lelarge",
+     "year": "2021",
+     "title": "Expressive Power of Invariant and Equivariant Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2006.15646",
+     "status": "todo"
+    },
+    {
+     "id": "grohe2021",
+     "family": 3,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Grohe",
+     "year": "2021",
+     "title": "The Logic of Graph Neural Networks",
+     "url": "https://doi.org/10.1109/lics52264.2021.9470677",
+     "status": "todo"
+    },
+    {
+     "id": "geerts2022",
+     "family": 3,
+     "order": 12,
+     "kind": "theory",
+     "authors": "Geerts, Reutter",
+     "year": "2022",
+     "title": "Expressiveness and Approximation Properties of Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2204.04661",
+     "status": "todo"
+    },
+    {
+     "id": "zhang2023-rethinking",
+     "family": 3,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Zhang, Luo, Wang, He",
+     "year": "2023",
+     "title": "Rethinking the Expressive Power of GNNs via Graph Biconnectivity",
+     "url": "https://arxiv.org/abs/2301.09505",
+     "status": "todo"
+    },
+    {
+     "id": "li2018",
+     "family": 4,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Li, Han, Wu",
+     "year": "2018",
+     "title": "Deeper Insights Into Graph Convolutional Networks for Semi-Supervised Learning",
+     "url": "https://doi.org/10.1609/aaai.v32i1.11604",
+     "status": "todo"
+    },
+    {
+     "id": "cai2020",
+     "family": 4,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Cai, Wang",
+     "year": "2020",
+     "title": "A Note on Over-Smoothing for Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2006.13318",
+     "status": "todo"
+    },
+    {
+     "id": "oono2020",
+     "family": 4,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Oono, Suzuki",
+     "year": "2020",
+     "title": "Graph Neural Networks Exponentially Lose Expressive Power for Node Classification",
+     "url": "https://arxiv.org/abs/1905.10947",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "alon2021-bottleneck",
+     "family": 4,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Alon, Yahav",
+     "year": "2021",
+     "title": "On the Bottleneck of Graph Neural Networks and its Practical Implications",
+     "url": "https://arxiv.org/abs/2006.05205",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "bodnar2022",
+     "family": 4,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Bodnar, Di Giovanni, Chamberlain, Liò, Bronstein",
+     "year": "2022",
+     "title": "Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs",
+     "url": "https://papers.nips.cc/paper_files/paper/2022/hash/75c45fca2aa416ada062b26cc4fb7641-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "keriven2022-smoothing",
+     "family": 4,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Keriven",
+     "year": "2022",
+     "title": "Not too little, not too much: a theoretical analysis of graph (over)smoothing",
+     "url": "https://papers.nips.cc/paper_files/paper/2022/hash/0f956ca6f667c62e0f71511773c86a59-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "topping2022",
+     "family": 4,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Topping, Di Giovanni, Chamberlain, Dong, Bronstein",
+     "year": "2022",
+     "title": "Understanding over-squashing and bottlenecks on graphs via curvature",
+     "url": "https://arxiv.org/abs/2111.14522",
+     "status": "todo"
+    },
+    {
+     "id": "yan2022",
+     "family": 4,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Yan, Hashemi, Swersky, Yang, Koutra",
+     "year": "2022",
+     "title": "Two Sides of the Same Coin: Heterophily and Oversmoothing in Graph Convolutional Neural Networks",
+     "url": "https://doi.org/10.1109/icdm54844.2022.00169",
+     "status": "todo"
+    },
+    {
+     "id": "black2023",
+     "family": 4,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Black, Wan, Nayyeri, Wang",
+     "year": "2023",
+     "title": "Understanding Oversquashing in GNNs through the Lens of Effective Resistance",
+     "url": "https://proceedings.mlr.press/v202/black23a.html",
+     "status": "todo"
+    },
+    {
+     "id": "di-giovanni2023-squashing",
+     "family": 4,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Di Giovanni, Giusti, Barbero, Luise, Liò, Bronstein",
+     "year": "2023",
+     "title": "On Over-Squashing in Message Passing Neural Networks: The Impact of Width, Depth, and Topology",
+     "url": "https://proceedings.mlr.press/v202/di-giovanni23a.html",
+     "status": "todo"
+    },
+    {
+     "id": "di-giovanni2023-energies",
+     "family": 4,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Di Giovanni, Rowbottom, Chamberlain, Markovich, Bronstein",
+     "year": "2023",
+     "title": "Understanding convolution on graphs via energies",
+     "url": "https://arxiv.org/abs/2206.10991",
+     "status": "todo"
+    },
+    {
+     "id": "nguyen2023",
+     "family": 4,
+     "order": 12,
+     "kind": "theory",
+     "authors": "Nguyen, Nong, Nguyen, Ho, Osher, Nguyen",
+     "year": "2023",
+     "title": "Revisiting Over-smoothing and Over-squashing Using Ollivier-Ricci Curvature",
+     "url": "https://proceedings.mlr.press/v202/nguyen23c.html",
+     "status": "todo"
+    },
+    {
+     "id": "wu2023",
+     "family": 4,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Wu, Ajorlou, Wu, Jadbabaie",
+     "year": "2023",
+     "title": "Demystifying Oversmoothing in Attention-Based Graph Neural Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2023/hash/6e4cdfdd909ea4e34bfc85a12774cba0-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "wu2023-asymptotic",
+     "family": 4,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Wu, Chen, Wang, Jadbabaie",
+     "year": "2023",
+     "title": "A Non-Asymptotic Analysis of Oversmoothing in Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2212.10701",
+     "status": "todo"
+    },
+    {
+     "id": "di-giovanni2024",
+     "family": 4,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Di Giovanni, Rusch, Bronstein, Deac, Lackenby, Mishra, Veličković",
+     "year": "2024",
+     "title": "How does over-squashing affect the power of GNNs?",
+     "url": "https://arxiv.org/abs/2306.03589",
+     "status": "todo"
+    },
+    {
+     "id": "roth2024",
+     "family": 4,
+     "order": 16,
+     "kind": "theory",
+     "authors": "Roth, Liebig",
+     "year": "2024",
+     "title": "Rank Collapse Causes Over-Smoothing and Over-Correlation in Graph Neural Networks",
+     "url": "https://proceedings.mlr.press/v231/roth24a.html",
+     "status": "todo"
+    },
+    {
+     "id": "scholkemper2025",
+     "family": 4,
+     "order": 17,
+     "kind": "theory",
+     "authors": "Scholkemper, Wu, Jadbabaie, Schaub",
+     "year": "2025",
+     "title": "Residual Connections and Normalization Can Provably Prevent Oversmoothing in GNNs",
+     "url": "https://arxiv.org/abs/2406.02997",
+     "status": "todo"
+    },
+    {
+     "id": "southern2025",
+     "family": 4,
+     "order": 18,
+     "kind": "theory",
+     "authors": "Southern, Di Giovanni, Bronstein, Lutzeyer",
+     "year": "2025",
+     "title": "Understanding Virtual Nodes: Oversquashing and Node Heterogeneity",
+     "url": "https://arxiv.org/abs/2405.13526",
+     "status": "todo"
+    },
+    {
+     "id": "garg2020",
+     "family": 5,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Garg, Jegelka, Jaakkola",
+     "year": "2020",
+     "title": "Generalization and Representational Limits of Graph Neural Networks",
+     "url": "https://proceedings.mlr.press/v119/garg20c.html",
+     "status": "todo"
+    },
+    {
+     "id": "keriven2020",
+     "family": 5,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Keriven, Bietti, Vaiter",
+     "year": "2020",
+     "title": "Convergence and Stability of Graph Convolutional Networks on Large Random Graphs",
+     "url": "https://papers.nips.cc/paper_files/paper/2020/hash/f5a14d4963acf488e3a24780a84ac96c-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "ruiz2020",
+     "family": 5,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Ruiz, Chamon, Ribeiro",
+     "year": "2020",
+     "title": "Graphon Neural Networks and the Transferability of Graph Neural Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2020/hash/12bcd658ef0a540cabc36cdf2b1046fd-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "baranwal2021",
+     "family": 5,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Baranwal, Fountoulakis, Jagannath",
+     "year": "2021",
+     "title": "Graph Convolution for Semi-Supervised Classification: Improved Linear Separability and Out-of-Distribution Generalization",
+     "url": "https://proceedings.mlr.press/v139/baranwal21a.html",
+     "status": "todo"
+    },
+    {
+     "id": "levie2021",
+     "family": 5,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Levie, Huang, Bucci, Bronstein, Kutyniok",
+     "year": "2021",
+     "title": "Transferability of Spectral Graph Convolutional Neural Networks",
+     "url": "https://www.jmlr.org/papers/v22/20-213.html",
+     "status": "todo"
+    },
+    {
+     "id": "liao2021",
+     "family": 5,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Liao, Urtasun, Zemel",
+     "year": "2021",
+     "title": "A PAC-Bayesian Approach to Generalization Bounds for Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2012.07690",
+     "status": "todo"
+    },
+    {
+     "id": "maskey2022",
+     "family": 5,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Maskey, Levie, Lee, Kutyniok",
+     "year": "2022",
+     "title": "Generalization Analysis of Message Passing Neural Networks on Large Random Graphs",
+     "url": "https://papers.nips.cc/paper_files/paper/2022/hash/1eeaae7c89d9484926db6974b6ece564-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "baranwal2023",
+     "family": 5,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Baranwal, Fountoulakis, Jagannath",
+     "year": "2023",
+     "title": "Effects of Graph Convolutions in Multi-layer Networks",
+     "url": "https://arxiv.org/abs/2204.09297",
+     "status": "todo"
+    },
+    {
+     "id": "fountoulakis2023",
+     "family": 5,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Fountoulakis, Levi, Yang, Baranwal, Jagannath",
+     "year": "2023",
+     "title": "Graph Attention Retrospective",
+     "url": "https://www.jmlr.org/papers/v24/22-125.html",
+     "status": "todo"
+    },
+    {
+     "id": "zhou2003",
+     "family": 6,
+     "order": 1,
+     "kind": "method",
+     "authors": "Zhou, Bousquet, Lal, Weston, Schölkopf",
+     "year": "2003",
+     "title": "Learning with local and global consistency",
+     "url": "https://papers.nips.cc/paper_files/paper/2003/hash/87682805257e619d49b8e0dfdc14affa-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "zhu2003",
+     "family": 6,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Zhu, Ghahramani, Lafferty",
+     "year": "2003",
+     "title": "Semi-supervised learning using Gaussian fields and harmonic functions",
+     "url": "https://cdn.aaai.org/ICML/2003/ICML03-118.pdf",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "belkin2004",
+     "family": 6,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Belkin, Matveeva, Niyogi",
+     "year": "2004",
+     "title": "Regularization and Semi-supervised Learning on Large Graphs",
+     "url": "https://doi.org/10.1007/978-3-540-27819-1_43",
+     "status": "todo"
+    },
+    {
+     "id": "el-alaoui2016",
+     "family": 6,
+     "order": 4,
+     "kind": "theory",
+     "authors": "El Alaoui, Cheng, Ramdas, Wainwright, Jordan",
+     "year": "2016",
+     "title": "Asymptotic behavior of ℓp-based Laplacian regularization in semi-supervised learning",
+     "url": "https://proceedings.mlr.press/v49/elalaoui16.html",
+     "status": "todo"
+    },
+    {
+     "id": "calder2020",
+     "family": 6,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Calder, Slepčev",
+     "year": "2020",
+     "title": "Properly-Weighted Graph Laplacian for Semi-supervised Learning",
+     "url": "https://doi.org/10.1007/s00245-019-09637-3",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-alignment": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Alignment of networks"
+    },
+    {
+     "id": 2,
+     "title": "Graph kernels"
+    },
+    {
+     "id": 3,
+     "title": "Distances between graphs"
+    }
+   ],
+   "paper": [
+    {
+     "id": "gold1996",
+     "family": 1,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Gold, Rangarajan",
+     "year": "1996",
+     "title": "A Graduated Assignment Algorithm for Graph Matching",
+     "url": "https://doi.org/10.1109/34.491619",
+     "status": "todo"
+    },
+    {
+     "id": "cour2007",
+     "family": 1,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Cour, Srinivasan, Shi",
+     "year": "2007",
+     "title": "Balanced Graph Matching",
+     "url": "https://doi.org/10.7551/mitpress/7503.003.0044",
+     "status": "todo"
+    },
+    {
+     "id": "narayanan2009",
+     "family": 1,
+     "order": 3,
+     "kind": "method",
+     "authors": "Narayanan, Shmatikov",
+     "year": "2009",
+     "title": "De-anonymizing Social Networks",
+     "url": "https://doi.org/10.1109/sp.2009.22",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "zaslavskiy2009",
+     "family": 1,
+     "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Zaslavskiy, Bach, Vert",
+     "year": "2009",
+     "title": "A path following algorithm for the graph matching problem",
+     "url": "https://doi.org/10.1109/tpami.2008.245",
+     "status": "todo"
+    },
+    {
+     "id": "bayati2013-message",
+     "family": 1,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Bayati, Gleich, Saberi, Wang",
+     "year": "2013",
+     "title": "Message-Passing Algorithms for Sparse Network Alignment",
+     "url": "https://doi.org/10.1145/2435209.2435212",
+     "status": "todo"
+    },
+    {
+     "id": "korula2014",
+     "family": 1,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Korula, Lattanzi",
+     "year": "2014",
+     "title": "An efficient reconciliation algorithm for social networks",
+     "url": "https://doi.org/10.14778/2732269.2732274",
+     "status": "todo"
+    },
+    {
+     "id": "kazemi2015",
+     "family": 1,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Kazemi, Hassani, Grossglauser",
+     "year": "2015",
+     "title": "Growing a graph matching from a handful of seeds",
+     "url": "https://doi.org/10.14778/2794367.2794371",
+     "status": "todo"
+    },
+    {
+     "id": "vogelstein2015",
+     "family": 1,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Vogelstein, Conroy, Lyzinski, Podrazik, Kratzer, Harley, Fishkind, Vogelstein, Priebe",
+     "year": "2015",
+     "title": "Fast Approximate Quadratic Programming for Graph Matching",
+     "url": "https://doi.org/10.1371/journal.pone.0121002",
+     "status": "todo"
+    },
+    {
+     "id": "lyzinski2016",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Lyzinski, Fishkind, Fiori, Vogelstein, Priebe, Sapiro",
+     "year": "2016",
+     "title": "Graph Matching: Relax at Your Own Risk",
+     "url": "https://doi.org/10.1109/tpami.2015.2424894",
+     "status": "todo"
+    },
+    {
+     "id": "final",
+     "family": 1,
+     "order": 10,
+     "kind": "theory+algorithm",
+     "authors": "Zhang, Tong",
+     "year": "2016",
+     "title": "FINAL: Fast Attributed Network Alignment",
+     "url": "https://doi.org/10.1145/2939672.2939766",
+     "status": "todo"
+    },
+    {
+     "id": "dym2017",
+     "family": 1,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Dym, Maron, Lipman",
+     "year": "2017",
+     "title": "DS++: A flexible, scalable and provably tight relaxation for matching problems",
+     "url": "https://doi.org/10.1145/3130800.3130826",
+     "status": "todo"
+    },
+    {
+     "id": "regal",
+     "family": 1,
+     "order": 12,
+     "short": "REGAL",
+     "kind": "method",
+     "authors": "Heimann, Shen, Safavi, Koutra",
+     "year": "2018",
+     "title": "REGAL: Representation Learning-based Graph Alignment",
+     "url": "https://doi.org/10.1145/3269206.3271788",
+     "status": "todo"
+    },
+    {
+     "id": "nassar2018",
+     "family": 1,
+     "order": 13,
+     "kind": "theory+algorithm",
+     "authors": "Nassar, Veldt, Mohammadi, Grama, Gleich",
+     "year": "2018",
+     "title": "Low Rank Spectral Network Alignment",
+     "url": "https://doi.org/10.1145/3178876.3186128",
+     "status": "todo"
+    },
+    {
+     "id": "chowdhury2019",
+     "family": 1,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Chowdhury, Mémoli",
+     "year": "2019",
+     "title": "The Gromov–Wasserstein distance between networks and stable network invariants",
+     "url": "https://doi.org/10.1093/imaiai/iaz026",
+     "status": "todo"
+    },
+    {
+     "id": "fishkind2019",
+     "family": 1,
+     "order": 15,
+     "kind": "theory+algorithm",
+     "authors": "Fishkind, Adali, Patsolic, Meng, Singh, Lyzinski, Priebe",
+     "year": "2019",
+     "title": "Seeded graph matching",
+     "url": "https://doi.org/10.1016/j.patcog.2018.09.014",
+     "status": "todo"
+    },
+    {
+     "id": "xu2019",
+     "family": 1,
+     "order": 16,
+     "kind": "method",
+     "authors": "Xu, Luo, Zha, Carin",
+     "year": "2019",
+     "title": "Gromov-Wasserstein Learning for Graph Matching and Node Embedding",
+     "url": "https://proceedings.mlr.press/v97/xu19b.html",
+     "status": "todo"
+    },
+    {
+     "id": "feizi2020",
+     "family": 1,
+     "order": 17,
+     "kind": "theory+algorithm",
+     "authors": "Feizi, Quon, Recamonde-Mendoza, Médard, Kellis, Jadbabaie",
+     "year": "2020",
+     "title": "Spectral Alignment of Graphs",
+     "url": "https://doi.org/10.1109/tnse.2019.2913233",
+     "status": "todo"
+    },
+    {
+     "id": "kashima2003",
+     "family": 2,
+     "order": 1,
+     "kind": "method",
+     "authors": "Kashima, Tsuda, Inokuchi",
+     "year": "2003",
+     "title": "Marginalized kernels between labeled graphs",
+     "url": "https://cdn.aaai.org/ICML/2003/ICML03-044.pdf",
+     "status": "todo"
+    },
+    {
+     "id": "smola2003",
+     "family": 2,
+     "order": 2,
+     "kind": "theory+method",
+     "authors": "Smola, Kondor",
+     "year": "2003",
+     "title": "Kernels and Regularization on Graphs",
+     "url": "https://doi.org/10.1007/978-3-540-45167-9_12",
+     "status": "todo"
+    },
+    {
+     "id": "shervashidze2009",
+     "family": 2,
+     "order": 3,
+     "kind": "method",
+     "authors": "Shervashidze, Vishwanathan, Petri, Mehlhorn, Borgwardt",
+     "year": "2009",
+     "title": "Efficient graphlet kernels for large graph comparison",
+     "url": "https://proceedings.mlr.press/v5/shervashidze09a.html",
+     "status": "todo"
+    },
+    {
+     "id": "vishwanathan2010",
+     "family": 2,
+     "order": 4,
+     "kind": "method",
+     "authors": "Vishwanathan, Schraudolph, Kondor, Borgwardt",
+     "year": "2010",
+     "title": "Graph Kernels",
+     "url": "https://www.jmlr.org/papers/v11/vishwanathan10a.html",
+     "status": "todo"
+    },
+    {
+     "id": "shervashidze2011",
+     "family": 2,
+     "order": 5,
+     "kind": "method",
+     "authors": "Shervashidze, Schweitzer, van Leeuwen, Mehlhorn, Borgwardt",
+     "year": "2011",
+     "title": "Weisfeiler-Lehman graph kernels",
+     "url": "https://www.jmlr.org/papers/v12/shervashidze11a.html",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "kondor2016",
+     "family": 2,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Kondor, Pan",
+     "year": "2016",
+     "title": "The Multiscale Laplacian Graph Kernel",
+     "url": "https://papers.nips.cc/paper_files/paper/2016/hash/6d3a1e06d6a06349436bc054313b648c-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "kriege2016",
+     "family": 2,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Kriege, Giscard, Wilson",
+     "year": "2016",
+     "title": "On Valid Optimal Assignment Kernels and Applications to Graph Classification",
+     "url": "https://papers.nips.cc/paper_files/paper/2016/hash/0efe32849d230d7f53049ddc4a4b0c60-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "kriege2018",
+     "family": 2,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Kriege, Morris, Rey, Sohler",
+     "year": "2018",
+     "title": "A Property Testing Framework for the Theoretical Expressivity of Graph Kernels",
+     "url": "https://doi.org/10.24963/ijcai.2018/325",
+     "status": "todo"
+    },
+    {
+     "id": "du2019",
+     "family": 2,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Du, Hou, Póczos, Salakhutdinov, Wang, Xu",
+     "year": "2019",
+     "title": "Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels",
+     "url": "https://papers.nips.cc/paper_files/paper/2019/hash/663fd3c5144fd10bd5ca6611a9a5b92d-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "blondel2004",
+     "family": 3,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Blondel, Gajardo, Heymans, Senellart, Van Dooren",
+     "year": "2004",
+     "title": "A Measure of Similarity between Graph Vertices: Applications to Synonym Extraction and Web Searching",
+     "url": "https://doi.org/10.1137/s0036144502415960",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "zeng2009",
+     "family": 3,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Zeng, Tung, Wang, Feng, Zhou",
+     "year": "2009",
+     "title": "Comparing stars: on approximating graph edit distance",
+     "url": "https://doi.org/10.14778/1687627.1687631",
+     "status": "todo"
+    },
+    {
+     "id": "koutra2013",
+     "family": 3,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Koutra, Vogelstein, Faloutsos",
+     "year": "2013",
+     "title": "DeltaCon: A Principled Massive-Graph Similarity Function",
+     "url": "https://doi.org/10.1137/1.9781611972832.18",
+     "status": "todo"
+    },
+    {
+     "id": "de-domenico2016",
+     "family": 3,
+     "order": 4,
+     "kind": "theory",
+     "authors": "De Domenico, Biamonte",
+     "year": "2016",
+     "title": "Spectral Entropies as Information-Theoretic Tools for Complex Network Comparison",
+     "url": "https://doi.org/10.1103/PhysRevX.6.041062",
+     "status": "todo"
+    },
+    {
+     "id": "bento2018",
+     "family": 3,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Bento, Ioannidis",
+     "year": "2018",
+     "title": "A Family of Tractable Graph Distances",
+     "url": "https://doi.org/10.1137/1.9781611975321.38",
+     "status": "todo"
+    },
+    {
+     "id": "grohe2018",
+     "family": 3,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Grohe, Rattan, Woeginger",
+     "year": "2018",
+     "title": "Graph Similarity and Approximate Isomorphism",
+     "url": "https://doi.org/10.4230/LIPIcs.MFCS.2018.20",
+     "status": "todo"
+    },
+    {
+     "id": "monnig2018",
+     "family": 3,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Monnig, Meyer",
+     "year": "2018",
+     "title": "The resistance perturbation distance: A metric for the analysis of dynamic networks",
+     "url": "https://doi.org/10.1016/j.dam.2017.10.007",
+     "status": "todo"
+    },
+    {
+     "id": "tsitsulin2018",
+     "family": 3,
+     "order": 8,
+     "kind": "method",
+     "authors": "Tsitsulin, Mottin, Karras, Bronstein, Müller",
+     "year": "2018",
+     "title": "NetLSD: Hearing the Shape of a Graph",
+     "url": "https://doi.org/10.1145/3219819.3219991",
+     "status": "todo"
+    },
+    {
+     "id": "bagrow2019",
+     "family": 3,
+     "order": 9,
+     "kind": "method",
+     "authors": "Bagrow, Bollt",
+     "year": "2019",
+     "title": "An information-theoretic, all-scales approach to comparing networks",
+     "url": "https://doi.org/10.1007/s41109-019-0156-x",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-reconstruction": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Reconstruction from data"
+    },
+    {
+     "id": 2,
+     "title": "Similarity of vertices and link prediction"
+    },
+    {
+     "id": 3,
+     "title": "Reconstruction from queries"
+    }
+   ],
+   "paper": [
+    {
+     "id": "meinshausen2006",
+     "family": 1,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Meinshausen, Bühlmann",
+     "year": "2006",
+     "title": "High-dimensional graphs and variable selection with the Lasso",
+     "url": "https://doi.org/10.1214/009053606000000281",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "yuan2007",
+     "family": 1,
+     "order": 2,
+     "kind": "theory+method",
+     "authors": "Yuan, Lin",
+     "year": "2007",
+     "title": "Model selection and estimation in the Gaussian graphical model",
+     "url": "https://doi.org/10.1093/biomet/asm018",
+     "status": "todo"
+    },
+    {
+     "id": "friedman2008-lasso",
+     "family": 1,
+     "order": 3,
+     "kind": "method",
+     "authors": "Friedman, Hastie, Tibshirani",
+     "year": "2008",
+     "title": "Sparse inverse covariance estimation with the graphical lasso",
+     "url": "https://doi.org/10.1093/biostatistics/kxm045",
+     "status": "todo"
+    },
+    {
+     "id": "guimera2009",
+     "family": 1,
+     "order": 4,
+     "kind": "method",
+     "authors": "Guimerà, Sales-Pardo",
+     "year": "2009",
+     "title": "Missing and spurious interactions and the reconstruction of complex networks",
+     "url": "https://doi.org/10.1073/pnas.0908366106",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "montanari2009",
+     "family": 1,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Montanari, Bento",
+     "year": "2009",
+     "title": "Which graphical models are difficult to learn?",
+     "url": "https://papers.nips.cc/paper_files/paper/2009/hash/22fb0cee7e1f3bde58293de743871417-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "ravikumar2010",
+     "family": 1,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Ravikumar, Wainwright, Lafferty",
+     "year": "2010",
+     "title": "High-dimensional Ising model selection using ℓ1-regularized logistic regression",
+     "url": "https://doi.org/10.1214/09-aos691",
+     "status": "todo"
+    },
+    {
+     "id": "ravikumar2011",
+     "family": 1,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Ravikumar, Wainwright, Raskutti, Yu",
+     "year": "2011",
+     "title": "High-dimensional covariance estimation by minimizing ℓ1-penalized log-determinant divergence",
+     "url": "https://doi.org/10.1214/11-ejs631",
+     "status": "todo"
+    },
+    {
+     "id": "anandkumar2012",
+     "family": 1,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Anandkumar, Tan, Huang, Willsky",
+     "year": "2012",
+     "title": "High-dimensional structure estimation in Ising models: Local separation criterion",
+     "url": "https://doi.org/10.1214/12-aos1009",
+     "status": "todo"
+    },
+    {
+     "id": "santhanam2012",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Santhanam, Wainwright",
+     "year": "2012",
+     "title": "Information-Theoretic Limits of Selecting Binary Graphical Models in High Dimensions",
+     "url": "https://doi.org/10.1109/tit.2012.2191659",
+     "status": "todo"
+    },
+    {
+     "id": "bresler2013",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Bresler, Mossel, Sly",
+     "year": "2013",
+     "title": "Reconstruction of Markov Random Fields from Samples: Some Observations and Algorithms",
+     "url": "https://doi.org/10.1137/100796029",
+     "status": "todo"
+    },
+    {
+     "id": "bresler2015",
+     "family": 1,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Bresler",
+     "year": "2015",
+     "title": "Efficiently Learning Ising Models on Arbitrary Graphs",
+     "url": "https://doi.org/10.1145/2746539.2746631",
+     "status": "todo"
+    },
+    {
+     "id": "priebe2015",
+     "family": 1,
+     "order": 12,
+     "kind": "method",
+     "authors": "Priebe, Sussman, Tang, Vogelstein",
+     "year": "2015",
+     "title": "Statistical Inference on Errorfully Observed Graphs",
+     "url": "https://doi.org/10.1080/10618600.2014.951049",
+     "status": "todo"
+    },
+    {
+     "id": "dong2016",
+     "family": 1,
+     "order": 13,
+     "kind": "theory+algorithm",
+     "authors": "Dong, Thanou, Frossard, Vandergheynst",
+     "year": "2016",
+     "title": "Learning Laplacian Matrix in Smooth Graph Signal Representations",
+     "url": "https://doi.org/10.1109/tsp.2016.2602809",
+     "status": "todo"
+    },
+    {
+     "id": "kalofolias2016",
+     "family": 1,
+     "order": 14,
+     "kind": "theory+algorithm",
+     "authors": "Kalofolias",
+     "year": "2016",
+     "title": "How to learn a graph from smooth signals",
+     "url": "https://proceedings.mlr.press/v51/kalofolias16.html",
+     "status": "todo"
+    },
+    {
+     "id": "balachandran2017",
+     "family": 1,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Balachandran, Kolaczyk, Viles",
+     "year": "2017",
+     "title": "On the Propagation of Low-Rate Measurement Error to Subgraph Counts in Large Networks",
+     "url": "https://www.jmlr.org/papers/v18/16-497.html",
+     "status": "todo"
+    },
+    {
+     "id": "egilmez2017",
+     "family": 1,
+     "order": 16,
+     "kind": "theory+algorithm",
+     "authors": "Egilmez, Pavez, Ortega",
+     "year": "2017",
+     "title": "Graph Learning From Data Under Laplacian and Structural Constraints",
+     "url": "https://doi.org/10.1109/jstsp.2017.2726975",
+     "status": "todo"
+    },
+    {
+     "id": "klivans2017",
+     "family": 1,
+     "order": 17,
+     "kind": "theory",
+     "authors": "Klivans, Meka",
+     "year": "2017",
+     "title": "Learning Graphical Models Using Multiplicative Weights",
+     "url": "https://doi.org/10.1109/focs.2017.39",
+     "status": "todo"
+    },
+    {
+     "id": "segarra2017",
+     "family": 1,
+     "order": 18,
+     "kind": "theory+algorithm",
+     "authors": "Segarra, Marques, Mateos, Ribeiro",
+     "year": "2017",
+     "title": "Network Topology Inference from Spectral Templates",
+     "url": "https://doi.org/10.1109/tsipn.2017.2731051",
+     "status": "todo"
+    },
+    {
+     "id": "le2018",
+     "family": 1,
+     "order": 19,
+     "kind": "theory",
+     "authors": "Le, Levin, Levina",
+     "year": "2018",
+     "title": "Estimating a network from multiple noisy realizations",
+     "url": "https://doi.org/10.1214/18-ejs1521",
+     "status": "todo"
+    },
+    {
+     "id": "newman2018",
+     "family": 1,
+     "order": 20,
+     "kind": "method",
+     "authors": "Newman",
+     "year": "2018",
+     "title": "Network structure from rich but noisy data",
+     "url": "https://doi.org/10.1038/s41567-018-0076-1",
+     "status": "todo"
+    },
+    {
+     "id": "newman2018-unreliable",
+     "family": 1,
+     "order": 21,
+     "kind": "theory",
+     "authors": "Newman",
+     "year": "2018",
+     "title": "Estimating network structure from unreliable measurements",
+     "url": "https://doi.org/10.1103/PhysRevE.98.062321",
+     "status": "todo"
+    },
+    {
+     "id": "peixoto2019-network",
+     "family": 1,
+     "order": 22,
+     "kind": "method",
+     "authors": "Peixoto",
+     "year": "2019",
+     "title": "Network Reconstruction and Community Detection from Dynamics",
+     "url": "https://doi.org/10.1103/PhysRevLett.123.128301",
+     "status": "todo"
+    },
+    {
+     "id": "kumar2020",
+     "family": 1,
+     "order": 23,
+     "kind": "theory+algorithm",
+     "authors": "Kumar, Ying, Cardoso, Palomar",
+     "year": "2020",
+     "title": "A Unified Framework for Structured Graph Learning via Spectral Constraints",
+     "url": "https://www.jmlr.org/papers/v21/19-276.html",
+     "status": "todo"
+    },
+    {
+     "id": "young2021",
+     "family": 1,
+     "order": 24,
+     "kind": "method",
+     "authors": "Young, Petri, Peixoto",
+     "year": "2021",
+     "title": "Hypergraph reconstruction from network data",
+     "url": "https://doi.org/10.1038/s42005-021-00637-w",
+     "status": "todo"
+    },
+    {
+     "id": "chang2022",
+     "family": 1,
+     "order": 25,
+     "kind": "theory",
+     "authors": "Chang, Kolaczyk, Yao",
+     "year": "2022",
+     "title": "Estimation of Subgraph Densities in Noisy Networks",
+     "url": "https://doi.org/10.1080/01621459.2020.1778482",
+     "status": "todo"
+    },
+    {
+     "id": "adamic2003",
+     "family": 2,
+     "order": 1,
+     "kind": "method",
+     "authors": "Adamic, Adar",
+     "year": "2003",
+     "title": "Friends and neighbors on the Web",
+     "url": "https://doi.org/10.1016/s0378-8733(03)00009-1",
+     "status": "todo"
+    },
+    {
+     "id": "leicht2006",
+     "family": 2,
+     "order": 2,
+     "kind": "theory+method",
+     "authors": "Leicht, Holme, Newman",
+     "year": "2006",
+     "title": "Vertex similarity in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.73.026120",
+     "status": "todo"
+    },
+    {
+     "id": "liben-nowell2007",
+     "family": 2,
+     "order": 3,
+     "kind": "empirical",
+     "authors": "Liben-Nowell, Kleinberg",
+     "year": "2007",
+     "title": "The link-prediction problem for social networks",
+     "url": "https://doi.org/10.1002/asi.20591",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "zhou2009",
+     "family": 2,
+     "order": 4,
+     "kind": "method",
+     "authors": "Zhou, Lü, Zhang",
+     "year": "2009",
+     "title": "Predicting missing links via local information",
+     "url": "https://doi.org/10.1140/epjb/e2009-00335-8",
+     "status": "todo"
+    },
+    {
+     "id": "backstrom2011",
+     "family": 2,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Backstrom, Leskovec",
+     "year": "2011",
+     "title": "Supervised random walks: predicting and recommending links in social networks",
+     "url": "https://doi.org/10.1145/1935826.1935914",
+     "status": "todo"
+    },
+    {
+     "id": "sarkar2011",
+     "family": 2,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Sarkar, Chakrabarti, Moore",
+     "year": "2011",
+     "title": "Theoretical Justification of Popular Link Prediction Heuristics",
+     "url": "https://www.ijcai.org/proceedings/2011/0453.pdf",
+     "status": "todo"
+    },
+    {
+     "id": "cohen2015",
+     "family": 2,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Cohen, Zohar",
+     "year": "2015",
+     "title": "An Axiomatic Approach to Link Prediction",
+     "url": "https://doi.org/10.1609/aaai.v29i1.9189",
+     "status": "todo"
+    },
+    {
+     "id": "lu2015",
+     "family": 2,
+     "order": 8,
+     "kind": "method",
+     "authors": "Lü, Pan, Zhou, Zhang, Stanley",
+     "year": "2015",
+     "title": "Toward link predictability of complex networks",
+     "url": "https://doi.org/10.1073/pnas.1424644112",
+     "status": "todo"
+    },
+    {
+     "id": "zhao2017",
+     "family": 2,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Zhao, Wu, Levina, Zhu",
+     "year": "2017",
+     "title": "Link Prediction for Partially Observed Networks",
+     "url": "https://doi.org/10.1080/10618600.2017.1286243",
+     "status": "todo"
+    },
+    {
+     "id": "zhang2018",
+     "family": 2,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Zhang, Chen",
+     "year": "2018",
+     "title": "Link Prediction Based on Graph Neural Networks",
+     "url": "https://papers.nips.cc/paper_files/paper/2018/hash/53f0d7c537d99b3824f0f99d62ea2428-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "zhang2021",
+     "family": 2,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Zhang, Li, Xia, Wang, Jin",
+     "year": "2021",
+     "title": "Labeling Trick: A Theory of Using Graph Neural Networks for Multi-Node Representation Learning",
+     "url": "https://papers.nips.cc/paper_files/paper/2021/hash/4be49c79f233b4f4070794825c323733-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "alon2005",
+     "family": 3,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Alon, Asodi",
+     "year": "2005",
+     "title": "Learning a Hidden Subgraph",
+     "url": "https://doi.org/10.1137/s0895480103431071",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-anomaly-detection": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Anomalous vertices, edges and subgraphs"
+    },
+    {
+     "id": 2,
+     "title": "Change points of evolving networks"
+    }
+   ],
+   "paper": [
+    {
+     "id": "noble2003",
+     "family": 1,
+     "order": 1,
+     "kind": "method",
+     "authors": "Noble, Cook",
+     "year": "2003",
+     "title": "Graph-based anomaly detection",
+     "url": "https://doi.org/10.1145/956750.956831",
+     "status": "todo"
+    },
+    {
+     "id": "chakrabarti2004",
+     "family": 1,
+     "order": 2,
+     "kind": "method",
+     "authors": "Chakrabarti",
+     "year": "2004",
+     "title": "AutoPart: Parameter-Free Graph Partitioning and Outlier Detection",
+     "url": "https://doi.org/10.1007/978-3-540-30116-5_13",
+     "status": "todo"
+    },
+    {
+     "id": "sun2005",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Sun, Qu, Chakrabarti, Faloutsos",
+     "year": "2005",
+     "title": "Neighborhood Formation and Anomaly Detection in Bipartite Graphs",
+     "url": "https://doi.org/10.1109/icdm.2005.103",
+     "status": "todo"
+    },
+    {
+     "id": "arias-castro2008",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Arias-Castro, Candès, Helgason, Zeitouni",
+     "year": "2008",
+     "title": "Searching for a trail of evidence in a maze",
+     "url": "https://doi.org/10.1214/07-aos526",
+     "status": "todo"
+    },
+    {
+     "id": "addario-berry2010",
+     "family": 1,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Addario-Berry, Broutin, Devroye, Lugosi",
+     "year": "2010",
+     "title": "On combinatorial testing problems",
+     "url": "https://doi.org/10.1214/10-aos817",
+     "status": "todo"
+    },
+    {
+     "id": "arias-castro2011",
+     "family": 1,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Arias-Castro, Candès, Durand",
+     "year": "2011",
+     "title": "Detection of an anomalous cluster in a network",
+     "url": "https://doi.org/10.1214/10-aos839",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "tong2011",
+     "family": 1,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Tong, Lin",
+     "year": "2011",
+     "title": "Non-Negative Residual Matrix Factorization with Application to Graph Anomaly Detection",
+     "url": "https://doi.org/10.1137/1.9781611972818.13",
+     "status": "todo"
+    },
+    {
+     "id": "sharpnack2013-lovasz",
+     "family": 1,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Sharpnack, Krishnamurthy, Singh",
+     "year": "2013",
+     "title": "Near-optimal Anomaly Detection in Graphs using Lovasz Extended Scan Statistic",
+     "url": "https://papers.nips.cc/paper_files/paper/2013/hash/860320be12a1c050cd7731794e231bd3-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "sharpnack2013-spectral",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Sharpnack, Singh, Rinaldo",
+     "year": "2013",
+     "title": "Changepoint Detection over Graphs with the Spectral Scan Statistic",
+     "url": "https://proceedings.mlr.press/v31/sharpnack13b.html",
+     "status": "todo"
+    },
+    {
+     "id": "qian2014",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Qian, Saligrama",
+     "year": "2014",
+     "title": "Efficient Minimax Signal Detection on Graphs",
+     "url": "https://papers.nips.cc/paper_files/paper/2014/hash/ea987c6d45415e2fcac36c76b1b61810-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "wang2014-locality",
+     "family": 1,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Wang, Tang, Park, Priebe",
+     "year": "2014",
+     "title": "Locality Statistics for Anomaly Detection in Time Series of Graphs",
+     "url": "https://doi.org/10.1109/tsp.2013.2294594",
+     "status": "todo"
+    },
+    {
+     "id": "akoglu2015",
+     "family": 1,
+     "order": 12,
+     "kind": "survey",
+     "authors": "Akoglu, Tong, Koutra",
+     "year": "2015",
+     "title": "Graph based anomaly detection and description: a survey",
+     "url": "https://doi.org/10.1007/s10618-014-0365-y",
+     "status": "todo"
+    },
+    {
+     "id": "miller2015",
+     "family": 1,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Miller, Beard, Wolfe, Bliss",
+     "year": "2015",
+     "title": "A Spectral Framework for Anomalous Subgraph Detection",
+     "url": "https://doi.org/10.1109/tsp.2015.2437841",
+     "status": "todo"
+    },
+    {
+     "id": "hooi2016",
+     "family": 1,
+     "order": 14,
+     "kind": "theory+algorithm",
+     "authors": "Hooi, Song, Beutel, Shah, Shin, Faloutsos",
+     "year": "2016",
+     "title": "FRAUDAR: Bounding Graph Fraud in the Face of Camouflage",
+     "url": "https://doi.org/10.1145/2939672.2939747",
+     "status": "todo"
+    },
+    {
+     "id": "sharpnack2016",
+     "family": 1,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Sharpnack, Rinaldo, Singh",
+     "year": "2016",
+     "title": "Detecting Anomalous Activity on Networks With the Graph Fourier Scan Statistic",
+     "url": "https://doi.org/10.1109/tsp.2015.2481866",
+     "status": "todo"
+    },
+    {
+     "id": "eswaran2018",
+     "family": 1,
+     "order": 16,
+     "kind": "theory+algorithm",
+     "authors": "Eswaran, Faloutsos, Guha, Mishra",
+     "year": "2018",
+     "title": "SpotLight: Detecting Anomalies in Streaming Graphs",
+     "url": "https://doi.org/10.1145/3219819.3220040",
+     "status": "todo"
+    },
+    {
+     "id": "bhatia2020",
+     "family": 1,
+     "order": 17,
+     "kind": "theory+algorithm",
+     "authors": "Bhatia, Hooi, Yoon, Shin, Faloutsos",
+     "year": "2020",
+     "title": "MIDAS: Microcluster-Based Detector of Anomalies in Edge Streams",
+     "url": "https://doi.org/10.1609/aaai.v34i04.5724",
+     "status": "todo"
+    },
+    {
+     "id": "tang2022",
+     "family": 1,
+     "order": 18,
+     "kind": "theory+method",
+     "authors": "Tang, Li, Gao, Li",
+     "year": "2022",
+     "title": "Rethinking Graph Neural Networks for Anomaly Detection",
+     "url": "https://proceedings.mlr.press/v162/tang22b.html",
+     "status": "todo"
+    },
+    {
+     "id": "bhattacharjee2020",
+     "family": 2,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Bhattacharjee, Banerjee, Michailidis",
+     "year": "2020",
+     "title": "Change Point Estimation in a Dynamic Stochastic Block Model",
+     "url": "https://www.jmlr.org/papers/v21/18-814.html",
+     "status": "todo"
+    },
+    {
+     "id": "wang2021-changepoint",
+     "family": 2,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Wang, Yu, Rinaldo",
+     "year": "2021",
+     "title": "Optimal change point detection and localization in sparse dynamic networks",
+     "url": "https://doi.org/10.1214/20-aos1953",
+     "status": "todo"
+    },
+    {
+     "id": "padilla2022",
+     "family": 2,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Madrid Padilla, Yu, Priebe",
+     "year": "2022",
+     "title": "Change point localization in dependent dynamic nonparametric random dot product graphs",
+     "url": "https://www.jmlr.org/papers/v23/20-643.html",
+     "status": "todo"
+    },
+    {
+     "id": "yu2024",
+     "family": 2,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Yu, Madrid Padilla, Wang, Rinaldo",
+     "year": "2024",
+     "title": "Network Online Change Point Localization",
+     "url": "https://doi.org/10.1137/22m1529816",
+     "status": "todo"
+    },
+    {
+     "id": "enikeeva2025",
+     "family": 2,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Enikeeva, Klopp",
+     "year": "2025",
+     "title": "Change-Point Detection in Dynamic Networks with Missing Links",
+     "url": "https://doi.org/10.1287/opre.2021.0413",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-connectivity": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Algebraic connectivity and effective resistance"
+    },
+    {
+     "id": 2,
+     "title": "Edge connectivity augmentation"
+    },
+    {
+     "id": 3,
+     "title": "Spectral radius and vulnerability"
+    },
+    {
+     "id": 4,
+     "title": "Diameter and distances"
+    },
+    {
+     "id": 5,
+     "title": "Critical vertices and edges"
+    }
+   ],
+   "paper": [
+    {
+     "id": "ghosh2006",
+     "family": 1,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Ghosh, Boyd",
+     "year": "2006",
+     "title": "Growing Well-connected Graphs",
+     "url": "https://doi.org/10.1109/cdc.2006.377282",
+     "status": "todo"
+    },
+    {
+     "id": "sun2006",
+     "family": 1,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Sun, Boyd, Xiao, Diaconis",
+     "year": "2006",
+     "title": "The Fastest Mixing Markov Process on a Graph and a Connection to a Maximum Variance Unfolding Problem",
+     "url": "https://doi.org/10.1137/s0036144504443821",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "ghosh2008",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Ghosh, Boyd, Saberi",
+     "year": "2008",
+     "title": "Minimizing Effective Resistance of a Graph",
+     "url": "https://doi.org/10.1137/050645452",
+     "status": "todo"
+    },
+    {
+     "id": "goring2008",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Göring, Helmberg, Wappler",
+     "year": "2008",
+     "title": "Embedded in the Shadow of the Separator",
+     "url": "https://doi.org/10.1137/050639430",
+     "status": "todo"
+    },
+    {
+     "id": "mosk-aoyama2008",
+     "family": 1,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Mosk-Aoyama",
+     "year": "2008",
+     "title": "Maximum algebraic connectivity augmentation is NP-hard",
+     "url": "https://doi.org/10.1016/j.orl.2008.09.001",
+     "status": "todo"
+    },
+    {
+     "id": "kolla2010",
+     "family": 1,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Kolla, Makarychev, Saberi, Teng",
+     "year": "2010",
+     "title": "Subgraph sparsification and nearly optimal ultrasparsifiers",
+     "url": "https://doi.org/10.1145/1806689.1806699",
+     "status": "todo"
+    },
+    {
+     "id": "ellens2011",
+     "family": 1,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Ellens, Spieksma, Van Mieghem, Jamakovic, Kooij",
+     "year": "2011",
+     "title": "Effective graph resistance",
+     "url": "https://doi.org/10.1016/j.laa.2011.02.024",
+     "status": "todo"
+    },
+    {
+     "id": "kolokolnikov2015",
+     "family": 1,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Kolokolnikov",
+     "year": "2015",
+     "title": "Maximizing algebraic connectivity for certain families of graphs",
+     "url": "https://doi.org/10.1016/j.laa.2014.12.023",
+     "status": "todo"
+    },
+    {
+     "id": "summers2015",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Summers, Shames, Lygeros, Dörfler",
+     "year": "2015",
+     "title": "Topology design for optimal network coherence",
+     "url": "https://doi.org/10.1109/ecc.2015.7330605",
+     "status": "todo"
+    },
+    {
+     "id": "li2020-spanning-trees",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Li, Patterson, Yi, Zhang",
+     "year": "2020",
+     "title": "Maximizing the Number of Spanning Trees in a Connected Graph",
+     "url": "https://doi.org/10.1109/tit.2019.2940263",
+     "status": "todo"
+    },
+    {
+     "id": "olesker-taylor2024",
+     "family": 1,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Olesker-Taylor, Zanetti",
+     "year": "2024",
+     "title": "Geometric bounds on the fastest mixing Markov chain",
+     "url": "https://doi.org/10.1007/s00440-023-01257-x",
+     "status": "todo"
+    },
+    {
+     "id": "eswaran1976",
+     "family": 2,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Eswaran, Tarjan",
+     "year": "1976",
+     "title": "Augmentation Problems",
+     "url": "https://doi.org/10.1137/0205044",
+     "status": "todo"
+    },
+    {
+     "id": "frank1992",
+     "family": 2,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Frank",
+     "year": "1992",
+     "title": "Augmenting Graphs to Meet Edge-Connectivity Requirements",
+     "url": "https://doi.org/10.1137/0405003",
+     "status": "todo"
+    },
+    {
+     "id": "khuller1993",
+     "family": 2,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Khuller, Thurimella",
+     "year": "1993",
+     "title": "Approximation Algorithms for Graph Augmentation",
+     "url": "https://doi.org/10.1006/jagm.1993.1010",
+     "status": "todo"
+    },
+    {
+     "id": "khuller1994",
+     "family": 2,
+     "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Khuller, Vishkin",
+     "year": "1994",
+     "title": "Biconnectivity approximations and graph carvings",
+     "url": "https://doi.org/10.1145/174652.174654",
+     "status": "todo"
+    },
+    {
+     "id": "frank1995",
+     "family": 2,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Frank, Jordán",
+     "year": "1995",
+     "title": "Minimal Edge-Coverings of Pairs of Sets",
+     "url": "https://doi.org/10.1006/jctb.1995.1044",
+     "status": "todo"
+    },
+    {
+     "id": "jackson2005",
+     "family": 2,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Jackson, Jordán",
+     "year": "2005",
+     "title": "Independence free graphs and vertex connectivity augmentation",
+     "url": "https://doi.org/10.1016/j.jctb.2004.01.004",
+     "status": "todo"
+    },
+    {
+     "id": "vegh2011",
+     "family": 2,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Végh",
+     "year": "2011",
+     "title": "Augmenting Undirected Node-Connectivity by One",
+     "url": "https://doi.org/10.1137/100787507",
+     "status": "todo"
+    },
+    {
+     "id": "byrka2020",
+     "family": 2,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Byrka, Grandoni, Jabal Ameli",
+     "year": "2020",
+     "title": "Breaching the 2-approximation barrier for connectivity augmentation: a reduction to Steiner tree",
+     "url": "https://doi.org/10.1145/3357713.3384301",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "cen2022",
+     "family": 2,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Cen, Li, Panigrahi",
+     "year": "2022",
+     "title": "Augmenting Edge Connectivity via Isolating Cuts",
+     "url": "https://doi.org/10.1137/1.9781611977073.127",
+     "status": "todo"
+    },
+    {
+     "id": "traub2022",
+     "family": 2,
+     "order": 10,
+     "kind": "theory",
+     "authors": "Traub, Zenklusen",
+     "year": "2022",
+     "title": "A Better-Than-2 Approximation for Weighted Tree Augmentation",
+     "url": "https://doi.org/10.1109/focs52979.2021.00010",
+     "status": "todo"
+    },
+    {
+     "id": "traub2023",
+     "family": 2,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Traub, Zenklusen",
+     "year": "2023",
+     "title": "A (1.5+ε)-Approximation Algorithm for Weighted Connectivity Augmentation",
+     "url": "https://doi.org/10.1145/3564246.3585122",
+     "status": "todo"
+    },
+    {
+     "id": "milanese2010",
+     "family": 3,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Milanese, Sun, Nishikawa",
+     "year": "2010",
+     "title": "Approximating spectral impact of structural perturbations in large networks",
+     "url": "https://doi.org/10.1103/PhysRevE.81.046112",
+     "status": "todo"
+    },
+    {
+     "id": "tong2010",
+     "family": 3,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau",
+     "year": "2010",
+     "title": "On the Vulnerability of Large Graphs",
+     "url": "https://doi.org/10.1109/icdm.2010.54",
+     "status": "todo"
+    },
+    {
+     "id": "van-mieghem2011",
+     "family": 3,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Van Mieghem, Stevanović, Kuipers, Li, van de Bovenkamp, Liu, Wang",
+     "year": "2011",
+     "title": "Decreasing the spectral radius of a graph by link removals",
+     "url": "https://doi.org/10.1103/PhysRevE.84.016101",
+     "status": "todo"
+    },
+    {
+     "id": "wu2011",
+     "family": 3,
+     "order": 4,
+     "kind": "theory+method",
+     "authors": "Wu, Barahona, Tan, Deng",
+     "year": "2011",
+     "title": "Spectral Measure of Structural Robustness in Complex Networks",
+     "url": "https://doi.org/10.1109/tsmca.2011.2116117",
+     "status": "todo"
+    },
+    {
+     "id": "tong2012",
+     "family": 3,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Tong, Prakash, Eliassi-Rad, Faloutsos, Faloutsos",
+     "year": "2012",
+     "title": "Gelling, and melting, large graphs by edge manipulation",
+     "url": "https://doi.org/10.1145/2396761.2396795",
+     "status": "todo"
+    },
+    {
+     "id": "chen2016-immunization",
+     "family": 3,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Chen, Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau",
+     "year": "2016",
+     "title": "Node Immunization on Large Graphs: Theory and Algorithms",
+     "url": "https://doi.org/10.1109/tkde.2015.2465378",
+     "status": "todo"
+    },
+    {
+     "id": "chen2018-network",
+     "family": 3,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Chen, Peng, Ying, Tong",
+     "year": "2018",
+     "title": "Network Connectivity Optimization: Fundamental Limits and Effective Algorithms",
+     "url": "https://doi.org/10.1145/3219819.3220019",
+     "status": "todo"
+    },
+    {
+     "id": "alon2000",
+     "family": 4,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Alon, Gyárfás, Ruszinkó",
+     "year": "2000",
+     "title": "Decreasing the diameter of bounded degree graphs",
+     "url": "https://doi.org/10.1002/1097-0118(200011)35:3<161::aid-jgt1>3.0.co;2-y",
+     "status": "todo"
+    },
+    {
+     "id": "demaine2010",
+     "family": 4,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Demaine, Zadimoghaddam",
+     "year": "2010",
+     "title": "Minimizing the Diameter of a Network Using Shortcut Edges",
+     "url": "https://doi.org/10.1007/978-3-642-13731-0_39",
+     "status": "todo"
+    },
+    {
+     "id": "crescenzi2016",
+     "family": 4,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Crescenzi, D'Angelo, Severini, Velaj",
+     "year": "2016",
+     "title": "Greedily Improving Our Own Closeness Centrality in a Network",
+     "url": "https://doi.org/10.1145/2953882",
+     "status": "todo"
+    },
+    {
+     "id": "bergamini2018",
+     "family": 4,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Bergamini, Crescenzi, D'Angelo, Meyerhenke, Severini, Velaj",
+     "year": "2018",
+     "title": "Improving the Betweenness Centrality of a Node by Adding Links",
+     "url": "https://doi.org/10.1145/3166071",
+     "status": "todo"
+    },
+    {
+     "id": "borgatti2006",
+     "family": 5,
+     "order": 1,
+     "kind": "method",
+     "authors": "Borgatti",
+     "year": "2006",
+     "title": "Identifying sets of key players in a social network",
+     "url": "https://doi.org/10.1007/s10588-006-7084-x",
+     "status": "todo"
+    },
+    {
+     "id": "janson2008-dismantling",
+     "family": 5,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Janson, Thomason",
+     "year": "2008",
+     "title": "Dismantling Sparse Random Graphs",
+     "url": "https://doi.org/10.1017/s0963548307008802",
+     "status": "todo"
+    },
+    {
+     "id": "arulselvan2009",
+     "family": 5,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Arulselvan, Commander, Elefteriadou, Pardalos",
+     "year": "2009",
+     "title": "Detecting critical nodes in sparse graphs",
+     "url": "https://doi.org/10.1016/j.cor.2008.08.016",
+     "status": "todo"
+    },
+    {
+     "id": "di-summa2011",
+     "family": 5,
+     "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Di Summa, Grosso, Locatelli",
+     "year": "2011",
+     "title": "Complexity of the critical node problem over trees",
+     "url": "https://doi.org/10.1016/j.cor.2011.02.016",
+     "status": "todo"
+    },
+    {
+     "id": "morone2015",
+     "family": 5,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Morone, Makse",
+     "year": "2015",
+     "title": "Influence maximization in complex networks through optimal percolation",
+     "url": "https://doi.org/10.1038/nature14604",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "braunstein2016",
+     "family": 5,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Braunstein, Dall’Asta, Semerjian, Zdeborová",
+     "year": "2016",
+     "title": "Network dismantling",
+     "url": "https://doi.org/10.1073/pnas.1605083113",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-dense-subgraphs": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Densest subgraphs"
+    },
+    {
+     "id": 2,
+     "title": "Cores and trusses"
+    },
+    {
+     "id": 3,
+     "title": "Cliques and their relaxations"
+    }
+   ],
+   "paper": [
+    {
+     "id": "goldberg1984",
+     "family": 1,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Goldberg",
+     "year": "1984",
+     "title": "Finding a Maximum Density Subgraph",
+     "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "charikar2000",
+     "family": 1,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Charikar",
+     "year": "2000",
+     "title": "Greedy Approximation Algorithms for Finding Dense Components in a Graph",
+     "url": "https://doi.org/10.1007/3-540-44436-X_10",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "feige2001-dense",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Feige, Peleg, Kortsarz",
+     "year": "2001",
+     "title": "The Dense k-Subgraph Problem",
+     "url": "https://doi.org/10.1007/s004530010050",
+     "status": "todo"
+    },
+    {
+     "id": "asahiro2002",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Asahiro, Hassin, Iwama",
+     "year": "2002",
+     "title": "Complexity of finding dense subgraphs",
+     "url": "https://doi.org/10.1016/s0166-218x(01)00243-8",
+     "status": "todo"
+    },
+    {
+     "id": "khuller2009",
+     "family": 1,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Khuller, Saha",
+     "year": "2009",
+     "title": "On Finding Dense Subgraphs",
+     "url": "https://doi.org/10.1007/978-3-642-02927-1_50",
+     "status": "todo"
+    },
+    {
+     "id": "andersen2009-dense",
+     "family": 1,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Andersen, Chellapilla",
+     "year": "2009",
+     "title": "Finding Dense Subgraphs with Size Bounds",
+     "url": "https://doi.org/10.1007/978-3-540-95995-3_3",
+     "status": "todo"
+    },
+    {
+     "id": "bhaskara2010",
+     "family": 1,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Bhaskara, Charikar, Chlamtac, Feige, Vijayaraghavan",
+     "year": "2010",
+     "title": "Detecting high log-densities: an O(n^(1/4)) approximation for densest k-subgraph",
+     "url": "https://doi.org/10.1145/1806689.1806719",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "bahmani2012",
+     "family": 1,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Bahmani, Kumar, Vassilvitskii",
+     "year": "2012",
+     "title": "Densest subgraph in streaming and MapReduce",
+     "url": "https://doi.org/10.14778/2140436.2140442",
+     "status": "todo"
+    },
+    {
+     "id": "bhattacharya2015",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Bhattacharya, Henzinger, Nanongkai, Tsourakakis",
+     "year": "2015",
+     "title": "Space- and Time-Efficient Algorithm for Maintaining Dense Subgraphs on One-Pass Dynamic Streams",
+     "url": "https://doi.org/10.1145/2746539.2746592",
+     "status": "todo"
+    },
+    {
+     "id": "mcgregor2015",
+     "family": 1,
+     "order": 10,
+     "kind": "theory",
+     "authors": "McGregor, Tench, Vorotnikova, Vu",
+     "year": "2015",
+     "title": "Densest Subgraph in Dynamic Graph Streams",
+     "url": "https://doi.org/10.1007/978-3-662-48054-0_39",
+     "status": "todo"
+    },
+    {
+     "id": "qin2015",
+     "family": 1,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Qin, Li, Chang, Zhang",
+     "year": "2015",
+     "title": "Locally Densest Subgraph Discovery",
+     "url": "https://doi.org/10.1145/2783258.2783299",
+     "status": "todo"
+    },
+    {
+     "id": "tsourakakis2015",
+     "family": 1,
+     "order": 12,
+     "kind": "theory+algorithm",
+     "authors": "Tsourakakis",
+     "year": "2015",
+     "title": "The K-clique Densest Subgraph Problem",
+     "url": "https://doi.org/10.1145/2736277.2741098",
+     "status": "todo"
+    },
+    {
+     "id": "manurangsi2017",
+     "family": 1,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Manurangsi",
+     "year": "2017",
+     "title": "Almost-polynomial ratio ETH-hardness of approximating densest k-subgraph",
+     "url": "https://doi.org/10.1145/3055399.3055412",
+     "status": "todo"
+    },
+    {
+     "id": "danisch2017",
+     "family": 1,
+     "order": 14,
+     "kind": "theory+algorithm",
+     "authors": "Danisch, Chan, Sozio",
+     "year": "2017",
+     "title": "Large Scale Density-friendly Graph Decomposition via Convex Programming",
+     "url": "https://doi.org/10.1145/3038912.3052619",
+     "status": "todo"
+    },
+    {
+     "id": "kawase2018",
+     "family": 1,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Kawase, Miyauchi",
+     "year": "2018",
+     "title": "The Densest Subgraph Problem with a Convex/Concave Size Function",
+     "url": "https://doi.org/10.1007/s00453-017-0400-7",
+     "status": "todo"
+    },
+    {
+     "id": "miyauchi2018",
+     "family": 1,
+     "order": 16,
+     "kind": "theory",
+     "authors": "Miyauchi, Takeda",
+     "year": "2018",
+     "title": "Robust Densest Subgraph Discovery",
+     "url": "https://doi.org/10.1109/icdm.2018.00157",
+     "status": "todo"
+    },
+    {
+     "id": "fang2019",
+     "family": 1,
+     "order": 17,
+     "kind": "theory",
+     "authors": "Fang, Yu, Cheng, Lakshmanan, Lin",
+     "year": "2019",
+     "title": "Efficient algorithms for densest subgraph discovery",
+     "url": "https://doi.org/10.14778/3342263.3342645",
+     "status": "todo"
+    },
+    {
+     "id": "tatti2019",
+     "family": 1,
+     "order": 18,
+     "kind": "theory+algorithm",
+     "authors": "Tatti",
+     "year": "2019",
+     "title": "Density-Friendly Graph Decomposition",
+     "url": "https://doi.org/10.1145/3344210",
+     "status": "todo"
+    },
+    {
+     "id": "sawlani2020",
+     "family": 1,
+     "order": 19,
+     "kind": "theory+algorithm",
+     "authors": "Sawlani, Wang",
+     "year": "2020",
+     "title": "Near-optimal fully dynamic densest subgraph",
+     "url": "https://doi.org/10.1145/3357713.3384327",
+     "status": "todo"
+    },
+    {
+     "id": "boob2020",
+     "family": 1,
+     "order": 20,
+     "kind": "theory+algorithm",
+     "authors": "Boob et al.",
+     "year": "2020",
+     "title": "Flowless: Extracting Densest Subgraphs Without Flow Computations",
+     "url": "https://doi.org/10.1145/3366423.3380140",
+     "status": "todo"
+    },
+    {
+     "id": "bonchi2021",
+     "family": 1,
+     "order": 21,
+     "kind": "theory+algorithm",
+     "authors": "Bonchi, García-Soriano, Miyauchi, Tsourakakis",
+     "year": "2021",
+     "title": "Finding densest k-connected subgraphs",
+     "url": "https://doi.org/10.1016/j.dam.2021.08.032",
+     "status": "todo"
+    },
+    {
+     "id": "veldt2021",
+     "family": 1,
+     "order": 22,
+     "kind": "theory+algorithm",
+     "authors": "Veldt, Benson, Kleinberg",
+     "year": "2021",
+     "title": "The Generalized Mean Densest Subgraph Problem",
+     "url": "https://doi.org/10.1145/3447548.3467398",
+     "status": "todo"
+    },
+    {
+     "id": "harb2022",
+     "family": 1,
+     "order": 23,
+     "kind": "theory+algorithm",
+     "authors": "Harb, Quanrud, Chekuri",
+     "year": "2022",
+     "title": "Faster and Scalable Algorithms for Densest Subgraph and Decomposition",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac8fbba029dadca99d6b8c3f913d3ed6-Abstract-Conference.html",
+     "status": "todo"
+    },
+    {
+     "id": "chekuri2022",
+     "family": 1,
+     "order": 24,
+     "kind": "theory+algorithm",
+     "authors": "Chekuri, Quanrud, Torres",
+     "year": "2022",
+     "title": "Densest Subgraph: Supermodularity, Iterative Peeling, and Flow",
+     "url": "https://doi.org/10.1137/1.9781611977073.64",
+     "status": "todo"
+    },
+    {
+     "id": "chandrasekaran2024",
+     "family": 1,
+     "order": 25,
+     "kind": "theory+algorithm",
+     "authors": "Chandrasekaran, Chekuri, Torres, Zhu",
+     "year": "2024",
+     "title": "On the Generalized Mean Densest Subgraph Problem: Complexity and Algorithms",
+     "url": "https://doi.org/10.4230/LIPIcs.APPROX/RANDOM.2024.9",
+     "status": "todo"
+    },
+    {
+     "id": "lanciano2024",
+     "family": 1,
+     "order": 26,
+     "kind": "survey",
+     "authors": "Lanciano, Miyauchi, Fazzone, Bonchi",
+     "year": "2024",
+     "title": "A Survey on the Densest Subgraph Problem and its Variants",
+     "url": "https://doi.org/10.1145/3653298",
+     "status": "todo"
+    },
+    {
+     "id": "seidman1983",
+     "family": 2,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Seidman",
+     "year": "1983",
+     "title": "Network structure and minimum degree",
+     "url": "https://doi.org/10.1016/0378-8733(83)90028-X",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "matula1983",
+     "family": 2,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Matula, Beck",
+     "year": "1983",
+     "title": "Smallest-last ordering and clustering and graph coloring algorithms",
+     "url": "https://doi.org/10.1145/2402.322385",
+     "status": "todo"
+    },
+    {
+     "id": "batagelj2003",
+     "family": 2,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Batagelj, Zaveršnik",
+     "year": "2003",
+     "title": "An O(m) Algorithm for Cores Decomposition of Networks",
+     "url": "https://arxiv.org/abs/cs/0310049",
+     "status": "todo"
+    },
+    {
+     "id": "wang2012",
+     "family": 2,
+     "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Wang, Cheng",
+     "year": "2012",
+     "title": "Truss decomposition in massive networks",
+     "url": "https://doi.org/10.14778/2311906.2311909",
+     "status": "todo"
+    },
+    {
+     "id": "sariyuce2015",
+     "family": 2,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Sarıyüce, Seshadhri, Pinar, Çatalyürek",
+     "year": "2015",
+     "title": "Finding the Hierarchy of Dense Subgraphs using Nucleus Decompositions",
+     "url": "https://doi.org/10.1145/2736277.2741640",
+     "status": "todo"
+    },
+    {
+     "id": "luce1949",
+     "family": 3,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Luce, Perry",
+     "year": "1949",
+     "title": "A Method of Matrix Analysis of Group Structure",
+     "url": "https://doi.org/10.1007/BF02289146",
+     "status": "todo"
+    },
+    {
+     "id": "luce1950",
+     "family": 3,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Luce",
+     "year": "1950",
+     "title": "Connectivity and Generalized Cliques in Sociometric Group Structure",
+     "url": "https://doi.org/10.1007/BF02289199",
+     "status": "todo"
+    },
+    {
+     "id": "alba1973",
+     "family": 3,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Alba",
+     "year": "1973",
+     "title": "A graph-theoretic definition of a sociometric clique",
+     "url": "https://doi.org/10.1080/0022250X.1973.9989826",
+     "status": "todo"
+    },
+    {
+     "id": "seidman1978",
+     "family": 3,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Seidman, Foster",
+     "year": "1978",
+     "title": "A graph-theoretic generalization of the clique concept",
+     "url": "https://doi.org/10.1080/0022250X.1978.9989883",
+     "status": "todo"
+    },
+    {
+     "id": "mokken1979",
+     "family": 3,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Mokken",
+     "year": "1979",
+     "title": "Cliques, clubs and clans",
+     "url": "https://doi.org/10.1007/bf00139635",
+     "status": "todo"
+    },
+    {
+     "id": "eppstein2010",
+     "family": 3,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Eppstein, Löffler, Strash",
+     "year": "2010",
+     "title": "Listing All Maximal Cliques in Sparse Graphs in Near-Optimal Time",
+     "url": "https://doi.org/10.1007/978-3-642-17517-6_36",
+     "status": "todo"
+    },
+    {
+     "id": "tsourakakis2013",
+     "family": 3,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Tsourakakis, Bonchi, Gionis, Gullo, Tsiarli",
+     "year": "2013",
+     "title": "Denser than the densest subgraph: extracting optimal quasi-cliques with quality guarantees",
+     "url": "https://doi.org/10.1145/2487575.2487645",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-sampling": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Sampling designs"
+    },
+    {
+     "id": 2,
+     "title": "Sublinear and streaming estimates"
+    },
+    {
+     "id": 3,
+     "title": "Inference from a sampled network"
+    }
+   ],
+   "paper": [
+    {
+     "id": "salganik2004",
+     "family": 1,
+     "order": 1,
+     "kind": "theory+method",
+     "authors": "Salganik, Heckathorn",
+     "year": "2004",
+     "title": "Sampling and Estimation in Hidden Populations Using Respondent-Driven Sampling",
+     "url": "https://doi.org/10.1111/j.0081-1750.2004.00152.x",
+     "status": "todo"
+    },
+    {
+     "id": "goel2010",
+     "family": 1,
+     "order": 2,
+     "kind": "empirical",
+     "authors": "Goel, Salganik",
+     "year": "2010",
+     "title": "Assessing respondent-driven sampling",
+     "url": "https://doi.org/10.1073/pnas.1000261107",
+     "status": "todo"
+    },
+    {
+     "id": "ribeiro2010",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Ribeiro, Towsley",
+     "year": "2010",
+     "title": "Estimating and sampling graphs with multidimensional random walks",
+     "url": "https://doi.org/10.1145/1879141.1879192",
+     "status": "todo"
+    },
+    {
+     "id": "rohe2019",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Rohe",
+     "year": "2019",
+     "title": "A critical threshold for design effects in network sampling",
+     "url": "https://doi.org/10.1214/18-aos1700",
+     "status": "todo"
+    },
+    {
+     "id": "goldreich2008",
+     "family": 2,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Goldreich, Ron",
+     "year": "2008",
+     "title": "Approximating average parameters of graphs",
+     "url": "https://doi.org/10.1002/rsa.20203",
+     "status": "todo"
+    },
+    {
+     "id": "pagh2012",
+     "family": 2,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Pagh, Tsourakakis",
+     "year": "2012",
+     "title": "Colorful triangle counting and a MapReduce implementation",
+     "url": "https://doi.org/10.1016/j.ipl.2011.12.007",
+     "status": "todo"
+    },
+    {
+     "id": "jha2013",
+     "family": 2,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Jha, Seshadhri, Pinar",
+     "year": "2013",
+     "title": "A space efficient streaming algorithm for triangle counting using the birthday paradox",
+     "url": "https://doi.org/10.1145/2487575.2487678",
+     "status": "todo"
+    },
+    {
+     "id": "seshadhri2014",
+     "family": 2,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Seshadhri, Pinar, Kolda",
+     "year": "2014",
+     "title": "Wedge sampling for computing clustering coefficients and triangle counts on large graphs †",
+     "url": "https://doi.org/10.1002/sam.11224",
+     "status": "todo"
+    },
+    {
+     "id": "de-stefani2017",
+     "family": 2,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "De Stefani, Epasto, Riondato, Upfal",
+     "year": "2017",
+     "title": "TRIÈST: Counting Local and Global Triangles in Fully Dynamic Streams with Fixed Memory Size",
+     "url": "https://doi.org/10.1145/3059194",
+     "status": "todo"
+    },
+    {
+     "id": "eden2017",
+     "family": 2,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Eden, Levi, Ron, Seshadhri",
+     "year": "2017",
+     "title": "Approximately Counting Triangles in Sublinear Time",
+     "url": "https://doi.org/10.1137/15m1054389",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "eden2018",
+     "family": 2,
+     "order": 7,
+     "kind": "theory",
+     "authors": "Eden, Ron, Seshadhri",
+     "year": "2018",
+     "title": "On approximating the number of k-cliques in sublinear time",
+     "url": "https://doi.org/10.1145/3188745.3188810",
+     "status": "todo"
+    },
+    {
+     "id": "klusowski2018",
+     "family": 3,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Klusowski, Wu",
+     "year": "2018",
+     "title": "Counting Motifs with Graph Sampling",
+     "url": "https://proceedings.mlr.press/v75/klusowski18a.html",
+     "status": "todo"
+    },
+    {
+     "id": "klusowski2020",
+     "family": 3,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Klusowski, Wu",
+     "year": "2020",
+     "title": "Estimating the number of connected components in a graph via subgraph sampling",
+     "url": "https://doi.org/10.3150/19-bej1147",
+     "status": "todo"
+    },
+    {
+     "id": "crane2021",
+     "family": 3,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Crane, Dempsey",
+     "year": "2021",
+     "title": "A Statistical Framework for Modern Network Science",
+     "url": "https://doi.org/10.1214/19-sts759",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-reduction": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Spanners and distance oracles"
+    },
+    {
+     "id": 2,
+     "title": "Backbones"
+    },
+    {
+     "id": 3,
+     "title": "Coarsening and summaries"
+    },
+    {
+     "id": 4,
+     "title": "Compression"
+    }
+   ],
+   "paper": [
+    {
+     "id": "althofer1993",
+     "family": 1,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Althöfer, Das, Dobkin, Joseph, Soares",
+     "year": "1993",
+     "title": "On sparse spanners of weighted graphs",
+     "url": "https://doi.org/10.1007/bf02189308",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "kortsarz1994",
+     "family": 1,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Kortsarz, Peleg",
+     "year": "1994",
+     "title": "Generating Sparse 2-Spanners",
+     "url": "https://doi.org/10.1006/jagm.1994.1032",
+     "status": "todo"
+    },
+    {
+     "id": "thorup2005",
+     "family": 1,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Thorup, Zwick",
+     "year": "2005",
+     "title": "Approximate distance oracles",
+     "url": "https://doi.org/10.1145/1044731.1044732",
+     "status": "todo"
+    },
+    {
+     "id": "serrano2009",
+     "family": 2,
+     "order": 1,
+     "kind": "method",
+     "authors": "Serrano, Boguñá, Vespignani",
+     "year": "2009",
+     "title": "Extracting the multiscale backbone of complex weighted networks",
+     "url": "https://doi.org/10.1073/pnas.0808904106",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "navlakha2008",
+     "family": 3,
+     "order": 1,
+     "kind": "theory+algorithm",
+     "authors": "Navlakha, Rastogi, Shrivastava",
+     "year": "2008",
+     "title": "Graph summarization with bounded error",
+     "url": "https://doi.org/10.1145/1376616.1376661",
+     "status": "todo"
+    },
+    {
+     "id": "lefevre2010",
+     "family": 3,
+     "order": 2,
+     "kind": "method",
+     "authors": "LeFevre, Terzi",
+     "year": "2010",
+     "title": "GraSS: Graph Structure Summarization",
+     "url": "https://doi.org/10.1137/1.9781611972801.40",
+     "status": "todo"
+    },
+    {
+     "id": "riondato2017",
+     "family": 3,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Riondato, García-Soriano, Bonchi",
+     "year": "2017",
+     "title": "Graph summarization with quality guarantees",
+     "url": "https://doi.org/10.1007/s10618-016-0468-8",
+     "status": "todo"
+    },
+    {
+     "id": "loukas2019",
+     "family": 3,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Loukas",
+     "year": "2019",
+     "title": "Graph reduction with spectral and cut guarantees",
+     "url": "https://www.jmlr.org/papers/v20/18-680.html",
+     "status": "todo"
+    },
+    {
+     "id": "boldi2004",
+     "family": 4,
+     "order": 1,
+     "kind": "method",
+     "authors": "Boldi, Vigna",
+     "year": "2004",
+     "title": "The WebGraph framework I: compression techniques",
+     "url": "https://doi.org/10.1145/988672.988752",
+     "status": "todo"
+    },
+    {
+     "id": "chierichetti2009",
+     "family": 4,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Chierichetti, Kumar, Lattanzi, Mitzenmacher, Panconesi, Raghavan",
+     "year": "2009",
+     "title": "On compressing social networks",
+     "url": "https://doi.org/10.1145/1557019.1557049",
+     "status": "todo"
+    },
+    {
+     "id": "choi2012-compression",
+     "family": 4,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Choi, Szpankowski",
+     "year": "2012",
+     "title": "Compression of Graphical Structures: Fundamental Limits, Algorithms, and Experiments",
+     "url": "https://doi.org/10.1109/tit.2011.2173710",
+     "status": "todo"
+    }
+   ]
+  },
+  "lean4-netsci-signed-networks": {
+   "family": [
+    {
+     "id": 1,
+     "title": "Structural balance"
+    },
+    {
+     "id": 2,
+     "title": "Partition of signed networks"
+    }
+   ],
+   "paper": [
+    {
+     "id": "zaslavsky1982",
+     "family": 1,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Zaslavsky",
+     "year": "1982",
+     "title": "Signed graphs",
+     "url": "https://doi.org/10.1016/0166-218x(82)90033-6",
+     "status": "todo"
+    },
+    {
+     "id": "estrada2014",
+     "family": 1,
+     "order": 2,
+     "kind": "theory",
+     "authors": "Estrada, Benzi",
+     "year": "2014",
+     "title": "Walk-based measure of balance in signed networks: Detecting lack of balance in social networks",
+     "url": "https://doi.org/10.1103/PhysRevE.90.042802",
+     "status": "todo"
+    },
+    {
+     "id": "aref2018",
+     "family": 1,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Aref, Wilson",
+     "year": "2018",
+     "title": "Measuring partial balance in signed networks",
+     "url": "https://doi.org/10.1093/comnet/cnx044",
+     "status": "todo"
+    },
+    {
+     "id": "kirkley2019",
+     "family": 1,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Kirkley, Cantwell, Newman",
+     "year": "2019",
+     "title": "Balance in signed networks",
+     "url": "https://doi.org/10.1103/PhysRevE.99.012320",
+     "status": "todo"
+    },
+    {
+     "id": "traag2009",
+     "family": 2,
+     "order": 1,
+     "kind": "theory+method",
+     "authors": "Traag, Bruggeman",
+     "year": "2009",
+     "title": "Community detection in networks with positive and negative links",
+     "url": "https://doi.org/10.1103/PhysRevE.80.036115",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "kunegis2010",
+     "family": 2,
+     "order": 2,
+     "kind": "method",
+     "authors": "Kunegis, Schmidt, Lommatzsch, Lerner, De Luca, Albayrak",
+     "year": "2010",
+     "title": "Spectral Analysis of Signed Graphs for Clustering, Prediction and Visualization",
+     "url": "https://doi.org/10.1137/1.9781611972801.49",
+     "status": "todo"
+    },
+    {
+     "id": "hsieh2012",
+     "family": 2,
+     "order": 3,
+     "kind": "theory+method",
+     "authors": "Hsieh, Chiang, Dhillon",
+     "year": "2012",
+     "title": "Low rank modeling of signed networks",
+     "url": "https://doi.org/10.1145/2339530.2339612",
+     "status": "todo"
+    },
+    {
+     "id": "cucuringu2019",
+     "family": 2,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Cucuringu, Davies, Glielmo, Tyagi",
+     "year": "2019",
+     "title": "SPONGE: A generalized eigenproblem for clustering signed networks",
+     "url": "https://proceedings.mlr.press/v89/cucuringu19a.html",
+     "status": "todo"
+    }
+   ]
+  },
   "lean4-netsci-graph-theory": {
    "family": [
     {
@@ -4949,7 +8809,7 @@
     },
     {
      "id": 4,
-     "title": "Core decomposition and subgraph density"
+     "title": "Extremal problems"
     },
     {
      "id": 5,
@@ -5602,207 +9462,6 @@
      "year": "1941",
      "title": "Egy gráfelméleti szélsőértékfeladatról (On an extremal problem in graph theory)",
      "url": "https://real-j.mtak.hu/7297/",
-     "status": "todo"
-    },
-    {
-     "id": "luce1949",
-     "family": 4,
-     "order": 2,
-     "kind": "theory",
-     "authors": "Luce, Perry",
-     "year": "1949",
-     "title": "A Method of Matrix Analysis of Group Structure",
-     "url": "https://doi.org/10.1007/BF02289146",
-     "status": "todo"
-    },
-    {
-     "id": "luce1950",
-     "family": 4,
-     "order": 3,
-     "kind": "theory",
-     "authors": "Luce",
-     "year": "1950",
-     "title": "Connectivity and Generalized Cliques in Sociometric Group Structure",
-     "url": "https://doi.org/10.1007/BF02289199",
-     "status": "todo"
-    },
-    {
-     "id": "alba1973",
-     "family": 4,
-     "order": 4,
-     "kind": "theory",
-     "authors": "Alba",
-     "year": "1973",
-     "title": "A graph-theoretic definition of a sociometric clique",
-     "url": "https://doi.org/10.1080/0022250X.1973.9989826",
-     "status": "todo"
-    },
-    {
-     "id": "seidman1978",
-     "family": 4,
-     "order": 5,
-     "kind": "theory",
-     "authors": "Seidman, Foster",
-     "year": "1978",
-     "title": "A graph-theoretic generalization of the clique concept",
-     "url": "https://doi.org/10.1080/0022250X.1978.9989883",
-     "status": "todo"
-    },
-    {
-     "id": "seidman1983",
-     "family": 4,
-     "order": 6,
-     "kind": "theory",
-     "authors": "Seidman",
-     "year": "1983",
-     "title": "Network structure and minimum degree",
-     "url": "https://doi.org/10.1016/0378-8733(83)90028-X",
-     "status": "todo",
-     "starred": true
-    },
-    {
-     "id": "matula1983",
-     "family": 4,
-     "order": 7,
-     "kind": "theory+algorithm",
-     "authors": "Matula, Beck",
-     "year": "1983",
-     "title": "Smallest-last ordering and clustering and graph coloring algorithms",
-     "url": "https://doi.org/10.1145/2402.322385",
-     "status": "todo"
-    },
-    {
-     "id": "goldberg1984",
-     "family": 4,
-     "order": 8,
-     "kind": "theory+algorithm",
-     "authors": "Goldberg",
-     "year": "1984",
-     "title": "Finding a Maximum Density Subgraph",
-     "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf",
-     "status": "todo",
-     "starred": true
-    },
-    {
-     "id": "charikar2000",
-     "family": 4,
-     "order": 9,
-     "kind": "theory+algorithm",
-     "authors": "Charikar",
-     "year": "2000",
-     "title": "Greedy Approximation Algorithms for Finding Dense Components in a Graph",
-     "url": "https://doi.org/10.1007/3-540-44436-X_10",
-     "status": "todo",
-     "starred": true
-    },
-    {
-     "id": "batagelj2003",
-     "family": 4,
-     "order": 10,
-     "kind": "theory+algorithm",
-     "authors": "Batagelj, Zaveršnik",
-     "year": "2003",
-     "title": "An O(m) Algorithm for Cores Decomposition of Networks",
-     "url": "https://arxiv.org/abs/cs/0310049",
-     "status": "todo"
-    },
-    {
-     "id": "khuller2009",
-     "family": 4,
-     "order": 11,
-     "kind": "theory+algorithm",
-     "authors": "Khuller, Saha",
-     "year": "2009",
-     "title": "On Finding Dense Subgraphs",
-     "url": "https://doi.org/10.1007/978-3-642-02927-1_50",
-     "status": "todo"
-    },
-    {
-     "id": "andersen2009-dense",
-     "family": 4,
-     "order": 12,
-     "kind": "theory+algorithm",
-     "authors": "Andersen, Chellapilla",
-     "year": "2009",
-     "title": "Finding Dense Subgraphs with Size Bounds",
-     "url": "https://doi.org/10.1007/978-3-540-95995-3_3",
-     "status": "todo"
-    },
-    {
-     "id": "bahmani2012",
-     "family": 4,
-     "order": 13,
-     "kind": "theory+algorithm",
-     "authors": "Bahmani, Kumar, Vassilvitskii",
-     "year": "2012",
-     "title": "Densest subgraph in streaming and MapReduce",
-     "url": "https://doi.org/10.14778/2140436.2140442",
-     "status": "todo"
-    },
-    {
-     "id": "danisch2017",
-     "family": 4,
-     "order": 14,
-     "kind": "theory+algorithm",
-     "authors": "Danisch, Chan, Sozio",
-     "year": "2017",
-     "title": "Large Scale Density-friendly Graph Decomposition via Convex Programming",
-     "url": "https://doi.org/10.1145/3038912.3052619",
-     "status": "todo"
-    },
-    {
-     "id": "tatti2019",
-     "family": 4,
-     "order": 15,
-     "kind": "theory+algorithm",
-     "authors": "Tatti",
-     "year": "2019",
-     "title": "Density-Friendly Graph Decomposition",
-     "url": "https://doi.org/10.1145/3344210",
-     "status": "todo"
-    },
-    {
-     "id": "boob2020",
-     "family": 4,
-     "order": 16,
-     "kind": "theory+algorithm",
-     "authors": "Boob et al.",
-     "year": "2020",
-     "title": "Flowless: Extracting Densest Subgraphs Without Flow Computations",
-     "url": "https://doi.org/10.1145/3366423.3380140",
-     "status": "todo"
-    },
-    {
-     "id": "harb2022",
-     "family": 4,
-     "order": 17,
-     "kind": "theory+algorithm",
-     "authors": "Harb, Quanrud, Chekuri",
-     "year": "2022",
-     "title": "Faster and Scalable Algorithms for Densest Subgraph and Decomposition",
-     "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac8fbba029dadca99d6b8c3f913d3ed6-Abstract-Conference.html",
-     "status": "todo"
-    },
-    {
-     "id": "chekuri2022",
-     "family": 4,
-     "order": 18,
-     "kind": "theory+algorithm",
-     "authors": "Chekuri, Quanrud, Torres",
-     "year": "2022",
-     "title": "Densest Subgraph: Supermodularity, Iterative Peeling, and Flow",
-     "url": "https://doi.org/10.1137/1.9781611977073.64",
-     "status": "todo"
-    },
-    {
-     "id": "lanciano2024",
-     "family": 4,
-     "order": 19,
-     "kind": "survey",
-     "authors": "Lanciano, Miyauchi, Fazzone, Bonchi",
-     "year": "2024",
-     "title": "A Survey on the Densest Subgraph Problem and its Variants",
-     "url": "https://doi.org/10.1145/3653298",
      "status": "todo"
     },
     {

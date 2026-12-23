@@ -29,6 +29,16 @@ export const FRESH = { cache: "no-cache" };
 export const COLOURS = {
   "lean4-netsci-community-detection": ["#0e7490", "#4cc9e0"],
   "lean4-netsci-network-generation": ["#4338ca", "#a5a5ff"],
+  "lean4-netsci-centrality": ["#1d4ed8", "#6f9dff"],
+  "lean4-netsci-representation-learning": ["#7e22ce", "#c084fc"],
+  "lean4-netsci-alignment": ["#0f766e", "#2fbfa5"],
+  "lean4-netsci-reconstruction": ["#2e7d32", "#5fc46a"],
+  "lean4-netsci-anomaly-detection": ["#4c1d95", "#dccbff"],
+  "lean4-netsci-connectivity": ["#0c4a6e", "#a5d8ff"],
+  "lean4-netsci-dense-subgraphs": ["#14532d", "#a9e5b8"],
+  "lean4-netsci-sampling": ["#5b7010", "#b7cf4a"],
+  "lean4-netsci-reduction": ["#52606d", "#a9b8c4"],
+  "lean4-netsci-signed-networks": ["#a21caf", "#ee9bf5"],
   "lean4-netsci-graph-theory": ["#b91c1c", "#ff8f8f"],
   "lean4-netsci-random-graphs": ["#be185d", "#ff8cc6"],
   "lean4-netsci-spectral": ["#c2410c", "#ff9c66"],
@@ -36,10 +46,8 @@ export const COLOURS = {
 };
 
 export const SPARE = [
-  ["#0f766e", "#4fd1c5"],
   ["#a16207", "#facc15"],
-  ["#1e40af", "#93b4ff"],
-  ["#9f1239", "#fb7185"],
+  ["#0e6655", "#7fe0c3"],
 ];
 
 export const STATUS = {
