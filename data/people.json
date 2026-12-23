@@ -32817,7 +32817,7 @@
    "name": "Linear Algebra and its Applications",
    "publisher": "Elsevier BV",
    "papers": ["lean4-netsci-community-detection/bolla2015", "lean4-netsci-community-detection/cole2020", "lean4-netsci-connectivity/ellens2011", "lean4-netsci-connectivity/kolokolnikov2015", "lean4-netsci-spectral/spielman2007"],
-   "short": "Linear Algebra its Applications"
+   "short": "Linear Algebra Appl."
   },
   {
    "name": "Mathematical Proceedings of the Cambridge Philosophical Society",
@@ -32865,7 +32865,7 @@
    "name": "Data Mining and Knowledge Discovery",
    "publisher": "Springer Science and Business Media LLC",
    "papers": ["lean4-netsci-anomaly-detection/akoglu2015", "lean4-netsci-centrality/riondato2016", "lean4-netsci-community-detection/barbieri2015", "lean4-netsci-reduction/riondato2017"],
-   "short": "Data Mining Knowledge Discovery"
+   "short": "Data Min. Knowl. Discov."
   },
   {
    "name": "European Journal of Combinatorics",
@@ -32883,7 +32883,7 @@
    "name": "IEEE Transactions on Signal Processing",
    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
    "papers": ["lean4-netsci-anomaly-detection/miller2015", "lean4-netsci-anomaly-detection/sharpnack2016", "lean4-netsci-anomaly-detection/wang2014-locality", "lean4-netsci-reconstruction/dong2016"],
-   "short": "IEEE Trans. Signal Process."
+   "short": "IEEE Trans Sig. Process."
   },
   {
    "name": "Journal of Computational and Graphical Statistics",
@@ -33049,7 +33049,8 @@
   {
    "name": "Sociological Methodology",
    "publisher": "SAGE Publications",
-   "papers": ["lean4-netsci-community-detection/fienberg1981", "lean4-netsci-sampling/salganik2004", "lean4-netsci-statistics/snijders2006"]
+   "papers": ["lean4-netsci-community-detection/fienberg1981", "lean4-netsci-sampling/salganik2004", "lean4-netsci-statistics/snijders2006"],
+   "short": "Sociol. Methodol."
   },
   {
    "name": "The Annals of Mathematical Statistics",
@@ -33103,7 +33104,7 @@
    "name": "Computational and Mathematical Organization Theory",
    "publisher": "Springer Science and Business Media LLC",
    "papers": ["lean4-netsci-anomaly-detection/priebe2005", "lean4-netsci-connectivity/borgatti2006"],
-   "short": "Comput. Math. Organization Theory"
+   "short": "Comput. Math. Organ. Theory"
   },
   {
    "name": "Computers & Operations Research",
@@ -33120,7 +33121,7 @@
    "name": "Electronic Communications in Probability",
    "publisher": "Institute of Mathematical Statistics",
    "papers": ["lean4-netsci-random-graphs/benjamini1996", "lean4-netsci-spectral/roch2005"],
-   "short": "Electronic Commun. Probab."
+   "short": "Electron. Commun. Probab."
   },
   {
    "name": "Information and Inference",
@@ -33186,7 +33187,7 @@
    "name": "Operations Research",
    "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
    "papers": ["lean4-netsci-anomaly-detection/enikeeva2025", "lean4-netsci-network-generation/bayati2018"],
-   "short": "Operations Res."
+   "short": "Oper. Res."
   },
   {
    "name": "Operations Research Letters",
@@ -33204,7 +33205,7 @@
    "name": "Pattern Recognition Letters",
    "publisher": "Elsevier BV",
    "papers": ["lean4-netsci-alignment/bunke1997", "lean4-netsci-alignment/bunke1998"],
-   "short": "Pattern Recognition Lett."
+   "short": "Pattern Recogn. Lett."
   },
   {
    "name": "Physical Review Research",
@@ -33334,7 +33335,7 @@
    "name": "ACM Transactions on Graphics",
    "publisher": "Association for Computing Machinery (ACM)",
    "papers": ["lean4-netsci-alignment/dym2017"],
-   "short": "ACM Trans. Graphics"
+   "short": "ACM Trans. Graph."
   },
   {
    "name": "ACM Transactions on Internet Technology",
@@ -33362,7 +33363,8 @@
   {
    "name": "Acta Mathematica",
    "publisher": "International Press of Boston",
-   "papers": ["lean4-netsci-graph-theory/petersen1891"]
+   "papers": ["lean4-netsci-graph-theory/petersen1891"],
+   "short": "Acta Math."
   },
   {
    "name": "Advances in Applied Mathematics",
@@ -33416,7 +33418,7 @@
    "name": "American Sociological Review",
    "publisher": "SAGE Publications",
    "papers": ["lean4-netsci-dense-subgraphs/moody2003"],
-   "short": "Am. Sociological Rev."
+   "short": "Am. Sociol. Rev."
   },
   {
    "name": "Annalen der Physik",
@@ -33533,7 +33535,7 @@
    "name": "Computer Networks and ISDN Systems",
    "publisher": "Elsevier BV",
    "papers": ["lean4-netsci-centrality/brin1998"],
-   "short": "Comput. Netw. ISDN Syst."
+   "short": "Comput. Netw."
   },
   {
    "name": "Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM)",
@@ -33556,7 +33558,7 @@
    "name": "Discrete & Computational Geometry",
    "publisher": "Springer Science and Business Media LLC",
    "papers": ["lean4-netsci-reduction/althofer1993"],
-   "short": "Discrete Comput. Geom."
+   "short": "Discrete comput geom"
   },
   {
    "name": "Discrete Probability and Algorithms (The IMA Volumes in Mathematics and its Applications)",
@@ -33580,7 +33582,7 @@
    "name": "Electronics Letters",
    "publisher": "Institution of Engineering and Technology (IET)",
    "papers": ["lean4-netsci-network-generation/zhang2010"],
-   "short": "Electronics Lett."
+   "short": "Electron. Lett."
   },
   {
    "name": "Elements in the Structure and Dynamics of Complex Networks",
@@ -33616,13 +33618,13 @@
    "name": "Europhysics Letters",
    "publisher": "Oxford University Press (OUP)",
    "papers": ["lean4-netsci-community-detection/newman2013-community"],
-   "short": "Europhysics Lett."
+   "short": "Europhys. Lett."
   },
   {
    "name": "Experimental Mathematics",
    "publisher": "Informa UK Limited",
    "papers": ["lean4-netsci-random-graphs/aiello2001"],
-   "short": "Exp. Math."
+   "short": "Exper. Math."
   },
   {
    "name": "Expert Systems with Applications",
@@ -33668,7 +33670,8 @@
   {
    "name": "Human Relations",
    "publisher": "SAGE Publications",
-   "papers": ["lean4-netsci-signed-networks/davis1967"]
+   "papers": ["lean4-netsci-signed-networks/davis1967"],
+   "short": "Hum. Relat."
   },
   {
    "name": "IBM Journal of Research and Development",
@@ -33722,7 +33725,7 @@
    "name": "IEEE Journal on Selected Areas in Communications",
    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
    "papers": ["lean4-netsci-reconstruction/beerliova2006"],
-   "short": "IEEE J. Selected Areas Commun."
+   "short": "IEEE J. Sel. Area. Comm."
   },
   {
    "name": "IEEE Symposium on Security and Privacy (S&P)",
@@ -33860,7 +33863,7 @@
    "name": "Journal für die reine und angewandte Mathematik (Crelles Journal)",
    "publisher": "Walter de Gruyter GmbH",
    "papers": ["lean4-netsci-graph-theory/borchardt1860"],
-   "short": "J. für die reine und angewandte Mathematik (Crelles Journal)"
+   "short": "J. Reine Angew. Math."
   },
   {
    "name": "Journal of Combinatorial Mathematics and Combinatorial Computing",
@@ -33884,13 +33887,13 @@
    "name": "Journal of Combinatorics",
    "publisher": "International Press of Boston",
    "papers": ["lean4-netsci-random-graphs/mckay2016"],
-   "short": "J. Comb."
+   "short": "Electron. J. Comb."
   },
   {
    "name": "Journal of Computational Biology",
    "publisher": "SAGE Publications",
    "papers": ["lean4-netsci-random-graphs/picard2008"],
-   "short": "J. Comput. Biol."
+   "short": "J. Comp. Biol."
   },
   {
    "name": "Journal of Machine Learning",
@@ -33908,7 +33911,7 @@
    "name": "Journal of Mathematical Psychology",
    "publisher": "Elsevier BV",
    "papers": ["lean4-netsci-community-detection/breiger1975"],
-   "short": "J. Math. Psychology"
+   "short": "J. Math. Psychol."
   },
   {
    "name": "Journal of Multivariate Analysis",
@@ -33968,7 +33971,7 @@
    "name": "Journal of the American Society for Information Science and Technology",
    "publisher": "Wiley",
    "papers": ["lean4-netsci-reconstruction/liben-nowell2007"],
-   "short": "J. Am. Soc. Inf. Sci. Technology"
+   "short": "J. Assoc. Inf. Sci. Technol."
   },
   {
    "name": "Journal of the Operations Research Society of Japan",
@@ -34010,7 +34013,7 @@
    "name": "Management Science",
    "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
    "papers": ["lean4-netsci-community-detection/hall1970"],
-   "short": "Management Sci."
+   "short": "Manag. Sci."
   },
   {
    "name": "Matematikai Lapok",
@@ -34026,7 +34029,7 @@
    "name": "Mathematical Notes of the Academy of Sciences of the USSR",
    "publisher": "Springer Science and Business Media LLC",
    "papers": ["lean4-netsci-random-graphs/pavlov1979"],
-   "short": "Math. Notes Acad. Sci. USSR"
+   "short": "Math. Notes"
   },
   {
    "name": "Mathematical Statistics and Learning",
@@ -34125,7 +34128,7 @@
    "name": "Proceedings of the American Mathematical Society",
    "publisher": "American Mathematical Society (AMS)",
    "papers": ["lean4-netsci-graph-theory/knuth1989"],
-   "short": "Proc. Am. Math. Soc."
+   "short": "Proc. Amer. Math. Soc."
   },
   {
    "name": "Progress in Combinatorial Optimization",
@@ -34165,7 +34168,7 @@
    "name": "SIAM Journal on Numerical Analysis",
    "publisher": "Society for Industrial and Applied Mathematics",
    "papers": ["lean4-netsci-centrality/avrachenkov2007"],
-   "short": "SIAM J. Numerical Anal."
+   "short": "SIAM J. Numer. Anal."
   },
   {
    "name": "Scandinavian Workshop on Algorithm Theory (SWAT)",
@@ -34264,7 +34267,7 @@
    "name": "The Journal of Chemical Physics",
    "publisher": "AIP Publishing",
    "papers": ["lean4-netsci-graph-theory/riddell1953"],
-   "short": "J. Chemical Phys."
+   "short": "J. Chem. Phys"
   },
   {
    "name": "Theory of Computing",
@@ -34276,7 +34279,7 @@
    "name": "Theory of Probability & Its Applications",
    "publisher": "Society for Industrial and Applied Mathematics",
    "papers": ["lean4-netsci-random-graphs/stepanov1988"],
-   "short": "Theory Probab. Its Applications"
+   "short": "Theory Probab. Appl."
   },
   {
    "name": "Topics in Discrete Mathematics (Algorithms and Combinatorics)",
