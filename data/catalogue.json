@@ -120,13 +120,36 @@
     {
      "id": 13,
      "title": "Block model inference algorithms"
+    },
+    {
+     "id": 14,
+     "title": "Temporal and multilayer networks"
+    },
+    {
+     "id": 15,
+     "title": "Higher-order networks and hypergraphs"
+    },
+    {
+     "id": 16,
+     "title": "Community search"
     }
    ],
    "paper": [
     {
-     "id": "newman2004",
+     "id": "kleinberg2002",
      "family": 1,
      "order": 1,
+     "kind": "theory",
+     "authors": "Kleinberg",
+     "year": "2002",
+     "title": "An Impossibility Theorem for Clustering",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e00671e123714de019a8-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "newman2004",
+     "family": 1,
+     "order": 2,
      "kind": "method",
      "authors": "Newman, Girvan",
      "year": "2004",
@@ -138,7 +161,7 @@
     {
      "id": "radicchi2004",
      "family": 1,
-     "order": 2,
+     "order": 3,
      "kind": "method",
      "authors": "Radicchi et al.",
      "year": "2004",
@@ -149,7 +172,7 @@
     {
      "id": "guimera2004",
      "family": 1,
-     "order": 3,
+     "order": 4,
      "kind": "theory",
      "authors": "Guimerà, Sales-Pardo, Amaral",
      "year": "2004",
@@ -160,7 +183,7 @@
     {
      "id": "reichardt2004",
      "family": 1,
-     "order": 4,
+     "order": 5,
      "kind": "method",
      "authors": "Reichardt, Bornholdt",
      "year": "2004",
@@ -169,9 +192,20 @@
      "status": "todo"
     },
     {
+     "id": "newman2004-weighted",
+     "family": 1,
+     "order": 6,
+     "kind": "theory+method",
+     "authors": "Newman",
+     "year": "2004",
+     "title": "Analysis of weighted networks",
+     "url": "https://doi.org/10.1103/PhysRevE.70.056131",
+     "status": "todo"
+    },
+    {
      "id": "reichardt2006",
      "family": 1,
-     "order": 5,
+     "order": 7,
      "kind": "theory+method",
      "authors": "Reichardt, Bornholdt",
      "year": "2006",
@@ -181,9 +215,31 @@
      "starred": true
     },
     {
+     "id": "reichardt2006-modular",
+     "family": 1,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Reichardt, Bornholdt",
+     "year": "2006",
+     "title": "When are networks truly modular?",
+     "url": "https://doi.org/10.1016/j.physd.2006.09.009",
+     "status": "todo"
+    },
+    {
+     "id": "sima2006",
+     "family": 1,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Šíma, Schaeffer",
+     "year": "2006",
+     "title": "On the NP-Completeness of Some Graph Cluster Measures",
+     "url": "https://doi.org/10.1007/11611257_51",
+     "status": "todo"
+    },
+    {
      "id": "fortunato2007",
      "family": 1,
-     "order": 6,
+     "order": 10,
      "kind": "theory",
      "authors": "Fortunato, Barthélemy",
      "year": "2007",
@@ -196,7 +252,7 @@
     {
      "id": "barber2007",
      "family": 1,
-     "order": 7,
+     "order": 11,
      "kind": "method",
      "authors": "Barber",
      "year": "2007",
@@ -205,9 +261,53 @@
      "status": "todo"
     },
     {
+     "id": "arenas2007",
+     "family": 1,
+     "order": 12,
+     "kind": "theory+method",
+     "authors": "Arenas, Duch, Fernández, Gómez",
+     "year": "2007",
+     "title": "Size reduction of complex networks preserving modularity",
+     "url": "https://doi.org/10.1088/1367-2630/9/6/176",
+     "status": "todo"
+    },
+    {
+     "id": "guimera2007",
+     "family": 1,
+     "order": 13,
+     "kind": "theory+method",
+     "authors": "Guimerà, Sales-Pardo, Amaral",
+     "year": "2007",
+     "title": "Module identification in bipartite and directed networks",
+     "url": "https://doi.org/10.1103/PhysRevE.76.036102",
+     "status": "todo"
+    },
+    {
+     "id": "kumpula2007",
+     "family": 1,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Kumpula, Saramäki, Kaski, Kertész",
+     "year": "2007",
+     "title": "Limited resolution in complex network community detection with Potts model approach",
+     "url": "https://doi.org/10.1140/epjb/e2007-00088-4",
+     "status": "todo"
+    },
+    {
+     "id": "reichardt2007",
+     "family": 1,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Reichardt, Bornholdt",
+     "year": "2007",
+     "title": "Partitioning and modularity of graphs with arbitrary degree distribution",
+     "url": "https://doi.org/10.1103/PhysRevE.76.015102",
+     "status": "todo"
+    },
+    {
      "id": "brandes2008",
      "family": 1,
-     "order": 8,
+     "order": 16,
      "kind": "theory",
      "authors": "Brandes et al.",
      "year": "2008",
@@ -219,7 +319,7 @@
     {
      "id": "arenas2008",
      "family": 1,
-     "order": 9,
+     "order": 17,
      "kind": "method",
      "authors": "Arenas, Fernández, Gómez",
      "year": "2008",
@@ -228,9 +328,53 @@
      "status": "todo"
     },
     {
+     "id": "ackerman2008",
+     "family": 1,
+     "order": 18,
+     "kind": "theory",
+     "authors": "Ackerman, Ben-David",
+     "year": "2008",
+     "title": "Measures of Clustering Quality: A Working Set of Axioms for Clustering",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2008/hash/beed13602b9b0e6ecb5b568ff5058f07-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "agarwal2008",
+     "family": 1,
+     "order": 19,
+     "kind": "method",
+     "authors": "Agarwal, Kempe",
+     "year": "2008",
+     "title": "Modularity-maximizing graph communities via mathematical programming",
+     "url": "https://doi.org/10.1140/epjb/e2008-00425-1",
+     "status": "todo"
+    },
+    {
+     "id": "leicht2008",
+     "family": 1,
+     "order": 20,
+     "kind": "theory+method",
+     "authors": "Leicht, Newman",
+     "year": "2008",
+     "title": "Community Structure in Directed Networks",
+     "url": "https://doi.org/10.1103/PhysRevLett.100.118703",
+     "status": "todo"
+    },
+    {
+     "id": "noack2009-modularity",
+     "family": 1,
+     "order": 21,
+     "kind": "theory",
+     "authors": "Noack",
+     "year": "2009",
+     "title": "Modularity clustering is force-directed layout",
+     "url": "https://doi.org/10.1103/PhysRevE.79.026102",
+     "status": "todo"
+    },
+    {
      "id": "good2010",
      "family": 1,
-     "order": 10,
+     "order": 22,
      "kind": "theory+empirical",
      "authors": "Good, de Montjoye, Clauset",
      "year": "2010",
@@ -239,9 +383,31 @@
      "status": "todo"
     },
     {
+     "id": "aloise2010",
+     "family": 1,
+     "order": 23,
+     "kind": "theory+algorithm",
+     "authors": "Aloise, Cafieri, Caporossi, Hansen, Perron, Liberti",
+     "year": "2010",
+     "title": "Column generation algorithms for exact modularity maximization in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.82.046112",
+     "status": "todo"
+    },
+    {
+     "id": "ronhovde2010",
+     "family": 1,
+     "order": 24,
+     "kind": "theory+method",
+     "authors": "Ronhovde, Nussinov",
+     "year": "2010",
+     "title": "Local resolution-limit-free Potts model for community detection",
+     "url": "https://doi.org/10.1103/PhysRevE.81.046114",
+     "status": "todo"
+    },
+    {
      "id": "traag2011",
      "family": 1,
-     "order": 11,
+     "order": 25,
      "kind": "theory",
      "authors": "Traag, Van Dooren, Nesterov",
      "year": "2011",
@@ -252,7 +418,7 @@
     {
      "id": "lancichinetti2011",
      "family": 1,
-     "order": 12,
+     "order": 26,
      "kind": "theory+empirical",
      "authors": "Lancichinetti, Fortunato",
      "year": "2011",
@@ -261,9 +427,20 @@
      "status": "todo"
     },
     {
+     "id": "de-montgolfier2011",
+     "family": 1,
+     "order": 27,
+     "kind": "theory",
+     "authors": "de Montgolfier, Soto, Viennot",
+     "year": "2011",
+     "title": "Asymptotic Modularity of Some Graph Classes",
+     "url": "https://doi.org/10.1007/978-3-642-25591-5_45",
+     "status": "todo"
+    },
+    {
      "id": "bagrow2012",
      "family": 1,
-     "order": 13,
+     "order": 28,
      "kind": "theory",
      "authors": "Bagrow",
      "year": "2012",
@@ -274,7 +451,7 @@
     {
      "id": "dasgupta2013",
      "family": 1,
-     "order": 14,
+     "order": 29,
      "kind": "theory",
      "authors": "DasGupta, Desai",
      "year": "2013",
@@ -285,7 +462,7 @@
     {
      "id": "traag2013",
      "family": 1,
-     "order": 15,
+     "order": 30,
      "kind": "theory+method",
      "authors": "Traag, Krings, Van Dooren",
      "year": "2013",
@@ -294,9 +471,20 @@
      "status": "todo"
     },
     {
+     "id": "van-laarhoven2014",
+     "family": 1,
+     "order": 31,
+     "kind": "theory",
+     "authors": "van Laarhoven, Marchiori",
+     "year": "2014",
+     "title": "Axioms for graph clustering quality functions",
+     "url": "https://www.jmlr.org/papers/v15/vanlaarhoven14a.html",
+     "status": "todo"
+    },
+    {
      "id": "dinh2015",
      "family": 1,
-     "order": 16,
+     "order": 32,
      "kind": "theory+algorithm",
      "authors": "Dinh, Li, Thai",
      "year": "2015",
@@ -305,9 +493,20 @@
      "status": "todo"
     },
     {
+     "id": "traag2015-detecting",
+     "family": 1,
+     "order": 33,
+     "kind": "method",
+     "authors": "Traag, Aldecoa, Delvenne",
+     "year": "2015",
+     "title": "Detecting communities using asymptotical surprise",
+     "url": "https://doi.org/10.1103/PhysRevE.92.022816",
+     "status": "todo"
+    },
+    {
      "id": "newman2016",
      "family": 1,
-     "order": 17,
+     "order": 34,
      "kind": "theory",
      "authors": "Newman",
      "year": "2016",
@@ -316,14 +515,147 @@
      "status": "todo"
     },
     {
+     "id": "zhang2016-community",
+     "family": 1,
+     "order": 35,
+     "kind": "theory",
+     "authors": "Zhang, Moore, Newman",
+     "year": "2016",
+     "title": "Community detection in networks with unequal groups",
+     "url": "https://doi.org/10.1103/PhysRevE.93.012303",
+     "status": "todo"
+    },
+    {
+     "id": "browet2018",
+     "family": 1,
+     "order": 36,
+     "kind": "theory",
+     "authors": "Browet, Hendrickx, Sarlette",
+     "year": "2018",
+     "title": "Incompatibility Boundaries for Properties of Community Partitions",
+     "url": "https://doi.org/10.1109/tnse.2017.2671905",
+     "status": "todo"
+    },
+    {
+     "id": "boyd2019",
+     "family": 1,
+     "order": 37,
+     "kind": "theory",
+     "authors": "Boyd, Porter, Bertozzi",
+     "year": "2019",
+     "title": "Stochastic Block Models are a Discrete Surface Tension",
+     "url": "https://doi.org/10.1007/s00332-019-09541-8",
+     "status": "todo"
+    },
+    {
+     "id": "meeks2019",
+     "family": 1,
+     "order": 38,
+     "kind": "theory",
+     "authors": "Meeks, Skerman",
+     "year": "2019",
+     "title": "The Parameterised Complexity of Computing the Maximum Modularity of a Graph",
+     "url": "https://doi.org/10.1007/s00453-019-00649-7",
+     "status": "todo"
+    },
+    {
+     "id": "mcdiarmid2021",
+     "family": 1,
+     "order": 39,
+     "kind": "theory",
+     "authors": "McDiarmid, Skerman",
+     "year": "2021",
+     "title": "Modularity and partially observed graphs",
+     "url": "https://arxiv.org/abs/2112.13190",
+     "status": "todo"
+    },
+    {
+     "id": "klimm2022",
+     "family": 1,
+     "order": 40,
+     "kind": "theory",
+     "authors": "Klimm, Jones, Schaub",
+     "year": "2022",
+     "title": "Modularity Maximization for Graphons",
+     "url": "https://doi.org/10.1137/22m1492003",
+     "status": "todo"
+    },
+    {
+     "id": "lason2022",
+     "family": 1,
+     "order": 41,
+     "kind": "theory",
+     "authors": "Lasoń, Sulkowska",
+     "year": "2022",
+     "title": "Modularity of minor-free graphs",
+     "url": "https://doi.org/10.1002/jgt.22896",
+     "status": "todo"
+    },
+    {
      "id": "peixoto2023",
      "family": 1,
-     "order": 18,
+     "order": 42,
      "kind": "theory",
      "authors": "Peixoto, Kirkley",
      "year": "2023",
      "title": "Implicit models, latent compression, intrinsic biases, and cheap lunches in community detection",
      "url": "https://doi.org/10.1103/PhysRevE.108.024309",
+     "status": "todo"
+    },
+    {
+     "id": "gosgens2023",
+     "family": 1,
+     "order": 43,
+     "kind": "theory",
+     "authors": "Gösgens, van der Hofstad, Litvak",
+     "year": "2023",
+     "title": "The Hyperspherical Geometry of Community Detection: Modularity as a Distance",
+     "url": "https://www.jmlr.org/papers/v24/22-0744.html",
+     "status": "todo"
+    },
+    {
+     "id": "sukeda2023",
+     "family": 1,
+     "order": 44,
+     "kind": "method",
+     "authors": "Sukeda, Miyauchi, Takeda",
+     "year": "2023",
+     "title": "A study on modularity density maximization: Column generation acceleration and computational complexity analysis",
+     "url": "https://doi.org/10.1016/j.ejor.2023.01.061",
+     "status": "todo"
+    },
+    {
+     "id": "bayan",
+     "family": 1,
+     "order": 45,
+     "short": "Bayan",
+     "kind": "method",
+     "authors": "Aref, Mostajabdaveh, Chheda",
+     "year": "2024",
+     "title": "Bayan algorithm: Detecting communities in networks through exact and approximate optimization of modularity",
+     "url": "https://doi.org/10.1103/PhysRevE.110.044315",
+     "status": "todo"
+    },
+    {
+     "id": "gosgens2024",
+     "family": 1,
+     "order": 46,
+     "kind": "theory+method",
+     "authors": "Gösgens, van der Hofstad, Litvak",
+     "year": "2024",
+     "title": "The Projection Method: a Unified Formalism for Community Detection",
+     "url": "https://doi.org/10.3389/fcpxs.2024.1331320",
+     "status": "todo"
+    },
+    {
+     "id": "mcdiarmid2026",
+     "family": 1,
+     "order": 47,
+     "kind": "theory",
+     "authors": "McDiarmid, Skerman",
+     "year": "2026",
+     "title": "On graphs with modularity zero or near-zero",
+     "url": "https://doi.org/10.37236/12644",
      "status": "todo"
     },
     {
@@ -409,9 +741,20 @@
      "starred": true
     },
     {
-     "id": "barber2009",
+     "id": "tibely2008",
      "family": 2,
      "order": 8,
+     "kind": "theory",
+     "authors": "Tibély, Kertész",
+     "year": "2008",
+     "title": "On the equivalence of the label propagation method of community detection and a Potts model approach",
+     "url": "https://doi.org/10.1016/j.physa.2008.04.024",
+     "status": "todo"
+    },
+    {
+     "id": "barber2009",
+     "family": 2,
+     "order": 9,
      "kind": "method",
      "authors": "Barber, Clark",
      "year": "2009",
@@ -420,9 +763,54 @@
      "status": "todo"
     },
     {
+     "id": "cordasco2010",
+     "family": 2,
+     "order": 10,
+     "kind": "method",
+     "authors": "Cordasco, Gargano",
+     "year": "2010",
+     "title": "Community detection via semi-synchronous label propagation algorithms",
+     "url": "https://doi.org/10.1109/basna.2010.5730298",
+     "status": "todo"
+    },
+    {
+     "id": "kothapalli2013",
+     "family": 2,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Kothapalli, Pemmaraju, Sardeshmukh",
+     "year": "2013",
+     "title": "On the Analysis of a Label Propagation Algorithm for Community Detection",
+     "url": "https://doi.org/10.1007/978-3-642-35668-1_18",
+     "status": "todo"
+    },
+    {
+     "id": "slm",
+     "family": 2,
+     "order": 12,
+     "short": "SLM",
+     "kind": "method",
+     "authors": "Waltman, van Eck",
+     "year": "2013",
+     "title": "A smart local moving algorithm for large-scale modularity-based community detection",
+     "url": "https://doi.org/10.1140/epjb/e2013-40829-0",
+     "status": "todo"
+    },
+    {
+     "id": "traag2015-faster",
+     "family": 2,
+     "order": 13,
+     "kind": "theory+algorithm",
+     "authors": "Traag",
+     "year": "2015",
+     "title": "Faster unfolding of communities: Speeding up the Louvain algorithm",
+     "url": "https://doi.org/10.1103/PhysRevE.92.032801",
+     "status": "todo"
+    },
+    {
      "id": "leiden",
      "family": 2,
-     "order": 9,
+     "order": 14,
      "short": "Leiden",
      "kind": "theory+algorithm",
      "authors": "Traag, Waltman, van Eck",
@@ -436,7 +824,7 @@
     {
      "id": "traag2023",
      "family": 2,
-     "order": 10,
+     "order": 15,
      "kind": "method",
      "authors": "Traag, Šubelj",
      "year": "2023",
@@ -467,9 +855,20 @@
      "status": "todo"
     },
     {
-     "id": "ncut",
+     "id": "hendrickson1995",
      "family": 3,
      "order": 3,
+     "kind": "method",
+     "authors": "Hendrickson, Leland",
+     "year": "1995",
+     "title": "An Improved Spectral Graph Partitioning Algorithm for Mapping Parallel Computations",
+     "url": "https://doi.org/10.1137/0916028",
+     "status": "todo"
+    },
+    {
+     "id": "ncut",
+     "family": 3,
+     "order": 4,
      "short": "Ncut",
      "kind": "theory+method",
      "authors": "Shi, Malik",
@@ -482,7 +881,7 @@
     {
      "id": "ng2001",
      "family": 3,
-     "order": 4,
+     "order": 5,
      "kind": "theory+algorithm",
      "authors": "Ng, Jordan, Weiss",
      "year": "2001",
@@ -491,9 +890,31 @@
      "status": "todo"
     },
     {
+     "id": "meila2001",
+     "family": 3,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Meilă, Shi",
+     "year": "2001",
+     "title": "A random walks view of spectral segmentation",
+     "url": "https://proceedings.mlr.press/r3/meila01a.html",
+     "status": "todo"
+    },
+    {
+     "id": "zha2001",
+     "family": 3,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Zha, He, Ding, Simon, Gu",
+     "year": "2001",
+     "title": "Bipartite graph partitioning and data clustering",
+     "url": "https://doi.org/10.1145/502585.502591",
+     "status": "todo"
+    },
+    {
      "id": "kannan2004",
      "family": 3,
-     "order": 5,
+     "order": 8,
      "kind": "theory+algorithm",
      "authors": "Kannan, Vempala, Vetta",
      "year": "2004",
@@ -504,7 +925,7 @@
     {
      "id": "newman2006",
      "family": 3,
-     "order": 6,
+     "order": 9,
      "kind": "theory+method",
      "authors": "Newman",
      "year": "2006",
@@ -516,7 +937,7 @@
     {
      "id": "newman2006-eigenvectors",
      "family": 3,
-     "order": 7,
+     "order": 10,
      "kind": "method",
      "authors": "Newman",
      "year": "2006",
@@ -527,7 +948,7 @@
     {
      "id": "von-luxburg2007",
      "family": 3,
-     "order": 8,
+     "order": 11,
      "kind": "survey",
      "authors": "von Luxburg",
      "year": "2007",
@@ -538,7 +959,7 @@
     {
      "id": "dhillon2007",
      "family": 3,
-     "order": 9,
+     "order": 12,
      "kind": "method",
      "authors": "Dhillon, Guan, Kulis",
      "year": "2007",
@@ -547,9 +968,31 @@
      "status": "todo"
     },
     {
+     "id": "van-mieghem2010",
+     "family": 3,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Van Mieghem, Ge, Schumm, Trajanovski, Wang",
+     "year": "2010",
+     "title": "Spectral graph analysis of modularity and assortativity",
+     "url": "https://doi.org/10.1103/PhysRevE.82.056113",
+     "status": "todo"
+    },
+    {
+     "id": "makarychev2012",
+     "family": 3,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Makarychev, Makarychev, Vijayaraghavan",
+     "year": "2012",
+     "title": "Approximation algorithms for semi-random partitioning problems",
+     "url": "https://doi.org/10.1145/2213977.2214013",
+     "status": "todo"
+    },
+    {
      "id": "krzakala2013",
      "family": 3,
-     "order": 10,
+     "order": 15,
      "kind": "theory+method",
      "authors": "Krzakala et al.",
      "year": "2013",
@@ -561,7 +1004,7 @@
     {
      "id": "newman2013",
      "family": 3,
-     "order": 11,
+     "order": 16,
      "kind": "theory+method",
      "authors": "Newman",
      "year": "2013",
@@ -570,9 +1013,20 @@
      "status": "todo"
     },
     {
+     "id": "newman2013-community",
+     "family": 3,
+     "order": 17,
+     "kind": "theory",
+     "authors": "Newman",
+     "year": "2013",
+     "title": "Community detection and graph partitioning",
+     "url": "https://doi.org/10.1209/0295-5075/103/28003",
+     "status": "todo"
+    },
+    {
      "id": "saade2014",
      "family": 3,
-     "order": 12,
+     "order": 18,
      "kind": "method",
      "authors": "Saade, Krzakala, Zdeborová",
      "year": "2014",
@@ -581,9 +1035,64 @@
      "status": "todo"
     },
     {
+     "id": "fasino2014",
+     "family": 3,
+     "order": 19,
+     "kind": "theory",
+     "authors": "Fasino, Tudisco",
+     "year": "2014",
+     "title": "An algebraic analysis of the graph modularity",
+     "url": "https://doi.org/10.1137/130943455",
+     "status": "todo"
+    },
+    {
+     "id": "oveis-gharan2014",
+     "family": 3,
+     "order": 20,
+     "kind": "theory+algorithm",
+     "authors": "Gharan, Trevisan",
+     "year": "2014",
+     "title": "Partitioning into Expanders",
+     "url": "https://doi.org/10.1137/1.9781611973402.93",
+     "status": "todo"
+    },
+    {
+     "id": "majstorovic2014",
+     "family": 3,
+     "order": 21,
+     "kind": "theory",
+     "authors": "Majstorovic, Stevanovic",
+     "year": "2014",
+     "title": "A note on graphs whose largest eigenvalue of the modularity matrix equals zero",
+     "url": "https://doi.org/10.13001/1081-3810.1921",
+     "status": "todo"
+    },
+    {
+     "id": "riolo2014",
+     "family": 3,
+     "order": 22,
+     "kind": "method",
+     "authors": "Riolo, Newman",
+     "year": "2014",
+     "title": "First-principles multiway spectral partitioning of graphs",
+     "url": "https://doi.org/10.1093/comnet/cnt021",
+     "status": "todo"
+    },
+    {
+     "id": "kolev2016",
+     "family": 3,
+     "order": 23,
+     "kind": "theory",
+     "authors": "Kolev, Mehlhorn",
+     "year": "2016",
+     "title": "A note on spectral clustering",
+     "url": "https://doi.org/10.4230/LIPIcs.ESA.2016.57",
+     "status": "todo"
+    },
+    {
      "id": "le2022",
      "family": 3,
-     "order": 13,
+     "order": 24,
      "kind": "theory+method",
      "authors": "Le, Levina",
      "year": "2022",
@@ -683,9 +1192,31 @@
      "status": "todo"
     },
     {
-     "id": "lambiotte2014",
+     "id": "lambiotte2012",
      "family": 4,
      "order": 9,
+     "kind": "method",
+     "authors": "Lambiotte, Rosvall",
+     "year": "2012",
+     "title": "Ranking and clustering of nodes in networks with smart teleportation",
+     "url": "https://doi.org/10.1103/PhysRevE.85.056107",
+     "status": "todo"
+    },
+    {
+     "id": "schaub2012-markov",
+     "family": 4,
+     "order": 10,
+     "kind": "method+empirical",
+     "authors": "Schaub, Delvenne, Yaliraki, Barahona",
+     "year": "2012",
+     "title": "Markov Dynamics as a Zooming Lens for Multiscale Community Detection: Non Clique-Like Communities and the Field-of-View Limit",
+     "url": "https://doi.org/10.1371/journal.pone.0032210",
+     "status": "todo"
+    },
+    {
+     "id": "lambiotte2014",
+     "family": 4,
+     "order": 11,
      "kind": "theory+method",
      "authors": "Lambiotte, Delvenne, Barahona",
      "year": "2014",
@@ -696,12 +1227,34 @@
     {
      "id": "kawamoto2015",
      "family": 4,
-     "order": 10,
+     "order": 12,
      "kind": "theory",
      "authors": "Kawamoto, Rosvall",
      "year": "2015",
      "title": "Estimating the resolution limit of the map equation in community detection",
      "url": "https://doi.org/10.1103/PhysRevE.91.012809",
+     "status": "todo"
+    },
+    {
+     "id": "ni2019",
+     "family": 4,
+     "order": 13,
+     "kind": "method",
+     "authors": "Ni, Lin, Luo, Gao",
+     "year": "2019",
+     "title": "Community Detection on Networks with Ricci Flow",
+     "url": "https://doi.org/10.1038/s41598-019-46380-9",
+     "status": "todo"
+    },
+    {
+     "id": "faccin2021",
+     "family": 4,
+     "order": 14,
+     "kind": "theory+method",
+     "authors": "Faccin, Schaub, Delvenne",
+     "year": "2021",
+     "title": "State Aggregations in Markov Chains and Block Models of Networks",
+     "url": "https://doi.org/10.1103/PhysRevLett.127.078301",
      "status": "todo"
     },
     {
@@ -739,9 +1292,20 @@
      "starred": true
     },
     {
-     "id": "danon2005",
+     "id": "van-dongen2000",
      "family": 5,
      "order": 4,
+     "kind": "method",
+     "authors": "van Dongen",
+     "year": "2000",
+     "title": "Performance criteria for graph clustering and Markov cluster experiments",
+     "url": "https://ir.cwi.nl/pub/4461",
+     "status": "todo"
+    },
+    {
+     "id": "danon2005",
+     "family": 5,
+     "order": 5,
      "kind": "empirical",
      "authors": "Danon, Díaz-Guilera, Duch, Arenas",
      "year": "2005",
@@ -752,7 +1316,7 @@
     {
      "id": "meila2005",
      "family": 5,
-     "order": 5,
+     "order": 6,
      "kind": "theory",
      "authors": "Meilă",
      "year": "2005",
@@ -763,7 +1327,7 @@
     {
      "id": "meila2007",
      "family": 5,
-     "order": 6,
+     "order": 7,
      "kind": "theory",
      "authors": "Meilă",
      "year": "2007",
@@ -773,9 +1337,20 @@
      "starred": true
     },
     {
+     "id": "karrer2008",
+     "family": 5,
+     "order": 8,
+     "kind": "method",
+     "authors": "Karrer, Levina, Newman",
+     "year": "2008",
+     "title": "Robustness of community structure in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.77.046119",
+     "status": "todo"
+    },
+    {
      "id": "lancichinetti2009",
      "family": 5,
-     "order": 7,
+     "order": 9,
      "kind": "empirical",
      "authors": "Lancichinetti, Fortunato",
      "year": "2009",
@@ -786,7 +1361,7 @@
     {
      "id": "leskovec2009",
      "family": 5,
-     "order": 8,
+     "order": 10,
      "kind": "empirical",
      "authors": "Leskovec, Lang, Dasgupta, Mahoney",
      "year": "2009",
@@ -797,7 +1372,7 @@
     {
      "id": "vinh2010",
      "family": 5,
-     "order": 9,
+     "order": 11,
      "kind": "theory",
      "authors": "Vinh, Epps, Bailey",
      "year": "2010",
@@ -808,7 +1383,7 @@
     {
      "id": "fortunato2010",
      "family": 5,
-     "order": 10,
+     "order": 12,
      "kind": "survey",
      "authors": "Fortunato",
      "year": "2010",
@@ -818,9 +1393,42 @@
      "starred": true
     },
     {
+     "id": "lancichinetti2010",
+     "family": 5,
+     "order": 13,
+     "kind": "theory+method",
+     "authors": "Lancichinetti, Radicchi, Ramasco",
+     "year": "2010",
+     "title": "Statistical significance of communities in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.81.046110",
+     "status": "todo"
+    },
+    {
+     "id": "radicchi2010",
+     "family": 5,
+     "order": 14,
+     "kind": "method",
+     "authors": "Radicchi, Lancichinetti, Ramasco",
+     "year": "2010",
+     "title": "Combinatorial approach to modularity",
+     "url": "https://doi.org/10.1103/PhysRevE.82.026102",
+     "status": "todo"
+    },
+    {
+     "id": "mcdaid2011",
+     "family": 5,
+     "order": 15,
+     "kind": "method",
+     "authors": "McDaid, Greene, Hurley",
+     "year": "2011",
+     "title": "Normalized mutual information to evaluate overlapping community finding algorithms",
+     "url": "https://arxiv.org/abs/1110.2515",
+     "status": "todo"
+    },
+    {
      "id": "hric2014",
      "family": 5,
-     "order": 11,
+     "order": 16,
      "kind": "empirical",
      "authors": "Hric, Darst, Fortunato",
      "year": "2014",
@@ -831,7 +1439,7 @@
     {
      "id": "yang2015",
      "family": 5,
-     "order": 12,
+     "order": 17,
      "kind": "empirical",
      "authors": "Yang, Leskovec",
      "year": "2015",
@@ -840,9 +1448,20 @@
      "status": "todo"
     },
     {
+     "id": "perotti2015",
+     "family": 5,
+     "order": 18,
+     "kind": "method",
+     "authors": "Perotti, Tessone, Caldarelli",
+     "year": "2015",
+     "title": "Hierarchical mutual information for the comparison of hierarchical community structures in complex networks",
+     "url": "https://doi.org/10.1103/PhysRevE.92.062825",
+     "status": "todo"
+    },
+    {
      "id": "fortunato2016",
      "family": 5,
-     "order": 13,
+     "order": 19,
      "kind": "survey",
      "authors": "Fortunato, Hric",
      "year": "2016",
@@ -853,7 +1472,7 @@
     {
      "id": "peel2017",
      "family": 5,
-     "order": 14,
+     "order": 20,
      "kind": "theory+empirical",
      "authors": "Peel, Larremore, Clauset",
      "year": "2017",
@@ -863,9 +1482,20 @@
      "starred": true
     },
     {
+     "id": "gates2017",
+     "family": 5,
+     "order": 21,
+     "kind": "theory",
+     "authors": "Gates, Ahn",
+     "year": "2017",
+     "title": "The impact of random models on clustering similarity",
+     "url": "https://www.jmlr.org/papers/v18/17-039.html",
+     "status": "todo"
+    },
+    {
      "id": "gates2019",
      "family": 5,
-     "order": 15,
+     "order": 22,
      "kind": "theory+method",
      "authors": "Gates, Wood, Hetrick, Ahn",
      "year": "2019",
@@ -876,7 +1506,7 @@
     {
      "id": "newman2020",
      "family": 5,
-     "order": 16,
+     "order": 23,
      "kind": "theory+method",
      "authors": "Newman, Cantwell, Young",
      "year": "2020",
@@ -887,7 +1517,7 @@
     {
      "id": "gosgens2021",
      "family": 5,
-     "order": 17,
+     "order": 24,
      "kind": "theory",
      "authors": "Gösgens, Tikhonov, Prokhorenkova",
      "year": "2021",
@@ -896,9 +1526,20 @@
      "status": "todo"
     },
     {
+     "id": "poulin2021",
+     "family": 5,
+     "order": 25,
+     "kind": "method",
+     "authors": "Poulin, Théberge",
+     "year": "2021",
+     "title": "Comparing Graph Clusterings: Set Partition Measures vs. Graph-Aware Measures",
+     "url": "https://doi.org/10.1109/tpami.2020.3009862",
+     "status": "todo"
+    },
+    {
      "id": "fortunato2022",
      "family": 5,
-     "order": 18,
+     "order": 26,
      "kind": "survey",
      "authors": "Fortunato, Newman",
      "year": "2022",
@@ -909,7 +1550,7 @@
     {
      "id": "peixoto2023-descriptive",
      "family": 5,
-     "order": 19,
+     "order": 27,
      "kind": "survey",
      "authors": "Peixoto",
      "year": "2023",
@@ -920,12 +1561,45 @@
     {
      "id": "karwa2024",
      "family": 5,
-     "order": 20,
+     "order": 28,
      "kind": "theory+method",
      "authors": "Karwa et al.",
      "year": "2024",
      "title": "Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels",
      "url": "https://doi.org/10.1093/jrsssb/qkad084",
+     "status": "todo"
+    },
+    {
+     "id": "jerdee2024",
+     "family": 5,
+     "order": 29,
+     "kind": "theory+method",
+     "authors": "Jerdee, Kirkley, Newman",
+     "year": "2024",
+     "title": "Mutual information and the encoding of contingency tables",
+     "url": "https://doi.org/10.1103/PhysRevE.110.064306",
+     "status": "todo"
+    },
+    {
+     "id": "kojaku2024",
+     "family": 5,
+     "order": 30,
+     "kind": "theory",
+     "authors": "Kojaku, Radicchi, Ahn, Fortunato",
+     "year": "2024",
+     "title": "Network community detection via neural embeddings",
+     "url": "https://doi.org/10.1038/s41467-024-52355-w",
+     "status": "todo"
+    },
+    {
+     "id": "jerdee2025",
+     "family": 5,
+     "order": 31,
+     "kind": "theory+method",
+     "authors": "Jerdee, Kirkley, Newman",
+     "year": "2025",
+     "title": "Normalized mutual information is a biased measure for classification and community detection",
+     "url": "https://doi.org/10.1038/s41467-025-66150-8",
      "status": "todo"
     },
     {
@@ -1045,9 +1719,42 @@
      "status": "todo"
     },
     {
-     "id": "spielman2013",
+     "id": "chung2009",
      "family": 7,
      "order": 4,
+     "kind": "theory+algorithm",
+     "authors": "Chung",
+     "year": "2009",
+     "title": "A Local Graph Partitioning Algorithm Using Heat Kernel Pagerank",
+     "url": "https://doi.org/10.1080/15427951.2009.10390643",
+     "status": "todo"
+    },
+    {
+     "id": "gleich2012",
+     "family": 7,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Gleich, Seshadhri",
+     "year": "2012",
+     "title": "Vertex neighborhoods, low conductance cuts, and good seeds for local community methods",
+     "url": "https://doi.org/10.1145/2339530.2339628",
+     "status": "todo"
+    },
+    {
+     "id": "mahoney2012",
+     "family": 7,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Mahoney, Orecchia, Vishnoi",
+     "year": "2012",
+     "title": "A Local Spectral Method for Graphs: with Applications to Improving Graph Partitions and Exploring Data Graphs Locally",
+     "url": "https://www.jmlr.org/papers/v13/mahoney12a.html",
+     "status": "todo"
+    },
+    {
+     "id": "spielman2013",
+     "family": 7,
+     "order": 7,
      "kind": "theory+algorithm",
      "authors": "Spielman, Teng",
      "year": "2013",
@@ -1056,14 +1763,70 @@
      "status": "todo"
     },
     {
+     "id": "zhu2013-local",
+     "family": 7,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Zhu, Lattanzi, Mirrokni",
+     "year": "2013",
+     "title": "A local algorithm for finding well-connected clusters",
+     "url": "https://proceedings.mlr.press/v28/allenzhu13.html",
+     "status": "todo"
+    },
+    {
      "id": "kloster2014",
      "family": 7,
-     "order": 5,
+     "order": 9,
      "kind": "method",
      "authors": "Kloster, Gleich",
      "year": "2014",
      "title": "Heat kernel based community detection",
      "url": "https://doi.org/10.1145/2623330.2623706",
+     "status": "todo"
+    },
+    {
+     "id": "orecchia2014",
+     "family": 7,
+     "order": 10,
+     "kind": "theory+algorithm",
+     "authors": "Orecchia, Zhu",
+     "year": "2014",
+     "title": "Flow-based algorithms for local graph clustering",
+     "url": "https://doi.org/10.1137/1.9781611973402.94",
+     "status": "todo"
+    },
+    {
+     "id": "kloumann2016",
+     "family": 7,
+     "order": 11,
+     "kind": "theory",
+     "authors": "Kloumann, Ugander, Kleinberg",
+     "year": "2016",
+     "title": "Block models and personalized PageRank",
+     "url": "https://doi.org/10.1073/pnas.1611275114",
+     "status": "todo"
+    },
+    {
+     "id": "crd",
+     "family": 7,
+     "order": 12,
+     "short": "CRD",
+     "kind": "theory",
+     "authors": "Wang, Fountoulakis, Henzinger, Mahoney, Rao",
+     "year": "2017",
+     "title": "Capacity Releasing Diffusion for Speed and Locality",
+     "url": "https://proceedings.mlr.press/v70/wang17b.html",
+     "status": "todo"
+    },
+    {
+     "id": "fountoulakis2020",
+     "family": 7,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Fountoulakis, Wang, Yang",
+     "year": "2020",
+     "title": "p-Norm Flow Diffusion for Local Graph Clustering",
+     "url": "https://proceedings.mlr.press/v119/fountoulakis20a.html",
      "status": "todo"
     },
     {
@@ -1135,9 +1898,20 @@
      "status": "todo"
     },
     {
-     "id": "ahn2010",
+     "id": "nicosia2009",
      "family": 8,
      "order": 7,
+     "kind": "method",
+     "authors": "Nicosia, Mangioni, Carchiolo, Malgeri",
+     "year": "2009",
+     "title": "Extending the definition of modularity to directed graphs with overlapping communities",
+     "url": "https://doi.org/10.1088/1742-5468/2009/03/p03024",
+     "status": "todo"
+    },
+    {
+     "id": "ahn2010",
+     "family": 8,
+     "order": 8,
      "kind": "method+empirical",
      "authors": "Ahn, Bagrow, Lehmann",
      "year": "2010",
@@ -1149,24 +1923,13 @@
     {
      "id": "copra",
      "family": 8,
-     "order": 8,
+     "order": 9,
      "short": "COPRA",
      "kind": "method",
      "authors": "Gregory",
      "year": "2010",
      "title": "Finding overlapping communities in networks by label propagation",
      "url": "https://doi.org/10.1088/1367-2630/12/10/103018",
-     "status": "todo"
-    },
-    {
-     "id": "mucha2010",
-     "family": 8,
-     "order": 9,
-     "kind": "method",
-     "authors": "Mucha, Richardson, Macon, Porter, Onnela",
-     "year": "2010",
-     "title": "Community Structure in Time-Dependent, Multiscale, and Multiplex Networks",
-     "url": "https://doi.org/10.1126/science.1184819",
      "status": "todo"
     },
     {
@@ -1238,6 +2001,41 @@
      "status": "todo"
     },
     {
+     "id": "anandkumar2014",
+     "family": 8,
+     "order": 16,
+     "kind": "theory+algorithm",
+     "authors": "Anandkumar, Ge, Hsu, Kakade",
+     "year": "2014",
+     "title": "A tensor approach to learning mixed membership community models",
+     "url": "https://www.jmlr.org/papers/v15/anandkumar14a.html",
+     "status": "todo"
+    },
+    {
+     "id": "occam",
+     "family": 8,
+     "order": 17,
+     "short": "OCCAM",
+     "kind": "theory",
+     "authors": "Zhang, Levina, Zhu",
+     "year": "2020",
+     "title": "Detecting Overlapping Communities in Networks Using Spectral Methods",
+     "url": "https://doi.org/10.1137/19m1272238",
+     "status": "todo"
+    },
+    {
+     "id": "aoc",
+     "family": 8,
+     "order": 18,
+     "short": "AOC",
+     "kind": "method",
+     "authors": "Jakatdar, Liu, Warnow, Chacko",
+     "year": "2022",
+     "title": "AOC: Assembling overlapping communities",
+     "url": "https://doi.org/10.1162/qss_a_00227",
+     "status": "todo"
+    },
+    {
      "id": "lorrain1971",
      "family": 9,
      "order": 1,
@@ -1260,9 +2058,20 @@
      "status": "todo"
     },
     {
-     "id": "holland1983",
+     "id": "fienberg1981",
      "family": 9,
      "order": 3,
+     "kind": "theory+method",
+     "authors": "Fienberg, Wasserman",
+     "year": "1981",
+     "title": "Categorical Data Analysis of Single Sociometric Relations",
+     "url": "https://doi.org/10.2307/270741",
+     "status": "todo"
+    },
+    {
+     "id": "holland1983",
+     "family": 9,
+     "order": 4,
      "kind": "theory",
      "authors": "Holland, Laskey, Leinhardt",
      "year": "1983",
@@ -1275,7 +2084,7 @@
     {
      "id": "wang1987",
      "family": 9,
-     "order": 4,
+     "order": 5,
      "kind": "method",
      "authors": "Wang, Wong",
      "year": "1987",
@@ -1286,7 +2095,7 @@
     {
      "id": "snijders1997",
      "family": 9,
-     "order": 5,
+     "order": 6,
      "kind": "method",
      "authors": "Snijders, Nowicki",
      "year": "1997",
@@ -1298,7 +2107,7 @@
     {
      "id": "nowicki2001",
      "family": 9,
-     "order": 6,
+     "order": 7,
      "kind": "method",
      "authors": "Nowicki, Snijders",
      "year": "2001",
@@ -1309,7 +2118,7 @@
     {
      "id": "newman2007",
      "family": 9,
-     "order": 7,
+     "order": 8,
      "kind": "method",
      "authors": "Newman, Leicht",
      "year": "2007",
@@ -1318,9 +2127,20 @@
      "status": "todo"
     },
     {
+     "id": "reichardt2007-roles",
+     "family": 9,
+     "order": 9,
+     "kind": "theory+method",
+     "authors": "Reichardt, White",
+     "year": "2007",
+     "title": "Role models for complex networks",
+     "url": "https://doi.org/10.1140/epjb/e2007-00340-y",
+     "status": "todo"
+    },
+    {
      "id": "airoldi2008",
      "family": 9,
-     "order": 8,
+     "order": 10,
      "kind": "method",
      "authors": "Airoldi, Blei, Fienberg, Xing",
      "year": "2008",
@@ -1332,7 +2152,7 @@
     {
      "id": "bianconi2009",
      "family": 9,
-     "order": 9,
+     "order": 11,
      "kind": "theory",
      "authors": "Bianconi",
      "year": "2009",
@@ -1341,9 +2161,31 @@
      "status": "todo"
     },
     {
+     "id": "bianconi2009-assessing",
+     "family": 9,
+     "order": 12,
+     "kind": "theory+method",
+     "authors": "Bianconi, Pin, Marsili",
+     "year": "2009",
+     "title": "Assessing the relevance of node features for network structure",
+     "url": "https://doi.org/10.1073/pnas.0811511106",
+     "status": "todo"
+    },
+    {
+     "id": "mariadassou2010",
+     "family": 9,
+     "order": 13,
+     "kind": "theory+method",
+     "authors": "Mariadassou, Robin, Vacher",
+     "year": "2010",
+     "title": "Uncovering latent structure in valued graphs: A variational approach",
+     "url": "https://doi.org/10.1214/10-aoas361",
+     "status": "todo"
+    },
+    {
      "id": "karrer2011",
      "family": 9,
-     "order": 10,
+     "order": 14,
      "kind": "theory+method",
      "authors": "Karrer, Newman",
      "year": "2011",
@@ -1354,9 +2196,20 @@
      "starred": true
     },
     {
+     "id": "latouche2011",
+     "family": 9,
+     "order": 15,
+     "kind": "method",
+     "authors": "Latouche, Birmelé, Ambroise",
+     "year": "2011",
+     "title": "Overlapping stochastic block models with application to the French political blogosphere",
+     "url": "https://doi.org/10.1214/10-aoas382",
+     "status": "todo"
+    },
+    {
      "id": "peixoto2012",
      "family": 9,
-     "order": 11,
+     "order": 16,
      "kind": "theory",
      "authors": "Peixoto",
      "year": "2012",
@@ -1368,7 +2221,7 @@
     {
      "id": "larremore2014",
      "family": 9,
-     "order": 12,
+     "order": 17,
      "kind": "method",
      "authors": "Larremore, Clauset, Jacobs",
      "year": "2014",
@@ -1379,7 +2232,7 @@
     {
      "id": "aicher2015",
      "family": 9,
-     "order": 13,
+     "order": 18,
      "kind": "method",
      "authors": "Aicher, Jacobs, Clauset",
      "year": "2015",
@@ -1390,7 +2243,7 @@
     {
      "id": "peixoto2015-layers",
      "family": 9,
-     "order": 14,
+     "order": 19,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2015",
@@ -1399,9 +2252,20 @@
      "status": "todo"
     },
     {
+     "id": "newman2015",
+     "family": 9,
+     "order": 20,
+     "kind": "theory+method",
+     "authors": "Newman, Peixoto",
+     "year": "2015",
+     "title": "Generalized Communities in Networks",
+     "url": "https://doi.org/10.1103/PhysRevLett.115.088701",
+     "status": "todo"
+    },
+    {
      "id": "newman2016-annotated",
      "family": 9,
-     "order": 15,
+     "order": 21,
      "kind": "method",
      "authors": "Newman, Clauset",
      "year": "2016",
@@ -1410,9 +2274,20 @@
      "status": "todo"
     },
     {
+     "id": "hric2016",
+     "family": 9,
+     "order": 22,
+     "kind": "method",
+     "authors": "Hric, Peixoto, Fortunato",
+     "year": "2016",
+     "title": "Network Structure, Metadata, and the Prediction of Missing Nodes and Annotations",
+     "url": "https://doi.org/10.1103/PhysRevX.6.031038",
+     "status": "todo"
+    },
+    {
      "id": "peixoto2018",
      "family": 9,
-     "order": 16,
+     "order": 23,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2018",
@@ -1423,7 +2298,7 @@
     {
      "id": "peixoto2018-errors",
      "family": 9,
-     "order": 17,
+     "order": 24,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2018",
@@ -1432,9 +2307,20 @@
      "status": "todo"
     },
     {
+     "id": "young2018",
+     "family": 9,
+     "order": 25,
+     "kind": "theory+empirical",
+     "authors": "Young, St-Onge, Desrosiers, Dubé",
+     "year": "2018",
+     "title": "Universality of the stochastic block model",
+     "url": "https://doi.org/10.1103/PhysRevE.98.032309",
+     "status": "todo"
+    },
+    {
      "id": "peixoto2019",
      "family": 9,
-     "order": 18,
+     "order": 26,
      "kind": "survey",
      "authors": "Peixoto",
      "year": "2019",
@@ -1445,7 +2331,7 @@
     {
      "id": "lee2019",
      "family": 9,
-     "order": 19,
+     "order": 27,
      "kind": "survey",
      "authors": "Lee, Wilkinson",
      "year": "2019",
@@ -1456,7 +2342,7 @@
     {
      "id": "peixoto2020-latent-poisson",
      "family": 9,
-     "order": 20,
+     "order": 28,
      "kind": "theory+method",
      "authors": "Peixoto",
      "year": "2020",
@@ -1465,14 +2351,47 @@
      "status": "todo"
     },
     {
+     "id": "yen2020",
+     "family": 9,
+     "order": 29,
+     "kind": "method",
+     "authors": "Yen, Larremore",
+     "year": "2020",
+     "title": "Community Detection in Bipartite Networks with Stochastic Blockmodels",
+     "url": "https://doi.org/10.1103/PhysRevE.102.032309",
+     "status": "todo"
+    },
+    {
      "id": "peixoto2022",
      "family": 9,
-     "order": 21,
+     "order": 30,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2022",
      "title": "Disentangling Homophily, Community Structure, and Triadic Closure in Networks",
      "url": "https://doi.org/10.1103/PhysRevX.12.011004",
+     "status": "todo"
+    },
+    {
+     "id": "kawamoto2023",
+     "family": 9,
+     "order": 31,
+     "kind": "theory",
+     "authors": "Kawamoto, Ochi, Kobayashi",
+     "year": "2023",
+     "title": "Consistency between ordering and clustering methods for graphs",
+     "url": "https://doi.org/10.1103/PhysRevResearch.5.023006",
+     "status": "todo"
+    },
+    {
+     "id": "schaub2023",
+     "family": 9,
+     "order": 32,
+     "kind": "theory+method",
+     "authors": "Schaub, Li, Peel",
+     "year": "2023",
+     "title": "Hierarchical community structure in networks",
+     "url": "https://doi.org/10.1103/PhysRevE.107.054305",
      "status": "todo"
     },
     {
@@ -1599,9 +2518,43 @@
      "starred": true
     },
     {
-     "id": "tandon2019",
+     "id": "chawla2015",
      "family": 10,
      "order": 12,
+     "kind": "theory",
+     "authors": "Chawla, Makarychev, Schramm, Yaroslavtsev",
+     "year": "2015",
+     "title": "Near Optimal LP Rounding Algorithm for Correlation Clustering on Complete and Complete k-partite Graphs",
+     "url": "https://doi.org/10.1145/2746539.2746604",
+     "status": "todo"
+    },
+    {
+     "id": "jeub2018",
+     "family": 10,
+     "order": 13,
+     "kind": "method",
+     "authors": "Jeub, Sporns, Fortunato",
+     "year": "2018",
+     "title": "Multiresolution Consensus Clustering in Networks",
+     "url": "https://doi.org/10.1038/s41598-018-21352-7",
+     "status": "todo"
+    },
+    {
+     "id": "lambdacc",
+     "family": 10,
+     "order": 14,
+     "short": "LambdaCC",
+     "kind": "theory+algorithm",
+     "authors": "Veldt, Gleich, Wirth",
+     "year": "2018",
+     "title": "A Correlation Clustering Framework for Community Detection",
+     "url": "https://doi.org/10.1145/3178876.3186110",
+     "status": "todo"
+    },
+    {
+     "id": "tandon2019",
+     "family": 10,
+     "order": 15,
      "kind": "method",
      "authors": "Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato",
      "year": "2019",
@@ -1610,9 +2563,21 @@
      "status": "todo"
     },
     {
+     "id": "ecg",
+     "family": 10,
+     "order": 16,
+     "short": "ECG",
+     "kind": "theory",
+     "authors": "Poulin, Théberge",
+     "year": "2019",
+     "title": "Ensemble clustering for graphs: comparisons and applications",
+     "url": "https://doi.org/10.1007/s41109-019-0162-z",
+     "status": "todo"
+    },
+    {
      "id": "riolo2020",
      "family": 10,
-     "order": 13,
+     "order": 17,
      "kind": "method",
      "authors": "Riolo, Newman",
      "year": "2020",
@@ -1623,7 +2588,7 @@
     {
      "id": "peixoto2021",
      "family": 10,
-     "order": 14,
+     "order": 18,
      "kind": "theory+method",
      "authors": "Peixoto",
      "year": "2021",
@@ -1634,7 +2599,7 @@
     {
      "id": "kirkley2022",
      "family": 10,
-     "order": 15,
+     "order": 19,
      "kind": "method",
      "authors": "Kirkley, Newman",
      "year": "2022",
@@ -1643,9 +2608,42 @@
      "status": "todo"
     },
     {
+     "id": "cohen-addad2022",
+     "family": 10,
+     "order": 20,
+     "kind": "theory",
+     "authors": "Cohen-Addad, Lee, Newman",
+     "year": "2022",
+     "title": "Correlation Clustering with Sherali-Adams",
+     "url": "https://doi.org/10.1109/focs54457.2022.00068",
+     "status": "todo"
+    },
+    {
+     "id": "bengali2023",
+     "family": 10,
+     "order": 21,
+     "kind": "theory+algorithm",
+     "authors": "Bengali, Veldt",
+     "year": "2023",
+     "title": "Faster Approximation Algorithms for Parameterized Graph Clustering and Edge Labeling",
+     "url": "https://doi.org/10.1145/3583780.3614878",
+     "status": "todo"
+    },
+    {
+     "id": "cohen-addad2023",
+     "family": 10,
+     "order": 22,
+     "kind": "theory",
+     "authors": "Cohen-Addad, Lee, Li, Newman",
+     "year": "2023",
+     "title": "Handling Correlated Rounding Error via Preclustering: A 1.73-approximation for Correlation Clustering",
+     "url": "https://doi.org/10.1109/focs57990.2023.00065",
+     "status": "todo"
+    },
+    {
      "id": "hussain2025",
      "family": 10,
-     "order": 16,
+     "order": 23,
      "kind": "method",
      "authors": "Hussain, Halappanavar, Chatterjee, Radicchi, Fortunato, Azad",
      "year": "2025",
@@ -1654,9 +2652,21 @@
      "status": "todo"
     },
     {
+     "id": "fastensemble",
+     "family": 10,
+     "order": 24,
+     "short": "FastEnsemble",
+     "kind": "method",
+     "authors": "Tabatabaee, Wedell, Park, Warnow",
+     "year": "2025",
+     "title": "FastEnsemble: Scalable ensemble clustering on large networks",
+     "url": "https://doi.org/10.1371/journal.pcsy.0000069",
+     "status": "todo"
+    },
+    {
      "id": "cvc",
      "family": 10,
-     "order": 17,
+     "order": 25,
      "short": "CVC",
      "kind": "method+empirical",
      "authors": "Vu-Le, Park, Chen, Lamy, Alessi, Harb, Chacko, Warnow",
@@ -1678,9 +2688,20 @@
      "starred": true
     },
     {
-     "id": "rombach2014",
+     "id": "mishra2008",
      "family": 11,
      "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Mishra, Schreiber, Stanton, Tarjan",
+     "year": "2008",
+     "title": "Finding Strongly Knit Clusters in Social Networks",
+     "url": "https://doi.org/10.1080/15427951.2008.10129299",
+     "status": "todo"
+    },
+    {
+     "id": "rombach2014",
+     "family": 11,
+     "order": 3,
      "kind": "method",
      "authors": "Rombach, Porter, Fowler, Mucha",
      "year": "2014",
@@ -1691,7 +2712,7 @@
     {
      "id": "zhang2015",
      "family": 11,
-     "order": 3,
+     "order": 4,
      "kind": "theory+method",
      "authors": "Zhang, Martin, Newman",
      "year": "2015",
@@ -1702,7 +2723,7 @@
     {
      "id": "wedell2022",
      "family": 11,
-     "order": 4,
+     "order": 5,
      "kind": "method",
      "authors": "Wedell, Park, Korobskiy, Warnow, Chacko",
      "year": "2022",
@@ -1713,7 +2734,7 @@
     {
      "id": "vu-le2026-dense",
      "family": 11,
-     "order": 5,
+     "order": 6,
      "kind": "method+empirical",
      "authors": "Vu-Le, Lamy, Alessi, Chen, Park, Harb, Chacko, Warnow",
      "year": "2026",
@@ -1927,14 +2948,469 @@
      "status": "todo"
     },
     {
-     "id": "peixoto2020-merge-split",
+     "id": "zhang2016-detection",
      "family": 13,
      "order": 9,
+     "kind": "theory",
+     "authors": "Zhang, Levina, Zhu",
+     "year": "2016",
+     "title": "Community detection in networks with node features",
+     "url": "https://doi.org/10.1214/16-ejs1206",
+     "status": "todo"
+    },
+    {
+     "id": "peixoto2020-merge-split",
+     "family": 13,
+     "order": 10,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2020",
      "title": "Merge-split Markov chain Monte Carlo for community detection",
      "url": "https://doi.org/10.1103/PhysRevE.102.012305",
+     "status": "todo"
+    },
+    {
+     "id": "mucha2010",
+     "family": 14,
+     "order": 1,
+     "kind": "method",
+     "authors": "Mucha, Richardson, Macon, Porter, Onnela",
+     "year": "2010",
+     "title": "Community Structure in Time-Dependent, Multiscale, and Multiplex Networks",
+     "url": "https://doi.org/10.1126/science.1184819",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "de-domenico2013",
+     "family": 14,
+     "order": 2,
+     "kind": "theory",
+     "authors": "De Domenico, Solé-Ribalta, Cozzo, Kivelä, Moreno, Porter, Gómez, Arenas",
+     "year": "2013",
+     "title": "Mathematical Formulation of Multilayer Networks",
+     "url": "https://doi.org/10.1103/PhysRevX.3.041022",
+     "status": "todo"
+    },
+    {
+     "id": "xu2014",
+     "family": 14,
+     "order": 3,
+     "kind": "method",
+     "authors": "Xu, Hero",
+     "year": "2014",
+     "title": "Dynamic Stochastic Blockmodels for Time-Evolving Social Networks",
+     "url": "https://doi.org/10.1109/jstsp.2014.2310294",
+     "status": "todo"
+    },
+    {
+     "id": "de-domenico2015",
+     "family": 14,
+     "order": 4,
+     "kind": "theory+method",
+     "authors": "De Domenico, Lancichinetti, Arenas, Rosvall",
+     "year": "2015",
+     "title": "Identifying Modular Flows on Multilayer Networks Reveals Highly Overlapping Organization in Interconnected Systems",
+     "url": "https://doi.org/10.1103/PhysRevX.5.011027",
+     "status": "todo"
+    },
+    {
+     "id": "bazzi2016",
+     "family": 14,
+     "order": 5,
+     "kind": "theory+method",
+     "authors": "Bazzi, Porter, Williams, McDonald, Fenn, Howison",
+     "year": "2016",
+     "title": "Community Detection in Temporal Multilayer Networks, with an Application to Correlation Networks",
+     "url": "https://doi.org/10.1137/15m1009615",
+     "status": "todo"
+    },
+    {
+     "id": "paul2016",
+     "family": 14,
+     "order": 6,
+     "kind": "theory",
+     "authors": "Paul, Chen",
+     "year": "2016",
+     "title": "Consistent community detection in multi-relational data through restricted multi-layer stochastic blockmodel",
+     "url": "https://doi.org/10.1214/16-ejs1211",
+     "status": "todo"
+    },
+    {
+     "id": "smlsbm",
+     "family": 14,
+     "order": 7,
+     "short": "sMLSBM",
+     "kind": "method",
+     "authors": "Stanley, Shai, Taylor, Mucha",
+     "year": "2016",
+     "title": "Clustering Network Layers with the Strata Multilayer Stochastic Block Model",
+     "url": "https://doi.org/10.1109/tnse.2016.2537545",
+     "status": "todo"
+    },
+    {
+     "id": "taylor2016",
+     "family": 14,
+     "order": 8,
+     "kind": "theory",
+     "authors": "Taylor, Shai, Stanley, Mucha",
+     "year": "2016",
+     "title": "Enhanced Detectability of Community Structure in Multilayer Networks through Layer Aggregation",
+     "url": "https://doi.org/10.1103/PhysRevLett.116.228301",
+     "status": "todo"
+    },
+    {
+     "id": "de-bacco2017",
+     "family": 14,
+     "order": 9,
+     "kind": "method",
+     "authors": "De Bacco, Power, Larremore, Moore",
+     "year": "2017",
+     "title": "Community detection, link prediction, and layer interdependence in multilayer networks",
+     "url": "https://doi.org/10.1103/PhysRevE.95.042317",
+     "status": "todo"
+    },
+    {
+     "id": "matias2017",
+     "family": 14,
+     "order": 10,
+     "kind": "theory+method",
+     "authors": "Matias, Miele",
+     "year": "2017",
+     "title": "Statistical Clustering of Temporal Networks Through a Dynamic Stochastic Block Model",
+     "url": "https://doi.org/10.1111/rssb.12200",
+     "status": "todo"
+    },
+    {
+     "id": "peixoto2017-modelling",
+     "family": 14,
+     "order": 11,
+     "kind": "method",
+     "authors": "Peixoto, Rosvall",
+     "year": "2017",
+     "title": "Modelling sequences and temporal networks with dynamic community structures",
+     "url": "https://doi.org/10.1038/s41467-017-00148-9",
+     "status": "todo"
+    },
+    {
+     "id": "zhang2017",
+     "family": 14,
+     "order": 12,
+     "kind": "method",
+     "authors": "Zhang, Moore, Newman",
+     "year": "2017",
+     "title": "Random graph models for dynamic networks",
+     "url": "https://doi.org/10.1140/epjb/e2017-80122-8",
+     "status": "todo"
+    },
+    {
+     "id": "pamfil2019",
+     "family": 14,
+     "order": 13,
+     "kind": "theory",
+     "authors": "Pamfil, Howison, Lambiotte, Porter",
+     "year": "2019",
+     "title": "Relating Modularity Maximization and Stochastic Block Models in Multilayer Networks",
+     "url": "https://doi.org/10.1137/18m1231304",
+     "status": "todo"
+    },
+    {
+     "id": "pensky2019-dynamic",
+     "family": 14,
+     "order": 14,
+     "kind": "theory",
+     "authors": "Pensky",
+     "year": "2019",
+     "title": "Dynamic network models and graphon estimation",
+     "url": "https://doi.org/10.1214/18-aos1751",
+     "status": "todo"
+    },
+    {
+     "id": "pensky2019-spectral",
+     "family": 14,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Pensky, Zhang",
+     "year": "2019",
+     "title": "Spectral clustering in the dynamic stochastic block model",
+     "url": "https://doi.org/10.1214/19-ejs1533",
+     "status": "todo"
+    },
+    {
+     "id": "dall-amico2020",
+     "family": 14,
+     "order": 16,
+     "kind": "theory+algorithm",
+     "authors": "Dall'Amico, Couillet, Tremblay",
+     "year": "2020",
+     "title": "Community detection in sparse time-evolving graphs with a dynamical Bethe-Hessian",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/54391c872fe1c8b4f98095c5d6ec7ec7-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "bovet2022",
+     "family": 14,
+     "order": 17,
+     "kind": "method",
+     "authors": "Bovet, Delvenne, Lambiotte",
+     "year": "2022",
+     "title": "Flow stability for dynamic community detection",
+     "url": "https://doi.org/10.1126/sciadv.abj3063",
+     "status": "todo"
+    },
+    {
+     "id": "zhou2007",
+     "family": 15,
+     "order": 1,
+     "kind": "method",
+     "authors": "Zhou, Huang, Schölkopf",
+     "year": "2007",
+     "title": "Learning with Hypergraphs: Clustering, Classification, and Embedding",
+     "url": "https://doi.org/10.7551/mitpress/7503.003.0205",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "arenas2008-motif",
+     "family": 15,
+     "order": 2,
+     "kind": "method",
+     "authors": "Arenas, Fernández, Fortunato, Gómez",
+     "year": "2008",
+     "title": "Motif-based communities in complex networks",
+     "url": "https://doi.org/10.1088/1751-8113/41/22/224001",
+     "status": "todo"
+    },
+    {
+     "id": "angelini2015",
+     "family": 15,
+     "order": 3,
+     "kind": "theory+algorithm",
+     "authors": "Angelini, Caltagirone, Krzakala, Zdeborova",
+     "year": "2015",
+     "title": "Spectral detection on sparse hypergraphs",
+     "url": "https://doi.org/10.1109/allerton.2015.7446987",
+     "status": "todo"
+    },
+    {
+     "id": "benson2016",
+     "family": 15,
+     "order": 4,
+     "kind": "theory+method",
+     "authors": "Benson, Gleich, Leskovec",
+     "year": "2016",
+     "title": "Higher-order organization of complex networks",
+     "url": "https://doi.org/10.1126/science.aad9029",
+     "status": "todo",
+     "starred": true
+    },
+    {
+     "id": "ghoshdastidar2017-consistency",
+     "family": 15,
+     "order": 5,
+     "kind": "theory",
+     "authors": "Ghoshdastidar, Dukkipati",
+     "year": "2017",
+     "title": "Consistency of spectral hypergraph partitioning under planted partition model",
+     "url": "https://doi.org/10.1214/16-aos1453",
+     "status": "todo"
+    },
+    {
+     "id": "ghoshdastidar2017-uniform",
+     "family": 15,
+     "order": 6,
+     "kind": "theory+algorithm",
+     "authors": "Ghoshdastidar, Dukkipati",
+     "year": "2017",
+     "title": "Uniform hypergraph partitioning: Provable tensor methods and sampling techniques",
+     "url": "https://www.jmlr.org/papers/v18/16-100.html",
+     "status": "todo"
+    },
+    {
+     "id": "tsourakakis2017",
+     "family": 15,
+     "order": 7,
+     "kind": "theory+algorithm",
+     "authors": "Tsourakakis, Pachocki, Mitzenmacher",
+     "year": "2017",
+     "title": "Scalable Motif-aware Graph Clustering",
+     "url": "https://doi.org/10.1145/3038912.3052653",
+     "status": "todo"
+    },
+    {
+     "id": "ahn2018",
+     "family": 15,
+     "order": 8,
+     "kind": "theory+algorithm",
+     "authors": "Ahn, Lee, Suh",
+     "year": "2018",
+     "title": "Hypergraph Spectral Clustering in the Weighted Stochastic Block Model",
+     "url": "https://doi.org/10.1109/jstsp.2018.2837638",
+     "status": "todo"
+    },
+    {
+     "id": "chien2019",
+     "family": 15,
+     "order": 9,
+     "kind": "theory",
+     "authors": "Chien, Lin, Wang",
+     "year": "2019",
+     "title": "On the Minimax Misclassification Ratio of Hypergraph Community Detection",
+     "url": "https://doi.org/10.1109/tit.2019.2928301",
+     "status": "todo"
+    },
+    {
+     "id": "kaminski2019",
+     "family": 15,
+     "order": 10,
+     "kind": "theory+method",
+     "authors": "Kamiński, Poulin, Prałat, Szufel, Théberge",
+     "year": "2019",
+     "title": "Clustering via hypergraph modularity",
+     "url": "https://doi.org/10.1371/journal.pone.0224307",
+     "status": "todo"
+    },
+    {
+     "id": "amburg2020",
+     "family": 15,
+     "order": 11,
+     "kind": "theory+algorithm",
+     "authors": "Amburg, Veldt, Benson",
+     "year": "2020",
+     "title": "Clustering in graphs and hypergraphs with categorical edge labels",
+     "url": "https://doi.org/10.1145/3366423.3380152",
+     "status": "todo"
+    },
+    {
+     "id": "cole2020",
+     "family": 15,
+     "order": 12,
+     "kind": "theory+algorithm",
+     "authors": "Cole, Zhu",
+     "year": "2020",
+     "title": "Exact recovery in the hypergraph stochastic block model: A spectral algorithm",
+     "url": "https://doi.org/10.1016/j.laa.2020.01.039",
+     "status": "todo"
+    },
+    {
+     "id": "veldt2020",
+     "family": 15,
+     "order": 13,
+     "kind": "theory+algorithm",
+     "authors": "Veldt, Wirth, Gleich",
+     "year": "2020",
+     "title": "Parameterized Correlation Clustering in Hypergraphs and Bipartite Graphs",
+     "url": "https://doi.org/10.1145/3394486.3403238",
+     "status": "todo"
+    },
+    {
+     "id": "chodrow2021",
+     "family": 15,
+     "order": 14,
+     "kind": "theory+method",
+     "authors": "Chodrow, Veldt, Benson",
+     "year": "2021",
+     "title": "Generative hypergraph clustering: From blockmodels to modularity",
+     "url": "https://doi.org/10.1126/sciadv.abh1303",
+     "status": "todo"
+    },
+    {
+     "id": "jin2021-sharp",
+     "family": 15,
+     "order": 15,
+     "kind": "theory",
+     "authors": "Jin, Ke, Liang",
+     "year": "2021",
+     "title": "Sharp impossibility results for hypergraph testing",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/3b24156ad560a696116454056bc88ab4-Abstract.html",
+     "status": "todo"
+    },
+    {
+     "id": "pal2021",
+     "family": 15,
+     "order": 16,
+     "kind": "theory",
+     "authors": "Pal, Zhu",
+     "year": "2021",
+     "title": "Community detection in the sparse hypergraph stochastic block model",
+     "url": "https://doi.org/10.1002/rsa.21006",
+     "status": "todo"
+    },
+    {
+     "id": "chodrow2023",
+     "family": 15,
+     "order": 17,
+     "kind": "theory+method",
+     "authors": "Chodrow, Eikmeier, Haddock",
+     "year": "2023",
+     "title": "Nonbacktracking spectral clustering of nonuniform hypergraphs",
+     "url": "https://doi.org/10.1137/22m1494713",
+     "status": "todo"
+    },
+    {
+     "id": "zhang2023-exact",
+     "family": 15,
+     "order": 18,
+     "kind": "theory",
+     "authors": "Zhang, Tan",
+     "year": "2023",
+     "title": "Exact Recovery in the General Hypergraph Stochastic Block Model",
+     "url": "https://doi.org/10.1109/tit.2022.3205959",
+     "status": "todo"
+    },
+    {
+     "id": "huang2015",
+     "family": 16,
+     "order": 1,
+     "kind": "theory",
+     "authors": "Huang, Lakshmanan, Yu, Cheng",
+     "year": "2015",
+     "title": "Approximate closest community search in networks",
+     "url": "https://doi.org/10.14778/2856318.2856323",
+     "status": "todo"
+    },
+    {
+     "id": "li2015",
+     "family": 16,
+     "order": 2,
+     "kind": "theory+algorithm",
+     "authors": "Li, Qin, Yu, Mao",
+     "year": "2015",
+     "title": "Influential community search in large networks",
+     "url": "https://doi.org/10.14778/2735479.2735484",
+     "status": "todo"
+    },
+    {
+     "id": "ruchansky2015",
+     "family": 16,
+     "order": 3,
+     "kind": "theory",
+     "authors": "Ruchansky, Bonchi, García-Soriano, Gullo, Kourtellis",
+     "year": "2015",
+     "title": "The Minimum Wiener Connector Problem",
+     "url": "https://doi.org/10.1145/2723372.2749449",
+     "status": "todo"
+    },
+    {
+     "id": "wu2015",
+     "family": 16,
+     "order": 4,
+     "kind": "theory",
+     "authors": "Wu, Jin, Li, Zhang",
+     "year": "2015",
+     "title": "Robust Local Community Detection: On Free Rider Effect and Its Elimination",
+     "url": "https://doi.org/10.14778/2752939.2752948",
+     "status": "todo"
+    },
+    {
+     "id": "fang2016",
+     "family": 16,
+     "order": 5,
+     "kind": "theory+algorithm",
+     "authors": "Fang, Cheng, Luo, Hu",
+     "year": "2016",
+     "title": "Effective community search for large attributed graphs",
+     "url": "https://doi.org/10.14778/2994509.2994538",
      "status": "todo"
     }
    ]
