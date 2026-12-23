@@ -795,20 +795,9 @@
      "status": "todo"
     },
     {
-     "id": "vinh2009",
-     "family": 5,
-     "order": 9,
-     "kind": "theory",
-     "authors": "Vinh, Epps, Bailey",
-     "year": "2009",
-     "title": "Information theoretic measures for clusterings comparison: is a correction for chance necessary?",
-     "url": "https://doi.org/10.1145/1553374.1553511",
-     "status": "todo"
-    },
-    {
      "id": "vinh2010",
      "family": 5,
-     "order": 10,
+     "order": 9,
      "kind": "theory",
      "authors": "Vinh, Epps, Bailey",
      "year": "2010",
@@ -819,7 +808,7 @@
     {
      "id": "fortunato2010",
      "family": 5,
-     "order": 11,
+     "order": 10,
      "kind": "survey",
      "authors": "Fortunato",
      "year": "2010",
@@ -831,7 +820,7 @@
     {
      "id": "hric2014",
      "family": 5,
-     "order": 12,
+     "order": 11,
      "kind": "empirical",
      "authors": "Hric, Darst, Fortunato",
      "year": "2014",
@@ -842,7 +831,7 @@
     {
      "id": "yang2015",
      "family": 5,
-     "order": 13,
+     "order": 12,
      "kind": "empirical",
      "authors": "Yang, Leskovec",
      "year": "2015",
@@ -853,7 +842,7 @@
     {
      "id": "fortunato2016",
      "family": 5,
-     "order": 14,
+     "order": 13,
      "kind": "survey",
      "authors": "Fortunato, Hric",
      "year": "2016",
@@ -862,20 +851,9 @@
      "status": "todo"
     },
     {
-     "id": "yang2016",
-     "family": 5,
-     "order": 15,
-     "kind": "empirical",
-     "authors": "Yang, Algesheimer, Tessone",
-     "year": "2016",
-     "title": "A Comparative Analysis of Community Detection Algorithms on Artificial Networks",
-     "url": "https://doi.org/10.1038/srep30750",
-     "status": "todo"
-    },
-    {
      "id": "peel2017",
      "family": 5,
-     "order": 16,
+     "order": 14,
      "kind": "theory+empirical",
      "authors": "Peel, Larremore, Clauset",
      "year": "2017",
@@ -887,7 +865,7 @@
     {
      "id": "gates2019",
      "family": 5,
-     "order": 17,
+     "order": 15,
      "kind": "theory+method",
      "authors": "Gates, Wood, Hetrick, Ahn",
      "year": "2019",
@@ -898,7 +876,7 @@
     {
      "id": "newman2020",
      "family": 5,
-     "order": 18,
+     "order": 16,
      "kind": "theory+method",
      "authors": "Newman, Cantwell, Young",
      "year": "2020",
@@ -909,7 +887,7 @@
     {
      "id": "gosgens2021",
      "family": 5,
-     "order": 19,
+     "order": 17,
      "kind": "theory",
      "authors": "Gösgens, Tikhonov, Prokhorenkova",
      "year": "2021",
@@ -918,20 +896,9 @@
      "status": "todo"
     },
     {
-     "id": "vaca-ramirez2022",
-     "family": 5,
-     "order": 20,
-     "kind": "empirical",
-     "authors": "Vaca-Ramírez, Peixoto",
-     "year": "2022",
-     "title": "Systematic assessment of the quality of fit of the stochastic block model for empirical networks",
-     "url": "https://doi.org/10.1103/PhysRevE.105.054311",
-     "status": "todo"
-    },
-    {
      "id": "fortunato2022",
      "family": 5,
-     "order": 21,
+     "order": 18,
      "kind": "survey",
      "authors": "Fortunato, Newman",
      "year": "2022",
@@ -942,7 +909,7 @@
     {
      "id": "peixoto2023-descriptive",
      "family": 5,
-     "order": 22,
+     "order": 19,
      "kind": "survey",
      "authors": "Peixoto",
      "year": "2023",
@@ -953,7 +920,7 @@
     {
      "id": "karwa2024",
      "family": 5,
-     "order": 23,
+     "order": 20,
      "kind": "theory+method",
      "authors": "Karwa et al.",
      "year": "2024",
@@ -1609,20 +1576,9 @@
      "status": "todo"
     },
     {
-     "id": "goder2008",
-     "family": 10,
-     "order": 10,
-     "kind": "empirical",
-     "authors": "Goder, Filkov",
-     "year": "2008",
-     "title": "Consensus Clustering Algorithms: Comparison and Refinement",
-     "url": "https://doi.org/10.1137/1.9781611972887.11",
-     "status": "todo"
-    },
-    {
      "id": "ailon2008",
      "family": 10,
-     "order": 11,
+     "order": 10,
      "kind": "theory+algorithm",
      "authors": "Ailon, Charikar, Newman",
      "year": "2008",
@@ -1633,7 +1589,7 @@
     {
      "id": "lancichinetti2012",
      "family": 10,
-     "order": 12,
+     "order": 11,
      "kind": "method+empirical",
      "authors": "Lancichinetti, Fortunato",
      "year": "2012",
@@ -1645,7 +1601,7 @@
     {
      "id": "tandon2019",
      "family": 10,
-     "order": 13,
+     "order": 12,
      "kind": "method",
      "authors": "Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato",
      "year": "2019",
@@ -1656,7 +1612,7 @@
     {
      "id": "riolo2020",
      "family": 10,
-     "order": 14,
+     "order": 13,
      "kind": "method",
      "authors": "Riolo, Newman",
      "year": "2020",
@@ -1667,7 +1623,7 @@
     {
      "id": "peixoto2021",
      "family": 10,
-     "order": 15,
+     "order": 14,
      "kind": "theory+method",
      "authors": "Peixoto",
      "year": "2021",
@@ -1678,7 +1634,7 @@
     {
      "id": "kirkley2022",
      "family": 10,
-     "order": 16,
+     "order": 15,
      "kind": "method",
      "authors": "Kirkley, Newman",
      "year": "2022",
@@ -1689,7 +1645,7 @@
     {
      "id": "hussain2025",
      "family": 10,
-     "order": 17,
+     "order": 16,
      "kind": "method",
      "authors": "Hussain, Halappanavar, Chatterjee, Radicchi, Fortunato, Azad",
      "year": "2025",
@@ -1700,7 +1656,7 @@
     {
      "id": "cvc",
      "family": 10,
-     "order": 18,
+     "order": 17,
      "short": "CVC",
      "kind": "method+empirical",
      "authors": "Vu-Le, Park, Chen, Lamy, Alessi, Harb, Chacko, Warnow",
@@ -1747,7 +1703,7 @@
      "id": "wedell2022",
      "family": 11,
      "order": 4,
-     "kind": "empirical",
+     "kind": "method",
      "authors": "Wedell, Park, Korobskiy, Warnow, Chacko",
      "year": "2022",
      "title": "Center–periphery structure in research communities",
@@ -1971,20 +1927,9 @@
      "status": "todo"
     },
     {
-     "id": "funke2019-sbm",
-     "family": 13,
-     "order": 9,
-     "kind": "empirical",
-     "authors": "Funke, Becker",
-     "year": "2019",
-     "title": "Stochastic block models: A comparison of variants and inference methods",
-     "url": "https://doi.org/10.1371/journal.pone.0215296",
-     "status": "todo"
-    },
-    {
      "id": "peixoto2020-merge-split",
      "family": 13,
-     "order": 10,
+     "order": 9,
      "kind": "method",
      "authors": "Peixoto",
      "year": "2020",
@@ -2226,20 +2171,9 @@
      "status": "todo"
     },
     {
-     "id": "greenhill2015",
-     "family": 2,
-     "order": 13,
-     "kind": "theory",
-     "authors": "Greenhill",
-     "year": "2015",
-     "title": "The switch Markov chain for sampling irregular graphs (Extended Abstract)",
-     "url": "https://doi.org/10.1137/1.9781611973730.103",
-     "status": "todo"
-    },
-    {
      "id": "viger2016",
      "family": 2,
-     "order": 14,
+     "order": 13,
      "kind": "method",
      "authors": "Viger, Latapy",
      "year": "2016",
@@ -2250,7 +2184,7 @@
     {
      "id": "gao2017-regular",
      "family": 2,
-     "order": 15,
+     "order": 14,
      "kind": "theory+algorithm",
      "authors": "Gao, Wormald",
      "year": "2017",
@@ -2261,7 +2195,7 @@
     {
      "id": "fosdick2018",
      "family": 2,
-     "order": 16,
+     "order": 15,
      "kind": "theory+method",
      "authors": "Fosdick, Larremore, Nishimura, Ugander",
      "year": "2018",
@@ -2274,7 +2208,7 @@
     {
      "id": "arman2021",
      "family": 2,
-     "order": 17,
+     "order": 16,
      "kind": "theory+algorithm",
      "authors": "Arman, Gao, Wormald",
      "year": "2021",
@@ -2285,7 +2219,7 @@
     {
      "id": "erdos2022",
      "family": 2,
-     "order": 18,
+     "order": 17,
      "kind": "theory",
      "authors": "Erdős et al.",
      "year": "2022",
@@ -3500,20 +3434,9 @@
      "status": "todo"
     },
     {
-     "id": "price1965",
-     "family": 3,
-     "order": 1,
-     "kind": "empirical",
-     "authors": "Price",
-     "year": "1965",
-     "title": "Networks of Scientific Papers",
-     "url": "https://doi.org/10.1126/science.149.3683.510",
-     "status": "todo"
-    },
-    {
      "id": "price1976",
      "family": 3,
-     "order": 2,
+     "order": 1,
      "kind": "theory",
      "authors": "Price",
      "year": "1976",
@@ -3524,7 +3447,7 @@
     {
      "id": "watts1998",
      "family": 3,
-     "order": 3,
+     "order": 2,
      "kind": "theory+empirical",
      "authors": "Watts, Strogatz",
      "year": "1998",
@@ -3536,7 +3459,7 @@
     {
      "id": "barabasi1999",
      "family": 3,
-     "order": 4,
+     "order": 3,
      "kind": "theory+empirical",
      "authors": "Barabási, Albert",
      "year": "1999",
@@ -3548,7 +3471,7 @@
     {
      "id": "dorogovtsev2000",
      "family": 3,
-     "order": 5,
+     "order": 4,
      "kind": "theory",
      "authors": "Dorogovtsev, Mendes, Samukhin",
      "year": "2000",
@@ -3559,7 +3482,7 @@
     {
      "id": "kleinberg2000",
      "family": 3,
-     "order": 6,
+     "order": 5,
      "kind": "theory+algorithm",
      "authors": "Kleinberg",
      "year": "2000",
@@ -3570,7 +3493,7 @@
     {
      "id": "krapivsky2000",
      "family": 3,
-     "order": 7,
+     "order": 6,
      "kind": "theory",
      "authors": "Krapivsky, Redner, Leyvraz",
      "year": "2000",
@@ -3581,7 +3504,7 @@
     {
      "id": "kumar2000",
      "family": 3,
-     "order": 8,
+     "order": 7,
      "kind": "theory",
      "authors": "Kumar et al.",
      "year": "2000",
@@ -3592,7 +3515,7 @@
     {
      "id": "bollobas2001",
      "family": 3,
-     "order": 9,
+     "order": 8,
      "kind": "theory",
      "authors": "Bollobás, Riordan, Spencer, Tusnády",
      "year": "2001",
@@ -3604,7 +3527,7 @@
     {
      "id": "albert2002",
      "family": 3,
-     "order": 10,
+     "order": 9,
      "kind": "survey",
      "authors": "Albert, Barabási",
      "year": "2002",
@@ -3615,7 +3538,7 @@
     {
      "id": "newman2003",
      "family": 3,
-     "order": 11,
+     "order": 10,
      "kind": "survey",
      "authors": "Newman",
      "year": "2003",
@@ -3626,7 +3549,7 @@
     {
      "id": "boguna2004",
      "family": 3,
-     "order": 12,
+     "order": 11,
      "kind": "theory",
      "authors": "Boguñá, Pastor-Satorras, Vespignani",
      "year": "2004",
@@ -3637,7 +3560,7 @@
     {
      "id": "bollobas2004",
      "family": 3,
-     "order": 13,
+     "order": 12,
      "kind": "theory",
      "authors": "Bollobás, Riordan",
      "year": "2004",
